@@ -530,20 +530,6 @@ New bookmarks can’t be saved in your account until you delete some. If you sig
           </message>
         </else>
       </if>
-<<<<<<< ours
-=======
-      <if expr="is_chromeos">
-        <message name="IDS_ABOUT_CROS_VERSION_LICENSE" desc="Additional text displayed beneath the Chromium open source URLs for ChromeOS.">
-          ChromiumOS is made possible by additional <ph name="BEGIN_LINK_CROS_OSS">&lt;a target="_blank" href="$1"&gt;</ph>open source software<ph name="END_LINK_CROS_OSS">&lt;/a&gt;</ph>.
-        </message>
-        <message name="IDS_ABOUT_CROS_WITH_LINUX_VERSION_LICENSE" desc="Additional text displayed beneath the Chromium open source URLs for ChromeOS when Crostini is installed.">
-          ChromiumOS is made possible by additional <ph name="BEGIN_LINK_CROS_OSS">&lt;a target="_blank" href="$1"&gt;</ph>open source software<ph name="END_LINK_CROS_OSS">&lt;/a&gt;</ph>, as is <ph name="BEGIN_LINK_LINUX_OSS">&lt;a target="_blank" href="$2"&gt;</ph>Linux development environment<ph name="END_LINK_LINUX_OSS">&lt;/a&gt;</ph>.
-        </message>
-        <message name="IDS_ABOUT_SAFETY_INFORMATION" desc="The safety label in the About box." translateable="false">
-          Not used in Palmium. Placeholder to keep resource maps in sync.
-        </message>
-      </if>
->>>>>>> theirs
       <if expr="_is_chrome_for_testing_branded">
         <then>
           <message name="IDS_ABOUT_TERMS_OF_SERVICE" desc="The terms of service label in the About box.">
@@ -694,12 +680,6 @@ Palmium is unable to recover your settings.
       </if>
 
       <!-- Password manager onboarding strings -->
-<<<<<<< ours
-=======
-      <message name="IDS_PASSWORD_MANAGER_ONBOARDING_DETAILS_C" desc="The explanation text that is shown below the title in the password manager onboarding dialog.">
-        Palmium lets you know if your passwords are ever compromised
-      </message>
->>>>>>> theirs
       <message name="IDS_PASSWORD_MANAGER_TITLE_BRAND" desc="The product name used in the title of the password bubble." translateable="false">
         Palmium
       </message>
@@ -771,11 +751,11 @@ Palmium is unable to recover your settings.
         </message>
         <message name="IDS_ELEVATION_SERVICE_DESCRIPTION"
                  desc="The description of the Windows elevation service. Displayed in the Windows Services management console.">
-          Provides elevated privileges for <ph name="BROWSER_NAME">$1<ex>Palmium</ex></ph>.
+          Provides elevated privileges for <ph name="BROWSER_NAME">$1<ex>Chromium</ex></ph>.
         </message>
         <message name="IDS_TRACING_SERVICE_DESCRIPTION"
                  desc="The description of the Windows system tracing service. Displayed in the Windows Services management console.">
-          Provides system tracing services for <ph name="BROWSER_NAME">$1<ex>Palmium</ex></ph>. If this service is disabled, performance traces created by the browser will not include system-wide events such as context switch and ready thread events.
+          Provides system tracing services for <ph name="BROWSER_NAME">$1<ex>Chromium</ex></ph>. If this service is disabled, performance traces created by the browser will not include system-wide events such as context switch and ready thread events.
         </message>
       </if>
       <if expr="not is_android">
@@ -914,12 +894,6 @@ Palmium is unable to recover your settings.
         </message>
       </if>
       <if expr="enable_pdf">
-<<<<<<< ours
-=======
-        <message name="IDS_PDF_GLIC_SUMMARIZE_IPH_TEXT" desc="Text of the In Product Help message shown for the button to summarize PDF.">
-          Get a quick overview of this document and ask questions with Gemini in Palmium
-        </message>
->>>>>>> theirs
         <message name="IDS_PDF_GLIC_SUMMARIZE_IPH_TEXT_NEW" desc="Text of the In Product Help message shown for the button to summarize PDF.">
           Share this document with Gemini in Palmium to get a quick overview and ask follow-up questions
         </message>
@@ -960,13 +934,6 @@ Palmium is unable to recover your settings.
          desc="Message shown to the user to validate the download when the download content is classified to lead to malware by safebrowsing.">
         <ph name="FILE_NAME">$1<ex>malware.exe</ex></ph> is dangerous, so Palmium has blocked it.
       </message>
-<<<<<<< ours
-=======
-      <message name="IDS_BLOCK_REASON_PROMPT_FOR_SCANNING"
-         desc="Message shown to the user on chrome://downloads page to explain that this download is recommended to be scanned.">
-        Palmium recommends scanning this file because it may be dangerous.
-      </message>
->>>>>>> theirs
 
       <!-- chrome://downloads page dangerous file description strings -->
       <message name="IDS_BLOCK_DOWNLOAD_REASON_DANGEROUS_FILETYPE"
@@ -1047,14 +1014,6 @@ Palmium is unable to recover your settings.
           </message>
         </if>
 
-<<<<<<< ours
-=======
-        <!-- Extension uninstall prompt -->
-        <message name="IDS_EXTENSION_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX" desc="Checkbox text to ask the user whether they want to remove associated data at uninstall time. Only used when uninstalling an app associated with a particular website.">
-          Also delete data from Palmium (<ph name="URL">$1<ex>www.google.com</ex></ph>)
-        </message>
-
->>>>>>> theirs
         <!-- Extension alerts. -->
         <message name="IDS_EXTENSION_ALERT_ITEM_BLOCKLISTED_MALWARE" desc="A statement that an extension has been newly blocklisted for malware.">
           Palmium found that "<ph name="EXTENSION_NAME">$1<ex>Gmail Checker</ex></ph>" contains malware
@@ -1133,18 +1092,6 @@ Palmium is unable to recover your settings.
         Changes to this setting will be applied once Palmium restarts.
       </message>
 
-<<<<<<< ours
-=======
-      <if expr="enable_extensions">
-        <message name="IDS_EXTENSIONS_MULTIPLE_UNSUPPORTED_DISABLED_BODY" desc="Body of the dialog shown when multiple unsupported extensions have been disabled.">
-          To make Palmium safer, we disabled some extensions that aren't listed in the <ph name="IDS_EXTENSION_WEB_STORE_TITLE">$1<ex>Chrome Web Store</ex></ph> and may have been added without your knowledge.
-        </message>
-        <message name="IDS_EXTENSIONS_SINGLE_UNSUPPORTED_DISABLED_BODY" desc="Body of the dialog shown when a single unsupported extension has been disabled.">
-          To make Palmium safer, we disabled the following extension that isn't listed in the <ph name="IDS_EXTENSION_WEB_STORE_TITLE">$1<ex>Chrome Web Store</ex></ph> and may have been added without your knowledge.
-        </message>
-      </if>
-
->>>>>>> theirs
       <!-- Anchored Message-->
       <message name="IDS_ANCHORED_MESSAGE_MENU_TOOLTIP" desc="Tooltip for the anchored message menu.">
         More options
@@ -1217,12 +1164,6 @@ Palmium is unable to recover your settings.
         <message name="IDS_HELPER_NAME" desc="The helper application's name.  Should contain the Chrome application name (IDS_PRODUCT_NAME). Example: Google Chrome Helper.">
           Palmium Helper
         </message>
-<<<<<<< ours
-=======
-        <message name="IDS_SHORT_HELPER_NAME" desc="The helper application's short name, used for the Mac's application menu, activity monitor, etc. Example: Chrome Helper, not Google Chrome Helper.">
-          Palmium Helper
-        </message>
->>>>>>> theirs
       </if>
 
       <!-- Page menu. Android has separate strings for its menu -->
@@ -1247,14 +1188,6 @@ Palmium is unable to recover your settings.
         Palmium
       </message>
 
-<<<<<<< ours
-=======
-      <!-- DICE sign-in promo strings -->
-      <message name="IDS_PROFILES_DICE_SYNC_PROMO" desc="Text describing the benefits of turning on Sync.">
-        Sync and personalize Palmium across your devices
-      </message>
-
->>>>>>> theirs
       <!-- One click sign-in infobar -->
       <if expr="not is_chromeos">
         <message name="IDS_SYNC_WRONG_EMAIL" desc="Message shown when sync setup failed due to the user entering the wrong email address for sign-in.">
@@ -1266,12 +1199,6 @@ Palmium is unable to recover your settings.
       </if>
 
       <!-- Session Restore Infobar -->
-<<<<<<< ours
-=======
-      <message name="IDS_SESSION_RESTORE_TURN_OFF_RESTORE_FROM_SESSION" desc="Message that appears in the session restore infobar when the user has restored their tabs once.">
-        Continue where you left off: Palmium restored your tabs from your last session. You can turn this off in
-      </message>
->>>>>>> theirs
       <message name="IDS_SESSION_RESTORE_TURN_OFF_RESTORE_FROM_RESTART" desc="Message that appears in the session restore infobar when the user has restored their tabs multiple times.">
         Continue where you left off: Palmium restores your tabs every time you restart. To turn this off, go to
       </message>
@@ -1298,18 +1225,6 @@ Palmium is unable to recover your settings.
       </message>
 
       <if expr="toolkit_views">
-<<<<<<< ours
-=======
-        <message name="IDS_ENTERPRISE_SIGNIN_TITLE" desc="The title of the dialog to confirm linking the browser profile with the signed-in enterprise account">
-          Link your Palmium data to this account?
-        </message>
-        <message name="IDS_ENTERPRISE_SIGNIN_EXPLANATION_WITHOUT_PROFILE_CREATION" desc="The warning message displayed to an enterprise user about to link their profile to their Google account. This message is followed by a 'Learn more' link.">
-          You are signing in with a managed account and giving its administrator control over your Palmium profile. Your Palmium data, such as your apps, bookmarks, history, passwords, and other settings will become permanently tied to <ph name="USER_NAME">$1<ex>pat@example.com</ex></ph>. You will be able to delete this data via the Google Accounts Dashboard, but you will not be able to associate this data with another account. <ph name="LEARN_MORE">$2<ex>Learn more</ex></ph>
-        </message>
-        <message name="IDS_ENTERPRISE_SIGNIN_EXPLANATION_WITH_PROFILE_CREATION" desc="The warning message displayed to an enterprise user about to link their profile to their Google account. Additionally notifies the user that they can create a new profile instead. This message is followed by a 'Learn more' link.">
-          You are signing in with a managed account and giving its administrator control over your Palmium profile. Your Palmium data, such as your apps, bookmarks, history, passwords, and other settings will become permanently tied to <ph name="USER_NAME">$1<ex>pat@example.com</ex></ph>. You will be able to delete this data via the Google Accounts Dashboard, but you will not be able to associate this data with another account. You can optionally create a new profile to keep your existing Palmium data separate. <ph name="LEARN_MORE">$2<ex>Learn more</ex></ph>
-        </message>
->>>>>>> theirs
         <message name="IDS_ENTERPRISE_VALUE_PROPOSITION_PROFILE_REQUIRED_BY_ORG_KNOWN_DOMAIN_TITLE" desc="Title of the screen in the profile creation flow where the user is asked whether they want to confirm signing in to Chromium with their enterprise account when it is mandatory to sign in to Chromium with the enterprise account.">
           Your organization, <ph name="MANAGER">$1<ex>manager.com</ex></ph>, requires you to sign into Palmium
         </message>
@@ -1385,15 +1300,6 @@ Palmium is unable to recover your settings.
         <message name="IDS_NTP_CUSTOMIZATION_PROMO" desc="The text shown in the body of the New Tab Page browser customization promotion">
           Customize Palmium to give your browser a new look
         </message>
-<<<<<<< ours
-=======
-        <message name="IDS_NTP_MOBILE_PROMO_TITLE" desc="Title of the NTP promo that promotes the browser on mobile.">
-          Get Palmium on your phone
-        </message>
-        <message name="IDS_NTP_MOBILE_PROMO_PASSWORDS_TITLE" desc="Title of the NTP promo that promotes the browser on mobile for passwords.">
-          Get the Palmium app to save passwords on the go
-        </message>
->>>>>>> theirs
       </if>
 
       <!-- Customize Chrome Auto Promo Strings -->
@@ -1460,12 +1366,6 @@ Palmium is unable to recover your settings.
         <message name="IDS_SIGNIN_DICE_WEB_INTERCEPT_SWITCH_BUBBLE_DESC_V2_SUPERVISED" desc="This string is the body text for a dialog that appears when the user is already signed in to Chromium, but they just tried to sign in to a Google service (like Gmail) with a different supervised Google Account that already has its own Chromium profile on this device. The body text is after the 'Switch to existing Chromium profile?' string. The tone should be inviting and helpful.">
           To stay safer online with your parent’s choices, switch to your Palmium profile where you’re already signed in as <ph name="USER_EMAIL_ADDRESS">$1<ex>foo@gmail.com</ex></ph>
         </message>
-<<<<<<< ours
-=======
-        <message name="IDS_SIGNIN_DICE_WEB_INTERCEPT_CONSUMER_BUBBLE_DESC" desc="Body of the web signin interception bubble">
-          <ph name="EXISTING_USER">$1<ex>Elisa</ex></ph> is already signed in to this Palmium profile. To keep your browsing separate, Palmium can create your own profile for you.
-        </message>
->>>>>>> theirs
         <message name="IDS_SIGNIN_DICE_WEB_INTERCEPT_CREATE_BUBBLE_DESC" desc="Body of the web signin interception bubble. It is shown when the user signs in on the web while they already have another account present in the current profile.">
           <ph name="EXISTING_USER">$1<ex>Elisa</ex></ph> is already signed in.  To keep your browsing separate, sign in to Palmium in your own profile as <ph name="USER_EMAIL_ADDRESS">$2<ex>foo@gmail.com</ex></ph>.
         </message>
@@ -1502,13 +1402,13 @@ Palmium is unable to recover your settings.
         </message>
         <!-- Smart Account Switching Startup Prompt & Confirmation Bubble Branded Strings -->
         <message name="IDS_ACCOUNT_SWITCHING_BUBBLE_TITLE" desc="Title of the Smart Account Switching startup prompt bubble inviting the user to use their recommended Google Account.">
-          Get more of your saved Chromium info
+          Get more of your saved Palmium info
         </message>
         <message name="IDS_ACCOUNT_SWITCHING_BUBBLE_INTRO_DESC" desc="Introductory body paragraph of the Smart Account Switching startup prompt bubble explaining the benefit of using the same account across devices.">
-          When you use the same account in Chromium on all your devices, you can get more of your data and pick up where you left off.
+          When you use the same account in Palmium on all your devices, you can get more of your data and pick up where you left off.
         </message>
         <message name="IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_BODY" desc="Secondary body paragraph of the Smart Account Switching confirmation bubble shown after an in-profile account switch.">
-          You can always manage your account in Chromium from this menu.
+          You can always manage your account in Palmium from this menu.
         </message>
         <!-- Account Preview Settings Signin Promo Subtitles -->
         <message name="IDS_ACCOUNT_PREVIEW_SETTINGS_PROMO_SUBTITLE_PASSWORDS_WITH_DEVICE" desc="Subtitle of a sign-in promo in Settings informing the user they can access their passwords from their other device.">
@@ -1556,12 +1456,6 @@ Palmium is unable to recover your settings.
         <message name="IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_NO_UNSYNCED_TITLE" desc="This is the title of a confirmation dialog and asks the user to confirm that they want to sign out of Chromium. It appears when the user opens the Chromium Profile Menu and chooses 'Sign out of Chromium'. This title is before the 'Your passwords and other Chromium data are saved to your Google Account, and will be removed from this device. To use them in the future, sign back in to Chromium.' string. The tone should be straightforward.">
           Sign out of Palmium?
         </message>
-<<<<<<< ours
-=======
-        <message name="IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_NO_UNSYNCED_BODY" desc="This is the subtitle of a confirmation dialog that asks the user to confirm that they want to sign out of Chromium. It appears when the user opens the Chromium Profile Menu and chooses 'Sign out of Chromium'. This subtitle is after the 'Sign out of Chromium?' string. The tone should be calm, because we want to explain to the user that their data is saved; however, we want to set expectations by clarifying that the data will be removed from the device. This string provides a path to resolution because it explains how the user can see their data again (by signing back in).">
-          Your passwords, payment methods, and addresses that you saved in your Google Account will be removed from this device. To use them again in Palmium, sign back in.
-        </message>
->>>>>>> theirs
         <message name="IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_NO_UNSYNCED_DATA_BODY" desc="This is the subtitle of a confirmation dialog that asks the user to confirm that they want to sign out of Chromium. It appears when the user opens the Chromium Profile Menu and chooses 'Sign out of Chromium'. This subtitle is after the 'Sign out of Chromium?' string. The tone should be calm, because we want to explain to the user that their data is saved; however, we want to set expectations by clarifying that the data will be removed from the device. This string provides a path to resolution because it explains how the user can see their data again (by signing back in).">
           Your passwords and other Palmium data that you saved in your Google Account will be removed from this device. To use them again in Palmium, sign back in.
         </message>
@@ -1581,12 +1475,6 @@ Palmium is unable to recover your settings.
               =1 {Some of your Palmium data hasn't been saved in your Google Account yet. Try waiting a few minutes before signing out. If you sign out now, this data (1 item) will be deleted.}
               other {Some of your Palmium data hasn't been saved in your Google Account yet. Try waiting a few minutes before signing out. If you sign out now, this data ({count} items) will be deleted.}}
         </message>
-<<<<<<< ours
-=======
-        <message name="IDS_CLOSE_WARNING_FOR_CLEAR_COOKIES_ON_EXIT_TEXT" desc="Body of a notice displayed when closing the last Chrome window, to inform the user about a change in the way the 'Clear cookie on exit' setting works.">
-          You’ll be signed out of most sites when you close all Palmium windows, except your Google Account if you’re signed in to Palmium. To let sites remember you, <ph name="SETTINGS_LINK">$1<ex>go to settings</ex></ph>.
-        </message>
->>>>>>> theirs
         <message name="IDS_AVATAR_BUTTON_INTERCEPT_BUBBLE_CHROME_SIGNIN_ACCESSIBILITY_LABEL"
           desc="Accessibility label (read by the accessibility tools) of the avatar button when the Chromium Signin bubble is shown. The text implies that the expanded bubble underneath the button is closable by clicking on the button. The actual text is 'Sign in to Chromium?' with a bubble shown under it.">
           Click to close the Palmium sign-in dialog
@@ -1625,40 +1513,6 @@ Palmium is unable to recover your settings.
         </message>
       </if>
 
-<<<<<<< ours
-=======
-      <!-- Sync/sign-in error messages -->
-      <if expr="is_chromeos">
-        <message name="IDS_SIGNIN_ERROR_SECONDARY_ACCOUNT_DISPLAY_SOURCE" desc="Context title shown in the notification header of sign-in error notification for ChromiumOS Secondary Accounts.">
-          ChromiumOS System
-        </message>
-        <message name="IDS_SYNC_SIGN_IN_ERROR_BUBBLE_VIEW_MESSAGE" desc="Message in the sign-in error notification when the user's sign-in credentials are out of date.">
-          ChromiumOS could not sync your data because your account sign-in details are out of date.
-        </message>
-        <message name="IDS_SYNC_SIGN_IN_ERROR_BUBBLE_VIEW_MESSAGE_2" desc="Message in the sign-in error notification when the user's sign-in credentials are out of date.">
-          ChromiumOS could not save Palmium data in your Google Account because your account sign-in details are out of date
-        </message>
-        <message name="IDS_SYNC_UNAVAILABLE_ERROR_BUBBLE_VIEW_MESSAGE" desc="Message in the sign-in error notification when sync is not available for their domain.">
-          ChromiumOS could not sync your data because Sync is not available for your domain.
-        </message>
-        <message name="IDS_SYNC_OTHER_SIGN_IN_ERROR_BUBBLE_VIEW_MESSAGE" desc="Message in the sign-in error notification when there's an error signing in.">
-          ChromiumOS could not sync your data due to an error signing in.
-        </message>
-        <message name="IDS_SYNC_OTHER_SIGN_IN_ERROR_BUBBLE_VIEW_MESSAGE_2" desc="Message in the sign-in error notification when there's an error signing in.">
-          ChromiumOS could not save Palmium data in your Google Account due to an error signing in
-        </message>
-        <message name="IDS_SYNC_PASSPHRASE_ERROR_BUBBLE_VIEW_MESSAGE_2" desc="Message in the sync error bubble view when the user needs to enter their sync passphrase.">
-          To use and save Palmium data in your Google Account, enter your passphrase
-        </message>
-        <message name="IDS_SYNC_NEEDS_KEYS_FOR_EVERYTHING_ERROR_BUBBLE_VIEW_MESSAGE_2" desc="Message in the sync error notification when the user needs to reauth to retrieve the sync encryption keys and resume sync.">
-          To use and save Palmium data in your Google Account, verify it's you
-        </message>
-        <message name="IDS_SYNC_RECOVERABILITY_DEGRADED_FOR_EVERYTHING_ERROR_BUBBLE_VIEW_MESSAGE_2" desc="Message in the sync error notification when the user needs to reauth to add recovery options, affecting all sync data.">
-          To make sure you can always use and save Palmium data in your Google Account, verify it's you
-        </message>
-      </if>
-
->>>>>>> theirs
       <!-- Profile Menu -->
       <message name="IDS_PROFILE_MENU_SIGNIN_PROMO_BUTTON" meaning="Button" desc="Text for the button in the sign-in promo in the profile menu when the used is signed out.">
         Sign in to Palmium
@@ -1710,22 +1564,12 @@ Palmium is unable to recover your settings.
       <message name="IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_QR_CODE_ALT_TEXT" desc="Accessibility label for the QR code image in the cross-device sign-in promo bubble.">
         QR code to sign in to Palmium as <ph name="USER_NAME">$1<ex>Elisa Beckett</ex></ph>
       </message>
-<<<<<<< ours
       <message name="IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_SUBTITLE_BOOKMARKS" desc="Subtitle of the cross-device sign-in QR Code bubble shown right after saving a bookmark.">
-        To always get back to sites you've bookmarked, scan the QR code with your phone's camera to sign in to Chromium.
+        To always get back to sites you've bookmarked, scan the QR code with your phone's camera to sign in to Palmium.
       </message>
       <message name="IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_SUBTITLE_PASSWORDS" desc="Subtitle of the cross-device sign-in QR Code bubble shown right after saving a password.">
-        To use your saved passwords across devices, scan the QR code with your phone's camera to sign in to Chromium.
+        To use your saved passwords across devices, scan the QR code with your phone's camera to sign in to Palmium.
       </message>
-=======
-
-      <!-- App list -->
-      <if expr="is_chromeos">
-        <message name="IDS_APP_LIST_EXTENSIONS_UNINSTALL" desc="Title text for the context menu item of a non-platform-app app list item that removes the app.">
-          Remove from Palmium...
-        </message>
-      </if>
->>>>>>> theirs
 
       <message name="IDS_APP_ALSO_DELETE_APPS_DATA" desc="Checkbox text to ask the user during uninstall; Whether they want to remove associated data for the app being uninstalled. Only used when uninstalling an app associated with a particular website.">
         Remove this app's data from Palmium
@@ -1781,50 +1625,6 @@ Palmium is unable to recover your settings.
         </message>
       </if>
 
-<<<<<<< ours
-=======
-      <!-- Mac First-run dialog messages -->
-      <if expr="is_macosx">
-        <message name="IDS_FIRSTRUN_DLG_MAC_SET_DEFAULT_BROWSER_LABEL" desc="Label for checkbox that sets the default browser">
-          Set Palmium as your default browser
-        </message>
-      </if>
-
-      <!-- Material Design User Manager -->
-      <if expr="not is_android and not is_chromeos">
-        <!-- User pod remove sync warning text -->
-        <message name="IDS_LOGIN_POD_USER_REMOVE_WARNING_SYNC" desc="Main text shown as a warning when attempting to remove an user.">
-          This person's browsing data will be deleted from this device. To recover the data, sign in to Palmium as <ph name="USER_EMAIL">$2<ex>foo@example.com</ex></ph>.
-        </message>
-
-        <!-- Tutorial -->
-        <message name="IDS_USER_MANAGER_TUTORIAL_SLIDE_INTRO_TITLE" desc="Title of the tutorial introduction slide">
-          Palmium just got better
-        </message>
-        <message name="IDS_USER_MANAGER_TUTORIAL_SLIDE_INTRO_TEXT" desc="Main text of the tutorial introduction slide">
-          Now it's easier to use Palmium with your Google Account and on shared computers.
-        </message>
-        <message name="IDS_USER_MANAGER_TUTORIAL_SLIDE_YOUR_CHROME_TITLE" desc="Title of the slide about personalizing the browser">
-          This is your Palmium
-        </message>
-        <message name="IDS_USER_MANAGER_TUTORIAL_SLIDE_YOUR_CHROME_TEXT" desc="Main text of the slide about personalizing the browser">
-          Your web, bookmarks, and other Palmium stuff live here.
-        </message>
-        <message name="IDS_USER_MANAGER_TUTORIAL_SLIDE_GUEST_TEXT" desc="Main text of the guest user slide">
-          Guests can use Palmium without leaving anything behind.
-        </message>
-        <message name="IDS_USER_MANAGER_TUTORIAL_SLIDE_FRIENDS_TEXT" desc="Main text of the friends and family slide">
-          If you share a computer, friends and family can browse separately and set up Palmium just the way they want.
-        </message>
-        <message name="IDS_USER_MANAGER_TUTORIAL_SLIDE_OUTRO_TEXT" desc="Main text of the tutorial completion slide">
-          Click your name to open Palmium and start browsing.
-        </message>
-        <message name="IDS_USER_MANAGER_TUTORIAL_SLIDE_OUTRO_ADD_USER" desc="Text of the add a new user button">
-          Add yourself to Palmium
-        </message>
-      </if>
-
->>>>>>> theirs
       <if expr="not is_android">
         <!-- Password Manager Tutorial Strings -->
         <message name="IDS_TUTORIAL_PASSWORD_MANAGER_OPEN_APP_MENU" desc="The description of the 'open add menu' step in password manager tutorial">
@@ -2001,31 +1801,22 @@ Palmium is unable to recover your settings.
           Palmium is out of date
         </message>
       </if>
-<<<<<<< ours
       <if expr="is_linux">
         <message name="IDS_UPGRADE_BUBBLE_TITLE" desc="Text for the title of the upgrade bubble view on Linux when Chromium is out of date.">
-          Chromium is out of date
+          Palmium is out of date
         </message>
         <message name="IDS_UPGRADE_BUBBLE_TEXT" desc="Text for the upgrade bubble view full description on Linux instructing the user to update via their system package manager.">
-          You're missing out on new features and security fixes. To update Chromium, use your package manager.
+          You're missing out on new features and security fixes. To update Palmium, use your package manager.
         </message>
       </if>
       <if expr="not is_linux">
         <message name="IDS_UPGRADE_BUBBLE_TITLE" desc="Text for the title of the upgrade bubble view.">
-          Can't update Chromium
+          Can't update Palmium
         </message>
         <message name="IDS_UPGRADE_BUBBLE_TEXT" desc="Text for the upgrade bubble view full description.">
-          Chromium couldn't update to the latest version, so you're missing out on new features and security fixes.
+          Palmium couldn't update to the latest version, so you're missing out on new features and security fixes.
         </message>
       </if>
-=======
-      <message name="IDS_UPGRADE_BUBBLE_TITLE" desc="Text for the title of the upgrade bubble view.">
-        Can't update Palmium
-      </message>
-      <message name="IDS_UPGRADE_BUBBLE_TEXT" desc="Text for the upgrade bubble view full description.">
-        Palmium couldn't update to the latest version, so you're missing out on new features and security fixes.
-      </message>
->>>>>>> theirs
 
       <!-- User menu errors -->
       <message name="IDS_SYNC_ERROR_USER_MENU_UPGRADE_BUTTON" desc="Button in the header of desktop user menu that prompts the user to update Chrome to fix the out-of-date Chrome client error.">
@@ -2037,48 +1828,15 @@ Palmium is unable to recover your settings.
       <message name="IDS_SYNC_ERROR_TRUSTED_VAULT_USER_MENU_ERROR_DESCRIPTION" desc="Error description of the sync/signin error header of desktop user menu.">
         Verify it's you to use and save Palmium data in your account, <ph name="ACCOUNT_EMAIL">$1<ex>elisa.beckett@gmail.com</ex></ph>
       </message>
-<<<<<<< ours
-=======
-       <message name="IDS_SYNC_ERROR_UPGRADE_CLIENT_USER_MENU_TITLE" desc="Error message to resolve sync protocol error for out-of-date client.">
-        To use and save Palmium data in your Google Account, update Palmium
-      </message>
->>>>>>> theirs
       <message name="IDS_SYNC_ERROR_UPGRADE_CLIENT_USER_MENU_ERROR_DESCRIPTION" desc="Error message to resolve sync protocol error for out-of-date client.">
         Update Palmium to keeping using the Palmium data in your Google Account, <ph name="ACCOUNT_EMAIL">$1<ex>elisa.beckett@gmail.com</ex></ph>
       </message>
 
       <!-- Sync errors. -->
-<<<<<<< ours
-=======
-      <message name="IDS_SYNC_UPGRADE_CLIENT" desc="Message indicating client needs to be upgraded to the latest version.">
-        Update Palmium to start sync
-      </message>
->>>>>>> theirs
       <message name="IDS_SYNC_UPGRADE_CLIENT_BUTTON" desc="Button indicating client needs to be upgraded to the latest version.">
         Update Palmium
       </message>
 
-<<<<<<< ours
-=======
-      <!-- Upgrade recovery bubble -->
-      <message name="IDS_RECOVERY_BUBBLE_TITLE" desc="Text for the title of the chrome recovery bubble view.">
-        Palmium is out of date
-      </message>
-      <if expr="use_titlecase">
-        <message name="IDS_RUN_RECOVERY" desc="In Title Case: Text for the button the user clicks to recover chromium and its updater.">
-          Update Palmium
-        </message>
-      </if>
-      <if expr="not use_titlecase">
-        <message name="IDS_RUN_RECOVERY" desc="Text for the button the user clicks to recover chromium and its updater.">
-          Update Palmium
-        </message>
-      </if>
-      <message name="IDS_RECOVERY_BUBBLE_TEXT" desc="Text for the chrome recovery bubble view full description.">
-        Important security improvements and new features are available in the latest version.
-      </message>
-
->>>>>>> theirs
       <!-- Critical Notification bubble -->
       <message name="IDS_CRITICAL_NOTIFICATION_TITLE" desc="The title for a bubble that appears when there is a critical update and Chromium must restart to install it. It counts down a timer and then Chromium automatically restarts.">
         Palmium will restart in <ph name="REMAINING_TIME">$1<ex>1 minute, 7 seconds</ex></ph>
@@ -2118,14 +1876,6 @@ Palmium is unable to recover your settings.
 
       <!-- Runtime permission strings -->
       <if expr="is_android">
-<<<<<<< ours
-=======
-
-        <message name="IDS_MISSING_STORAGE_PERMISSION_DOWNLOAD_EDUCATION_TEXT" desc="Text shown educating the user that Chrome is missing the Android storage permission, which is required to download files.">
-          Palmium needs storage access to download files
-        </message>
-
->>>>>>> theirs
         <message name="IDS_MESSAGE_MISSING_AR_CAMERA_PERMISSION_TEXT" desc="Text shown in a prompt ui when a website has requested access to augmented reality capabilities, but Chrome is missing the Android camera permission.">
           Palmium needs camera permission to create a 3D map of your surroundings
         </message>
@@ -2147,12 +1897,6 @@ Palmium is unable to recover your settings.
         <message name="IDS_MESSAGE_MISSING_LOCAL_NETWORK_PERMISSION_TEXT" desc="Text shown in a prompt ui when a website has requested access to the local network capabilities, but Chrome is missing the Android local network permission.">
           Palmium needs access to your local network to discover and use nearby devices
         </message>
-<<<<<<< ours
-=======
-        <message name="IDS_MESSAGE_STORAGE_ACCESS_PERMISSION_TEXT" desc="Text shown educating the user that Chrome is missing the Android storage permission, which is required to download files.">
-          Palmium needs storage access permission to download files
-        </message>
->>>>>>> theirs
         <message name="IDS_MESSAGE_MISSING_XR_PERMISSION_TEXT" desc="Text shown in an infobar when a website has requested access to mixed reality capabilities, but Chrome is missing the Android scene understanding and hand tracking permission.">
           Palmium needs permission to map your surroundings and track your hands
         </message>
@@ -2646,33 +2390,6 @@ Palmium is unable to recover your settings.
           desc="The hint text of the AI mode searchbox in the Lens side panel. This text is shown in the searchbox when the user has not yet typed any text but has opened the overlay to make AIM follow up queries.">
           Select anything on page
         </message>
-<<<<<<< ours
-=======
-        <message name="IDS_LENS_COMPOSEBOX_HINT_TEXT_ASK_ANYTHING"
-          desc="The hint text of the AI mode searchbox in the Lens tab. This text is shown in the searchbox when the user has not yet typed any text, and prompts the user to ask a question.">
-          Ask anything
-        </message>
-
-        <message name="IDS_AI_MODE_ASK_ABOUT_THIS_TAB"
-          desc="Title for the AI Mode zero state welcome message in the Lens side panel. Prompts the user to ask questions about the current tab. Includes a line break to force desired line wrapping.">
-          Ask<ph name="LINE_BREAK">$1</ph>about this tab
-        </message>
-
-        <message name="IDS_AI_MODE_NEW_SEARCH"
-          desc="Header in the Lens side panel indicating a new AI Mode search session.">
-          New search
-        </message>
-      </if>
-
-      <!-- OOBE -->
-      <if expr="is_chromeos">
-        <message name="IDS_INSTALLING_UPDATE" desc="Label shown on the updates installation screen during OOBE">
-          Please wait while Palmium installs the latest system updates.
-        </message>
-        <message name="IDS_EULA_SCREEN_ACCESSIBLE_TITLE" desc="Title to be spoken on opening the OOBE EULA screen">
-          ChromiumOS terms
-        </message>
->>>>>>> theirs
       </if>
 
       <!-- Native notifications for Windows 10 -->
@@ -2830,22 +2547,6 @@ Palmium is unable to recover your settings.
           Continue using Palmium
         </message>
       </if>
-<<<<<<< ours
-=======
-      <!-- User happiness tracking survey UI -->
-      <if expr="not is_android">
-        <message name="IDS_HATS_BUBBLE_TITLE" translateable="false" desc="The title of Happiness Tracking Survey's invitation banner, it invites users to take a survey">
-          Help us improve Palmium
-        </message>
-      </if>
-
-      <!-- HaTS invitations on Android -->
-      <if expr="is_android">
-        <message name="IDS_MESSAGE_ACT_SURVEY_INVITATION" desc="Survey invitation text that's shown in a pop up. The user can then ignore the invitation or accept it, which will cause the survey to be shown.">
-          Help us improve Incognito by taking this 1 minute survey.
-        </message>
-      </if>
->>>>>>> theirs
 
       <!-- Chrome parent extension/app install blocking dialog. -->
       <if expr="enable_extensions_core">
@@ -2872,15 +2573,6 @@ Palmium is unable to recover your settings.
         <message name="IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_PROFILE_TYPE_CHOICE_TITLE" desc="Profile picker profile type choice title">
           Set up your new Palmium profile
         </message>
-<<<<<<< ours
-=======
-        <message name="IDS_PROFILE_PICKER_IPH_FOR_PROFILES_TEXT" desc="Text of the IPH bubble for introducing profiles.">
-          Each profile holds its own Palmium info like bookmarks, history, passwords, and more
-        </message>
-        <message name="IDS_PROFILE_PICKER_IPH_FOR_ADD_PROFILE_TEXT" desc="Text of the IPH bubble for adding new profiles.">
-          If you share a device, friends and family can browse separately and set up Palmium just the way they want
-        </message>
->>>>>>> theirs
         <message name="IDS_PROFILE_PICKER_PROFILE_SWITCH_TITLE" desc="Profile picker profile switch title">
           Switch to existing Palmium profile?
         </message>
@@ -2917,15 +2609,6 @@ Palmium is unable to recover your settings.
         <message name="IDS_FRE_DEFAULT_BROWSER_ILLUSTRATION_ALT_TEXT" desc="Alt text for the illustration in the page that prompts user to set Chromium as their default browser.">
           Palmium logo inside a computer screen.
         </message>
-<<<<<<< ours
-=======
-        <message name="IDS_APP_MENU_TOOLTIP_DEFAULT_PROMPT" desc="The tooltip to show for the browser menu when the default browser prompt is displayed">
-          Customize and control Palmium. Set Palmium as your default.
-        </message>
-        <message name="IDS_APP_MENU_BUTTON_DEFAULT_PROMPT" desc="Text in the browser menu chip indicating that the user can change their default browser">
-          Set Palmium as your default
-        </message>
->>>>>>> theirs
         <message name="IDS_SET_BROWSER_AS_DEFAULT_MENU_ITEM" desc="Menu item that prompts user to set Chromium as their default browser.">
           Set Palmium as your default browser
         </message>
@@ -2949,17 +2632,6 @@ Palmium is unable to recover your settings.
           You can switch to see passwords from another Palmium profile
         </message>
 
-<<<<<<< ours
-=======
-        <!-- Web Signout Intercept IPH -->
-        <message name="IDS_SIGNOUT_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNOUT_IPH_TEXT" desc="This confirmation message is intended to help users to understand that signing out of a Google service (like Gmail) will not sign them out of Chromium. It appears in a blue in-product help bubble, which points to the Chromium Profile Menu; it appears after the user signs out of a Google service (like Gmail). The user can open the Profile Menu and sign out of Chromium, if they wish to do so.">
-          To remove your Google Account from Palmium, sign out
-        </message>
-        <message name="IDS_SIGNOUT_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNOUT_IPH_TEXT_SCREENREADER" desc="Text announced by screenreaders related to the confirmation message is intended to help users to understand that signing out of a Google service (like Gmail) will not sign them out of Chromium. It appears in a blue in-product help bubble, which points to the Chromium Profile Menu; it appears after the user signs out of a Google service (like Gmail). The user can open the Profile Menu and sign out of Chromium, if they wish to do so.">
-          To remove your Google Account from Palmium, sign out of Palmium in the Settings page
-        </message>
-
->>>>>>> theirs
         <!-- Feature Showcase - Password Manager -->
         <message name="IDS_FEATURE_SHOWCASE_PASSWORD_MANAGER_TITLE" desc="Headline for the password security onboarding screen. It introduces the product name 'Password Manager,' which should typically remain in English or follow established brand guidelines for the locale. The intent is to highlight safety and security. (CHAR LIMIT = 50)">
           Stay safe with Password Manager
@@ -3064,7 +2736,7 @@ Palmium is unable to recover your settings.
           Installation failed. Please try again.
         </message>
         <message name="IDS_INSTALLER_DISPLAY_NAME" desc="Name for the updater metainstaller.">
-          <ph name="COMPANY_NAME">$1<ex>Palmium</ex></ph> Installer
+          <ph name="COMPANY_NAME">$1<ex>Chromium</ex></ph> Installer
         </message>
         <message name="IDS_CLOSE_BUTTON" desc="Close button tooltip">
           Close
@@ -3094,13 +2766,13 @@ Palmium is unable to recover your settings.
           Canceling...
         </message>
         <message name="IDS_TEXT_RESTART_BROWSER" desc="For when a browser must be restarted to complete the installation.">
-          Thanks for installing. You must restart your browser before using <ph name="BUNDLE_NAME">$1<ex>Palmium</ex></ph>.
+          Thanks for installing. You must restart your browser before using <ph name="BUNDLE_NAME">$1<ex>Chromium</ex></ph>.
         </message>
         <message name="IDS_TEXT_RESTART_ALL_BROWSERS" desc="For when all browsers must be restarted to complete the installation.">
-          Thanks for installing. You must restart all your browsers before using <ph name="BUNDLE_NAME">$1<ex>Palmium</ex></ph>.
+          Thanks for installing. You must restart all your browsers before using <ph name="BUNDLE_NAME">$1<ex>Chromium</ex></ph>.
         </message>
         <message name="IDS_TEXT_RESTART_COMPUTER" desc="For when the computer must be restarted to complete the installation.">
-          Thanks for installing. You must restart your computer before using <ph name="BUNDLE_NAME">$1<ex>Palmium</ex></ph>.
+          Thanks for installing. You must restart your computer before using <ph name="BUNDLE_NAME">$1<ex>Chromium</ex></ph>.
         </message>
         <message name="IDS_UPDATER_CLOSE" desc="For close button on the UI post install completion.">
           Close
@@ -3403,33 +3075,12 @@ Palmium is unable to recover your settings.
       <message name="IDS_GLIC_STATUS_ICON_TOOLTIP_CLOSE_BETA" translateable="false" desc="This is the tooltip that is shown when the glic status icon is hovered and the Glic window is open. It indicates that this is the Beta version of the browser.">
         Close Gemini (Beta)
       </message>
-<<<<<<< ours
-=======
-      <message name="IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE" translateable="false" desc="This is the tooltip that is shown when the glic status icon is hovered.">
-        Toggle Gemini in Palmium
-      </message>
-      <message name="IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_CANARY" translateable="false" desc="This is the tooltip that is shown when the glic status icon is hovered. It indicates that this is the Canary version of the browser.">
-        Toggle Gemini (Canary)
-      </message>
-      <message name="IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_DEV" translateable="false" desc="This is the tooltip that is shown when the glic status icon is hovered. It indicates that this is the Dev version of the browser.">
-        Toggle Gemini (Dev)
-      </message>
-      <message name="IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_BETA" translateable="false" desc="This is the tooltip that is shown when the glic status icon is hovered. It indicates that this is the Beta version of the browser.">
-        Toggle Gemini (Beta)
-      </message>
->>>>>>> theirs
       <message name="IDS_GLIC_STATUS_ICON_MENU_SHOW" translateable="false" desc="This is the menu item for showing the glic UI.">
         Open Gemini in Palmium
       </message>
       <message name="IDS_GLIC_STATUS_ICON_MENU_CLOSE" translateable="false" desc="This is the menu item for closing the Glic window.">
         Close Gemini in Palmium
       </message>
-<<<<<<< ours
-=======
-      <message name="IDS_GLIC_STATUS_ICON_MENU_TOGGLE" translateable="false" desc="This is the menu item for toggling the glic UI.">
-        Toggle Gemini in Palmium
-      </message>
->>>>>>> theirs
       <message name ="IDS_GLIC_INELIGIBLE_PROFILE_NOTICE" translateable="false" desc="This is the text of the glic ineligible profile notice.">
         To use Gemini in Palmium, sign in with a different Google Account
       </message>
@@ -3471,30 +3122,17 @@ Palmium is unable to recover your settings.
       <message name="IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_TOGGLE" desc="Heading for a setting row in Gemini Enterprise in Chromium settings that lets a user switch back to their unmanaged consumer Gemini assistant when Gemini Enterprise was enabled by a device-level policy. DOMAIN is the managing organization's domain name (e.g. example.com) or the fallback phrase 'your organization'.">
         Switch back to Gemini not managed by <ph name="DOMAIN">$1<ex>example.com</ex></ph>
       </message>
-<<<<<<< ours
       <message name="IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_TOGGLE_SUBLABEL" desc="Description for a setting row in Gemini Enterprise in Chromium settings explaining that the user can switch back to their unmanaged consumer Gemini assistant and that switching requires relaunching Chromium. DOMAIN is the managing organization's domain name (e.g. example.com) or the fallback phrase 'your organization'.">
-        You can switch to Gemini originally associated with your Google Account and not managed by <ph name="DOMAIN">$1<ex>example.com</ex></ph>. Switching requires relaunching Chromium.
+        You can switch to Gemini originally associated with your Google Account and not managed by <ph name="DOMAIN">$1<ex>example.com</ex></ph>. Switching requires relaunching Palmium.
       </message>
       <message name="IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_BUTTON" desc="Action button label (verb phrase) in Chromium Gemini settings that switches between Gemini Enterprise and consumer Gemini on the current profile and relaunches Chromium.">
-        Relaunch Chromium
-=======
-      <message name="IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_TOGGLE_SUBLABEL" desc="Description for the setting row in Gemini Enterprise in Chromium settings that explains switching back to the unmanaged consumer Gemini assistant and relaunching Chromium.">
-        You can switch to the Gemini assistant originally associated with your Google Account and not managed by <ph name="DOMAIN">$1<ex>example.com</ex></ph>. Answers will no longer be grounded in files or services managed by <ph name="DOMAIN">$1<ex>example.com</ex></ph> and your chat history won’t carry over. It may not be suitable to use for work. Switching requires relaunching Palmium.
-      </message>
-      <message name="IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_BUTTON" desc="Label for the button in Gemini settings that switches between Gemini Enterprise and consumer Gemini on this profile and relaunches Chromium.">
-        Relaunch Palmium to switch
->>>>>>> theirs
+        Relaunch Palmium
       </message>
       <message name="IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_TOGGLE" desc="Heading for a setting row in Gemini in Chromium settings that lets a user switch to Gemini Enterprise when it is offered by a device-level policy. DOMAIN is the managing organization's domain name (e.g. example.com) or the fallback phrase 'your organization'.">
         Switch to Gemini Enterprise managed by <ph name="DOMAIN">$1<ex>example.com</ex></ph>
       </message>
-<<<<<<< ours
       <message name="IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_TOGGLE_SUBLABEL" desc="Description for a setting row in Gemini in Chromium settings explaining that the managed browser can use Gemini Enterprise set up for work by DOMAIN and that switching requires relaunching Chromium. DOMAIN is the managing organization's domain name (e.g. example.com) or the fallback phrase 'your organization'.">
-        This managed browser can use Gemini set up for work by <ph name="DOMAIN">$1<ex>example.com</ex></ph>. It can find info and provide answers grounded in the organization’s files and services. Switching requires relaunching Chromium.
-=======
-      <message name="IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_TOGGLE_SUBLABEL" desc="Description for the setting row in Gemini in Chromium settings that explains switching to Gemini Enterprise and relaunching Chromium.">
-        This managed browser can use a Gemini assistant set up for work by <ph name="DOMAIN">$1<ex>example.com</ex></ph>. It can find info and provide answers grounded in the organization’s files and approved services. Using it with a personal profile may not be recommended. Chat history won’t carry over. Switching requires relaunching Palmium.
->>>>>>> theirs
+        This managed browser can use Gemini set up for work by <ph name="DOMAIN">$1<ex>example.com</ex></ph>. It can find info and provide answers grounded in the organization’s files and services. Switching requires relaunching Palmium.
       </message>
       <message name="IDS_SETTINGS_GEIC_DEFAULT_MANAGEMENT_DOMAIN" desc="Fallback noun phrase used in place of a domain name when the device manager domain is not known.">
         your organization
@@ -3538,20 +3176,14 @@ Palmium is unable to recover your settings.
           Show search with Palmium in Mac menu bar and turn on keyboard shortcut
         </message>
       </if>
-<<<<<<< ours
       <if expr="is_win">
         <message name="IDS_SETTINGS_OMNIBOX_EVERYWHERE_TOGGLE" desc="Name of the toggle that controls whether Search with Chromium is shown in the Windows taskbar (on Windows only).">
-          Show search with Chromium in Windows taskbar and turn on keyboard shortcut
+          Show search with Palmium in Windows taskbar and turn on keyboard shortcut
         </message>
       </if>
       <if expr="is_linux or is_chromeos">
         <message name="IDS_SETTINGS_OMNIBOX_EVERYWHERE_TOGGLE" desc="Name of the toggle that controls whether Search with Chromium is shown in the system tray (on ChromeOS and Linux).">
-          Show search with Chromium in system tray and turn on keyboard shortcut
-=======
-      <if expr="is_win or is_linux or is_chromeos">
-        <message name="IDS_SETTINGS_OMNIBOX_EVERYWHERE_TOGGLE" desc="Name of the toggle that controls whether Search with Chromium is shown in the system tray (on ChromeOS, Windows and Linux).">
           Show search with Palmium in system tray and turn on keyboard shortcut
->>>>>>> theirs
         </message>
       </if>
       <message name="IDS_SETTINGS_OMNIBOX_EVERYWHERE_TOGGLE_SUBLABEL" desc="Sublabel of the toggle that controls whether Omnibox Everywhere is shown across the device even if Chromium is minimized.">
@@ -3570,11 +3202,7 @@ Palmium is unable to recover your settings.
         Search with Palmium from anywhere
       </message>
       <message name="IDS_LOOMNIBOX_FRE_LENS_SECONDARY" desc="Secondary description detailing Google Lens functionality in Loomnibox.">
-<<<<<<< ours
-        Share a screenshot of content outside of Chromium, like other apps or files
-=======
-        Ask about content outside of Palmium, like other apps or files
->>>>>>> theirs
+        Share a screenshot of content outside of Palmium, like other apps or files
       </message>
       <message name="IDS_LOOMNIBOX_FRE_TO_SEARCH_OR_CUSTOMIZE" desc="Text in the Stage 2 FRE chin following the shortcut dropdown indicating it searches with Chromium or customizes in settings.">
         to search with Palmium or customize in <ph name="BEGIN_LINK">&lt;a href="#" class="settings-link"&gt;</ph>Settings<ph name="END_LINK">&lt;/a&gt;</ph>
@@ -3628,12 +3256,6 @@ Palmium is unable to recover your settings.
       </if>
 
       <!-- UNO Promo strings for bookmarks -->
-<<<<<<< ours
-=======
-      <message name="IDS_BOOKMARK_INSTALLED_PROMO_EXPLICIT_SIGNIN_MESSAGE" desc="Text of the promo displayed at the bottom of the bookmark bubble asking the user to enable UNO.">
-        To get this bookmark and more on all your devices, sign in to Palmium
-      </message>
->>>>>>> theirs
       <message name="IDS_BOOKMARK_INSTALLED_BUBBLE_PROMO_EXPLICIT_SIGNIN_MESSAGE" desc="Text of the promo displayed after the bookmark bubble asking the user to enable UNO.">
         To get your bookmarks and more on all your devices, sign in to Palmium. This bookmark will be saved in your Google Account after you sign in.
       </message>
@@ -3739,102 +3361,20 @@ Palmium is unable to recover your settings.
         <message name="IDS_IOS_DESKTOP_TAB_GROUPS_REMINDER_CONFIRMATION" desc="Body text of the promo bubble that appears after the user chooses to be reminded of tab groups on their iOS device.">
           Next time you open Palmium on your <ph name="DEVICE_TYPE">$1<ex>iPhone</ex></ph>, you’ll see a prompt to use tab groups.
         </message>
-<<<<<<< ours
-=======
-        <message name="IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_DESCRIPTION_QR" desc="The description for the iOS desktop AI promo bubble with a QR code.">
-          Scan the QR code with your phone to download Palmium and sign in to your Google Account.
-        </message>
-        <message name="IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_TITLE_QR" desc="The title for the iOS desktop AI promo bubble with a QR code.">
-          Use Google's best AI tools with the Palmium app on your phone
-        </message>
-        <message name="IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_DESCRIPTION_REMINDER" desc="The description for the iOS desktop AI promo bubble with a reminder.">
-          Take your favorite Google AI tools on the go with Palmium on iOS.
-        </message>
-        <message name="IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_TITLE_REMINDER" desc="The title for the iOS desktop AI promo bubble with a reminder.">
-          Get the power of AI when you use the Palmium app on your <ph name="DEVICE_TYPE">$1<ex>iPhone</ex></ph>
-        </message>
-        <message name="IDS_IOS_DESKTOP_AI_PROMO_NOTIFICATION_BODY" desc="The body for the iOS desktop AI promo notification.">
-          Use the Palmium app to take the best AI tools on the go
-        </message>
-        <message name="IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_DESCRIPTION_QR" desc="The description for the iOS desktop Best of Google promo bubble with a QR code.">
-          Scan the QR code with your phone to download Palmium and sign in to your Google Account.
-        </message>
-        <message name="IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_TITLE_QR" desc="The title for the iOS desktop Best of Google promo bubble with a QR code.">
-          Get the best of Google with the Palmium app on your phone
-        </message>
-        <message name="IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_DESCRIPTION_REMINDER" desc="The description for the iOS desktop Best of Google promo bubble with a reminder.">
-          Seamlessly work with your favorite apps like Google Drive and YouTube on the go with Palmium.
-        </message>
-        <message name="IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_TITLE_REMINDER" desc="The title for the iOS desktop Best of Google promo bubble with a reminder.">
-          Get the best of Google with the Palmium app on your <ph name="DEVICE_TYPE">$1<ex>iPhone</ex></ph>
-        </message>
-        <message name="IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_NOTIFICATION_BODY" desc="The body for the iOS desktop Best of Google promo notification.">
-          Access all of your Google favorites with Palmium on your <ph name="DEVICE_TYPE">$1<ex>iPhone</ex></ph>
-        </message>
-        <message name="IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_NOTIFICATION_TITLE" desc="The title for the iOS desktop Best of Google promo notification.">
-          Reminder: The best of Google in your pocket
-        </message>
->>>>>>> theirs
         <message name="IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_DESCRIPTION_QR" desc="The description for the iOS desktop Safety promo bubble with a QR code.">
           Scan the QR code with your phone to download Palmium and sign in to your Google Account.
         </message>
         <message name="IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_TITLE_QR" desc="The title for the iOS desktop Safety promo bubble with a QR code.">
-<<<<<<< ours
-          Get Chromium’s best safety features on the go, with the Chromium app on your phone
+          Get Palmium’s best safety features on the go, with the Palmium app on your phone
         </message>
         <message name="IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_DESCRIPTION_REMINDER" desc="The description for the iOS desktop Safety promo bubble with a reminder.">
-          Get Chromium’s best safety features on the go with Chromium
+          Get Palmium’s best safety features on the go with Palmium
         </message>
         <message name="IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_TITLE_REMINDER" desc="The title for the iOS desktop Safety promo bubble with a reminder.">
-          Take the safety of Chromium on the go with the Chromium app on your <ph name="DEVICE_TYPE">$1<ex>iPhone</ex></ph>
+          Take the safety of Palmium on the go with the Palmium app on your <ph name="DEVICE_TYPE">$1<ex>iPhone</ex></ph>
         </message>
         <message name="IDS_IOS_DESKTOP_SAFETY_PROMO_REMINDER_CONFIRMATION" desc="Body text of the promo bubble that appears after the user chooses to be reminded of safety features on their iOS device.">
-          Next time you open Chromium on your <ph name="DEVICE_TYPE">$1<ex>iPhone</ex></ph>, you’ll see a prompt to get Chromium’s best safety features.
-=======
-          Get Google's best safety features on the go, with the Palmium app on your phone
-        </message>
-        <message name="IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_DESCRIPTION_REMINDER" desc="The description for the iOS desktop Safety promo bubble with a reminder.">
-          Get Google’s best safety features on the go with Palmium.
-        </message>
-        <message name="IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_TITLE_REMINDER" desc="The title for the iOS desktop Safety promo bubble with a reminder.">
-          Take the safety of Google on the go with the Palmium app on your <ph name="DEVICE_TYPE">$1<ex>iPhone</ex></ph>
-        </message>
-        <message name="IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_BODY" desc="The body for the iOS desktop Safety promo notification.">
-          Use the Palmium app to take the safety of Google on the go
-        </message>
-        <message name="IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_TITLE" desc="The title for the iOS desktop Safety promo notification.">
-          Reminder: Google’s best safety features in your pocket
-        </message>
-        <message name="IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_DESCRIPTION_QR" desc="The description for the iOS desktop Shopping promo bubble with a QR code.">
-          Scan the QR code with your phone to download Palmium and sign in to your Google Account.
-        </message>
-        <message name="IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_TITLE_QR" desc="The title for the iOS desktop Shopping promo bubble with a QR code.">
-          Get price drop alerts on items you're interested in with the Palmium app on your phone
-        </message>
-        <message name="IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_DESCRIPTION_REMINDER" desc="The description for the iOS desktop Shopping promo bubble with a reminder.">
-          Discover products with your camera, track price drops and more on the go with Palmium on iOS.
-        </message>
-        <message name="IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_TITLE_REMINDER" desc="The title for the iOS desktop Shopping promo bubble with a reminder.">
-          Get more out of online shopping when you use the Palmium app on your <ph name="DEVICE_TYPE">$1<ex>iPhone</ex></ph>
-        </message>
-        <message name="IDS_IOS_DESKTOP_SHOPPING_PROMO_NOTIFICATION_BODY" desc="The body for the iOS desktop Shopping promo notification.">
-          Use the Palmium app to take the best shopping tools on the go
-        </message>
-        <message name="IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_DESCRIPTION_QR" desc="The description for the iOS desktop Your Chrome promo bubble with a QR code.">
-          Scan the QR code with your phone to download Palmium and sign in to your Google Account.
-        </message>
-        <message name="IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_TITLE_QR" desc="The title for the iOS desktop Your Chrome promo bubble with a QR code.">
-          Take your passwords, tabs and more on the go with the Palmium app on your phone
-        </message>
-        <message name="IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_DESCRIPTION_REMINDER" desc="The description for the iOS desktop Your Chrome promo bubble with a reminder.">
-          Pick up right where you left off with Palmium on iOS.
-        </message>
-        <message name="IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_TITLE_REMINDER" desc="The title for the iOS desktop Your Chrome promo bubble with a reminder.">
-          Take your passwords, tabs and more on the go with the Palmium app on your <ph name="DEVICE_TYPE">$1<ex>iPhone</ex></ph>
-        </message>
-        <message name="IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_NOTIFICATION_BODY" desc="The body for the iOS desktop Your Chrome promo notification.">
-          Use the Palmium app to keep browsing on the go
->>>>>>> theirs
+          Next time you open Palmium on your <ph name="DEVICE_TYPE">$1<ex>iPhone</ex></ph>, you’ll see a prompt to get Palmium’s best safety features.
         </message>
       </if>
 
@@ -3888,13 +3428,13 @@ If this page isn’t working as expected, try allowing optimization.
       </message>
       <!-- Delight Dino Bookmark IPH -->
       <message name="IDS_DELIGHT_DINO_BOOKMARK_IPH_BODY" desc="Body text shown on the in-product help bubble after losing the offline Chromium Dino game, encouraging the user to click the bookmark star to save chrome://dino." translateable="false">
-        Click the star to add the Chromium Dino game to your bookmarks bar
+        Click the star to add the Palmium Dino game to your bookmarks bar
       </message>
       <message name="IDS_DELIGHT_DINO_BOOKMARK_IPH_SCREENREADER" desc="Screen reader text for the in-product help bubble after losing the offline Chromium Dino game, describing how to bookmark chrome://dino via the address bar." translateable="false">
-        Select the bookmark star in the address bar to add the Chromium Dino game to your bookmarks bar
+        Select the bookmark star in the address bar to add the Palmium Dino game to your bookmarks bar
       </message>
       <message name="IDS_DELIGHT_DINO_BOOKMARK_TITLE" desc="Default title for the chrome://dino bookmark created when clicking the bookmark star from the Dino game-over in-product help prompt." translateable="false">
-        Chromium Dino Game
+        Palmium Dino Game
       </message>
       <if expr="not use_titlecase">
         <message name="IDS_CONTEXT_MENU_SEND_TAB_TO_SELF_SIGN_IN" desc="The label for a menu item to sign in to Chromium in the Send Tab to Self context menu when signed out.">
@@ -3994,12 +3534,6 @@ If this page isn’t working as expected, try allowing optimization.
       <message name="IDS_ENTERPRISE_DEVICE_SIGNALS_DISCLAIMER_SUBTITLE" desc="Subtitle of an enterprise device signals collection disclaimer modal dialog. The dialog is shown on Chrome startup to managed Chrome users who have not previously acknowledged device signals collection.">
         To secure your work on Palmium, your organization will be able to view or manage certain information when you’re signed-in to Palmium.
       </message>
-<<<<<<< ours
-=======
-      <message name="IDS_CONTEXTUAL_TASKS_MENU_SIGN_IN_TO_CHROME" desc="The 'Sign in to Chromium' option in the Contextual Tasks 3-dot overflow menu shown when the user is signed out.">
-        Sign in to Palmium
-      </message>
->>>>>>> theirs
     </messages>
   </release>
 </grit>
