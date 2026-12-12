@@ -4,12 +4,13 @@
 
 [GENERAL]
 default_apps\ublock.crx: %(ChromeDir)s\default_apps\
-default_apps\win_ubol.json: %(ChromeDir)s\default_apps\ddkjiahejlhfcafbddmgiahcphecmpfh.json
+default_apps\ddkjiahejlhfcafbddmgiahcphecmpfh.json: %(ChromeDir)s\default_apps\
 #
 # Chrome Application dir entries, sorted alphabetically.
 #
 chrome.exe: %(ChromeDir)s\
 chrome_proxy.exe: %(ChromeDir)s\
+palmium-updater.exe: %(ChromeDir)s\
 #
 # Chrome version dir assembly manifest.
 # The name of this file must match the name of the version dir, so we cannot

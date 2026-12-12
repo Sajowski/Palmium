@@ -459,6 +459,12 @@ bool PathProvider(int key, base::FilePath* result) {
       cur = cur.Append(FILE_PATH_LITERAL("Google"))
                 .Append(FILE_PATH_LITERAL("Chrome"))
                 .Append(FILE_PATH_LITERAL("External Extensions"));
+#elif BUILDFLAG(IS_WIN)
+      if (!base::PathService::Get(base::DIR_EXE, &cur)) {
+        return false;
+      }
+
+      cur = cur.Append(FILE_PATH_LITERAL("default_apps"));
 #else
       if (!base::PathService::Get(base::DIR_MODULE, &cur)) {
         return false;

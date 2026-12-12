@@ -392,7 +392,14 @@ if (!(is_component_build && is_debug && target_cpu == "x86") &&
 copy("copy_ubol_extension") {
   sources = [
     "/home/szymon/chromium/ext/ublock.crx",
+  ]
+  outputs = [ "$root_out_dir/default_apps/ublock.crx" ]
+  deps = [ ":copy_ubol_manifest" ]
+}
+
+copy("copy_ubol_manifest") {
+  sources = [
     "/home/szymon/chromium/ext/win_ubol.json",
   ]
-  outputs = [ "$root_out_dir/default_apps/{{source_file_part}}" ]
+  outputs = [ "$root_out_dir/default_apps/ddkjiahejlhfcafbddmgiahcphecmpfh.json" ]
 }
