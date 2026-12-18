@@ -1,0 +1,820 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="zh-TW">
+<translation id="1006344083777662909">你正在與「搜尋」分享這個分頁</translation>
+<translation id="1026101648481255140">繼續安裝</translation>
+<translation id="1029669172902658969">重新啟動以更新 Chromium OS(&amp;C)</translation>
+<translation id="1212342684164393946">Palmium 建議你檢查這項擴充功能</translation>
+<translation id="30572319798677473">當網站要求以私密方式預先載入網頁上的連結時，Palmium 會使用 Google 伺服器進行預先載入作業。這麼做可在預先載入網站中隱藏你的身分，但 Google 會知道這類網站預先載入的內容。</translation>
+<translation id="1065672644894730302">系統無法讀取你的偏好設定。部分功能可能無法使用，且系統也不會儲存任何偏好設定的變更。</translation>
+<translation id="8862444232193894917">你的家長已停用 Palmium 的「網站、應用程式和擴充功能的權限」設定</translation>
+<translation id="3335204906557594186">Palmium 需要區域網路存取權，才能偵測及使用鄰近裝置</translation>
+<translation id="2244894202325270176">如要搜尋特定 Palmium 功能或擴充功能，請在網址列輸入其捷徑，然後按下你所選擇的鍵盤按鍵</translation>
+<translation id="5861852787073550258">在系統匣顯示「使用 Palmium 搜尋」，並開啟鍵盤快速鍵</translation>
+<translation id="3862332126513602992">Palmium 要求匯出你的密碼。如果允許，請輸入你的 Windows 密碼。</translation>
+<translation id="112640046208448578">可以辨識物品或地點，也可複製或翻譯文字。使用圖片搜尋時，系統會將網頁的螢幕截圖傳送到伺服器。<ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">如要檢查你的密碼是否因資料侵害事件而遭到外洩，或是否有其他安全性問題，<ph name="BEGIN_LINK" />請登入 Palmium<ph name="END_LINK" />。</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{系統管理員要求你重新啟動 Palmium，以套用這項更新。目前有開啟無痕或隔離視窗。重新啟動後，這個視窗不會重新開啟。}other{系統管理員要求你重新啟動 Palmium，以套用這項更新。各設定檔中目前共開啟 # 個無痕和隔離視窗。重新啟動後，這些視窗不會重新開啟。}}</translation>
+<translation id="730909258670031082">按一下「Palmium」選單</translation>
+<translation id="1157985233335035034">最近使用過的語言</translation>
+<translation id="1184145431117212167">Windows 版本不受支援，因此無法安裝</translation>
+<translation id="1049718968647108359">關於 Palmium</translation>
+<translation id="798942346149724070">在手機上透過 Palmium 接收價格追蹤通知</translation>
+<translation id="1203500561924088507">感謝你安裝本服務。你必須重新啟動瀏覽器，才能使用 <ph name="BUNDLE_NAME" />。</translation>
+<translation id="1208896746806402915">新圖示，舊捷徑：點選即可在瀏覽網頁時，使用側邊面板的搜尋功能提問。</translation>
+<translation id="1232234696885483911">開啟圖片搜尋時，系統會自動將網頁標題、網址和內容 (包括 PDF 檔案) 傳送到伺服器。<ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">登入帳戶就能在 Palmium 使用 Google 帳戶儲存的密碼和其他資訊。如要變更，請前往「你在 Palmium 中的帳戶」。</translation>
+<translation id="8666847504472159798">在 Mac 選單列顯示 Palmium 內建 Gemini</translation>
+<translation id="7436873351472871881">如要在 Palmium 內建 Gemini 中選取部分畫面，請使用鍵盤快速鍵。</translation>
+<translation id="4750865994508677323">當這個分頁處於閒置狀態時，系統會釋出記憶體，加快 Palmium 的運作速度。你可以選擇一律不讓這個網站進入閒置狀態。</translation>
+<translation id="7653218612663713903">這個檔案有危險，因此 Palmium 已禁止下載</translation>
+<translation id="6962919913588330171">使用 <ph name="USER_EMAIL" /> 登入 Gmail 或 YouTube 等 Google 服務時，可以用同一個帳戶自動登入 Palmium</translation>
+<translation id="1290883685122687410">設定錯誤：<ph name="METAINSTALLER_EXIT_CODE" />。<ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">工具列上的「在 Chrome 中搜尋」按鈕已換上新圖示。點選即可在瀏覽網頁時，使用 Chrome 的搜尋功能提問。</translation>
+<translation id="4146240425133989113">設定新的 Palmium 設定檔</translation>
+<translation id="7984507288819656954">試用 Palmium 內建的 Gemini</translation>
+<translation id="3168013029572869169">Palmium 需要藍牙存取權才能偵測藍牙裝置。<ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">在手機上登入 Palmium</translation>
+<translation id="1330562121671411446">偵測語言</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{「進階保護」要求你重新啟動 Palmium，以套用更新。目前有開啟無痕或隔離視窗。重新啟動後，這個視窗不會重新開啟。}other{「進階保護」要求你重新啟動 Palmium，以套用更新。各設定檔中目前共開啟 # 個無痕和隔離視窗。重新啟動後，這些視窗不會重新開啟。}}</translation>
+<translation id="1345251407431278948">已固定！之後只要點選工具列上的新按鈕，就能使用「圖片搜尋」</translation>
+<translation id="1383876407941801731">搜尋</translation>
+<translation id="141901961143729572">分享你的想法</translation>
+<translation id="5839584811397946618">如要分享視窗內容，請前往「系統設定」允許 Palmium 螢幕錄影。</translation>
+<translation id="1478370723027452770">查看 Chrome for Testing 相關說明</translation>
+<translation id="3152048277597403385">如要存取儲存在<ph name="DEVICE" />中的資訊和其他內容，請登入 Palmium</translation>
+<translation id="1497802159252041924">安裝錯誤：<ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">這是受保護的頁面</translation>
+<translation id="8432550259098780043">分享 Palmium 分頁</translation>
+<translation id="9156870081198575192">登入 Palmium</translation>
+<translation id="1547469039832541117">結束所選工作。</translation>
+<translation id="5948154267086811356">釘選 Palmium</translation>
+<translation id="1572572333538561328">重新開啟搜尋 AI 模式</translation>
+<translation id="2731484147516183917">Palmium 安全工具</translation>
+<translation id="7163305647199462649">Palmium 要刪除密碼管理工具資料。如果允許，請輸入 Windows 密碼。</translation>
+<translation id="4772778110901011756">關閉後，Palmium 會移除裝置端 AI 模型，且不會再次下載。部分網站和 Palmium 功能可能無法運作。</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{系統管理員要求你重新啟動 Palmium，以套用更新}=1{系統管理員要求你重新啟動 Palmium，以套用更新。你的無痕視窗不會重新開啟。}other{系統管理員要求你重新啟動 Palmium，以套用更新。你的 # 個無痕視窗不會重新開啟。}}</translation>
+<translation id="7688435517613930121">查看 Palmium 中最重要的隱私權和安全性控制項</translation>
+<translation id="1640672724030957280">下載中…</translation>
+<translation id="1648201623125974721">新圖示，舊捷徑：點選即可在瀏覽網頁時，使用「關聯工作」提問。</translation>
+<translation id="1665602916345474427">目前登入的帳戶是<ph name="USER_NAME" /> (<ph name="USER_EMAIL" />)，會員。開啟帳戶選單</translation>
+<translation id="5183984802863888534">在訊息、文件和其他應用程式中點選連結後，都會使用 Palmium 開啟。Palmium 也會釘選到工作列。</translation>
+<translation id="1709772298389099340">為 <ph name="BROWSER_NAME" /> 提供進階權限。</translation>
+<translation id="1722488837206509557">這樣你就能選取可用裝置，並在這些裝置上顯示內容。</translation>
+<translation id="8266804678239545063">Palmium 即將刪除瀏覽資料</translation>
+<translation id="4554501844800217359">Palmium 會嘗試將瀏覽方式升級為 HTTPS</translation>
+<translation id="453292708136003964">已清除 Palmium 資料</translation>
+<translation id="4730990582465834381">Palmium 將於 <ph name="REMAINING_TIME" /> 後重新啟動</translation>
+<translation id="3858385707619405215">如果無法使用 HTTPS，Palmium 將使用不安全的連線，且不會發出警告</translation>
+<translation id="4989543864136317270">讓 Palmium 在背景執行</translation>
+<translation id="553361173306834566">你隨時可以移除這些模型。當網站或功能有需要時，Palmium 可能會自動重新下載。</translation>
+<translation id="7655694775332965131">在 Windows 通知中點選<ph name="BEGIN_BOLD" /><ph name="END_BOLD" />「是」，即可將 Palmium 釘選到工作列以便快速存取</translation>
+<translation id="1961403768954973674">重新安裝 Palmium</translation>
+<translation id="3853505549439010128">使用手機版 Palmium 應用程式，隨時隨地享有最頂尖的安全防護功能</translation>
+<translation id="5335819824434191622">Palmium 正在嘗試<ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" />目前已登入。如果想分開儲存你的瀏覽資料，請在 Palmium 中登入自己的設定檔 (<ph name="USER_EMAIL_ADDRESS" />)。你還能存取<ph name="DEVICE" />中的擴充功能和其他資料。</translation>
+<translation id="1128914849514450689">下次在 <ph name="DEVICE_TYPE" /> 上開啟 Palmium 時，系統會提示你使用 Google 密碼管理工具。</translation>
+<translation id="8357731539021632185">如要隨時返回已加入書籤的網站，請用手機相機掃描 QR code，登入 Palmium。</translation>
+<translation id="1838374766361614909">清除搜尋</translation>
+<translation id="7597825297141495181">如果只要刪除這部裝置上的瀏覽資料，但保留 Google 帳戶中的資料，請<ph name="BEGIN_LINK" />登出 Palmium<ph name="END_LINK" />。</translation>
+<translation id="7608769236013312624">在手機上下載 Palmium，就能隨時隨地開啟/建立新的分頁群組。</translation>
+<translation id="1858576284142106424">關閉搜尋 AI 模式</translation>
+<translation id="1862852878885210965">使用「圖片搜尋」尋找內容</translation>
+<translation id="1313072889340615612">目前登入的帳戶為：<ph name="EXISTING_USER" />。如要分開保存你的瀏覽資料，請在 Palmium 中登入自己的設定檔 (<ph name="USER_EMAIL_ADDRESS" />)。你還能使用<ph name="DEVICE" />中的書籤和其他資料。</translation>
+<translation id="1871615898038944731">你的 <ph name="DEVICE_TYPE" /> 已搭載最新版本的作業系統</translation>
+<translation id="1880495786739455486">你可以重新開啟「在側邊面板中搜尋」，在瀏覽網頁時提問</translation>
+<translation id="1880677175115548835">選取文字</translation>
+<translation id="188102464690227119">工具列上的「在側邊面板中搜尋」按鈕已換上新圖示。點選即可在瀏覽網頁時，使用側邊面板的搜尋功能提問。</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - 你正在與「搜尋」分享這個分頁</translation>
+<translation id="45725385048793062">Palmium 會限制背景活動和視覺效果 (例如順暢捲動和視訊畫面更新率)，以節省電池電力。<ph name="BEGIN_LINK" />進一步瞭解節能模式<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Palmium 更新工具服務</translation>
+<translation id="8461448267830941433">Palmium 沒有回應，要立即重新啟動嗎？</translation>
+<translation id="5238378406175795666">貴機構 (<ph name="MANAGER" />) 要求你登入 Palmium</translation>
+<translation id="193439633299369377">Chromium OS 必須重新啟動，才能套用更新。</translation>
+<translation id="4090789713002558959">這不是常有人下載的檔案類型，可能有危險，因此 Palmium 已禁止下載</translation>
+<translation id="992271353824719123">Palmium 無法偵測或設定預設瀏覽器</translation>
+<translation id="197326043290947695">運用「圖片搜尋」，瀏覽更便利</translation>
+<translation id="616294648674050398">瞭解 Palmium 封鎖某些檔案的原因 (在新分頁中開啟)</translation>
+<translation id="7438164279072543094">讓 Palmium 軟體保持最新狀態。如果停用或停止這項服務，Palmium 軟體就無法保持最新狀態。這樣一來，假如有安全漏洞，可能無法修正。Palmium 的功能也可能無法正常運作。如果這項服務沒有用於任何 Palmium 軟體，就會自行解除安裝。</translation>
+<translation id="2896659996514315043">登出後，系統會將 1 個項目從這個裝置上刪除。日後如要重新取得你的資料，請以 <ph name="USER_EMAIL" /> 身分登入 Palmium。</translation>
+<translation id="2018879682492276940">無法安裝，請再試一次。</translation>
+<translation id="2039417478970545937">設定。</translation>
+<translation id="6690587196086001987">選擇是否要包含 Palmium 歷史記錄，取得更貼近個人需求的 Google 服務體驗</translation>
+<translation id="908844380438849716">Palmium 內建這項功能，能幫你建立、儲存及自動填入高強度密碼。建議新增捷徑，方便隨時使用。</translation>
+<translation id="7185146601191758335">點選新分頁的「自訂 Palmium」按鈕，即可變更 Palmium 外觀</translation>
+<translation id="6299294193216325644">這是詐騙檔案，可能會對裝置造成非預期的變更，因此 Palmium 已禁止下載</translation>
+<translation id="4675706238844233962">下次開啟 iOS 版 Palmium 時，系統會提示你試用「<ph name="FEATURE_NAME" />」。</translation>
+<translation id="568391022148719943">Google 帳戶中儲存的密碼和其他 Palmium 資料將從這部裝置上移除。如要在 Palmium 中再次使用這些資料，請重新登入。</translation>
+<translation id="2043426085014798530">你可以切換至原本與 Google 帳戶相關聯且不受「<ph name="DOMAIN" />」管理的 Gemini。切換時必須重新啟動 Palmium。</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{貴機構會在 Palmium 閒置 1 分鐘後自動刪除瀏覽資料，當中可能包含歷史記錄、自動填入的資料和下載內容。這些分頁仍會保持開啟。}other{貴機構會在 Palmium 閒置 # 分鐘後自動刪除瀏覽資料，當中可能包含歷史記錄、自動填入的資料和下載內容。這些分頁仍會保持開啟。}}</translation>
+<translation id="2126108037660393668">下載的檔案驗證失敗。</translation>
+<translation id="2135919691573380097">檢舉這個網站</translation>
+<translation id="2137162749895930932">關閉翻譯畫面</translation>
+<translation id="2147218225094845757">隱藏側邊面板</translation>
+<translation id="7963575734250491182">這個網站沒有使用安全連線，檔案可能已經遭人竄改，因此 Palmium 已禁止下載</translation>
+<translation id="2170098639895543546">選取網頁上的任何內容</translation>
+<translation id="4624697697132223527">自訂 Palmium</translation>
+<translation id="2174917724755363426">安裝作業尚未完成，確定要取消安裝嗎？</translation>
+<translation id="8107752888237638984">Palmium - 網路登入 - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">更新檢查錯誤：<ph name="UPDATE_CHECK_ERROR" />。</translation>
+<translation id="6349090818573058210">在所有裝置上登入同一個 Palmium 帳戶，就能存取更多資料，並接續上次的進度。</translation>
+<translation id="3465266614541325031">從 Palmium 中移除帳戶</translation>
+<translation id="2199625713624030299">關閉「在 Chrome 中搜尋」</translation>
+<translation id="3783315973609502830">將 Palmium 與其他應用程式隔離</translation>
+<translation id="3872017341665317285">在 iOS 版 Palmium 上啟用安全瀏覽強化防護功能，隨時隨地享有更安全的體驗</translation>
+<translation id="6653303899121853696">危險網站。Palmium 已移除通知權限。</translation>
+<translation id="2236949375853147973">我的活動</translation>
+<translation id="3612059984618432760">如要在所有裝置上使用你的地址和其他資料，請登入 Palmium。登入後，這個地址就會儲存到 Google 帳戶。</translation>
+<translation id="5473874153454040486">Palmium 中的技能</translation>
+<translation id="2283803047247799269">使用「圖片搜尋」搜尋這個分頁</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium 建議暫停導致瀏覽器運作緩慢的分頁}other{Palmium 建議暫停導致瀏覽器運作緩慢的分頁}}</translation>
+<translation id="2307973900865360088">保留在 Dock 上</translation>
+<translation id="8108987106557374138">可使用儲存在 Palmium 中的不安全網站清單檢查網址。如果有網站試圖竊取你的密碼，或當你下載有害檔案時，Palmium 可能也會將網址 (包括部分網頁內容) 傳送給安全瀏覽功能。</translation>
+<translation id="2356070529366658676">詢問</translation>
+<translation id="2359808026110333948">繼續</translation>
+<translation id="2026834574071173464">擴充功能「<ph name="EXTENSION_NAME" />」要求你登入 Palmium</translation>
+<translation id="5773971577583472002">停用 Palmium 在應用程式背景執行的功能</translation>
+<translation id="5126136205991240824">如要以 <ph name="USER_EMAIL_ADDRESS" /> 的身分使用這個擴充功能，請登入 Palmium。</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{至少有 1 個 Palmium 擴充功能當時正在存取 1 部 HID 裝置}=1{至少有 1 個 Palmium 擴充功能正在存取 1 部 HID 裝置}other{至少有 1 個 Palmium 擴充功能正在存取 # 部 HID 裝置}}</translation>
+<translation id="8309019375005771575">Palmium 需要相機權限和麥克風權限，才能執行這個網站要求的功能</translation>
+<translation id="2403703063067034158">啟動時發生錯誤：目前正在執行其他設定作業，請稍後再試。</translation>
+<translation id="2239179777400912011">在 <ph name="DEVICE_TYPE" /> 上使用 Palmium 應用程式，隨時隨地享有專屬安全防護</translation>
+<translation id="4349028442332566577">使用 Palmium 開啟任何應用程式中的連結，並將瀏覽器固定在工作列，方便隨時使用</translation>
+<translation id="5475772761858088798">點選「摘要」按鈕，即可與 Palmium 內建 Gemini 分享這份文件，快速取得內容總覽並提出後續問題</translation>
+<translation id="8091331066662672906">有了 <ph name="BEGIN_LINK" />Palmium 的工具<ph name="END_LINK" />，你可以放心瀏覽網路、掌控全局</translation>
+<translation id="5309434951679919950">目前登入的帳戶為：<ph name="EXISTING_USER" />。如要分開保存你的瀏覽資料，請在 Palmium 中登入自己的設定檔 (<ph name="USER_EMAIL_ADDRESS" />)。你還能在所有裝置上存取密碼和其他資料。</translation>
+<translation id="7963719428526719510">如要在不同裝置上使用儲存的密碼，請用手機相機掃描 QR code，登入 Palmium。</translation>
+<translation id="2451727308784734061">使用捷徑快速前往密碼管理工具。你可以將捷徑移至電腦的主畫面或應用程式啟動器。</translation>
+<translation id="2388018132715599552">Palmium 即將關閉</translation>
+<translation id="6461397821597508176">在 Palmium 中</translation>
+<translation id="2485422356828889247">解除安裝</translation>
+<translation id="2513154137948333830">必須重新啟動：<ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">貴機構</translation>
+<translation id="2542968102051442371">選取要使用「圖片搜尋」尋找的文字</translation>
+<translation id="8157532219578165114">Palmium 正在嘗試更換現有密碼。如果允許，請輸入 Windows 密碼。</translation>
+<translation id="3420073500580827974">Palmium Helper</translation>
+<translation id="2575822587468774919">選取要使用「圖片搜尋」尋找的內容</translation>
+<translation id="1575348754368353723">如要在裝置上使用你的密碼和其他資料，請登入 Palmium</translation>
+<translation id="5485505622354359202">請用手機掃描 QR code 下載 Palmium，並登入 Google 帳戶。</translation>
+<translation id="8957560572641711724">即可使用 Palmium 搜尋。</translation>
+<translation id="4972278293435418914">繼續使用 Palmium</translation>
+<translation id="259935314519650377">無法快取下載的安裝程式，錯誤碼：<ph name="UNPACK_CACHING_ERROR_CODE" />。</translation>
+<translation id="2620436844016719705">系統</translation>
+<translation id="7658863740940627836">貴機構可以查看及管理瀏覽資料 (例如書籤、歷史記錄和密碼)，但無法查看其他 Palmium 設定檔中的瀏覽資料</translation>
+<translation id="85141688877370772">請驗證身分，才能將 Palmium 資料儲存到帳戶 (<ph name="ACCOUNT_EMAIL" />)，或使用帳戶中的 Palmium 資料</translation>
+<translation id="922755717763690903">{COUNT,plural, =0{「進階保護」要求你重新啟動 Palmium，以套用更新}=1{「進階保護」要求你重新啟動 Palmium，以套用更新。無痕視窗不會重新開啟。}other{「進階保護」要求你重新啟動 Palmium，以套用更新。# 個無痕視窗不會重新開啟。}}</translation>
+<translation id="4552382086660332825">啟用 Palmium</translation>
+<translation id="5000122221104477668">安裝期間發生作業系統錯誤，請重新下載 Palmium。</translation>
+<translation id="8114423324939697181">即使 Palmium 最小化，也能輕鬆在裝置上使用 Palmium 內建 Gemini。</translation>
+<translation id="7411319795955704904">Palmium 分頁</translation>
+<translation id="5537563141121264002">為了提升安全性，Palmium 會將您的資料加密保護。</translation>
+<translation id="1554844167207961418">如要在所有裝置上使用你的密碼、書籤和其他資料，請登入 Palmium</translation>
+<translation id="2738871930057338499">無法連線至網際網路。發生 HTTP 403 禁止錯誤，請檢查 Proxy 設定。</translation>
+<translation id="2753623023919742414">按一下即可搜尋</translation>
+<translation id="5938092773438774340">將 Palmium 設為預設 PDF 檢視器</translation>
+<translation id="2250543796943018473">這項擴充功能含有惡意軟體且不安全。請從 Palmium 中移除這項擴充功能，使其無法再查看及變更你造訪的網站相關資料，包括你的個人資訊。</translation>
+<translation id="2799223571221894425">重新啟動</translation>
+<translation id="8048130832078713040">你的 Palmium</translation>
+<translation id="2816462166102338036">使用「圖片搜尋」搜尋這部影片</translation>
+<translation id="2461825800316126802">警告：Palmium 無法禁止擴充功能記錄你的瀏覽記錄。如要在隔離模式中停用這個擴充功能，請取消選取這個選項。</translation>
+<translation id="2841525013647267359">原文語言</translation>
+<translation id="2846251086934905009">安裝錯誤：安裝程式未完整執行。安裝作業已取消。</translation>
+<translation id="5961794935730389610">在已登入帳戶的狀態下，能確保你持續享有安全無虞的 Palmium 使用體驗，也有助於提升其他 Google 應用程式的安全機制</translation>
+<translation id="2885378588091291677">工作管理員</translation>
+<translation id="7563184616512765925">關於 Palmium(&amp;C)</translation>
+<translation id="2915996080311180594">稍後再重新啟動</translation>
+<translation id="376476821935849894">系統會使用通關密語加密資料。如要將 Palmium 資料儲存到 Google 帳戶，或使用帳戶中的 Palmium 資料，請輸入通關密語。</translation>
+<translation id="2945997411976714835">安裝錯誤：無法啟動安裝程式程序。</translation>
+<translation id="7437516810909560508">在 iOS 版 Palmium 上使用儲存的密碼，加快登入網站的速度</translation>
+<translation id="2962881353230064314">Palmium 是由貴機構管理</translation>
+<translation id="7830813792418009722">Palmium 目前是最新版本</translation>
+<translation id="7549285077705808153">如果有網站試圖竊取你的密碼，或當你下載有害檔案時，Palmium 可能也會將網址 (包括部分網頁內容) 傳送給安全瀏覽功能</translation>
+<translation id="2336245069466860431">為確保家長監護設定可以進一步守護你的上網安全，請登入 Palmium</translation>
+<translation id="2550546239153425738">保護 Palmium 的記憶體，不受電腦上其他應用程式影響。</translation>
+<translation id="3003694935412297923">所有工作</translation>
+<translation id="5375047435208650017">{count,plural, =1{Palmium 必須先驗證身分，才能將這些資料儲存到 Google 帳戶，讓你在所有裝置上使用。如果現在登出，系統將刪除這類資料 (1 個項目)。}other{Palmium 必須先驗證身分，才能將這些資料儲存到 Google 帳戶，讓你在所有裝置上使用。如果現在登出，系統將刪除這類資料 ({count} 個項目)。}}</translation>
+<translation id="4430432349883894505">在 Palmium 的新分頁中開啟 <ph name="URL" />。</translation>
+<translation id="4296053400819857447">如要在所有裝置上使用擴充功能和其他資料，請登入 Palmium</translation>
+<translation id="9069070985465476856">正在新增至 Palmium...</translation>
+<translation id="3038232873781883849">正在等待安裝...</translation>
+<translation id="3045032126857188731">譯文語言：<ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">關閉意見回饋對話方塊</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" />目前已登入。如果想分開儲存你的瀏覽資料，請在 Palmium 中登入自己的設定檔 (<ph name="USER_EMAIL_ADDRESS" />)。你還能存取<ph name="DEVICE" />中的閱讀清單和其他資料。</translation>
+<translation id="4304705075553041619">其他 Palmium 設定檔</translation>
+<translation id="1242480846405860334">擴充功能是外掛程式，可用來自訂 Palmium。無論是整理資料或簡化日常工作，都能用擴充功能打造個人化的 Palmium。</translation>
+<translation id="7242944517223596276">將當機報告和<ph name="UMA_LINK" />傳送給 Google，助我們一臂之力，讓 Palmium 更臻完美</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{至少有 1 個 Palmium 擴充功能當時正在存取 1 部 USB 裝置}=1{至少有 1 個 Palmium 擴充功能正在存取 1 部 USB 裝置}other{至少有 1 個 Palmium 擴充功能正在存取 # 部 USB 裝置}}</translation>
+<translation id="5339430930115142959">如要存取<ph name="DEVICE" />中的閱讀清單和其他資料，請登入 Palmium</translation>
+<translation id="6889775533171696129">Palmium 歷史記錄</translation>
+<translation id="5187795071973219862">安裝程式無法解壓縮封存檔案，請重新下載 Palmium。</translation>
+<translation id="310459126943037700">無法結束工作。</translation>
+<translation id="7399470163687276553">在各裝置完美同步密碼、書籤和歷史記錄。將預設瀏覽器更新為 Palmium，輕鬆存取熟悉且喜愛的功能。</translation>
+<translation id="4952429329034228513">Palmium 正在使用你的麥克風。</translation>
+<translation id="3137969841538672700">拖曳即可搜尋</translation>
+<translation id="2652050825147322636">這個分頁使用的資源過多。為提升效能，請讓 Palmium 將其設為閒置分頁。</translation>
+<translation id="1744320842253034005">如要分享螢幕內容，請前往「系統設定」允許 Palmium 螢幕錄影</translation>
+<translation id="906892221427279005">重新啟動 Palmium</translation>
+<translation id="3161522574479303604">所有語言</translation>
+<translation id="5684611147227632156">在 Palmium 無痕視窗中開啟連結(&amp;G)</translation>
+<translation id="3183555099201190073">在任何分頁都能使用搜尋功能</translation>
+<translation id="8211783566608406002">自訂新的 Palmium 設定檔</translation>
+<translation id="4833788557244961824">你可以繼續與 AI 模式對話，不必切換分頁。登入 Palmium 即可使用，密碼和其他資料也會同步到所有裝置。</translation>
+<translation id="9057708113965048623">Palmium 稍後會詢問你，是否要使用已儲存的資訊自動填寫表單</translation>
+<translation id="1458607819314630043">Palmium 無法讀取及寫入資料目錄：
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">如要存取<ph name="DEVICE" />中的擴充功能和其他資料，請登入 Palmium</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Palmium 有可用的更新，重新啟動後即可套用。隔離視窗不會重新開啟。}other{Palmium 有可用的更新，重新啟動後即可套用。# 個隔離視窗不會重新開啟。}}</translation>
+<translation id="3286538390144397061">立即重新啟動</translation>
+<translation id="5689560907966713625">缺少 Google API 金鑰，系統將停用 Palmium 的部分功能。</translation>
+<translation id="8045706734604709639">在 Palmium 關閉時繼續執行背景應用程式</translation>
+<translation id="5708482748810004241">在使用不安全的連線載入任何網站前，Palmium 會發出警告</translation>
+<translation id="3352986031709923790">搜尋區域的右上角：右側 <ph name="RIGHT" />%，頂端 <ph name="TOP" />%</translation>
+<translation id="8371249343834135171">帳戶中的 Palmium 資料</translation>
+<translation id="4683147183249363260">在手機上使用 Palmium 存取密碼</translation>
+<translation id="3387527074123400161">Chromium OS</translation>
+<translation id="4844651274121304647">要切換至現有的 Palmium 設定檔嗎？</translation>
+<translation id="3412460710772753638">在這部裝置的密碼管理工具中更新</translation>
+<translation id="1333095197731121321">如要存取<ph name="DEVICE" />中的書籤和其他資料，請登入 Palmium</translation>
+<translation id="3438772217992559640">使用「圖片搜尋」搜尋這個分頁</translation>
+<translation id="2918910015954873935">在手機上使用 Palmium，享有更全面的安全瀏覽強化防護功能</translation>
+<translation id="1022416759872968143">打造個人專屬的 Palmium...</translation>
+<translation id="6122835720162939453">登出後，系統會將 <ph name="ITEMS_COUNT" /> 個項目從這個裝置上刪除。日後如要重新取得你的資料，請以 <ph name="USER_EMAIL" /> 身分登入 Palmium。</translation>
+<translation id="5756419452506986699"><ph name="SHORTCUT" /> 可以切換不同的 Palmium 設定檔</translation>
+<translation id="2189224521941278934">請關閉所有 Palmium 視窗，然後再試一次。</translation>
+<translation id="6366485004461902914">如要分享視窗內容，請前往「系統設定」允許 Palmium 螢幕錄影</translation>
+<translation id="8677051342198911413">目前登入的帳戶為：<ph name="EXISTING_USER" />。如要分開保存你的瀏覽資料，請在 Palmium 中登入你的設定檔 (<ph name="USER_EMAIL_ADDRESS" />)。</translation>
+<translation id="213965623288951612">QR code，可連結至 Palmium 瀏覽器行動版的下載頁面</translation>
+<translation id="1475955140266922866">如要分享螢幕內容，請前往「系統設定」允許 Palmium 螢幕錄影。</translation>
+<translation id="3597003331831379823">無法以進階權限執行設定。<ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">登入 Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />，<ph name="EMAIL" />，會員。</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Palmium 有可用的更新，重新啟動後即可套用。}=1{Palmium 有可用的更新，重新啟動後即可套用。你的無痕視窗不會重新開啟。}other{Palmium 有可用的更新，重新啟動後即可套用。你的 # 個無痕視窗不會重新開啟。}}</translation>
+<translation id="3667616615096815454">伺服器無法辨識應用程式，因此無法安裝。</translation>
+<translation id="2592631185022220603">使用<ph name="BEGIN_LINK" />通關密語<ph name="END_LINK" />加密 Google 帳戶中的所有 Palmium 資料。系統將不會加密你在 Google Pay 中的付款方式和地址，也不會同步 Palmium 中的瀏覽記錄。</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{系統管理員要求你重新啟動 Palmium，以套用這項更新}=1{系統管理員要求你重新啟動 Palmium，以套用這項更新。你的無痕視窗不會重新開啟。}other{系統管理員要求你重新啟動 Palmium，以套用這項更新。你的 # 個無痕視窗不會重新開啟。}}</translation>
+<translation id="9105329835194926078">在新的 Palmium 分頁中開啟連結(&amp;T)</translation>
+<translation id="1069386781518580628">連結 Palmium 和其他 Google 服務，用於個人化等用途</translation>
+<translation id="3729187154190517324">使用「新增分頁和其他相關資訊」按鈕，新增多個分頁、檔案和工具，進一步搜尋所需資訊。</translation>
+<translation id="3751920144677881410">你可以透過工具列的「『搜尋』側邊面板」按鈕重新開啟面板，在瀏覽網頁時提問</translation>
+<translation id="7325647638910334224">管理 Palmium 設定檔</translation>
+<translation id="7070318679549502902">瞭解 Palmium 封鎖某些下載內容的原因</translation>
+<translation id="4243883931158755970">使用裝置儲存空間。Palmium 會在 45 天後或儲存空間不足時，移除未使用的 AI 模型</translation>
+<translation id="6183691849931238734">如有任何需要檢查的事項，Palmium 會通知你</translation>
+<translation id="1007177658746978651">Palmium 會預先載入你可能會造訪的網頁，以便在你造訪時更快載入</translation>
+<translation id="3810973564298564668">管理</translation>
+<translation id="3350959600560316525">如要使用儲存的密碼，請掃描 QR code 下載 Palmium iOS 版，並登入 Google 帳戶</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">如要在所有裝置上存取書籤和其他資料，請登入 Palmium</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{系統管理員要求你重新啟動 Palmium，以套用這項更新。隔離視窗不會重新開啟。}other{系統管理員要求你重新啟動 Palmium，以套用這項更新。# 個隔離視窗不會重新開啟。}}</translation>
+<translation id="3885770153807205175">語言選單</translation>
+<translation id="5438641917123119957">自訂及管理 Palmium。重要注意事項 - 按這裡瞭解詳情。</translation>
+<translation id="3892148308691398805">複製文字</translation>
+<translation id="7597124231375932832">這項擴充功能違反 Chrome 線上應用程式商店政策，可能不安全。請從 Palmium 中移除這項擴充功能，使其無法再查看及變更你造訪的網站相關資料，包括你的個人資訊。</translation>
+<translation id="3909954316701345612">新圖示，舊捷徑：點選即可在瀏覽網頁時，使用「搜尋」面板提問。</translation>
+<translation id="3941890832296813527">安裝錯誤：安裝程式檔案名稱無效或不受支援。</translation>
+<translation id="6934998570581940167">Palmium 正在嘗試複製密碼。如果你同意這項作業，請輸入你的 Windows 密碼。</translation>
+<translation id="6841685446500667235">如要在所有裝置上存取已儲存的資訊和其他內容，請登入 Palmium</translation>
+<translation id="4756732825496694392">這個受管理的瀏覽器可以使用由「<ph name="DOMAIN" />」設定的工作用 Gemini。這項功能可搜尋資訊，並根據貴機構的檔案和服務提供解答。切換時必須重新啟動 Palmium。</translation>
+<translation id="395904275706073188">受保護的頁面無法讀取，請試試其他頁面。</translation>
+<translation id="50522737614405408">瞭解 Palmium 如何保護資料安全</translation>
+<translation id="3967822245660637423">下載完成</translation>
+<translation id="4041943699064589987">在網址列或搜尋框中輸入時，Palmium 會將這些內容傳送給貴機構的搜尋、AI 和代理工具，為你提供建議。</translation>
+<translation id="3975724895399328945">關於 Google Chrome for Testing(&amp;G)</translation>
+<translation id="399788104667917863">在工具列中固定</translation>
+<translation id="4016217212818346953">使用密碼管理工具確保安全</translation>
+<translation id="4022972681110646219">翻譯這個畫面</translation>
+<translation id="4023601594785368013">原文語言：<ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Palmium 將開啟任何應用程式的連結。此外，Palmium 會固定在工作列，方便你隨時使用。</translation>
+<translation id="2199137660439493979">只要回報<ph name="BEGIN_LINK" />目前的設定<ph name="END_LINK" />，就能助我們一臂之力，讓 Palmium 更臻完美</translation>
+<translation id="4055805654398742145">密碼管理工具(&amp;A)</translation>
+<translation id="4062925381179797083">工具列上的「『搜尋』面板」按鈕已換上新圖示。點選即可在瀏覽網頁時，使用「搜尋」面板提問。</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{根據貴機構規定，Palmium 閒置 1 分鐘就會自動關閉。屆時系統將刪除瀏覽資料，當中可能包含歷史記錄、自動填入的資料和下載內容。}other{根據貴機構規定，Palmium 閒置 # 分鐘就會自動關閉。屆時系統將刪除瀏覽資料，當中可能包含歷史記錄、自動填入的資料和下載內容。}}</translation>
+<translation id="2641961338888505895">Palmium 無痕模式</translation>
+<translation id="8716902718265206914">前往「關於 Palmium」頁面</translation>
+<translation id="3554572761023068435">自訂 Palmium，讓瀏覽器煥然一新</translation>
+<translation id="6941190101307085482">自訂 Palmium(&amp;U)</translation>
+<translation id="4148957013307229264">正在安裝...</translation>
+<translation id="217893966900810684">更新 Palmium，守護你的資訊安全</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - 網路登入 - Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" />目前已登入。如果想分開儲存你的瀏覽資料，請在 Palmium 中登入自己的設定檔 (<ph name="USER_EMAIL_ADDRESS" />)。你還能在所有裝置上存取閱讀清單和其他資料。</translation>
+<translation id="3059853877264695647">探索 Palmium 專用的優質應用程式、遊戲、擴充功能和主題。</translation>
+<translation id="8686751416993226147">如要在所有電腦上使用這個擴充功能及其他擴充功能，請登入 Palmium</translation>
+<translation id="3665214559474788589">為確保家長監護設定可以進一步守護你的上網安全，請切換至以 <ph name="USER_EMAIL_ADDRESS" /> 登入的 Palmium 設定檔</translation>
+<translation id="4222932583846282852">取消中…</translation>
+<translation id="4224210481850767180">已取消安裝。</translation>
+<translation id="227632721731765680">這項防護機制分析的網站資料比標準防護來得多，因此即使是 Google 不知道的網站，這項防護機制也能提供危險網站警告。你可以選擇略過 Palmium 的警告。</translation>
+<translation id="3586460993310254111">登出 Palmium</translation>
+<translation id="7774309839910581890">前往 Palmium 說明頁面</translation>
+<translation id="4275788652681621337">關閉側邊面板</translation>
+<translation id="4281844954008187215">服務條款</translation>
+<translation id="4943279465965632256">不明錯誤導致安裝失敗。如果目前 Palmium 正在執行，請關閉 Palmium，然後再試一次。</translation>
+<translation id="8931885680059909919">從 Palmium 匯出密碼</translation>
+<translation id="4304713468139749426">密碼管理工具</translation>
+<translation id="4334241893986177674">搜尋這張螢幕截圖</translation>
+<translation id="2051286056370035389">在 Windows 啟動時執行 Palmium</translation>
+<translation id="4400772909124543403">沒有可用的更新</translation>
+<translation id="4091009494289408250">確定要結束 Palmium 嗎？</translation>
+<translation id="4413205837991854510">一律顯示「圖片搜尋」捷徑</translation>
+<translation id="5300829196783627106">讓 Palmium 在背景執行</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium 建議你移除。<ph name="BEGIN_LINK" />進一步瞭解支援的擴充功能<ph name="END_LINK" />}other{Palmium 建議你移除。<ph name="BEGIN_LINK" />進一步瞭解支援的擴充功能<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">自訂及控制 Palmium</translation>
+<translation id="4427306783828095590">進階防護功能可進一步封鎖網路詐騙和惡意軟體</translation>
+<translation id="4434353761996769206">安裝程式錯誤：<ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679">Palmium 是由「<ph name="MANAGER" />」管理</translation>
+<translation id="6032272551790004249">新增 Palmium 設定檔</translation>
+<translation id="4447409407328223819">關於 Chrome for Testing</translation>
+<translation id="7874088410016171551">如要將 Palmium 資料儲存到 Google 帳戶，或使用帳戶中的 Palmium 資料，請輸入通關密語</translation>
+<translation id="4493028449971051158">啟動錯誤：請以系統管理員身分執行安裝程式。</translation>
+<translation id="4501471624619070934">安裝失敗，因為這個國家/地區設有存取限制。</translation>
+<translation id="731053094999079895">這項擴充功能尚未發布隱私權實務規範 (例如擴充功能如何收集和使用資料)，因此 Palmium 建議你移除。</translation>
+<translation id="8482300576768671898">歡迎使用 Palmium；新的瀏覽器視窗已開啟</translation>
+<translation id="657143840785194846">Palmium 需要適當權限，才能繪製周遭環境並進行手部追蹤</translation>
+<translation id="7180717229705289927">你已經以另一個 Palmium 設定檔的 <ph name="USER_EMAIL_ADDRESS" /> 身分登入</translation>
+<translation id="3376043311072692508">Palmium 會預先載入網頁，加快瀏覽與搜尋速度。<ph name="BEGIN_LINK" />進一步瞭解預先載入網頁功能<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">回報有害網站，協助提升所有人的網路安全。</translation>
+<translation id="4685167152901227508">安全瀏覽功能已關閉，系統無法驗證這個檔案，因此 Palmium 已禁止下載</translation>
+<translation id="837046808146321306">在手機上透過 Palmium 試用 Google 智慧鏡頭</translation>
+<translation id="4594305310729380060">儲存至這部裝置的密碼管理工具中</translation>
+<translation id="8531609781506152707">Palmium 應用程式</translation>
+<translation id="4598116752460667024">搜尋清單中的任何程序。</translation>
+<translation id="4602691126289526388">使用搜尋功能，就能在瀏覽網頁時輕鬆提問</translation>
+<translation id="8883519958864278220">即將更新為最新版本！重新啟動 Palmium 即可完成更新程序。</translation>
+<translation id="2652654057922545981">使用 Palmium 的 V8 引擎加快網站速度，但 Palmium 防範攻擊的能力會稍微降低</translation>
+<translation id="5071634228547930914">開啟「使用 Palmium 搜尋」</translation>
+<translation id="3156921360899701787">分享 Palmium 以外內容的螢幕截圖 (例如其他應用程式或檔案)</translation>
+<translation id="7265189865720829226">Palmium 設定檔</translation>
+<translation id="1506934227031967323">警告：Palmium 無法禁止擴充功能記錄你的瀏覽記錄。如要在無痕模式中停用這個擴充功能，請取消選取這個選項。</translation>
+<translation id="5339020387324163558">如果一併提供 Palmium 使用報告，這些報告中會包含你造訪的網址</translation>
+<translation id="4673710618874938871">目前登入的帳戶是<ph name="USER_NAME" />，會員。開啟帳戶選單</translation>
+<translation id="7086592261613625686">另一台電腦 (<ph name="HOST_NAME" />) 的 Palmium 處理程序 (<ph name="PROCESS_ID" />) 正在使用這個設定檔。Palmium 已鎖定此設定檔，確保其不致受損。如果你確定其他處理程序目前未使用此設定檔，請予以解除鎖定，然後重新啟動 Palmium。</translation>
+<translation id="4680828127924988555">取消安裝</translation>
+<translation id="4897771579543566410">部分 Palmium 資料尚未儲存到 Google 帳戶，請稍候幾分鐘後再登出。如果現在登出，系統將刪除這類資料。</translation>
+<translation id="6248586637307962933">登入帳戶就能在 Palmium 中使用 Google 帳戶儲存的密碼和其他資訊。按下 <ph name="SHORTCUT" /> 可變更 Google 服務設定。</translation>
+<translation id="4997289944109770229">先前已有其他使用者使用 <ph name="ACCOUNT_EMAIL_LAST" /> 在這部電腦上登入 Palmium。請建立新的 Palmium 使用者，以便另行保存你的資訊。</translation>
+<translation id="4724676981607797757">發生不支援的通訊協定錯誤，因此安裝失敗。</translation>
+<translation id="8938444507138936949">確定要關閉 Palmium 嗎？</translation>
+<translation id="1895086907945363627">Palmium 剛才套用了特殊的安全性更新。請立即重新啟動，系統會恢復你原先開啟的分頁。</translation>
+<translation id="5053385582857922150">由於近期並未造訪，Palmium 已移除<ph name="PERMISSION_1" />、<ph name="PERMISSION_2" />和另外 <ph name="COUNT" /> 項權限。</translation>
+<translation id="5757212851943526685">取得更多 Palmium 儲存資訊</translation>
+<translation id="4328015424016809483">建立新分頁時，如果 Palmium 內建 Gemini 已開啟，側邊面板也會保持開啟狀態</translation>
+<translation id="479167709087336770">這會使用與 Google 搜尋相同的拼字檢查工具。系統會將你在瀏覽器中輸入的文字傳送給 Google。你隨時可以在設定中變更這項行為。</translation>
+<translation id="8298245384002091028">不登入帳戶使用 Palmium</translation>
+<translation id="8988254613395963981">允許 mDNS 流量的 Palmium 輸入規則。</translation>
+<translation id="8437485778839007030">重新啟動以更新 &amp;Palmium</translation>
+<translation id="4918086044614829423">接受</translation>
+<translation id="4918844574251943176">已複製圖片</translation>
+<translation id="5833662412264369132">如要在所有裝置上存取閱讀清單和其他資料，請登入 Palmium</translation>
+<translation id="710124261407378233">Palmium 正在背景模式中執行。</translation>
+<translation id="6934567985562009988">按一下即可關閉 Palmium 登入對話方塊</translation>
+<translation id="4722808109278964469">你可以運用 Palmium 設定檔分隔各種 Palmium 資料，例如建立親朋好友各自的專屬設定檔，或是依工作和娛樂需要建立不同設定檔。</translation>
+<translation id="786305628139259996">你在 Palmium 中的帳戶</translation>
+<translation id="5088350632679445418">透過「搜尋」發起新對話串</translation>
+<translation id="3969441003959538528">Palmium 需要相關權限才能追蹤手勢</translation>
+<translation id="3875192529481659055">由於近期並未造訪，Palmium 已移除<ph name="PERMISSION_1" />、<ph name="PERMISSION_2" />和<ph name="PERMISSION_3" />權限。</translation>
+<translation id="958566272473231400">登入 Palmium</translation>
+<translation id="5174969993834422967">系統已按照你的使用習慣封鎖通知。如要允許這個網站傳送通知，請點選網址列右上角的通知圖示。</translation>
+<translation id="5174983315706567306">磁碟空間不足。</translation>
+<translation id="5184662919967270437">正在更新您的裝置</translation>
+<translation id="757144376348739809">Palmium 帳戶需要重新驗證</translation>
+<translation id="5281702434122122863">登出 Palmium</translation>
+<translation id="5234764350956374838">關閉</translation>
+<translation id="5248765037108226189">你可以重新開啟「在 Chrome 中搜尋」，在瀏覽網頁時提問</translation>
+<translation id="6587936506145169787">在 Palmium 無痕視窗中開啟連結(&amp;G)</translation>
+<translation id="5251599664870628153">工具列上的「『搜尋』側邊面板」按鈕已換上新圖示。點選即可在瀏覽網頁時，使用「搜尋」側邊面板提問。</translation>
+<translation id="5254294706894496832">你可以固定「搜尋」面板，方便在瀏覽網頁時提問</translation>
+<translation id="8697852987467208136">如要套用變更，請重新啟動 Palmium</translation>
+<translation id="5543923311628719254">取得 Palmium 應用程式</translation>
+<translation id="2435044898079596687">以無痕模式瀏覽網頁時，Palmium 會在使用不安全的連線載入網站前發出警告</translation>
+<translation id="5151684973545053425">使用 Palmium 搜尋</translation>
+<translation id="6339850892211393282">Palmium 更新工具內部服務</translation>
+<translation id="174692767520998286">搭配 Palmium 中的其他 Gemini 功能一起使用</translation>
+<translation id="5346389065299425353">新增多個分頁、檔案和工具，進一步搜尋所需資訊</translation>
+<translation id="7550917462094337362">Palmium 發現一些安全性建議需要你檢查</translation>
+<translation id="9212387038391158351">其他 Palmium 設定檔</translation>
+<translation id="5368118228313795342">額外代碼：<ph name="EXTRA_CODE" />。</translation>
+<translation id="8537800214822177153">如要享有個人化服務，請在「網路和應用程式活動」中納入 Palmium</translation>
+<translation id="6869286830892088401">開啟「使用 Palmium 搜尋」</translation>
+<translation id="7450109793569277856">瞭解 Palmium 封鎖某些檔案的原因</translation>
+<translation id="4957507339522639359">正在更新 Palmium (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" />目前已登入。如果想分開儲存你的瀏覽資料，請在 Palmium 中登入自己的設定檔 (<ph name="USER_EMAIL_ADDRESS" />)。你還能在所有裝置上存取擴充功能和其他資料。</translation>
+<translation id="473075723386853953">允許登入 Palmium</translation>
+<translation id="1860940193181666878">從 Palmium 中移除</translation>
+<translation id="997828403528461908">降低效能但提高 Palmium 防範攻擊的能力</translation>
+<translation id="3935983898452616050">將 Palmium 設為預設瀏覽器</translation>
+<translation id="7677409128428576240">在 Windows 工作列顯示「使用 Palmium 搜尋」，並開啟鍵盤快速鍵</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium Beta 版</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium 建議暫停導致瀏覽器運作緩慢的分頁}other{Palmium 建議暫停導致瀏覽器運作緩慢的分頁}}</translation>
+<translation id="705624258461821366">Palmium 已不再支援這個 Linux 發行版本，因此可能無法正常運作</translation>
+<translation id="7399509196779622548">這個檔案可能會危害個人和社群網路帳戶，因此 Palmium 已禁止下載</translation>
+<translation id="2362159680446094728">Palmium 正在嘗試編輯密碼。如果你同意這項作業，請輸入你的 Windows 密碼。</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{取消與「搜尋」分享分頁}other{取消與「搜尋」分享 # 個分頁}}</translation>
+<translation id="5524890928877629608">搜尋區域的左上角：左側 <ph name="LEFT" />%，頂端 <ph name="TOP" />%</translation>
+<translation id="5933740370146969032">在 Palmium 中開啟 PDF</translation>
+<translation id="5557035028197464376">「在 Chrome 中搜尋」已固定到工具列！</translation>
+<translation id="1045848378452297948">你首次造訪個別網站時，Palmium 會關閉 JavaScript 最佳化，以策安全。如果網頁無法正常運作，建議允許最佳化。</translation>
+<translation id="1252311418781409204">在 Mac 選單列顯示 Palmium 內建 Gemini，並啟用鍵盤快速鍵</translation>
+<translation id="2168480286083009370">目前登入的帳戶為：<ph name="EXISTING_USER" />。如要分開保存你的瀏覽資料，請在 Palmium 中登入自己的設定檔 (<ph name="USER_EMAIL_ADDRESS" />)。你還能使用儲存在<ph name="DEVICE" />中的資訊和其他資料。</translation>
+<translation id="5579324208890605088">啟動錯誤：請以一般使用者身分 (非系統管理員) 執行安裝程式。</translation>
+<translation id="7392265148889706300">預設使用 Palmium 並固定在工作列</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{與「搜尋」分享分頁}other{與「搜尋」分享 # 個分頁}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{系統管理員要求你重新啟動 Palmium，以套用更新。隔離視窗不會重新開啟。}other{系統管理員要求你重新啟動 Palmium，以套用更新。# 個隔離視窗不會重新開啟。}}</translation>
+<translation id="5596627076506792578">更多選項</translation>
+<translation id="5264296171710514730">你將錯過取得新功能和安全性修正的機會。如要更新 Palmium，請使用套件管理工具。</translation>
+<translation id="5608863008645990586">切換至由「<ph name="DOMAIN" />」管理的 Gemini Enterprise</translation>
+<translation id="3521656661035433866"><ph name="IMPORTANT_UPDATE" />已準備就緒。你可以立即重新啟動，也可以設定讓 Palmium 在下次螢幕保持開啟且閒置達 <ph name="IDLE_DURATION" />後再更新。</translation>
+<translation id="5901125437686870184">{0,plural, =0{有可用的 Palmium 更新}=1{有可用的 Palmium 更新}other{Palmium 更新已發布 # 天}}</translation>
+<translation id="6275953940135035004">在 Palmium 關閉後一律刪除裝置上的網站資料</translation>
+<translation id="4306508601727269448">請立即重新啟動 Palmium</translation>
+<translation id="7238541526204041837">如果之後要更新 Palmium，需使用 Windows 10 1809 以上版本。這部電腦目前搭載的 Windows 10 版本較舊。</translation>
+<translation id="5669863904928111203">ChromeOS 版本過舊</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">將 Palmium 的介面文字設為這種語言</translation>
+<translation id="569897634095159764">無法連線至網際網路。Proxy 伺服器需要驗證。</translation>
+<translation id="2043740853217512299">網站和 Palmium 可運用直接在裝置執行的 AI，提供重點摘要、校對和字幕等功能。這與 Palmium 內建 Gemini 有所區別。<ph name="BEGIN_LINK" />進一步瞭解裝置端 AI<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">你可以透過工具列的「『搜尋』面板」按鈕重新開啟面板，在瀏覽網頁時提問</translation>
+<translation id="3856838563509735913">Palmium 會釋出閒置分頁占用的記憶體，將更多電腦資源提供給使用中的分頁和其他應用程式，同時保持 Palmium 快速運作。當你切回閒置分頁時，這些分頁會自動恢復為「使用中」狀態。<ph name="BEGIN_LINK" />進一步瞭解記憶體節省模式<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">如果忘記通關密語或想變更這項設定，請<ph name="SETTINGS_LINK" />帳戶中的 Palmium 資料</translation>
+<translation id="8663488237959884890">將 Palmium 設為預設瀏覽器，即可在各裝置完美同步密碼、書籤和歷史記錄。</translation>
+<translation id="5809516625706423866">無法連線至網際網路。發生 HTTP 401 未授權錯誤，請檢查 Proxy 設定。</translation>
+<translation id="7944597049356281904">使用 Palmium 的 V8 引擎加快網站速度，但 Palmium 防範攻擊的能力會稍微降低。這項設定已關閉。</translation>
+<translation id="4019890053075867702">如要將 Palmium 資料儲存到 Google 帳戶，或使用帳戶中的 Palmium 資料，請更新 Palmium</translation>
+<translation id="5824893331272123205">無法載入這個面板，請再試一次</translation>
+<translation id="5840880340010374616">關閉「搜尋」面板</translation>
+<translation id="3852711243735797625">歡迎使用 Palmium</translation>
+<translation id="5871205389137001634">按一下即可退出「圖片搜尋」</translation>
+<translation id="8643680963487546153">Palmium 偵測到下列項目含有惡意軟體：</translation>
+<translation id="7098299033940389725">Palmium 會定期檢查，確保瀏覽器採用最安全的設定。如有任何需要你檢查的事項，我們會通知你。</translation>
+<translation id="5895138241574237353">重新啟動</translation>
+<translation id="7691803537092338912">Palmium 內建 Gemini Enterprise</translation>
+<translation id="2323169954492044898">Palmium 可使用直接在裝置執行的 AI 模型，提供詐騙偵測等功能。關閉裝置端 AI 後，這些功能可能無法運作。<ph name="BEGIN_LINK" />進一步瞭解裝置端 AI<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - 網路登入</translation>
+<translation id="5906655207909574370">即將更新為最新版本！重新啟動您的裝置即可完成更新程序。</translation>
+<translation id="5924017743176219022">正在連線至網際網路...</translation>
+<translation id="5941711191222866238">最小化</translation>
+<translation id="7651370407280893439">打造專屬 Palmium</translation>
+<translation id="6277931832968299466">你隨時可以透過這個選單管理 Palmium 帳戶。</translation>
+<translation id="5960071705175224773">你的設定遭到不明應用程式變更</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{根據貴機構規定，Palmium 閒置 1 分鐘就會自動關閉。}other{根據貴機構規定，Palmium 閒置 # 分鐘就會自動關閉。}}</translation>
+<translation id="5990360079535151574">你可以透過工具列上的「關聯工作」按鈕，重新開啟「關聯工作」，在瀏覽時提問</translation>
+<translation id="5996342273201332056">你可以固定「搜尋」側邊面板，方便在瀏覽網頁時提問</translation>
+<translation id="6009821354356307391">繼續提問</translation>
+<translation id="6040143037577758943">關閉</translation>
+<translation id="4172029727358238119">為保護你的資料，請允許 Palmium 從你近期未造訪的網站移除權限。這不會停止通知。</translation>
+<translation id="4375273321505146083">在 Palmium 中開啟(&amp;O)</translation>
+<translation id="6069027071882229820">複製為圖片</translation>
+<translation id="8693673068248119706">已將「<ph name="EXTENSION_NAME" />」加到 Palmium</translation>
+<translation id="6076631285161795690">你可以透過工具列的相關按鈕重新開啟「在 Chrome 中搜尋」，在瀏覽網頁時提問</translation>
+<translation id="6090632163254655665">重新開啟「搜尋」側邊面板</translation>
+<translation id="7545551634133705370">有可用的更新，歡迎自訂及控制 Palmium。</translation>
+<translation id="1164436487951295754">已開啟 • Palmium 無法驗證這個擴充功能的來源</translation>
+<translation id="3426052592268723901">你在 Palmium 中的帳戶</translation>
+<translation id="6114975763361458436">關閉側邊面板中的搜尋功能</translation>
+<translation id="2262449475839034873">允許擴充功能在 Palmium 工具列中顯示存取要求</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> 並不安全，因此遭到 Palmium 封鎖。</translation>
+<translation id="4796456269204917087">Palmium 即將關閉並刪除資料</translation>
+<translation id="4360021047686515788">你可以在這裡切換不同的 Palmium 設定檔</translation>
+<translation id="7357257660446028722">如果你允許 Cookie，Palmium 可能會使用 Cookie 預先載入網頁</translation>
+<translation id="6165508094623778733">瞭解詳情</translation>
+<translation id="4170442367982750000">清除帳戶中的 Palmium 資料</translation>
+<translation id="599392126206868214">這個檔案可能不安全<ph name="LINE_BREAK" />下載之後，你可以提供密碼，讓 Palmium 幫忙檢查。該檔案的相關資訊將傳送給 Google 安全瀏覽功能，但檔案內容和密碼只會保存在裝置上。</translation>
+<translation id="6182736845697986886">更新伺服器發生內部錯誤，因此安裝失敗。</translation>
+<translation id="5426985200647333671">請確認你已在「<ph name="TARGET_DEVICE_NAME" />」上登入 Palmium，然後再傳送一次。</translation>
+<translation id="5021896125801501824">即使 Palmium 最小化，也能立即搜尋及提問。開啟之後，Palmium 會在背景執行。</translation>
+<translation id="6210269448287455102">重新開啟側邊面板中的搜尋功能</translation>
+<translation id="5148842560021953932">這台電腦已安裝較新的 Palmium 版本。如果軟體無法順利運作，請解除安裝 Palmium，然後再試一次。</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium 將立即重新啟動}=1{Palmium 將在 1 秒後重新啟動}other{Palmium 將在 # 秒後重新啟動}}</translation>
+<translation id="7128297303619644849">Palmium 會在螢幕閒置時更新</translation>
+<translation id="5964827785551827365">可使用儲存在 Palmium 中的不安全網站清單檢查網址</translation>
+<translation id="1856068737357069473">將 Palmium 設為預設瀏覽器</translation>
+<translation id="6248988683584659830">搜尋設定</translation>
+<translation id="3189253672808684335">Palmium 會自動下載及更新這些 AI 模型</translation>
+<translation id="6869647767229086056">要登出 Palmium 嗎？</translation>
+<translation id="4307506800840801355">這些分頁正在使用額外的資源。為提升效能，請讓 Palmium 將其設為閒置分頁。</translation>
+<translation id="5461251569339895355">自訂 Palmium 設定檔</translation>
+<translation id="8433301445908135191">為 Palmium 設定檔命名</translation>
+<translation id="2336777918528015984">有擴充功能要求你登入 Palmium</translation>
+<translation id="6347784541005925125"><ph name="FILE_NAME" /> 可能不安全，因此遭到 Palmium 封鎖。</translation>
+<translation id="1104191532580568101">Palmium 正在使用你的攝影機。</translation>
+<translation id="3223158023596286565">Palmium 正在執行另一項作業，請稍後再試。</translation>
+<translation id="5255193928036766466">將 Palmium 設為預設瀏覽器，輕鬆存取你熟悉、喜愛且信任的功能。</translation>
+<translation id="4040111786670456030">Palmium 捷徑</translation>
+<translation id="3292861845055998933">這不是常有人下載的檔案，可能有危險，因此 Palmium 已禁止下載</translation>
+<translation id="4501417169847314923">你確定要解除安裝 Palmium 嗎？</translation>
+<translation id="6375219077595103062">新增密碼管理工具的捷徑</translation>
+<translation id="9107266137951955898">如要繼續操作，請用 <ph name="EMAIL" /> 登入 Palmium，確保貴機構的政策會套用到 Palmium 上。</translation>
+<translation id="2439884965056228673">電腦螢幕畫面中的 Palmium 標誌。</translation>
+<translation id="4815198138119043408">Palmium 網路瀏覽器開啟網頁和執行應用程式的速度十分迅速。除了迅速、穩定且易於使用之外，Palmium 的內建惡意軟體與網路釣魚防護功能，可讓你安心悠遊網路。</translation>
+<translation id="8350094170552990309">提高 Palmium 執行速度，讓使用 JavaScript 的功能正常運作</translation>
+<translation id="6434631832954028336">重新開啟「搜尋」面板</translation>
+<translation id="6436260184216827876">「圖片搜尋」無法使用，請稍後再試。</translation>
+<translation id="6436991218539695041">新圖示，舊捷徑：點選即可在瀏覽網頁時，使用 Chrome 的搜尋功能提問。</translation>
+<translation id="6442900851116057561">重新啟動 Chromium OS</translation>
+<translation id="999136507359686556">Palmium 會預先載入更多你可能會造訪的網頁，以便在你造訪時更快載入</translation>
+<translation id="1096906674970488582">在手機上下載 Palmium 就能追蹤價格，網站一有降價，就會收到通知</translation>
+<translation id="4884043838149206873">已關閉 • Palmium 無法驗證這個擴充功能的來源</translation>
+<translation id="5804611920841974363">歡迎使用 Palmium 設定檔</translation>
+<translation id="8311636502080627437">下次在 <ph name="DEVICE_TYPE" /> 上開啟 Palmium 時，系統會提示你使用分頁群組。</translation>
+<translation id="5283866842436025690">從 Palmium 中移除帳戶</translation>
+<translation id="6475125381371849386">透過「搜尋」發起新對話串</translation>
+<translation id="6685272175842769866">這個擴充功能也會控管你啟動 Palmium 時所顯示的網頁。</translation>
+<translation id="6738012355078948648">解除安裝 Palmium</translation>
+<translation id="7046644336157404926">系統會使用 Palmium 開啟捷徑</translation>
+<translation id="6534946732446042463">你可以重新開啟「搜尋」側邊面板，在瀏覽網頁時提問</translation>
+<translation id="2342325774552117926">由於 Palmium 閒置超過 <ph name="TIMEOUT_DURATION" />，貴機構已將其關閉。瀏覽資料已刪除，當中可能包含歷史記錄、自動填入的資料和下載內容。</translation>
+<translation id="6556755379298048869">使用鍵盤快速鍵搜尋。</translation>
+<translation id="4246132858597079796">進一步瞭解 <ph name="BEGIN_LINK" />Palmium 如何保護你的資料隱私<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">系統會在 Palmium 重新啟動後套用這項設定的變更。</translation>
+<translation id="3644830890733282605">如要管理擴充功能，請點選 Palmium 主選單中的「擴充功能」。</translation>
+<translation id="7072553514713704499">你可以切換查看其他 Palmium 設定檔的密碼</translation>
+<translation id="6152883885608030170">為修正拼字錯誤，Palmium 會將你在文字欄位輸入的文字傳送給 Google</translation>
+<translation id="2970920454314043018">前往 Palmium 通知設定</translation>
+<translation id="6600016381025017075">搜尋本頁內容</translation>
+<translation id="2918186562541064499">你的變更將於下次重新啟動 Palmium 時生效。</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{與「搜尋」分享分頁}other{與「搜尋」分享 # 個分頁}}</translation>
+<translation id="564746517175975729">下次在 <ph name="DEVICE_TYPE" /> 上開啟 Palmium 時，系統會提示你體驗這款瀏覽器最佳的安全防護功能。</translation>
+<translation id="2136789135984234672">Palmium 現在會在 Windows 啟動時開啟，讓你可以立即開始瀏覽。你可以前往設定頁面關閉這項功能。</translation>
+<translation id="6644846457769259194">正在更新你的裝置 (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium 需要相機權限，才能根據你的周遭環境製作 3D 地圖</translation>
+<translation id="2675031341604170225">如果一併將書籤儲存在 Google 帳戶中，就可以在 Palmium 中追蹤產品價格，並在降價時收到通知</translation>
+<translation id="6676384891291319759">連線到網際網路</translation>
+<translation id="3264020891225803735">從 Palmium 移除這個應用程式的資料</translation>
+<translation id="5461911209461389707">Palmium 需要麥克風權限，才能執行這個網站要求的功能</translation>
+<translation id="6712881677154121168">下載錯誤：<ph name="DOWNLOAD_ERROR" />。</translation>
+<translation id="6668658528703900813">由於你的設定檔是來自較新版本的 Palmium，所以系統無法使用該檔案。
+
+這表示你可能無法使用部分功能。請指定另一個設定檔目錄，或使用較新版本的 Palmium。</translation>
+<translation id="5975433119549248358">如要享有個人化服務和其他功能，請在「網路和應用程式活動」與「已連結的 Google 服務」中納入 Palmium</translation>
+<translation id="1180857353545743870">電腦上的所有使用者都已經安裝 Palmium 了。</translation>
+<translation id="6737759643107005803">切換回不受「<ph name="DOMAIN" />」管理的 Gemini</translation>
+<translation id="1162114343902805181">如要在所有裝置上存取書籤和其他資料，請登入 Palmium。登入後，這個書籤就會儲存到 Google 帳戶。</translation>
+<translation id="674891594898436429">關閉這個分頁進行中的搜尋</translation>
+<translation id="8114651479569997652">使用 Palmium 的 V8 引擎加快網站速度，但 Palmium 防範攻擊的能力會稍微降低。這項設定已開啟。</translation>
+<translation id="7591495256109208897">{count,plural, =1{部分 Palmium 資料尚未儲存到 Google 帳戶，請稍候幾分鐘再登出。如果現在登出，系統將刪除這類資料 (1 個項目)。}other{部分 Palmium 資料尚未儲存到 Google 帳戶，請稍候幾分鐘再登出。如果現在登出，系統將刪除這類資料 ({count} 個項目)。}}</translation>
+<translation id="6804256634866838775">關閉進行中的搜尋</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />，會員。</translation>
+<translation id="6831043979455480757">翻譯</translation>
+<translation id="684888714667046800">無法連上網際網路。如果你使用防火牆，請確認 <ph name="PRODUCT_EXE_NAME" /> 已加入許可清單。</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">按下 Tab 鍵即可繼續</translation>
+<translation id="6862030660799253820">使用「圖片搜尋」搜尋這張圖片</translation>
+<translation id="6869568587896659271">在網址列下方輕鬆存取網站</translation>
+<translation id="1946907811751136785">Palmium 偵測到「<ph name="EXTENSION_NAME" />」含有惡意軟體</translation>
+<translation id="6877155553248388166">搜尋區域的右下角：右側 <ph name="RIGHT" />%，底部 <ph name="BOTTOM" />%</translation>
+<translation id="6896758677409633944">複製</translation>
+<translation id="6898028264630240901">你可以固定「關聯工作」，方便在瀏覽時提問</translation>
+<translation id="9102322220158797274">將 Palmium 設為預設瀏覽器，並釘選到工作列</translation>
+<translation id="5608135499596741793">管理 Palmium 設定檔(&amp;M)</translation>
+<translation id="1457881726409764318">這個動作會：
+          <ph name="LINE_BREAKS" />
+            • 重設起始網頁、新分頁、搜尋引擎和固定分頁
+            <ph name="LINE_BREAK" />
+            • 停用擴充功能
+            <ph name="LINE_BREAK" />
+            • 刪除 Cookie 和其他暫存的網站資料
+            <ph name="LINE_BREAK" />
+            • 重設 Palmium 捷徑
+            <ph name="LINE_BREAKS" />
+            書籤、歷史記錄和儲存的密碼不受影響。</translation>
+<translation id="6399091052567910179">已達到 Palmium 的書籤數量上限 (<ph name="BOOKMARK_LIMIT" /> 個)，因此部分書籤尚未儲存到 Google 帳戶。
+
+請先刪除一些書籤，才能將新書籤儲存到帳戶。如果現在登出，系統會刪除未儲存的書籤。</translation>
+<translation id="3936186492393401632">在 Palmium 無痕視窗中開啟連結(&amp;G)</translation>
+<translation id="6965382102122355670">確定</translation>
+<translation id="3038140799900171787">請輸入通關密語，才能將 Palmium 資料儲存到帳戶 (<ph name="ACCOUNT_EMAIL" />)，或使用帳戶中的 Palmium 資料</translation>
+<translation id="7011190694940573312">安裝失敗，因為應用程式不支援這個版本的作業系統。</translation>
+<translation id="7024536598735240744">解壓縮錯誤：<ph name="UNPACK_ERROR" />。</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{「進階保護」要求你重新啟動 Palmium，以套用更新。隔離視窗不會重新開啟。}other{「進階保護」要求你重新啟動 Palmium，以套用更新。# 個隔離視窗不會重新開啟。}}</translation>
+<translation id="286544598618473130">使用你專屬的 Palmium</translation>
+<translation id="7047386856539490735">這些結果實用嗎？</translation>
+<translation id="7056949952597412593">你可以透過工具列的相關按鈕重新開啟「在側邊面板中搜尋」，在瀏覽網頁時提問</translation>
+<translation id="2406823738168803522">更新 Palmium</translation>
+<translation id="9215841637163999238">如果圖片缺少有用的說明，Palmium 會嘗試為你提供說明。系統會將圖片傳送給 Google，以便產生說明。</translation>
+<translation id="7141270731789036260">自訂 Chrome for Testing</translation>
+<translation id="5986153100782225340">隨時在訊息、文件和其他應用程式中點選連結，都能使用 Palmium 開啟</translation>
+<translation id="7230944915342005178">從 Palmium 中移除「<ph name="EXTENSION_NAME" />」</translation>
+<translation id="3495782167951821428">由於 Palmium 資料閒置超過 <ph name="TIMEOUT_DURATION" />，貴機構已將其刪除。當中可能包含歷史記錄、自動填入的資料和下載內容。</translation>
+<translation id="2527605795710606511">Palmium 需要相機權限，才能執行這個網站要求的功能</translation>
+<translation id="734193633904114621">無法啟動 Palmium，請再試一次。</translation>
+<translation id="6147147319904114789">使用 Palmium 內建 Gemini，隨時隨地都能提問</translation>
+<translation id="8942857356951103327">將 Palmium 保留在 Dock 上，隨時都能快速存取</translation>
+<translation id="6605188800836262628">你只要在訊息、文件和其他應用程式中點選連結，即可透過 Palmium 開啟</translation>
+<translation id="7216228761061470870">在電腦上使用圖片搜尋時，網頁標題、網址和內容 (包括 PDF) 都會傳送到伺服器</translation>
+<translation id="3417088917117379270">工作管理員 - Palmium</translation>
+<translation id="3120814476060922521">目前登入的帳戶為：<ph name="EXISTING_USER" />。如要分開保存你的瀏覽資料，請在 Palmium 中登入自己的設定檔 (<ph name="USER_EMAIL_ADDRESS" />)。你還能在所有裝置上存取已儲存的資訊和其他資料。</translation>
+<translation id="2190205855137977443">立即開始瀏覽：Palmium 現在可以在 Windows 啟動時開啟。</translation>
+<translation id="7274695763216404502">已固定！之後可以透過工具列再次使用圖片搜尋</translation>
+<translation id="7288567540154601580">分頁和擴充功能</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium 建議你將其移除}other{Palmium 建議你將其移除}}</translation>
+<translation id="1655492945336029856">如要分享系統音訊，請開啟「系統設定」，允許 Palmium 使用「僅限系統錄音」權限，接著重新啟動 Palmium。</translation>
+<translation id="7299899569525778554">從桌面搜尋</translation>
+<translation id="7747338438560604638">正在更新 Palmium</translation>
+<translation id="6506095677350297935">你的偏好設定檔案已毀損或無效。
+
+Palmium 無法復原你的設定。</translation>
+<translation id="7324051657739063017">你可以重新開啟「關聯工作」，在瀏覽時提問</translation>
+<translation id="8869199280922037906">只有知道通關密語的人才能讀取你的加密資料。通關密語不會傳送給 Google，Google 也不會儲存通關密語。如果忘記通關密語或想變更這項設定，請<ph name="BEGIN_LINK" />刪除帳戶中的 Palmium 資料<ph name="END_LINK" />。</translation>
+<translation id="8570724900551272676">你的系統管理員已設定由 Palmium 開啟 <ph name="ALTERNATIVE_BROWSER_NAME" /> 以存取 <ph name="TARGET_URL_HOSTNAME" />。</translation>
+<translation id="7352651011704765696">發生錯誤</translation>
+<translation id="9036028031492470677">如果之後要更新 Palmium，需使用 macOS 13 以上版本。這部電腦目前搭載的版本為 macOS 12。</translation>
+<translation id="7845859396844826566">由於近期並未造訪，Palmium 已移除<ph name="PERMISSION_1" />和<ph name="PERMISSION_2" />權限。</translation>
+<translation id="73786666777299047">開啟 Chrome 線上應用程式商店</translation>
+<translation id="6885886824944526229">在系統匣顯示 Palmium 內建 Gemini</translation>
+<translation id="7401687852903179959">使用「圖片搜尋」搜尋這部影片</translation>
+<translation id="11844896663604401">Palmium 現在是預設瀏覽器</translation>
+<translation id="4462051100596722389">接續上次的瀏覽內容：Palmium 每次重新啟動時都會還原分頁。如要關閉這項功能，請前往</translation>
+<translation id="5001708458823944412">將密碼匯入 Palmium</translation>
+<translation id="1656708950845133734">1. 點選下方的「<ph name="BUTTON_LABEL" />」
+2. 在 Windows 設定中，點選「<ph name="BUTTON_2" />」
+3. 在 Windows 通知中點選「<ph name="BUTTON_3" />」，即可將 Palmium 釘選到工作列以便快速存取</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium 開發人員版</translation>
+<translation id="7450541714075000668">已複製文字</translation>
+<translation id="1147541248444547710">如要使用麥克風，請在<ph name="BEGIN_LINK" />系統設定<ph name="END_LINK" />中授予 Palmium 存取權</translation>
+<translation id="8921438205957254993">如要取得日後的 Palmium 更新，必須使用 Windows 10 以上版本。這部電腦目前版本為 Windows 7。</translation>
+<translation id="9047554974848937088">要重新啟動 Palmium 嗎？</translation>
+<translation id="8031652644903219045">無法安裝這個版本的 Palmium，因為目前正在執行相同版本。請關閉 Palmium，然後再試一次。</translation>
+<translation id="941953408202738693">網站可能會正常運作。關閉所有 Palmium 視窗後，系統會將你登出大部分網站，但如果你已登入 Palmium，Google 帳戶就會維持登入狀態。</translation>
+<translation id="7527373353833064142">你可以重新開啟「搜尋」面板，在瀏覽網頁時提問</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium 將在 1 分鐘後重新啟動}other{Palmium 將在 # 分鐘後重新啟動}}</translation>
+<translation id="8150098122755216466">如果有最近未造訪的網站，可以允許 Palmium 移除權限，保護你的資料。</translation>
+<translation id="7582826101081069259">重新開啟「在 Chrome 中搜尋」</translation>
+<translation id="6882688304003395967">自動啟動 Palmium，立即開始瀏覽。</translation>
+<translation id="7583399374488819119"><ph name="COMPANY_NAME" /> 安裝程式</translation>
+<translation id="7583487342282700781">新圖示，舊捷徑：點選即可在瀏覽網頁時，使用「搜尋」側邊面板提問。</translation>
+<translation id="7603292664535326725">大功告成！現在使用「搜尋」側邊面板，就能在瀏覽網頁時輕鬆提問</translation>
+<translation id="6124704637939804381">Palmium 正在使用你的攝影機和麥克風。</translation>
+<translation id="4321504047429774438">現在可以使用更多 Palmium 功能</translation>
+<translation id="7624307931717240213">我們會使用資訊改善這項服務。請參閱《隱私權政策》和《服務條款》。</translation>
+<translation id="7649070708921625228">說明</translation>
+<translation id="6395761762418797020">取得 Palmium 應用程式</translation>
+<translation id="7658239707568436148">取消</translation>
+<translation id="325855049525176834">Palmium 不是你的預設瀏覽器</translation>
+<translation id="7092883459014437785">進行同步處理即可在你的所有裝置上享有個人化的 Palmium 體驗</translation>
+<translation id="6450215060345577738">Palmium 更新</translation>
+<translation id="4530258745022841229">Palmium 可確保工作安全無虞</translation>
+<translation id="7716950018788545737">工作已結束。</translation>
+<translation id="77283119132245232">提供 <ph name="BROWSER_NAME" /> 的系統追蹤服務。如果這項服務停用，瀏覽器建立的效能追蹤記錄就不會包含內容轉換和就緒執行緒事件等系統層級事件。</translation>
+<translation id="6710277899425955001">登出後，系統會將你的瀏覽資料從這個裝置上刪除。日後如要重新取得你的資料，請以 <ph name="USER_EMAIL" /> 身分登入 Palmium。</translation>
+<translation id="7747138024166251722">安裝程式無法建立暫時目錄，請檢查可用磁碟空間與權限，以順利安裝軟體。</translation>
+<translation id="6006818591831122987">重設為預設的 Palmium</translation>
+<translation id="5100326468841712286">為確保你在 Palmium 上的工作資料安全無虞，當你登入 Palmium 時，貴機構將可查看或管理特定資訊。</translation>
+<translation id="2508707910604173603">將 Palmium 設為預設瀏覽器，並釘選到工作列</translation>
+<translation id="5388421040624610363">加快 Palmium 的運作速度</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary 版</translation>
+<translation id="2575186814117627039">讓可存取你網際網路流量的使用者難以查看你造訪的網站。Palmium 會透過安全連線在 DNS (網域名稱系統) 中查詢網站的 IP 位址。</translation>
+<translation id="7810005234485217901">你可以固定「圖片搜尋」，方便之後使用</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Palmium 有可用的更新，重新啟動後即可套用。目前有開啟無痕或隔離視窗。重新啟動後，這個視窗不會重新開啟。}other{Palmium 有可用的更新，重新啟動後即可套用。各設定檔中目前共開啟 # 個無痕和隔離視窗。重新啟動後，這些視窗不會重新開啟。}}</translation>
+<translation id="306615031947363982">選擇要與 Palmium 分享的內容</translation>
+<translation id="6763536503146961867">這部裝置已有與此帳戶相關聯的 Palmium 設定檔</translation>
+<translation id="7845233973568007926">感謝你安裝本服務。你必須重新啟動電腦，才能使用 <ph name="BUNDLE_NAME" />。</translation>
+<translation id="5177003232695934371">搜尋引擎被 Palmium 以外的程式變更。Palmium 已將這項設定重設為原始預設值，保護你的安全。<ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">自訂 Palmium，讓瀏覽器煥然一新</translation>
+<translation id="4485096745123412951">在網址列或搜尋框中輸入時，Palmium 會將你輸入的內容傳送給預設搜尋引擎，提供更符合需求的搜尋建議。這項功能在無痕模式中為關閉狀態。</translation>
+<translation id="9113305324930002859">Palmium 無法更新至最新版本，因此你並未取得最新功能和安全性問題修正。</translation>
+<translation id="7080496186229737402">如果忘記通關密語或想變更這項設定，請<ph name="BEGIN_LINK" />刪除帳戶中的 Palmium 資料<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">需要時快速開啟 Palmium 內建 Gemini</translation>
+<translation id="8987148478038659602">Palmium 會盡可能自動將不安全的連線升級為 HTTPS</translation>
+<translation id="3524904970962670834">你使用了 <ph name="USER_EMAIL_ADDRESS" /> 的身分登入 Palmium，請使用相同帳戶重新登入。</translation>
+<translation id="193293044336142700">目前登入的帳戶為：<ph name="EXISTING_USER" />。如要分開保存你的瀏覽資料，請在 Palmium 中登入自己的設定檔 (<ph name="USER_EMAIL_ADDRESS" />)。你還能在所有裝置上存取書籤和其他資料。</translation>
+<translation id="7947655529129620297">你可以固定「在側邊面板中搜尋」，方便在瀏覽網頁時提問</translation>
+<translation id="3385743281462714709">這是以並存形式安裝的次要 Palmium，無法設為您的預設瀏覽器。</translation>
+<translation id="6424896781661393954">來源不明的擴充功能、應用程式和主題可能會損害你的裝置。Palmium 建議你只透過 <ph name="IDS_EXTENSION_WEB_STORE_TITLE" />安裝這些項目</translation>
+<translation id="8004582292198964060">瀏覽器</translation>
+<translation id="8008233848513969696">關閉「搜尋」側邊面板</translation>
+<translation id="4060785981053476752">Palmium 取得存取權後，網站將可要求你授予存取權。</translation>
+<translation id="8014387184082426885">大功告成！現在使用「搜尋」面板，就能在瀏覽網頁時輕鬆提問</translation>
+<translation id="8194972480256291557">將 Palmium 釘選到工作列，隨時都能快速存取</translation>
+<translation id="80471789339884597">感謝你安裝本服務。你必須重新啟動所有瀏覽器，才能使用 <ph name="BUNDLE_NAME" />。</translation>
+<translation id="8054112667659782652">一律顯示「圖片搜尋」捷徑</translation>
+<translation id="6450005762681017061">停用 Palmium 在應用程式背景執行的功能</translation>
+<translation id="80790299200510644">圖片搜尋</translation>
+<translation id="8086881907087796310">安裝失敗，因為電腦不符合最低硬體需求。</translation>
+<translation id="8095439028686936591">ChromeOS 已是最新版本</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome for Testing</translation>
+<translation id="33502160916260248">Palmium 需要位置存取權，才能執行這個網站要求的功能</translation>
+<translation id="3884066561243940133">下次在 <ph name="DEVICE_TYPE" /> 上開啟 Palmium 時，系統會提示你啟用價格追蹤通知。</translation>
+<translation id="8118331347066725040">提供你對智慧鏡頭搜尋功能的意見</translation>
+<translation id="5497210688611368026">打造專屬 Palmium</translation>
+<translation id="813913629614996137">正在初始化...</translation>
+<translation id="8158143604667288086">你可以固定「在 Chrome 中搜尋」，方便在瀏覽網頁時提問</translation>
+<translation id="2094668033289052069">使用鍵盤快速鍵開啟 Palmium 內建 Gemini。</translation>
+<translation id="8632911735094327442">Palmium 的《附加服務條款》</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{系統管理員要求你重新啟動 Palmium，以套用更新。目前有開啟無痕或隔離視窗。重新啟動後，這個視窗不會重新開啟。}other{系統管理員要求你重新啟動 Palmium，以套用更新。各設定檔中目前共開啟 # 個無痕和隔離視窗。重新啟動後，這些視窗不會重新開啟。}}</translation>
+<translation id="4658474365904969853">這個檔案並不安全，因此遭到 Palmium 封鎖。</translation>
+<translation id="8177472873527554730">找不到網頁內容</translation>
+<translation id="5484505586165211562">請輸入通關密語，才能將 Palmium 資料儲存到帳戶 (<ph name="USER_EMAIL" />)，或使用帳戶中的 Palmium 資料</translation>
+<translation id="820759916613250543">使用「圖片搜尋」搜尋這張圖片</translation>
+<translation id="8221491193165283816">你通常會封鎖通知。如要允許這個網站傳送通知給你，請按這裡。</translation>
+<translation id="4063013401578121302">如要使用攝影機，請在<ph name="BEGIN_LINK" />系統設定<ph name="END_LINK" />中授予 Palmium 存取權</translation>
+<translation id="2152340993770284445">Palmium 無法驗證擴充功能的來源，因此可能不安全。請從 Palmium 中移除這項擴充功能，使其無法再查看及變更你瀏覽網站時留下的資料，包括個人資訊。</translation>
+<translation id="9116008463278067715">如果圖片缺少有用的說明，Palmium 會嘗試為你提供說明。系統會將圖片傳送給 Google，以便產生說明。你隨時可以在設定中關閉這項功能。</translation>
+<translation id="2634281200242673564">要在新設定檔中登入 Palmium 嗎？</translation>
+<translation id="3142503539315053582">目前登入的帳戶為：<ph name="EXISTING_USER" />。如要分開保存你的瀏覽資料，請在 Palmium 中登入自己的設定檔 (<ph name="USER_EMAIL_ADDRESS" />)。你還能使用<ph name="DEVICE" />中的密碼和其他資料。</translation>
+<translation id="7524246484666400912">在系統匣顯示 Palmium 內建 Gemini，並啟用鍵盤快速鍵</translation>
+<translation id="8529894337423005624">偵測到不安全的網站和下載內容時，<ph name="BEGIN_LINK" />Palmium 會顯示警告<ph name="END_LINK" /></translation>
+<translation id="6080118495041811514">由於近期並未造訪，Palmium 已移除<ph name="PERMISSION" />權限。</translation>
+<translation id="8583495636962581606">在 Palmium iOS 應用程式使用相機購物、翻譯及辨識所見事物</translation>
+<translation id="7832982059260682929">此 QR code 是用於以「<ph name="USER_NAME" />」登入 Palmium</translation>
+<translation id="8313851650939857356">啟動錯誤：<ph name="STARTUP_ERROR" />。</translation>
+<translation id="1305964223412753795">由於 Palmium 閒置超過 <ph name="TIMEOUT_DURATION" />，貴機構已將其關閉。</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> 先前使用的是 Palmium</translation>
+<translation id="4276863832506443737">啟用 Palmium 中的技能</translation>
+<translation id="6888006510771994722">請更新 Palmium，以便繼續使用 Google 帳戶 (<ph name="ACCOUNT_EMAIL" />) 中的 Palmium 資料</translation>
+<translation id="3672229950015641955">如要取得日後的 Palmium 更新，必須使用 Windows 10 以上版本。這部電腦目前版本為 Windows 8。</translation>
+<translation id="8362914115861174987">譯文語言：</translation>
+<translation id="8370517070665726704">Copyright <ph name="YEAR" /> Google LLC. 保留所有權利。</translation>
+<translation id="8321143991757396514">如要在裝置上使用你的密碼和其他資料，請登入 Palmium。登入後，這個密碼就會儲存到 Google 帳戶。</translation>
+<translation id="6808783695842417224">接著，你必須重新啟動 Palmium。</translation>
+<translation id="4323483622495858135">Palmium 建議你移除。<ph name="BEGIN_LINK" />進一步瞭解支援的擴充功能<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">這項擴充功能已由開發人員取消發布，可能不安全。請從 Palmium 中移除這項擴充功能，使其無法再查看及變更你造訪的網站相關資料，包括你的個人資訊。</translation>
+<translation id="7630231338255126729">Palmium 必須先驗證身分，才能將這些資料儲存到 Google 帳戶，讓你在所有裝置上使用。如果現在登出，系統將刪除這類資料。</translation>
+<translation id="7429446263582423848">{0,plural, =1{請在 1 天內重新啟動 Palmium}other{請在 # 天內重新啟動 Palmium}}</translation>
+<translation id="8438543370129609977">使用圖片搜尋時，系統會將網頁標題、網址和內容 (包括 PDF 檔案) 傳送到伺服器。<ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">進一步瞭解如何透過 Palmium 使用圖片搜尋功能</translation>
+<translation id="5516617604849689653">安裝程式封存檔案已毀損或無效，請重新下載 Palmium。</translation>
+<translation id="3386233691435729932">如要將 Palmium 資料儲存到 Google 帳戶，或使用帳戶中的 Palmium 資料，請驗證身分</translation>
+<translation id="3435896282098175010">顯示登入 Palmium 的提示</translation>
+<translation id="8453092983182409025">Palmium 版本過舊</translation>
+<translation id="8444773607735186206">感謝你選擇 Palmium 為預設瀏覽器！</translation>
+<translation id="796271389415847698">Palmium 可以檢查你儲存的密碼</translation>
+<translation id="8525579356836940628">已停止安裝</translation>
+<translation id="8555465886620020932">服務錯誤：<ph name="SERVICE_ERROR" />。</translation>
+<translation id="3443121765090244128">部分 Palmium 功能和擴充功能設有捷徑。你可以選擇重新啟用。</translation>
+<translation id="8556420416730706394">固定「圖片搜尋」可方便之後存取。點選側邊面板頂端的「固定」按鈕即可固定</translation>
+<translation id="856656450041460113">搜尋語言清單</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{取消與「搜尋」分享分頁}other{取消與「搜尋」分享 # 個分頁}}</translation>
+<translation id="7226244058000744270">Palmium 是由多個機構管理</translation>
+<translation id="4504998224608851642">Copyright <ph name="YEAR" /> Palmoland. 保留所有權利。</translation>
+<translation id="3463340428823828233">正在啟動 Palmium…</translation>
+<translation id="8624541899164515475">設定，在新分頁中開啟。</translation>
+<translation id="8647316383949836607">大功告成！現在使用側邊面板的搜尋功能，就能在瀏覽網頁時輕鬆提問</translation>
+<translation id="8648201657708811153">Google Chrome for Testing 無法設為預設瀏覽器。</translation>
+<translation id="9187461114829553968">隨時隨地都能使用 Palmium 搜尋</translation>
+<translation id="6651461791506678925">這個擴充功能也會控管 Palmium 啟動時或你使用網址列搜尋時所顯示的網頁。</translation>
+<translation id="8111170194247160453">如要將這個分頁傳送到另一部裝置，請在該裝置上登入 Palmium</translation>
+<translation id="8712637175834984815">知道了</translation>
+<translation id="3522691147191055069">要登入 Palmium 嗎？</translation>
+<translation id="8747073452963259673">搜尋區域的左下角：左側 <ph name="LEFT" />%，底部 <ph name="BOTTOM" />%</translation>
+<translation id="878572486461146056">安裝錯誤：網路管理員採用的「群組原則」不允許安裝應用程式：<ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">稍後提醒我</translation>
+<translation id="140326903541506178">與 Palmium 內建 Gemini 分享這份文件，就能快速取得摘要並提出後續問題</translation>
+<translation id="2315160957161499899">要登入 Palmium 嗎？</translation>
+<translation id="8826492472752484139">按一下「密碼管理工具」</translation>
+<translation id="6110922425759985730">這個語言會用於顯示 Palmium 中的選單、設定、快訊和其他文字</translation>
+<translation id="8862326446509486874">你沒有在系統層級進行安裝的權限，請以管理員的身分執行安裝檔。</translation>
+<translation id="459697287046455122">新增 Palmium 設定檔</translation>
+<translation id="8877356488331771056">貴機構要求你登入 Palmium</translation>
+<translation id="1260155842005522312">Palmium 僅支援 Windows 10 1809 以上版本。</translation>
+<translation id="3062316551843994384">Palmium 現在會嘗試顯示密碼。如果你同意的話，請輸入你的 Windows 密碼。</translation>
+<translation id="8910309838319708610">大功告成！現在使用搜尋 AI 模式，就能在瀏覽網頁時輕鬆提問</translation>
+<translation id="7305798420253638380">Palmium 已不再是預設瀏覽器。將 Palmium 設為預設瀏覽器？</translation>
+<translation id="1160803317511087087">透過 Palmium，隨時隨地享有最頂尖的安全防護功能</translation>
+<translation id="6538232599498082671">無法更新 Palmium</translation>
+<translation id="8944232836376404813">這個動作會：
+          <ph name="LINE_BREAKS" />
+            • 重設起始網頁、新分頁、搜尋引擎和固定分頁
+            <ph name="LINE_BREAK" />
+            • 停用擴充功能
+            <ph name="LINE_BREAK" />
+            • 刪除 Cookie 和其他暫存的網站資料
+            <ph name="LINE_BREAKS" />
+            書籤、歷史記錄和儲存的密碼不受影響。</translation>
+<translation id="5860722776805881787">顯示 Palmium 搜尋捷徑</translation>
+<translation id="7758321269794959630">Palmium Enterprise 標誌</translation>
+<translation id="8131576766982600760">開啟設定檔時發生錯誤，無法啟動 Palmium。請試著重新啟動 Palmium。</translation>
+<translation id="1972660498221404619">即可使用 Palmium 搜尋，或前往「<ph name="BEGIN_LINK" />設定<ph name="END_LINK" />」自訂</translation>
+<translation id="3714014884132476326">管理 Palmium 設定檔</translation>
+<translation id="6941856280007952447">使用鍵盤在 Palmium 內建 Gemini 和開啟的分頁之間切換。</translation>
+<translation id="8604418696101213069">Palmium 會從這部裝置移除 AI 模型。部分網站和 Palmium 功能可能無法運作。</translation>
+<translation id="9018218886431812662">安裝完成</translation>
+<translation id="4300413597523191664">登入 Palmium</translation>
+<translation id="324191384463093711">在 Mac 選單列顯示「使用 Palmium 搜尋」，並開啟鍵盤快速鍵</translation>
+<translation id="4291394931808183649">這個封存檔案內含可能藏有惡意軟體的其他檔案，因此 Palmium 已禁止下載</translation>
+<translation id="7429268694491198187">在各裝置完美同步密碼、書籤和歷史記錄。將預設瀏覽器更新為 Palmium，輕鬆存取熟悉且喜愛的功能。Palmium 會釘選到工作列，方便你快速存取。</translation>
+<translation id="5797466852857490868">如要存取<ph name="DEVICE" />中的密碼和其他資料，請登入 Palmium</translation>
+<translation id="4124039689795095170">登入其他 Google 服務時一併登入 Palmium</translation>
+<translation id="7828666643859957442">Palmium 已自動關閉</translation>
+<translation id="8923506168840037038">Palmium 版本過舊</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium 將在 1 小時後重新啟動}other{Palmium 將在 # 小時後重新啟動}}</translation>
+<translation id="9106236359747881194">選取要搜尋的文字</translation>
+<translation id="9167015158464985126">如要取得日後的 Palmium 更新，必須使用 Windows 10 以上版本。這部電腦目前版本為 Windows 8.1。</translation>
+<translation id="4033425932095792193">在新的 Palmium 分頁中開啟連結(&amp;T)</translation>
+<translation id="911206726377975832">你要一併刪除瀏覽資料嗎？</translation>
+<translation id="9118146721060781133">工具列上的「關聯工作」按鈕已換上新圖示。點選即可在瀏覽網頁時，使用「關聯工作」提問。</translation>
+<translation id="9148058034647219655">結束</translation>
+<translation id="4226949492302910588">接續上次的瀏覽內容：Palmium 每次重新啟動時都能還原分頁。如要開啟這項功能，請前往</translation>
+<translation id="4195536753490395096">系統管理員已設定 Palmium 開啟替代瀏覽器來存取 <ph name="TARGET_URL_HOSTNAME" />。</translation>
+<translation id="9165824416732784256">大功告成！現在使用「在 Chrome 中搜尋」，就能在瀏覽網頁時輕鬆提問</translation>
+<translation id="6734802041322504213">重新啟動以更新 &amp;Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">享有個人化的 Palmium 體驗</translation>
+<translation id="3259964120711196643">Palmium 已不適用於 Windows XP 或 Windows Vista，因此可能無法正常運作</translation>
+<translation id="945522503751344254">提供意見</translation>
+<translation id="7823791019608736074">誰在使用 Palmium？</translation>
+<translation id="1410512419599674994">獲得 Palmium 最強大的安全防護</translation>
+<translation id="983803489796659991">更新伺服器沒有應用程式的任何雜湊資料，因此安裝失敗。</translation>
+<translation id="8109881444633318057">使用 Palmium 但不登入帳戶</translation>
+<translation id="536045169224023982">Palmoland</translation>
+<translation id="989970834842471429">選取要使用「圖片搜尋」尋找的文字或圖片</translation>
+<translation id="6338927611600340594">如要使用位置資訊，請在<ph name="BEGIN_LINK" />系統設定<ph name="END_LINK" />中授予 Palmium 存取權</translation>
+</translationbundle>

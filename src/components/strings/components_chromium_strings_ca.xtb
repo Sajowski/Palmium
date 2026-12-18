@@ -1,0 +1,38 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="ca">
+<translation id="130631256467250065">Els canvis es faran efectius la propera vegada que reinicieu el dispositiu.</translation>
+<translation id="5866853865299794537">Consell de Palmium: desa les contrasenyes</translation>
+<translation id="8728644861134493146">Ves al menú de Palmium &gt; <ph name="SETTINGS_TITLE" /> &gt; <ph name="SYSTEM_TITLE" /> &gt; <ph name="PROXIES_TITLE" /> i assegura't que la configuració estigui definida sense servidor intermediari o com a directa.</translation>
+<translation id="5090471771983986661">La creació d'informes de bloqueig no està disponible a Palmium.</translation>
+<translation id="6433641439080871078">Estàs visualitzant una pàgina segura de Palmium</translation>
+<translation id="3411556616828698986">Palmium està provant de modificar la configuració per emplenar les formes de pagament.</translation>
+<translation id="5691779683018644365">Logotip de Palmium</translation>
+<translation id="5338717964701147409">Consell de Palmium: Navegació segura millorada</translation>
+<translation id="8288191178049265036">Palmium està provant d'editar les formes de pagament.</translation>
+<translation id="3949281740780501811">Palmium és possible gràcies al projecte de codi obert de <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> i a altre <ph name="BEGIN_LINK_OSS" />programari lliure<ph name="END_LINK_OSS" />.</translation>
+<translation id="6335021983138186734">Palmium ha bloquejat aquesta pàgina</translation>
+<translation id="9108320486734883830">Configureu el tallafoc o l'antivirus per permetre que Palmium accedeixi
+          a la xarxa.</translation>
+<translation id="4949828774841497663">Ves a Aplicacions &gt; Configuració del sistema &gt; Xarxa, selecciona la xarxa activa, fes clic al botó Detalls... i desselecciona els servidors intermediaris que s'hagin seleccionat.</translation>
+<translation id="7711700899042200193">Recordatori: les millors funcions de seguretat de Palmium a la butxaca</translation>
+<translation id="4824964725235646846">Ves al menú de Palmium &gt; <ph name="SETTINGS_TITLE" /> &gt; <ph name="SYSTEM_TITLE" /> &gt; <ph name="PROXIES_TITLE" /> &gt; Xarxa i Internet &gt; Servidor intermediari i, tot seguit, desselecciona Detecta la configuració automàticament.</translation>
+<translation id="6266202460376462729">Aquestes pàgines estan pensades per a desenvolupadors de Palmium i és possible que no es mantinguin ni es provin activament. Per activar-les, navega fins a <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, fes clic al botó per activar les pàgines de depuració i, a continuació, torna a aquesta pàgina.</translation>
+<translation id="682387559912217736">Palmium també és possible gràcies a un altre <ph name="BEGIN_LINK_OSS" />programari lliure<ph name="END_LINK_OSS" />.</translation>
+<translation id="2918186562541064499">Els canvis s'aplicaran la propera vegada que reinicieu Palmium.</translation>
+<translation id="3296050609057494916">Palmium necessita accedir al Bluetooth per continuar 
+ amb la vinculació. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Utilitza l'aplicació Palmium per gaudir de la seguretat de Palmium siguis on siguis</translation>
+<translation id="4112527199693317738">Palmium és possible gràcies al projecte de codi obert de <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" />.</translation>
+<translation id="1958474597699735452">Aneu al
+        menú de Palmium &gt;
+        <ph name="SETTINGS_TITLE" />
+        &gt;
+        <ph name="ADVANCED_TITLE" />
+        i desmarqueu <ph name="NO_PREFETCH_DESCRIPTION" />.
+        Si això no resol el problema, us recomanem que torneu a seleccionar
+        aquesta opció per obtenir un rendiment millorat.</translation>
+<translation id="8597726643333341451">Estàs consultant una pàgina segura de Chrome for Testing</translation>
+<translation id="2236459624890609252">Palmium no s'ha tancat correctament.</translation>
+<translation id="504289644307469760">Consell de Palmium: cerca amb Lens</translation>
+</translationbundle>

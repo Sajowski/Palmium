@@ -1,0 +1,823 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="et">
+<translation id="1006344083777662909">Jagate seda vahelehte Otsinguga.</translation>
+<translation id="1026101648481255140">Jätka installimist</translation>
+<translation id="1029669172902658969">Taaskäivitage &amp;Chromium OS-i värskendamiseks</translation>
+<translation id="1212342684164393946">Palmium soovitab teil selle laienduse üle vaadata.</translation>
+<translation id="30572319798677473">Kui sait palub lehel olevad lingid privaatselt eellaadida, kasutab Palmium Google'i servereid. See peidab teie identiteedi eellaaditud saidi eest, kuid Google saab teada, milliseid saite eellaaditakse.</translation>
+<translation id="1065672644894730302">Teie eelistusi ei saa lugeda. Mõned funktsioonid ei pruugi saadaval olla ja eelistuste muudatusi ei salvestata.</translation>
+<translation id="8862444232193894917">Sinu vanem lülitas valiku „Saitide, rakenduste ja laienduste load” Chromiumi puhul välja</translation>
+<translation id="3335204906557594186">Palmium vajab juurdepääsu teie kohalikule võrgule, et läheduses olevaid seadmeid avastada ja kasutada.</translation>
+<translation id="2244894202325270176">Konkreetse Chromiumi funktsiooni või laienduse otsimiseks sisestage selle otsetee aadressiribale ja lisage enda valitud klaviatuuriklahv.</translation>
+<translation id="5861852787073550258">Kuva Chromiumiga otsimine süsteemisalves ja lülita sisse klaviatuuri otsetee</translation>
+<translation id="3862332126513602992">Palmium soovib teie paroole eksportida. Selle lubamiseks sisestage oma Windowsi parool.</translation>
+<translation id="112640046208448578">Tuvastage asju ja kohti ning kopeerige või tõlkige teksti. Kui kasutate pildiotsingut, saadetakse lehe ekraanipilt serverisse. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Kui soovite kontrollida, kas teie paroolid on andmetega seotud rikkumiste ja muude turvaprobleemide eest kaitstud, <ph name="BEGIN_LINK" />logige Chromiumi sisse<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Administraator palub teil Chromiumi selle värskenduse rakendamiseks uuesti käivitada. Avatud on inkognito või isoleeritud aken. Taaskäivitamisel ei avata seda uuesti.}other{Administraator palub teil Chromiumi selle värskenduse rakendamiseks uuesti käivitada. Eri profiilide peale kokku on avatud # inkognito või isoleeritud akent. Taaskäivitamisel ei avata neid uuesti.}}</translation>
+<translation id="730909258670031082">Klõpsake Chromiumi menüül</translation>
+<translation id="1157985233335035034">Hiljutised keeled</translation>
+<translation id="1184145431117212167">Installimine ebaõnnestus, kuna teie Windowsi versiooni ei toetata.</translation>
+<translation id="1049718968647108359">Teave Chromiumi kohta</translation>
+<translation id="798942346149724070">Hinnajälgimise märguanded Chromiumiga telefonis</translation>
+<translation id="1203500561924088507">Täname teid installimise eest. Enne brauseri <ph name="BUNDLE_NAME" /> kasutamist peate selle taaskäivitama.</translation>
+<translation id="1208896746806402915">Uus ikoon, sama otsetee: klõpsake, et külgpaneelil oleva otsingu kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="1232234696885483911">Kui avate pildiotsingu, saadetakse lehe pealkiri, URL ja sisu (sh PDF-id) automaatselt serverisse. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Kui olete sisse logitud, siis saate Chromiumis kasutada oma paroole ja oma Google'i konto teisi võimalusi. Selle muutmiseks avage valik „Teie konto Chromiumis“.</translation>
+<translation id="8666847504472159798">Kuva Gemini Chromiumis Maci menüüribal</translation>
+<translation id="7436873351472871881">Ekraanikuva osa valimiseks funktsioonis Gemini Chromiumis kasutage klaviatuuri otseteed.</translation>
+<translation id="4750865994508677323">Ajal, mil see vaheleht oli inaktiivne, vabastati mälu, et Palmium oleks jätkuvalt kiire. Soovi korral võite selle saidi inaktiivseks muutumise alati välistada.</translation>
+<translation id="7653218612663713903">Palmium blokeeris selle allalaadimise, kuna fail on ohtlik</translation>
+<translation id="6962919913588330171">E-posti aadressiga <ph name="USER_EMAIL" /> Google'i teenustesse (nt Gmaili või Youtube'i) sisse logides saate Chromiumi automaatselt sisse logida sama kontoga</translation>
+<translation id="1290883685122687410">Seadistuse viga: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Tööriistariba nupul „Otsing Chrome'is“ on uus ikoon. Klõpsake sellel, et Chrome'i otsingu kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="4146240425133989113">Uue Chromiumi profiili seadistamine</translation>
+<translation id="7984507288819656954">Proovige Geminiga Chromiumis</translation>
+<translation id="3168013029572869169">Palmium vajab Bluetooth-seadmete avastamiseks 
+ juurdepääsu Bluetoothile. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Logige oma telefonis Chromiumi sisse</translation>
+<translation id="1330562121671411446">Keele tuvastamine</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Täiustatud kaitse nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Avatud on inkognito või isoleeritud aken. Taaskäivitamisel ei avata seda uuesti.}other{Täiustatud kaitse nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Eri profiilide peale kokku on avatud # inkognito või isoleeritud akent. Taaskäivitamisel ei avata neid uuesti.}}</translation>
+<translation id="1345251407431278948">Kinnitatud! Pääsete pildiotsingule taas juurde tööriistariba uue nupu abil.</translation>
+<translation id="1383876407941801731">Otsi</translation>
+<translation id="141901961143729572">Jagage oma mõtteid</translation>
+<translation id="5839584811397946618">Oma akna jagamiseks lubage menüüs System Settings Chromiumi puhul ekraani salvestamine.</translation>
+<translation id="1478370723027452770">Hankige abi seoses brauseriga Chrome for Testing</translation>
+<translation id="3152048277597403385">Seadmes <ph name="DEVICE" /> oma salvestatud teabele ja muule sisule juurdepääsemiseks logige sisse Chromiumi.</translation>
+<translation id="1497802159252041924">Installimisviga: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">See leht on kaitstud</translation>
+<translation id="8432550259098780043">Chromiumi vahekaardi jagamine</translation>
+<translation id="9156870081198575192">Logige Chromiumi sisse</translation>
+<translation id="1547469039832541117">Lõpetab esiletõstetud ülesande.</translation>
+<translation id="5948154267086811356">Kinnita Palmium</translation>
+<translation id="1572572333538561328">Otsingu AI-režiimi uuesti avamine</translation>
+<translation id="2731484147516183917">Chromiumi ohutustööriistad</translation>
+<translation id="7163305647199462649">Palmium soovib kustutada teie Paroolihalduri andmed. Selle lubamiseks sisestage oma Windowsi parool.</translation>
+<translation id="4772778110901011756">Kui see on välja lülitatud, eemaldab Palmium seadmes olevad AI-mudelid ega laadi neid uuesti alla. Mõned saidid ja Chromiumi funktsioonid ei pruugi töötada.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Administraator nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti}=1{Administraator nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Teie inkognito akent ei avata uuesti.}other{Administraator nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Teie # inkognito akent ei avata uuesti.}}</translation>
+<translation id="7688435517613930121">Vaadake üle Chromiumi peamised privaatsus- ja turvaseaded</translation>
+<translation id="1640672724030957280">Allalaadimine ...</translation>
+<translation id="1648201623125974721">Uus ikoon, sama otsetee: klõpsake, et kontekstipõhiste toimingute funktsiooni kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="1665602916345474427">Sisse logitud kasutajana <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, liikmesus. Ava kontomenüü</translation>
+<translation id="5183984802863888534">Saate kasutada Chromiumi sõnumites, dokumentides ja teistes rakendustes olevatel linkidel klõpsates. See kinnitatakse ka teie tegumiribale.</translation>
+<translation id="1709772298389099340">Annab brauserile <ph name="BROWSER_NAME" /> administraatoriõigused.</translation>
+<translation id="1722488837206509557">See võimaldab teil valida saadaolevate seadmete hulgast ja kuvada neis sisu.</translation>
+<translation id="8266804678239545063">Palmium kustutab peagi sirvimisandmed</translation>
+<translation id="4554501844800217359">Palmium üritab navigeerimise HTTPS-ile üle viia</translation>
+<translation id="453292708136003964">Chromiumi andmed kustutati</translation>
+<translation id="4730990582465834381">Palmium taaskäivitub <ph name="REMAINING_TIME" /> pärast</translation>
+<translation id="3858385707619405215">Kui HTTPS pole saadaval, kasutab Palmium ebaturvalist ühendust ilma teid hoiatamata</translation>
+<translation id="4989543864136317270">Luba Chromiumil taustal töötada</translation>
+<translation id="553361173306834566">Saate need igal ajal eemaldada. Palmium võib need automaatselt uuesti alla laadida, kui sait või funktsioon neid vajab.</translation>
+<translation id="7655694775332965131">Kiireks juurdepääsuks klõpsake Windowsi märguandes nupul <ph name="BEGIN_BOLD" />Jah<ph name="END_BOLD" />, et kinnitada Palmium tegumiribale</translation>
+<translation id="1961403768954973674">Installi Palmium uuesti</translation>
+<translation id="3853505549439010128">Chromiumi telefonirakendusega kaitsevad Chromiumi parimad ohutusfunktsioonid teid ka liikvel olles</translation>
+<translation id="5335819824434191622">Palmium püüab teha järgmist: <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Chromiumi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" />. Lisaks pääsete juurde oma laiendustele ja muule järgmises seadmes: <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">Järgmine kord, kui avate oma seadmes <ph name="DEVICE_TYPE" /> Chromiumi, kuvatakse teile Google'i paroolihalduri kasutamise viip.</translation>
+<translation id="8357731539021632185">Järjehoidjatesse lisatud saitidele alati juurdepääsemiseks skannige oma telefoni kaameraga QR-kood, et Chromiumi sisse logida.</translation>
+<translation id="1838374766361614909">Otsingu kustutamine</translation>
+<translation id="7597825297141495181">Sirvimisandmete kustutamiseks ainult sellest seadmest, kuid jättes need oma Google'i kontole alles, <ph name="BEGIN_LINK" />logige Chromiumist välja<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Laadige oma telefoni alla Palmium, et liikvel olles uusi vahelehegruppe avada või luua.</translation>
+<translation id="1858576284142106424">Sule otsingu AI-režiim</translation>
+<translation id="1862852878885210965">Otsing pildiotsinguga</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Chromiumi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" />. Lisaks pääsete juurde oma järjehoidjatele ja muule järgmises seadmes: <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731">Teie seade <ph name="DEVICE_TYPE" /> on ajakohane</translation>
+<translation id="1880495786739455486">Saate otsingu külgpaneelil uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="1880677175115548835">Valige tekst</translation>
+<translation id="188102464690227119">Tööriistariba nupul „Otsi külgpaneelil“ on uus ikoon. Klõpsake sellel, et külgpaneelil oleva otsingu kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> – jagate seda vahelehte Otsinguga</translation>
+<translation id="45725385048793062">Palmium säästab akutoidet, piirates taustal toimuvaid tegevusi ja visuaalseid efekte, nagu sujuv kerimine ja video kaadrisagedus. <ph name="BEGIN_LINK" />Lisateave energiasäästja kohta<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Palmium Updater Service</translation>
+<translation id="8461448267830941433">Palmium ei reageeri. Kas soovite kohe taaskäivitada?</translation>
+<translation id="5238378406175795666">Teie organisatsioon (<ph name="MANAGER" />) nõuab, et logiksite Chromiumi sisse</translation>
+<translation id="193439633299369377">Chromium OS tuleb värskenduse rakendamiseks taaskäivitada.</translation>
+<translation id="4090789713002558959">Palmium blokeeris selle allalaadimise, kuna seda faili tüüpi ei laadita sageli alla ja see võib olla ohtlik</translation>
+<translation id="992271353824719123">Palmium ei saa määrata ega seadistada vaikebrauserit</translation>
+<translation id="197326043290947695">Sirvige nutikamalt pildiotsinguga</translation>
+<translation id="616294648674050398">Vaadake, miks Palmium blokeerib mõned failid ja avaneb uuel vahelehel</translation>
+<translation id="7438164279072543094">Hoiab teie Chromiumi tarkvara ajakohasena. Kui see teenus keelatakse või peatatakse, ei hoita teie Chromiumi tarkvara ajakohasena, mis tähendab, et tekkida võivaid turvaauke ei saa parandada ja funktsioonid ei pruugi töötada. See teenus desinstallib end ise, kui Chromiumi tarkvara seda ei kasuta.</translation>
+<translation id="2896659996514315043">See kustutab seadmest ühe üksuse. Hiljem oma andmete toomiseks logige Chromiumi sisse kasutajana <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Installimine ebaõnnestus. Proovige uuesti.</translation>
+<translation id="2039417478970545937">Seaded.</translation>
+<translation id="6690587196086001987">Valige, kas Google'i teenustes rohkem isikupärastatud kasutuskogemuse saamiseks kaasata Chromiumi ajalugu</translation>
+<translation id="908844380438849716">Chromiumi sisse ehitatud, et aidata teil luua, salvestada ja automaatselt täita tugevaid paroole. Lisage otsetee, et hõlpsasti juurde pääseda.</translation>
+<translation id="7185146601191758335">Chromiumile uue ilme andmiseks klõpsake uuel vahelehel nupul Chromiumi kohandamine</translation>
+<translation id="6299294193216325644">Palmium blokeeris selle allalaadimise, kuna fail on petlik ja võib teie seadmes ootamatuid muudatusi teha</translation>
+<translation id="4675706238844233962">Näete järgmisel korral Chromiumi iOS-i avamisel viipa, et proovida funktsiooni <ph name="FEATURE_NAME" />.</translation>
+<translation id="568391022148719943">Teie paroolid ja muud Chromiumi andmed, mille olete oma Google'i kontole salvestanud, eemaldatakse sellest seadmest. Selleks et neid Chromiumis uuesti kasutada, logige taas sisse.</translation>
+<translation id="2043426085014798530">Saate lülituda teie Google’i kontoga algselt seotud Geminile, mida <ph name="DOMAIN" /> ei halda. Vahetamiseks tuleb Palmium uuesti käivitada.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Teie organisatsioon kustutab sirvimisandmed automaatselt, kui Chromiumi ei kasutata 1 minuti jooksul. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi. Teie vahelehed jäävad avatuks.}other{Teie organisatsioon kustutab sirvimisandmed automaatselt, kui Chromiumi ei kasutata # minuti jooksul. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi. Teie vahelehed jäävad avatuks.}}</translation>
+<translation id="2126108037660393668">Allalaaditud faili kinnitamine ebaõnnestus.</translation>
+<translation id="2135919691573380097">Teavitage sellest saidist</translation>
+<translation id="2137162749895930932">Sulgege tõlkeekraan</translation>
+<translation id="2147218225094845757">Peida külgpaneel</translation>
+<translation id="7963575734250491182">Palmium blokeeris selle allalaadimise, kuna sait ei kasuta turvalist ühendust ja faili võidi muuta</translation>
+<translation id="2170098639895543546">Valige lehel mis tahes element.</translation>
+<translation id="4624697697132223527">Chromiumi kohandamine</translation>
+<translation id="2174917724755363426">Installimine ei ole lõpetatud. Kas soovite kindlasti tühistada?</translation>
+<translation id="8107752888237638984">Palmium – võrku sisselogimine – <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Värskenduse kontrolli viga: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Kui kasutate kõigis oma seadmetes Chromiumis sama kontot, saate kasutada rohkem oma andmeid ja jätkata sealt, kus pooleli jäite.</translation>
+<translation id="3465266614541325031">Eemalda konto Chromiumist</translation>
+<translation id="2199625713624030299">Sule otsing Chrome'is</translation>
+<translation id="3783315973609502830">Chromiumi isoleerimine muudest rakendustest</translation>
+<translation id="3872017341665317285">iOS-i Palmium pakub täiustatud ohutut sirvimist, mis kaitseb teid liikvel olles paremini</translation>
+<translation id="6653303899121853696">Ohtlik sait. Palmium eemaldas märguanded.</translation>
+<translation id="2236949375853147973">Minu tegevused</translation>
+<translation id="3612059984618432760">Kõigis seadmetes aadresside ja muude võimaluste kasutamiseks logige sisse Chromiumi. See aadress salvestatakse pärast sisselogimist teie Google’i kontole.</translation>
+<translation id="5473874153454040486">Oskused Chromiumis</translation>
+<translation id="2283803047247799269">Otsi sellelt vahelehelt pildiotsinguga</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium soovitab teie brauserit aeglustava vahelehe peatada}other{Palmium soovitab teie brauserit aeglustavad vahelehed peatada}}</translation>
+<translation id="2307973900865360088">Hoia dokis</translation>
+<translation id="8108987106557374138">Kontrollib URL-e Chromiumi talletatud ohtlike saitide loendi alusel. Kui sait üritab teie parooli varastada või laadite alla kahjuliku faili, võib Palmium saata URL-id ja lehe sisu osad teenusesse Google'i ohutu sirvimine.</translation>
+<translation id="2356070529366658676">Küsi</translation>
+<translation id="2359808026110333948">Jätka</translation>
+<translation id="2026834574071173464">Laiendus „<ph name="EXTENSION_NAME" />“ soovib, et logiksite Chromiumisse sisse</translation>
+<translation id="5773971577583472002">Keela Chromiumi akendeta taustal käitamine</translation>
+<translation id="5126136205991240824">Selle laienduse kasutamiseks kasutajana <ph name="USER_EMAIL_ADDRESS" /> logige Chromiumi sisse.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Üks või mitu Chromiumi laiendust kasutasid juurdepääsu ühele HID-seadmele}=1{Üks või mitu Chromiumi laiendust pääsevad juurde ühele HID-seadmele}other{Üks või mitu Chromiumi laiendust pääsevad juurde # HID-seadmele}}</translation>
+<translation id="8309019375005771575">Palmium vajab selle saidi puhul kaamera ja mikrofoni kasutamise luba</translation>
+<translation id="2403703063067034158">Käivitamisviga: praegu käitatakse seadistuse teist eksemplari, proovige hiljem uuesti.</translation>
+<translation id="2239179777400912011">Võtke Chromiumi turvalisus liikvel olles kaasa, kasutades oma seadmes <ph name="DEVICE_TYPE" /> Chromiumi rakendust</translation>
+<translation id="4349028442332566577">Avage mis tahes rakenduse lingid Chromiumis ja hoidke brauser tegumiribal käepärast.</translation>
+<translation id="5475772761858088798">Selle dokumendi jagamiseks Chrome'i Geminis klõpsake kokkuvõtte nuppu, et saada kiire ülevaade ja esitada täpsustavaid küsimusi.</translation>
+<translation id="8091331066662672906"><ph name="BEGIN_LINK" />Chromiumi tööriistadega<ph name="END_LINK" /> saate ohutult sirvida ja kõik kontrolli all hoida</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Chromiumi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" />. Lisaks pääsete kõigis seadmetes juurde oma paroolidele ja muule.</translation>
+<translation id="7963719428526719510">Salvestatud paroolide kasutamiseks eri seadmetes skannige oma telefoni kaameraga QR-kood, et Chromiumi sisse logida.</translation>
+<translation id="2451727308784734061">Kasutage oma otseteed, et kiiresti Paroolihalduri juurde pääseda. Saate teisaldada otsetee arvuti avakuvale või rakenduste käivitajale.</translation>
+<translation id="2388018132715599552">Palmium sulgub peagi</translation>
+<translation id="6461397821597508176">Chromiumis</translation>
+<translation id="2485422356828889247">Desinstalli</translation>
+<translation id="2513154137948333830">Vajalik on taaskäivitamine: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">teie organisatsioon</translation>
+<translation id="2542968102051442371">Valige pildiotsinguga tekst</translation>
+<translation id="8157532219578165114">Palmium püüab olemasolevaid paroole asendada. Selle lubamiseks sisestage oma Windowsi parool.</translation>
+<translation id="3420073500580827974">Chromiumi abiline</translation>
+<translation id="2575822587468774919">Valige midagi, mida pildiotsinguga otsida</translation>
+<translation id="1575348754368353723">Kõigis seadmetes paroolide ja muude võimaluste kasutamiseks logige sisse Chromiumi</translation>
+<translation id="5485505622354359202">Skannige QR-kood telefoniga, et Palmium alla laadida ja oma Google'i kontoga sisse logida.</translation>
+<translation id="8957560572641711724">Chromiumiga otsimiseks.</translation>
+<translation id="4972278293435418914">Jätkan Chromiumi kasutamist</translation>
+<translation id="259935314519650377">Allalaaditud installiprogrammi vahemällu salvestamine ebaõnnestus. Viga: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Süsteem</translation>
+<translation id="7658863740940627836">Teie organisatsioon saab vaadata ja hallata sirvimisandmeid, nt teie järjehoidjaid, ajalugu ja paroole. Muude Chromiumi profiilide sirvimisandmeid organisatsioon ei näe.</translation>
+<translation id="85141688877370772">Kinnitage oma isik, et oma kontol <ph name="ACCOUNT_EMAIL" /> Chromiumi andmeid kasutada ja salvestada</translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Täiustatud kaitse nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti.}=1{Täiustatud kaitse nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Teie inkognito akent ei avata uuesti.}other{Täiustatud kaitse nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Teie # inkognito akent ei avata uuesti.}}</translation>
+<translation id="4552382086660332825">Käivita Palmium</translation>
+<translation id="5000122221104477668">Installimisel ilmnes operatsioonisüsteemi viga. Laadige Palmium uuesti alla.</translation>
+<translation id="8114423324939697181">Pääsete Geminile Chromiumis oma seadmes hõlpsalt juurde, isegi kui Palmium on minimeeritud.</translation>
+<translation id="7411319795955704904">Chromiumi vaheleht</translation>
+<translation id="5537563141121264002">Turvalisuse suurendamiseks krüptib Palmium teie andmed.</translation>
+<translation id="1554844167207961418">Kõigis seadmetes paroolide, järjehoidjate ja muude võimaluste kasutamiseks logige sisse Chromiumi</translation>
+<translation id="2738871930057338499">Internetiga ei õnnestu ühendust luua. HTTP 403 on keelatud. Kontrollige puhverserveri seadistust.</translation>
+<translation id="2753623023919742414">Klõpsake otsimiseks</translation>
+<translation id="5938092773438774340">Määrake Palmium oma PDF-vaikevaaturiks</translation>
+<translation id="2250543796943018473">Laiendus sisaldab pahavara ja see on ebaturvaline. Eemaldage laiendus Chromiumist, et see ei saaks enam teie külastatavatel saitidel näha ja muuta teie andmeid, sealhulgas teie isiklikku teavet.</translation>
+<translation id="2799223571221894425">Taaskäivita</translation>
+<translation id="8048130832078713040">Teie Palmium</translation>
+<translation id="2816462166102338036">Otsige seda videot pildiotsinguga</translation>
+<translation id="2461825800316126802">Hoiatus. Palmium ei saa takistada laiendustel teie sirvimisajalugu salvestada. Kui soovite laienduse isoleeritud režiimis keelata, siis tühistage see valik.</translation>
+<translation id="2841525013647267359">Tõlke lähtekeel</translation>
+<translation id="2846251086934905009">Installimisviga: installiprogrammi ei viidud lõpule. Installimine katkestati.</translation>
+<translation id="5961794935730389610">Kaitseb teid Chromiumis ja seda võidakse kasutada teie turvalisuse suurendamiseks muudes Google'i rakendustes, kui olete sisse logitud.</translation>
+<translation id="2885378588091291677">Tegumihaldur</translation>
+<translation id="7563184616512765925">Teave &amp;Chromiumi kohta</translation>
+<translation id="2915996080311180594">Taaskäivita hiljem</translation>
+<translation id="376476821935849894">Teie andmed on krüpteeritud teie parooliga. Chromiumi andmete kasutamiseks ja salvestamiseks oma Google’i kontole sisestage parool.</translation>
+<translation id="2945997411976714835">Installimisviga: installiprotsessi käivitamine ebaõnnestus.</translation>
+<translation id="7437516810909560508">iOS-i Palmium võimaldab paroole salvestada ja saitidel kiiremini sisse logida</translation>
+<translation id="2962881353230064314">Teie organisatsioon haldab Chromiumi</translation>
+<translation id="7830813792418009722">Palmium on ajakohane</translation>
+<translation id="7549285077705808153">Kui sait üritab teie parooli varastada või laadite alla kahjuliku faili, võib Palmium saata URL-id ja lehe sisu osad teenusele Google'i ohutu sirvimine.</translation>
+<translation id="2336245069466860431">Selleks et end veebis vanema valikute abil kaitata, logi Chromiumisse sisse</translation>
+<translation id="2550546239153425738">Kaitseb Chromiumi mälu teie arvutis olevate muude rakenduste eest.</translation>
+<translation id="3003694935412297923">Kõik ülesanded</translation>
+<translation id="5375047435208650017">{count,plural, =1{Selleks et teatud andmeid saaks teie Google'i kontole salvestada ja kõigis teie seadmetes kasutada, peab Palmium teie isiku kinnitama. Kui logite kohe välja, siis need andmed (üks üksus) kustutatakse.}other{Selleks et teatud andmeid saaks teie Google'i kontole salvestada ja kõigis teie seadmetes kasutada, peab Palmium teie isiku kinnitama. Kui logite kohe välja, siis need andmed ({count} üksust) kustutatakse.}}</translation>
+<translation id="4430432349883894505">Avage <ph name="URL" /> Chromiumis uuel vahelehel.</translation>
+<translation id="4296053400819857447">Kõigis oma seadmetes laiendustele ja muule sisule juurdepääsemiseks logige sisse Chromiumi.</translation>
+<translation id="9069070985465476856">Chromiumi lisamine ...</translation>
+<translation id="3038232873781883849">Installimise ootamine …</translation>
+<translation id="3045032126857188731">Tõlgitud keel: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Sulge tagasisidedialoog</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Chromiumi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" />. Lisaks pääsete juurde oma lugemisloendile ja muule järgmises seadmes: <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Muud Chromiumi profiilid</translation>
+<translation id="1242480846405860334">Laiendused on pistikprogrammid, mis võimaldavad teil Chromiumi kohandada. Laiendused aitavad teil Chromiumi enda vajaduste järgi kohandada, olgu selleks siis asjade organiseerimine või igapäevaste toimingute lihtsustamine.</translation>
+<translation id="7242944517223596276">Aidake Chromiumi täiustada, saates Google'ile krahhiaruandeid ja lingi <ph name="UMA_LINK" /></translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Üks või mitu Chromiumi laiendust kasutasid juurdepääsu ühele USB-seadmele}=1{Üks või mitu Chromiumi laiendust kasutasid juurdepääsu ühele USB-seadmele}other{Üks või mitu Chromiumi laiendust kasutasid juurdepääsu # USB-seadmele}}</translation>
+<translation id="5339430930115142959">Seadme <ph name="DEVICE" /> lugemisloendile ja muule sisule juurdepääsemiseks logige sisse Chromiumi.</translation>
+<translation id="6889775533171696129">Chromiumi ajalugu</translation>
+<translation id="5187795071973219862">Installeril ei õnnestunud arhiivi lahti pakkida. Laadige Palmium uuesti alla.</translation>
+<translation id="310459126943037700">Ülesande (ülesannete) lõpetamine ebaõnnestus.</translation>
+<translation id="7399470163687276553">Hoidke oma paroolid, järjehoidjad ja ajalugu seadmetes täiuslikult sünkroonituna. Määrake oma vaikebrauseriks Palmium, et hõlpsasti juurde pääseda oma lemmikfunktsioonidele.</translation>
+<translation id="4952429329034228513">Palmium kasutab teie mikrofoni.</translation>
+<translation id="3137969841538672700">Lohistage otsimiseks</translation>
+<translation id="2652050825147322636">See vaheleht kasutab lisaressursse. Laske Chromiumil see toimivuse täiustamiseks interaktiivseks teha.</translation>
+<translation id="1744320842253034005">Oma ekraani jagamiseks lubage menüüs System Settings Chromiumi puhul ekraani salvestamine.</translation>
+<translation id="906892221427279005">Chromiumi taaskäivitamine</translation>
+<translation id="3161522574479303604">Kõik keeled</translation>
+<translation id="5684611147227632156">Ava link Chromiumi inko&amp;gnito aknas</translation>
+<translation id="3183555099201190073">Juurdepääs otsingule mis tahes vahelehelt</translation>
+<translation id="8211783566608406002">Kohandage oma uut Chromiumi profiili</translation>
+<translation id="4833788557244961824">Saate AI-režiimis vestlemist jätkata vahelehti vahetamata. Alustamiseks logige Chromiumis sisse. Lisaks saate kõigis oma seadmetes oma paroole ja muud kasutada.</translation>
+<translation id="9057708113965048623">Hiljem võib Palmium teilt küsida, kas soovite salvestatud teavet vormide automaattäitmiseks kasutada</translation>
+<translation id="1458607819314630043">Palmium ei saa andmekataloogi lugeda ega sellesse kirjutada:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Seadmes <ph name="DEVICE" /> oma laiendustele ja muule sisule juurdepääsemiseks logige sisse Chromiumi.</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Saadaval on uus Chromiumi värskendus, mis rakendatakse taaskäivitamisel. Teie isoleeritud akent ei avata uuesti.}other{Saadaval on uus Chromiumi värskendus, mis rakendatakse taaskäivitamisel. Teie # isoleeritud akent ei avata uuesti.}}</translation>
+<translation id="3286538390144397061">Taaskäivitada kohe</translation>
+<translation id="5689560907966713625">Google API võtmed on puudu. Teatud Chromiumi funktsioonid keelatakse.</translation>
+<translation id="8045706734604709639">Jätka taustarakenduste käitamist pärast Chromiumi sulgemist</translation>
+<translation id="5708482748810004241">Palmium hoiatab teid enne mis tahes saidi laadimist ebaturvalise ühenduse kaudu</translation>
+<translation id="3352986031709923790">otsinguala parem ülanurk: <ph name="RIGHT" />% paremal, <ph name="TOP" />% üleval</translation>
+<translation id="8371249343834135171">Chromiumi andmed teie kontol</translation>
+<translation id="4683147183249363260">Kasutage telefonis Chromiumiga paroole</translation>
+<translation id="3387527074123400161">Chromium OS</translation>
+<translation id="4844651274121304647">Kas lülituda olemasolevale Chromiumi profiilile?</translation>
+<translation id="3412460710772753638">Selle seadme paroolihalduris</translation>
+<translation id="1333095197731121321">Seadmes <ph name="DEVICE" /> oma järjehoidjatele ja muule sisule juurdepääsemiseks logige sisse Chromiumi.</translation>
+<translation id="3438772217992559640">Otsi sellelt vahelehelt pildiotsinguga</translation>
+<translation id="2918910015954873935">Laiendage Chromiumiga telefonis täiustatud ohutut sirvimist</translation>
+<translation id="1022416759872968143">Muutke Palmium omanäoliseks…</translation>
+<translation id="6122835720162939453">See kustutab seadmest <ph name="ITEMS_COUNT" /> üksust. Hiljem oma andmete toomiseks logige Chromiumi sisse kasutajana <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699">Chromiumi profiilide vahel vahetamiseks vajutage klahve <ph name="SHORTCUT" /></translation>
+<translation id="2189224521941278934">Sulgege kõik Chromiumi aknad ja proovige uuesti.</translation>
+<translation id="6366485004461902914">Oma akna jagamiseks lubage menüüs System Settings Chromiumi puhul ekraani salvestamine.</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> on juba sisse logitud.  Sirvimise eraldi hoidmiseks logige Chromiumi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">QR-kood Chromiumi brauseri allalaadimiseks mobiilseadmetes</translation>
+<translation id="1475955140266922866">Oma ekraani jagamiseks lubage menüüs System Settings Chromiumi puhul ekraani salvestamine.</translation>
+<translation id="3597003331831379823">Installiprogrammi käitamine administraatoriõigustega ebaõnnestus. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Chromiumi sisselogimine</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Liikmesus.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Saadaval on uus Chromiumi värskendus, mis rakendatakse taaskäivitamisel.}=1{Saadaval on uus Chromiumi värskendus, mis rakendatakse taaskäivitamisel. Teie inkognito akent ei avata uuesti.}other{Saadaval on uus Chromiumi värskendus, mis rakendatakse taaskäivitamisel. Teie # inkognito akent ei avata uuesti.}}</translation>
+<translation id="3667616615096815454">Ei saa installida, rakendus on serverile tundmatu.</translation>
+<translation id="2592631185022220603">Kasuta kõigi Chromiumi andmete krüpteerimiseks Google'i kontol <ph name="BEGIN_LINK" />minu parooli<ph name="END_LINK" /> Google Payst pärinevaid makseviise ja aadresse ei krüpteerita. Chromiumi sirvimisajalugu ei sünkroonita.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Administraator palub teil Chromiumi selle värskenduse rakendamiseks uuesti käivitada}=1{Administraator palub teil Chromiumi selle värskenduse rakendamiseks uuesti käivitada. Teie inkognito akent ei avata uuesti.}other{Administraator palub teil Chromiumi selle värskenduse rakendamiseks uuesti käivitada. Teie # inkognito akent ei avata uuesti.}}</translation>
+<translation id="9105329835194926078">Ava link Chromiumi uuel &amp;vahekaardil</translation>
+<translation id="1069386781518580628">Linkige Palmium ja teised Google’i teenused isikupärastamiseks ja muudel eesmärkidel</translation>
+<translation id="3729187154190517324">Otsingu süvendamiseks lisage mitu vahekaarti, faili ja tööriista, kasutades nuppu „Vahekaardi lisamine ja muu“.</translation>
+<translation id="3751920144677881410">Tööriistaribal oleva nupu „Otsingu külgpaneel“ abil saate otsingu külgpaneeli uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="7325647638910334224">Halda Chromiumi profiile</translation>
+<translation id="7070318679549502902">Vaadake, miks Palmium mõned allalaadimised blokeerib</translation>
+<translation id="4243883931158755970">Kasutab seadme salvestusruumi. Palmium eemaldab kasutamata AI-mudelid 45 päeva möödudes või kui salvestusruumi on vähe</translation>
+<translation id="6183691849931238734">Palmium annab teile teada, kui midagi tuleb üle vaadata</translation>
+<translation id="1007177658746978651">Palmium eellaadib lehed, mida tõenäoliselt külastada soovite, et need laaditaks avamisel kiiremini</translation>
+<translation id="3810973564298564668">Halda</translation>
+<translation id="3350959600560316525">Salvestatud paroolide kasutamiseks skannige QR-kood, laadige alla Palmium iOS-ile ja logige sisse oma Google’i kontole.</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> – Palmium</translation>
+<translation id="6256574627302468924">Kõigis oma seadmetes järjehoidjatele ja muule sisule juurdepääsemiseks logige sisse Chromiumi.</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Administraator palub teil Chromiumi selle värskenduse rakendamiseks uuesti käivitada. Teie isoleeritud akent ei avata uuesti.}other{Administraator palub teil Chromiumi selle värskenduse rakendamiseks uuesti käivitada. Teie # isoleeritud akent ei avata uuesti.}}</translation>
+<translation id="3885770153807205175">Keelevalija</translation>
+<translation id="5438641917123119957">Chromiumi kohandamine ja haldamine. Miski vajab teie tähelepanu – klõpsake üksikasjade nägemiseks.</translation>
+<translation id="3892148308691398805">Kopeeri tekst</translation>
+<translation id="7597124231375932832">Laiendus rikub Chrome'i veebipoe eeskirju ja see võib olla ebaturvaline. Eemaldage laiendus Chromiumist, et see ei saaks enam teie külastatavatel saitidel näha ja muuta teie andmeid, sealhulgas teie isiklikku teavet.</translation>
+<translation id="3909954316701345612">Uus ikoon, sama otsetee: klõpsake, et otsingupaneeli kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="3941890832296813527">Installimisviga: installiprogrammi failinimi on sobimatu või seda ei toetata.</translation>
+<translation id="6934998570581940167">Palmium püüab kopeerida paroole. Selle lubamiseks sisestage Windowsi parool.</translation>
+<translation id="6841685446500667235">Kõigis oma seadmetes salvestatud teabele ja muule sisule juurdepääsemiseks logige sisse Chromiumi.</translation>
+<translation id="4756732825496694392">See hallatav brauser saab kasutada Geminit, mille <ph name="DOMAIN" /> on töö jaoks seadistanud. See saab otsida teavet ning anda organisatsiooni failide ja teenuste põhjal vastuseid. Vahetamiseks tuleb Palmium uuesti käivitada.</translation>
+<translation id="395904275706073188">Kaitstud lehti ei saa lugeda. Proovige teist lehte.</translation>
+<translation id="50522737614405408">Vaadake, kuidas Palmium teid kaitseb</translation>
+<translation id="3967822245660637423">Allalaadimine on lõpule viidud</translation>
+<translation id="4041943699064589987">Kui sisestate midagi aadressiribale või otsingukasti, saadab Palmium teie sisestuse soovituste hankimiseks teie organisatsiooni otsingu-, AI- ja agenditööriistadele.</translation>
+<translation id="3975724895399328945">&amp;Google Chrome for Testingu teave</translation>
+<translation id="399788104667917863">Kinnita tööriistaribale</translation>
+<translation id="4016217212818346953">Kaitske end paroolihalduriga</translation>
+<translation id="4022972681110646219">Tõlgi kuva</translation>
+<translation id="4023601594785368013">Lähtekeel: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Avage mis tahes rakenduse lingid Chromiumis. Lihtsaks juurdepääsuks kinnitatakse see teie tegumiribale.</translation>
+<translation id="2199137660439493979">Aidake Chromiumi paremaks muuta, teavitades meid <ph name="BEGIN_LINK" />praegustest seadetest<ph name="END_LINK" /></translation>
+<translation id="4055805654398742145">Paroolihaldur</translation>
+<translation id="4062925381179797083">Tööriistariba nupul „Otsingupaneel“ on uus ikoon. Klõpsake sellel, et otsingupaneeli kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Teie organisatsioon sulgeb Chromiumi automaatselt, kui seda ei kasutata 1 minuti jooksul. Sirvimisandmed kustutatakse. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi.}other{Teie organisatsioon sulgeb Chromiumi automaatselt, kui seda ei kasutata # minuti jooksul. Sirvimisandmed kustutatakse. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi.}}</translation>
+<translation id="2641961338888505895">Chromiumi inkognito režiim</translation>
+<translation id="8716902718265206914">Minemine lehele Teave Chromiumi kohta</translation>
+<translation id="3554572761023068435">Oma brauserile uue ilme andmiseks saate Chromiumi kohandada.</translation>
+<translation id="6941190101307085482">K&amp;ohandage oma Chromiumit</translation>
+<translation id="4148957013307229264">Installimine ...</translation>
+<translation id="217893966900810684">Turvalisuse tagamiseks värskendage Chromiumi</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> – võrku sisselogimine – Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Chromiumi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" />. Lisaks pääsete kõigis seadmetes juurde oma lugemisloendile ja muule.</translation>
+<translation id="3059853877264695647">Avastage Chromiumi jaoks suurepäraseid rakendusi, mänge, laiendusi ja teemasid.</translation>
+<translation id="8686751416993226147">Selleks et saada see laiendus ja muu kõikidesse oma arvutisse, logige Chromiumisse sisse</translation>
+<translation id="3665214559474788589">Et kaitsta ennast veebis paremini vanema valikute abil, lülitu Chromiumi profiilile, millele oled kasutajana <ph name="USER_EMAIL_ADDRESS" /> juba sisse logitud</translation>
+<translation id="4222932583846282852">Tühistamine …</translation>
+<translation id="4224210481850767180">Installimine on tühistatud.</translation>
+<translation id="227632721731765680">Hoiatab teid ohtlike saitide eest, isegi nende eest, millest Google varem ei teadnud, analüüsides standardse kaitsega võrreldes rohkem saitidelt pärinevaid andmeid. Soovi korral saate Chromiumi hoiatused vahele jätta.</translation>
+<translation id="3586460993310254111">Logi Chromiumist välja</translation>
+<translation id="7774309839910581890">Chromiumi puhul abi hankimine</translation>
+<translation id="4275788652681621337">Sule külgpaneel</translation>
+<translation id="4281844954008187215">Teenusetingimused</translation>
+<translation id="4943279465965632256">Installimine ebaõnnestus tundmatu vea tõttu. Kui Palmium praegu töötab, siis sulgege see ja proovige uuesti.</translation>
+<translation id="8931885680059909919">Paroolide eksportimine Chromiumist</translation>
+<translation id="4304713468139749426">Paroolihaldur</translation>
+<translation id="4334241893986177674">Otsige sellelt ekraanipildilt</translation>
+<translation id="2051286056370035389">Käivita Palmium Windowsi käivitamisel</translation>
+<translation id="4400772909124543403">Ühtegi värskendust ei ole saadaval</translation>
+<translation id="4091009494289408250">Kas väljuda Chromiumist ikkagi?</translation>
+<translation id="4413205837991854510">Kuva alati pildiotsingu otsetee</translation>
+<translation id="5300829196783627106">Luba Chromiumil taustal töötada</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium soovitab selle eemaldada. <ph name="BEGIN_LINK" />Lisateave toetatud laienduste kohta<ph name="END_LINK" />}other{Palmium soovitab selle eemaldada. <ph name="BEGIN_LINK" />Lisateave toetatud laienduste kohta<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Chromiumi kohandamine ja juhtimine</translation>
+<translation id="4427306783828095590">Täiustatud kaitse aitab andmepüüki ja pahavara paremini blokeerida</translation>
+<translation id="4434353761996769206">Installiprogrammi viga: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> haldab Chromiumi</translation>
+<translation id="6032272551790004249">Chromiumi profiili lisamine</translation>
+<translation id="4447409407328223819">Brauseri Chrome for Testing teave</translation>
+<translation id="7874088410016171551">Chromiumi andmete kasutamiseks ja salvestamiseks oma Google’i kontole sisestage parool</translation>
+<translation id="4493028449971051158">Käivitamisel ilmnes viga: käitage installiprogrammi administraatorina.</translation>
+<translation id="4501471624619070934">Installimine nurjus selle riigi juurdepääsupiirangute tõttu.</translation>
+<translation id="731053094999079895">See laiendus pole avaldanud privaatsuspõhimõtteid, milles kirjeldataks, kuidas laiendus andmeid kogub ja kasutab. Palmium soovitab selle eemaldada.</translation>
+<translation id="8482300576768671898">Tere tulemast Chromiumi; avati uus brauseriaken</translation>
+<translation id="657143840785194846">Palmium vajab teie ümbruse kaardistamiseks ja teie käte jälgimiseks luba</translation>
+<translation id="7180717229705289927">Olete juba ühel teisel Chromiumi profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" /> sisse logitud</translation>
+<translation id="3376043311072692508">Palmium eellaadib lehed, mis muudab sirvimise ja otsimise kiiremaks. <ph name="BEGIN_LINK" />Lisateave lehtede eellaadimise kohta<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Kui teatate saidist, mis on teie arvates kahjulik, aitate kõigi jaoks veebiturvalisust parandada.</translation>
+<translation id="4685167152901227508">Palmium blokeeris selle allalaadimise, kuna lülitasite Google'i ohutu sirvimise välja ja faili ei saa kinnitada</translation>
+<translation id="837046808146321306">Proovige Chromiumiga telefonis Google Lensi</translation>
+<translation id="4594305310729380060">Selle seadme paroolihaldurisse</translation>
+<translation id="8531609781506152707">Chromiumi rakendused</translation>
+<translation id="4598116752460667024">Otsige loendist mis tahes protsessi.</translation>
+<translation id="4602691126289526388">Otsingu abil sirvides saate hõlpsalt küsimusi esitada</translation>
+<translation id="8883519958864278220">Rakendus on peaaegu ajakohane! Värskenduse lõpuleviimiseks taaskäivitage Palmium.</translation>
+<translation id="2652654057922545981">Kiirendab Chromiumi V8 mootoriga saite, kuid muudab Chromiumi rünnetele veidi vähem vastupidavaks</translation>
+<translation id="5071634228547930914">Ava otsing Chromiumiga</translation>
+<translation id="3156921360899701787">Jagage ekraanipilti Chromiumi-välisest sisust, näiteks muudest rakendustest või failidest.</translation>
+<translation id="7265189865720829226">Chromiumi profiil</translation>
+<translation id="1506934227031967323">Hoiatus. Palmium ei saa takistada laiendustel teie sirvimisajalugu salvestada. Kui soovite laienduse inkognito režiimis keelata, siis tühistage see valik.</translation>
+<translation id="5339020387324163558">Kui jagate ka Chromiumi kasutusaruandeid, hõlmavad need teie külastatavaid URL-e</translation>
+<translation id="4673710618874938871">Sisse logitud kasutajana <ph name="USER_NAME" />, liikmesus. Ava kontomenüü</translation>
+<translation id="7086592261613625686">Näib, et profiili kasutab Chromiumi muu protsess (<ph name="PROCESS_ID" />) mingis muus arvutis (<ph name="HOST_NAME" />). Palmium on profiili lukustanud, et seda ei saaks rikkuda. Kui olete kindel, et ükski muu protsess seda profiili ei kasuta, saate profiili avada ja Chromiumi taaskäivitada.</translation>
+<translation id="4680828127924988555">Tühista installimine</translation>
+<translation id="4897771579543566410">Teatud Chromiumi andmeid pole veel teie Google’i kontole salvestatud. Oodake enne väljalogimist paar minutit. Kui logite kohe välja, siis need andmed kustutatakse.</translation>
+<translation id="6248586637307962933">Kui olete sisse logitud, siis saate Chromiumis kasutada oma paroole ja oma Google'i konto teisi võimalusi. <ph name="SHORTCUT" /> saab muuta teie Google'i teenuste seadeid.</translation>
+<translation id="4997289944109770229">Keegi on varem selles arvutis Chromiumi sisse loginud kasutajana <ph name="ACCOUNT_EMAIL_LAST" />. Looge uus Chromiumi kasutaja, et oma teave eraldi hoida.</translation>
+<translation id="4724676981607797757">Installimine ebaõnnestus toetamata protokolli vea tõttu.</translation>
+<translation id="8938444507138936949">Kas väljuda Chromiumist ikkagi?</translation>
+<translation id="1895086907945363627">Äsja rakendati Chromiumi spetsiaalne turvavärskendus. Taaskäivitage brauser, misjärel teie vahelehed taastatakse.</translation>
+<translation id="5053385582857922150">Te pole hiljuti külastanud. Palmium eemaldas load <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> ja veel <ph name="COUNT" />.</translation>
+<translation id="5757212851943526685">Kasutage rohkem oma salvestatud Chromiumi teavet</translation>
+<translation id="4328015424016809483">Kui Gemini on Chromiumis avatud, jääb külgpaneel uute vahelehtede loomisel avatuks</translation>
+<translation id="479167709087336770">See kasutab sama õigekirjakontrolli, mida kasutatakse Google'i otsingus. Brauseris sisestatav tekst saadetakse Google'ile. Seda käitumist saab seadetes alati muuta.</translation>
+<translation id="8298245384002091028">Kasuta Chromiumit ilma kontota</translation>
+<translation id="8988254613395963981">Sissetuleku reegel Chromiumile mDNS-liikluse lubamiseks.</translation>
+<translation id="8437485778839007030">Taaskäivitage &amp;Chromiumi värskendamiseks</translation>
+<translation id="4918086044614829423">Nõustu</translation>
+<translation id="4918844574251943176">Pilt kopeeriti</translation>
+<translation id="5833662412264369132">Kõigis oma seadmetes lugemisloendile ja muule sisule juurdepääsemiseks kasutamiseks logige sisse Chromiumi.</translation>
+<translation id="710124261407378233">Palmium on taustarežiimis.</translation>
+<translation id="6934567985562009988">Klõpsake, et Chromiumi sisselogimise dialoog sulgeda</translation>
+<translation id="4722808109278964469">Chromiumi profiilidega saate eraldada kogu oma Chromiumi sisu. Looge profiile sõprade või pereliikmete jaoks või eraldage nende abil töö ja lõbu.</translation>
+<translation id="786305628139259996">Teie konto Chromiumis</translation>
+<translation id="5088350632679445418">Alustage uut lõime Otsinguga</translation>
+<translation id="3969441003959538528">Palmium vajab teie käeliigutuste jälgimiseks luba</translation>
+<translation id="3875192529481659055">Te pole hiljuti külastanud. Palmium eemaldas load <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Logige Chromiumi sisse</translation>
+<translation id="5174969993834422967">Tavaliselt blokeerite märguanded. Kui soovite lubada sellel saidil endale märguandeid saata, klõpsake oma asukoha lüliti paremas nurgas märguande ikoonil.</translation>
+<translation id="5174983315706567306">Pole piisavalt kettaruumi.</translation>
+<translation id="5184662919967270437">Teie seadme värskendamine</translation>
+<translation id="757144376348739809">Chromiumi konto vajab uuesti autentimist</translation>
+<translation id="5281702434122122863">Chromiumist väljalogimine</translation>
+<translation id="5234764350956374838">Loobu</translation>
+<translation id="5248765037108226189">Saate funktsiooni „Otsing Chrome'is“ uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="6587936506145169787">Ava link Chromiumi inko&amp;gnito aknas</translation>
+<translation id="5251599664870628153">Tööriistariba nupul „Otsingu külgpaneel“ on uus ikoon. Klõpsake sellel, et otsingu külgpaneeli kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="5254294706894496832">Saate otsingupaneeli kinnitada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="8697852987467208136">Muudatuste rakendamiseks käivitage Palmium uuesti</translation>
+<translation id="5543923311628719254">Hankige Chromiumi rakendus</translation>
+<translation id="2435044898079596687">Kui sirvite inkognito režiimis, hoiatab Palmium teid enne saidi laadimist ebaturvalise ühenduse kaudu</translation>
+<translation id="5151684973545053425">Otsige Chromiumiga</translation>
+<translation id="6339850892211393282">Palmium Updater Internal Service</translation>
+<translation id="174692767520998286">Kasutage neid koos teiste Gemini funktsioonidega Chromiumis</translation>
+<translation id="5346389065299425353">Otsingu süvendamine mitme vahelehe, faili ja tööriista lisamisega.</translation>
+<translation id="7550917462094337362">Palmium leidis teile ülevaatamiseks mõned turvasoovitused</translation>
+<translation id="9212387038391158351">Muud Chromiumi profiilid</translation>
+<translation id="5368118228313795342">Lisakood: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Isikupärastatud kasutuskogemuse saamiseks kaasake Palmium veebi- ja rakendustegevustesse</translation>
+<translation id="6869286830892088401">Ava otsing Chromiumiga</translation>
+<translation id="7450109793569277856">Vaadake, miks Palmium mõned failid blokeerib</translation>
+<translation id="4957507339522639359">Chromiumi värskendamine (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Chromiumi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" />. Lisaks pääsete kõigis seadmetes juurde oma laiendustele ja muule.</translation>
+<translation id="473075723386853953">Luba Chromiumisse sisselogimine</translation>
+<translation id="1860940193181666878">Eemalda Chromiumist</translation>
+<translation id="997828403528461908">Vähendab jõudlust, kuid muudab Chromiumi rünnakutele vastupidavamaks</translation>
+<translation id="3935983898452616050">Määra Palmium vaikebrauseriks</translation>
+<translation id="7677409128428576240">Kuva Chromiumiga otsing Windowsi tegumiribal ja lülita sisse klaviatuuri otsetee</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> – Chromiumi beetaversioon</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium soovitab teie brauserit aeglustava vahelehe peatada}other{Palmium soovitab teie brauserit aeglustavad vahelehed peatada}}</translation>
+<translation id="705624258461821366">Palmium ei pruugi õigesti töötada, kuna seda ei toetata enam selles Linuxi versioonis</translation>
+<translation id="7399509196779622548">Palmium blokeeris selle allalaadimise, kuna fail võib kahjustada teie isiklikke ja sotsiaalvõrgustiku kontosid</translation>
+<translation id="2362159680446094728">Palmium püüab paroole muuta. Selle lubamiseks sisestage Windowsi parool.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Lõpeta vahelehe jagamine Otsinguga}other{Lõpeta # vahelehe jagamine Otsinguga}}</translation>
+<translation id="5524890928877629608">otsinguala vasak ülanurk: <ph name="LEFT" />% vasakul, <ph name="TOP" />% üleval</translation>
+<translation id="5933740370146969032">Ava PDF-id Chromiumis</translation>
+<translation id="5557035028197464376">Otsing Chrome'is on tööriistaribale kinnitatud!</translation>
+<translation id="1045848378452297948">Turvalisuse huvides lülitab Palmium JavaScripti optimeerimise välja, kui külastate saiti esimest korda.
+
+Kui see leht ei tööta ootuspäraselt, proovige optimeerimine lubada.</translation>
+<translation id="1252311418781409204">Kuva Gemini Chromiumis Maci menüüribal ja lülita sisse klaviatuuri otseteed</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Chromiumi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" />. Lisaks pääsete juurde oma salvestatud teabele ja muule järgmises seadmes: <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Käivitamisel ilmnes viga: käitage installiprogrammi tavakasutajana, mitte administraatorina.</translation>
+<translation id="7392265148889706300">Kasutage vaikimisi Chromiumit ja laske see kinnitada</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Jaga vahelehte Otsinguga}other{Jaga # vahelehte Otsinguga}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Administraator nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Teie isoleeritud akent ei avata uuesti.}other{Administraator nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Teie # isoleeritud akent ei avata uuesti.}}</translation>
+<translation id="5596627076506792578">Rohkem valikuid</translation>
+<translation id="5264296171710514730">Te jääte ilma uutest funktsioonidest ja turvaparandustest. Chromiumi värskendamiseks kasutage paketihaldurit.</translation>
+<translation id="5608863008645990586">Lülituge Gemini Enterprise’ile, mida haldab <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866"><ph name="IMPORTANT_UPDATE" /> on valmis. Võite kohe uuesti käivitada või seadistada Chromiumi värskendama järgmine kord, kui teie ekraan jääb sisselülitatuks ja seda ei kasutata <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Chromiumi värskendus on saadaval}=1{Chromiumi värskendus on saadaval}other{Chromiumi värskendus on # päeva saadaval olnud}}</translation>
+<translation id="6275953940135035004">Saidiandmed kustutatakse alati seadmest, kui Chromiumi sulgete</translation>
+<translation id="4306508601727269448">Käivitage Palmium kohe uuesti</translation>
+<translation id="7238541526204041837">Chromiumi tulevaste värskenduste saamiseks on teil vaja operatsioonisüsteemi Windows 10 versiooni 1809 või uuemat versiooni. See arvuti kasutab Windows 10 vanemat versiooni.</translation>
+<translation id="5669863904928111203">ChromeOS on aegunud</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Kuva Palmium selles keeles</translation>
+<translation id="569897634095159764">Internetiga ei õnnestu ühendust luua. Puhverserver nõuab autentimist.</translation>
+<translation id="2043740853217512299">Saidid ja Palmium saavad kasutada otse teie seadmes töötavat AI-d selliste funktsioonide jaoks nagu kokkuvõtted, korrektuur, subtiitrid ja palju muud. See on Chromiumis olevast Geminist eraldi. <ph name="BEGIN_LINK" />Lugege lisaks seadmes oleva AI kohta.<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Tööriistaribal oleva nupu „Otsingupaneel“ abil saate otsingupaneeli uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="3856838563509735913">Palmium vabastab inaktiivsete vahelehtede mälu. See annab aktiivsetele vahelehtedele ja muudele rakendustele rohkem arvutiressursse ja tagab Chromiumi kiiruse. Teie inaktiivsed vahelehed muutuvad automaatselt aktiivseks niipea, kui nendele naasete. <ph name="BEGIN_LINK" />Lisateave mälusäästja kohta<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Kui unustasite parooli või soovite seda seadet muuta, <ph name="SETTINGS_LINK" /> oma kontol Chromiumi andmed</translation>
+<translation id="8663488237959884890">Hoidke oma paroolid, järjehoidjad ja ajalugu seadmetes täielikult sünkroonituna, määrates Chromiumi oma vaikebrauseriks.</translation>
+<translation id="5809516625706423866">Internetiga ei õnnestu ühendust luua. HTTP 401 pole lubatud. Kontrollige puhverserveri seadistust.</translation>
+<translation id="7944597049356281904">Kiirendab Chromiumi V8 mootoriga saite, kuid muudab Chromiumi rünnetele veidi vähem vastupidavaks. See seade on välja lülitatud.</translation>
+<translation id="4019890053075867702">Chromiumi andmete kasutamiseks ja salvestamiseks oma Google'i kontol värskendage Chromiumi</translation>
+<translation id="5824893331272123205">Seda paneeli ei õnnestunud laadida. Proovige uuesti</translation>
+<translation id="5840880340010374616">Sule otsingupaneel</translation>
+<translation id="3852711243735797625">Tere tulemast Chromiumi</translation>
+<translation id="5871205389137001634">Klõpsake pildiotsingust väljumiseks</translation>
+<translation id="8643680963487546153">Palmium leidis, et need üksused sisaldavad pahavara:</translation>
+<translation id="7098299033940389725">Palmium kontrollib regulaarselt, kas teie brauseril on kõige turvalisemad seaded. Anname teile teada, kui midagi tuleb üle vaadata.</translation>
+<translation id="5895138241574237353">Taaskäivitamine</translation>
+<translation id="7691803537092338912">Gemini Enterprise Chromiumis</translation>
+<translation id="2323169954492044898">Pettuste tuvastamise ja muude funktsioonide toetamiseks võib Palmium kasutada AI-mudeleid, mis töötavad otse teie seadmes. Kui see on välja lülitatud, ei pruugi need funktsioonid töötada. <ph name="BEGIN_LINK" />Lugege lisaks seadmes oleva AI kohta.<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> – võrku sisselogimine</translation>
+<translation id="5906655207909574370">Seade on peaaegu ajakohane. Värskenduse lõpuleviimiseks taaskäivitage seade.</translation>
+<translation id="5924017743176219022">Internetiga ühenduse loomine …</translation>
+<translation id="5941711191222866238">Minimeeri</translation>
+<translation id="7651370407280893439">Muutke Palmium enda omaks</translation>
+<translation id="6277931832968299466">Selle menüü kaudu saate alati oma kontot Chromiumis hallata.</translation>
+<translation id="5960071705175224773">Tundmatu rakendus muutis teie seadeid</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Teie organisatsioon sulgeb Chromiumi automaatselt, kui seda ei kasutata 1 minuti jooksul.}other{Teie organisatsioon sulgeb Chromiumi automaatselt, kui seda ei kasutata # minuti jooksul.}}</translation>
+<translation id="5990360079535151574">Tööriistariba nupu „Kontekstipõhised toimingud“ kaudu saate kontekstipõhised toimingud uuesti avada, et sirvimise ajal küsimusi esitada.</translation>
+<translation id="5996342273201332056">Saate otsingu külgpaneeli kinnitada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="6009821354356307391">Küsige täpsemalt</translation>
+<translation id="6040143037577758943">Sulge</translation>
+<translation id="4172029727358238119">Andmete kaitsmiseks laske Chromiumil eemaldada load saitidelt, mida te pole hiljuti külastanud. See ei peata märguandeid.</translation>
+<translation id="4375273321505146083">&amp;Ava Chromiumis</translation>
+<translation id="6069027071882229820">Kopeeri pildina</translation>
+<translation id="8693673068248119706"><ph name="EXTENSION_NAME" /> on Chromiumi lisatud</translation>
+<translation id="6076631285161795690">Tööriistariba nupu „Otsing Chrome'is“ abil saate otsingu Chrome'is uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="6090632163254655665">Otsingu külgpaneeli uuesti avamine</translation>
+<translation id="7545551634133705370">Kohandage ja juhtige Chromiumi. Saadaval on värskendus.</translation>
+<translation id="1164436487951295754">Sees • Palmium ei suuda tuvastada, kust see laiendus pärineb</translation>
+<translation id="3426052592268723901">Teie konto Chromiumis</translation>
+<translation id="6114975763361458436">Sulgege külgpaneelil otsing.</translation>
+<translation id="2262449475839034873">Lubage laiendus, et juurdepääsutaotlused Chromiumi tööriistaribal kuvada</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> on ohtlik, mistõttu Palmium blokeeris selle.</translation>
+<translation id="4796456269204917087">Palmium sulgub peagi ja kustutab andmed</translation>
+<translation id="4360021047686515788">Chromiumi profiili saate vahetada siin</translation>
+<translation id="7357257660446028722">Kui lubate küpsised, võib Palmium neid eellaadimise ajal kasutada</translation>
+<translation id="6165508094623778733">Lisateave</translation>
+<translation id="4170442367982750000">Kustutage oma kontol Chromiumi andmed</translation>
+<translation id="599392126206868214">See fail võib olla ohtlik<ph name="LINE_BREAK" />Palmium võib seda allalaadimist teie eest kontrollida, kui sisestate parooli. Failiga seotud teave saadetakse teenusesse Google'i ohutu sirvimine, aga faili sisu ja parool jäävad teie seadmesse.</translation>
+<translation id="6182736845697986886">Installimine ebaõnnestus, kuna värskendusserveris ilmnes sisemine viga.</translation>
+<translation id="5426985200647333671">Veenduge, et oleksite seadmes <ph name="TARGET_DEVICE_NAME" /> Chromiumi sisse logitud, ja proovige siis uuesti saata.</translation>
+<translation id="5021896125801501824">Otsige ja esitage küsimusi kõikjal, isegi kui Palmium on minimeeritud. Lubab Chromiumil taustal töötada.</translation>
+<translation id="6210269448287455102">Avage otsing uuesti külgpaneelil.</translation>
+<translation id="5148842560021953932">Arvutis on juba Chromiumi uuem versioon. Kui tarkvara ei tööta, siis desinstallige Palmium ja proovige uuesti.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium käivitatakse kohe uuesti}=1{Palmium käivitatakse uuesti 1 sekundi pärast}other{Palmium käivitatakse uuesti # sekundi pärast}}</translation>
+<translation id="7128297303619644849">Chromiumit värskendatakse, kui teie ekraani ei kasutata.</translation>
+<translation id="5964827785551827365">Kontrollib URL-e Chromiumi talletatud ohtlike saitide loendi alusel.</translation>
+<translation id="1856068737357069473">Määra Palmium vaikebrauseriks</translation>
+<translation id="6248988683584659830">Otsige seadetest</translation>
+<translation id="3189253672808684335">Palmium laadib need AI-mudelid automaatselt alla ja värskendab neid</translation>
+<translation id="6869647767229086056">Kas logida Chromiumist välja?</translation>
+<translation id="4307506800840801355">Need vahelehed kasutavad lisaressursse. Las Palmium teeb need toimivuse täiustamiseks interaktiivseks.</translation>
+<translation id="5461251569339895355">Kohandage oma Chromiumi profiili</translation>
+<translation id="8433301445908135191">Andke oma Chromiumi profiilile nimi</translation>
+<translation id="2336777918528015984">Laiendus soovib, et logiksite Chromiumi sisse</translation>
+<translation id="6347784541005925125"><ph name="FILE_NAME" /> võib olla ohtlik, mistõttu Palmium blokeeris selle.</translation>
+<translation id="1104191532580568101">Palmium kasutab teie kaamerat.</translation>
+<translation id="3223158023596286565">Teine toiming on Chromiumis pooleli. Proovige hiljem uuesti.</translation>
+<translation id="5255193928036766466">Määrake Palmium oma vaikebrauseriks, et saada hõlpsasti juurdepääs funktsioonidele, mida teate, armastate ja usaldate.</translation>
+<translation id="4040111786670456030">Chromiumi otsetee</translation>
+<translation id="3292861845055998933">Palmium blokeeris selle allalaadimise, kuna seda faili ei laadita sageli alla ja see võib olla ohtlik</translation>
+<translation id="4501417169847314923">Kas soovite kindlasti Chromiumi desinstallida?</translation>
+<translation id="6375219077595103062">Looge Paroolihalduri otsetee</translation>
+<translation id="9107266137951955898">Jätkamiseks logige Chromiumisse sisse kasutajana <ph name="EMAIL" />. See tagab teie organisatsiooni eeskirjade järgimise.</translation>
+<translation id="2439884965056228673">Chromiumi logo arvutiekraanil.</translation>
+<translation id="4815198138119043408">Palmium on veebibrauser, mis avab veebilehti ja rakendusi välgukiirusel. See on kiire, stabiilne ja hõlpsasti kasutatav. Sirvige veebi turvalisemalt tänu Chromiumi sisseehitatud pahavara- ja andmepüügikaitsele.</translation>
+<translation id="8350094170552990309">Palmium töötab kiiremini ja JavaScripti kasutavad funktsioonid peaksid töötama kavandatud viisil (soovitatav)</translation>
+<translation id="6434631832954028336">Otsingupaneeli uuesti avamine</translation>
+<translation id="6436260184216827876">Pildiotsing pole saadaval. Proovige hiljem uuesti.</translation>
+<translation id="6436991218539695041">Uus ikoon, sama otsetee: klõpsake, et funktsiooni „Otsing Chrome'is“ kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="6442900851116057561">Chromium OS-i taaskäivitamine</translation>
+<translation id="999136507359686556">Palmium eellaadib veelgi rohkem lehti, mida tõenäoliselt külastada soovite, et need laaditaks avamisel kiiremini</translation>
+<translation id="1096906674970488582">Laadige oma telefoni alla Palmium, et jälgida hindu ja saada märguandeid, kui hind mõnel saidil langeb.</translation>
+<translation id="4884043838149206873">Väljas • Palmium ei suuda tuvastada, kust see laiendus pärineb</translation>
+<translation id="5804611920841974363">Tere tulemast kasutama Chromiumi profiile</translation>
+<translation id="8311636502080627437">Järgmine kord, kui avate oma seadmes <ph name="DEVICE_TYPE" /> Chromiumi, kuvatakse teile vahelehegruppide kasutamise viip.</translation>
+<translation id="5283866842436025690">Konto eemaldamine Chromiumist</translation>
+<translation id="6475125381371849386">Alustage uut lõime Otsinguga</translation>
+<translation id="6685272175842769866">Lisaks juhib see seda, mis leht kuvatakse Chromiumi käivitamisel.</translation>
+<translation id="6738012355078948648">Desinstalli Palmium</translation>
+<translation id="7046644336157404926">Otseteed avanevad Chromiumis</translation>
+<translation id="6534946732446042463">Saate otsingu külgpaneeli uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="2342325774552117926">Teie organisatsioon suleb Chromiumi, kui seda ei kasutata <ph name="TIMEOUT_DURATION" /> jooksul. Sirvimisandmed kustutati. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi.</translation>
+<translation id="6556755379298048869">Otsige klaviatuuri otsetee abil.</translation>
+<translation id="4246132858597079796">Vaadake lisateavet, <ph name="BEGIN_LINK" />kuidas Palmium teie andmeid privaatsena hoiab<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Selle seade muudatused rakendatakse Palmium taaskäivitamisel.</translation>
+<translation id="3644830890733282605">Laienduste haldamiseks klõpsake Chromiumi peamenüüs valikul Laiendused.</translation>
+<translation id="7072553514713704499">Saate lülituda, et näha paroole teiselt Chromiumi profiililt</translation>
+<translation id="6152883885608030170">Õigekirjavigade parandamiseks saadab Palmium teie tekstiväljadel sisestatud teksti Google'ile</translation>
+<translation id="2970920454314043018">Ava Chromiumi märguandeseaded</translation>
+<translation id="6600016381025017075">Otsige sellelt lehelt mida tahes</translation>
+<translation id="2918186562541064499">Teie muudatused jõustuvad järgmine kord, kui Chromiumi taaskäivitate.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Jaga vahelehte Otsinguga}other{Jaga # vahelehte Otsinguga}}</translation>
+<translation id="564746517175975729">Järgmine kord, kui avate oma seadmes <ph name="DEVICE_TYPE" /> Chromiumi, kuvatakse teile viip Chromiumi parimate ohutusfunktsioonide hankimiseks.</translation>
+<translation id="2136789135984234672">Palmium käivitub nüüd Windowsi käivitamisel, et saaksite kohe sirvimist alustada. Saate selle seadetes välja lülitada.</translation>
+<translation id="6644846457769259194">Seadme värskendamine (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium vajab kaamera kasutamise luba, et luua teie ümbruskonnast 3D-kaart</translation>
+<translation id="2675031341604170225">Kui salvestate ka oma järjehoidjad Google'i kontole, saate jälgida Chromiumis toodete hindu ja saada teateid hinnalanguste kohta</translation>
+<translation id="6676384891291319759">Pääs Internetti</translation>
+<translation id="3264020891225803735">Eemalda selle rakenduse andmed Chromiumist</translation>
+<translation id="5461911209461389707">Palmium vajab selle saidi puhul mikrofoni kasutamise luba</translation>
+<translation id="6712881677154121168">Allalaadimisviga: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Teie profiili ei saa kasutada, kuna see pärineb Chromiumi uuemast versioonist.
+
+On võimalik, et mõni funktsioon ei ole saadaval. Määrake muu profiilikataloog või kasutage Chromiumi uuemat versiooni.</translation>
+<translation id="5975433119549248358">Isikupärastatud kasutuskogemuse saamiseks ja muude funktsioonide kasutamiseks kaasake Palmium veebi- ja rakendustegevustesse ning lingitud Google'i teenustesse</translation>
+<translation id="1180857353545743870">Palmium on arvutisse kõigi kasutajate jaoks juba installitud.</translation>
+<translation id="6737759643107005803">Lülituge tagasi Geminile, mida <ph name="DOMAIN" /> ei halda</translation>
+<translation id="1162114343902805181">Kõigis seadmetes oma järjehoidjate ja muu sisu kasutamiseks logige Chromiumisse sisse. See järjehoidja salvestatakse pärast sisselogimist teie Google’i kontole.</translation>
+<translation id="674891594898436429">Loobu aktiivsest otsingust sellel vahelehel</translation>
+<translation id="8114651479569997652">Kiirendab Chromiumi V8 mootoriga saite, kuid muudab Chromiumi rünnetele veidi vähem vastupidavaks. See seade on sisse lülitatud.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Teatud Chromiumi andmeid pole veel teie Google'i kontole salvestatud. Oodake enne väljalogimist paar minutit. Kui logite kohe välja, siis need andmed (üks üksus) kustutatakse.}other{Teatud Chromiumi andmeid pole veel teie Google'i kontole salvestatud. Oodake enne väljalogimist paar minutit. Kui logite kohe välja, siis need andmed ({count} üksust) kustutatakse.}}</translation>
+<translation id="6804256634866838775">Loobu aktiivsest otsingust</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Liikmesus.</translation>
+<translation id="6831043979455480757">Tõlgi</translation>
+<translation id="684888714667046800">Internetiga ei saa ühendust. Kui kasutate tulemüüri, veenduge, et <ph name="PRODUCT_EXE_NAME" /> oleks lubamisloendis.</translation>
+<translation id="3907197399650119456">Palmium – <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Jätkamiseks vajutage tabulaatorit</translation>
+<translation id="6862030660799253820">Otsige seda pilti pildiotsinguga</translation>
+<translation id="6869568587896659271">Lihtne juurdepääs veebisaitidele aadressiriba all</translation>
+<translation id="1946907811751136785">Palmium leidis, et laiendus „<ph name="EXTENSION_NAME" />“ sisaldab pahavara</translation>
+<translation id="6877155553248388166">otsinguala parem alanurk: <ph name="RIGHT" />% paremal, <ph name="BOTTOM" />% all</translation>
+<translation id="6896758677409633944">Kopeeri</translation>
+<translation id="6898028264630240901">Saate kontekstipõhiseid toiminguid kinnitada, et sirvimise ajal hõlpsasti küsimusi esitada.</translation>
+<translation id="9102322220158797274">Valige Palmium vaikebrauseriks ja kinnitage see tegumiribale</translation>
+<translation id="5608135499596741793">Chromiumi profiilide halda&amp;mine</translation>
+<translation id="1457881726409764318">Selle toiminguga kaasneb järgmine.
+          <ph name="LINE_BREAKS" />
+            • Lähtestatakse teie käivitamisel avatav leht, uus vaheleht, otsingumootor ja kinnitatud vahelehed.
+            <ph name="LINE_BREAK" />
+            • Keelatakse laiendused.
+            <ph name="LINE_BREAK" />
+            • Kustutatakse küpsised ja muud ajutised saidiandmed.
+            <ph name="LINE_BREAK" />
+            • Lähtestatakse Chromiumi otseteed.
+            <ph name="LINE_BREAKS" />
+            Toiming ei mõjuta järjehoidjaid, ajalugu ega salvestatud paroole.</translation>
+<translation id="6399091052567910179">Chromiumi <ph name="BOOKMARK_LIMIT" /> järjehoidja limiit on täis, seega pole mõnda järjehoidjat veel teie Google’i kontole salvestatud.
+
+Uusi järjehoidjaid ei saa teie kontole salvestada, enne kui mõned kustutate. Kui logite praegu välja, siis salvestamata järjehoidjad kustutatakse.</translation>
+<translation id="3936186492393401632">Ava link Chromiumi inko&amp;gnito aknas</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3038140799900171787">Sisestage pääsukood, et oma kontol <ph name="ACCOUNT_EMAIL" /> Chromiumi andmeid kasutada ja salvestada</translation>
+<translation id="7011190694940573312">Installimine ebaõnnestus, kuna operatsioonisüsteemi seda versiooni ei toetata.</translation>
+<translation id="7024536598735240744">Viga lahtipakkimisel: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Täiustatud kaitse nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Teie isoleeritud akent ei avata uuesti.}other{Täiustatud kaitse nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Teie # isoleeritud akent ei avata uuesti.}}</translation>
+<translation id="286544598618473130">Isikupärastage Chromiumi</translation>
+<translation id="7047386856539490735">Kas need tulemused on kasulikud?</translation>
+<translation id="7056949952597412593">Tööriistaribal oleva nupu „Otsing külgpaneelil“ abil saate otsingu külgpaneelil uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="2406823738168803522">Värskenda Chromiumi</translation>
+<translation id="9215841637163999238">Kui pildil puudub kasulik kirjeldus, üritab Palmium selle ise luua. Kirjelduste loomiseks saadetakse pildid Google'ile.</translation>
+<translation id="7141270731789036260">Chrome for Testingu kohandamine</translation>
+<translation id="5986153100782225340">Saate kasutada Chromiumi iga kord, kui klõpsate sõnumites, dokumentides ja teistes rakendustes linkidel.</translation>
+<translation id="7230944915342005178">Eemalda <ph name="EXTENSION_NAME" /> Chromiumist</translation>
+<translation id="3495782167951821428">Teie organisatsioon kustutab Chromiumi andmed, kui neid ei kasutata <ph name="TIMEOUT_DURATION" /> jooksul. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi.</translation>
+<translation id="2527605795710606511">Palmium vajab selle saidi puhul kaamera kasutamise luba</translation>
+<translation id="734193633904114621">Chromiumi ei õnnestunud käivitada. Proovige uuesti.</translation>
+<translation id="6147147319904114789">Saate Geminilt Chromiumis küsida kõike, just seal, kus olete</translation>
+<translation id="8942857356951103327">Hoidke Chromiumi oma dokis, et sellele igal ajal kiiresti juurde pääseda.</translation>
+<translation id="6605188800836262628">Kasutage Chromiumi iga kord, kui klõpsate sõnumites, dokumentides ja teistes rakendustes linkidel</translation>
+<translation id="7216228761061470870">Kui kasutate pildiotsingut lauaarvutis, saadetakse lehe pealkiri, URL ja sisu (sh PDF-id) serverisse</translation>
+<translation id="3417088917117379270">Tegumihaldur – Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Chromiumi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" />. Lisaks pääsete kõigis seadmetes juurde oma salvestatud teabele ja muule.</translation>
+<translation id="2190205855137977443">Alustage kohe sirvimist: Chromiumi saab nüüd käivitada Windowsi käivitamisel.</translation>
+<translation id="7274695763216404502">Kinnitatud! Kasutage pildiotsingut uuesti tööriistariba kaudu.</translation>
+<translation id="7288567540154601580">Vahelehed ja laiendused</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium soovitab selle eemaldada}other{Palmium soovitab need eemaldada}}</translation>
+<translation id="1655492945336029856">Süsteemiheli jagamiseks avage System Settings ja lubage Chromiumi jaoks valik „System Audio Recording Only“. Seejärel peate Chromiumi taaskäivitama.</translation>
+<translation id="7299899569525778554">Töölaualt otsimine</translation>
+<translation id="7747338438560604638">Chromiumi värskendamine</translation>
+<translation id="6506095677350297935">Teie eelistuste fail on rikutud või kehtetu.
+
+Palmium ei saa teie seadeid taastada.</translation>
+<translation id="7324051657739063017">Saate kontekstipõhised toimingud uuesti avada, et sirvimise ajal küsimusi esitada.</translation>
+<translation id="8869199280922037906">Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Parooli ei saadeta Google’ile ja Google ei salvesta seda. Kui parooli unustate või soovite seda seadet muuta, peate <ph name="BEGIN_LINK" />kustutama oma kontol Chromiumi andmed<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Teie süsteemiadministraator on seadistanud Chromiumi avama brauseri <ph name="ALTERNATIVE_BROWSER_NAME" />, et lehele <ph name="TARGET_URL_HOSTNAME" /> juurde pääseda.</translation>
+<translation id="7352651011704765696">Midagi läks valesti</translation>
+<translation id="9036028031492470677">Chromiumi tulevaste värskenduste saamiseks on teil vaja operatsioonisüsteemi macOS 13 või uuemat versiooni. See arvuti kasutab operatsioonisüsteemi macOS 12.</translation>
+<translation id="7845859396844826566">Te pole hiljuti külastanud. Palmium eemaldas load <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Ava Chrome'i veebipood</translation>
+<translation id="6885886824944526229">Kuva Gemini Chromiumis süsteemisalves</translation>
+<translation id="7401687852903179959">Otsi sellest videost pildiotsinguga</translation>
+<translation id="11844896663604401">Palmium on nüüd teie vaikebrauser.</translation>
+<translation id="4462051100596722389">Jätkake sealt, kus pooleli jäite: Palmium taastab teie vahelehed iga kord, kui brauseri uuesti käivitate. Selle väljalülitamiseks avage</translation>
+<translation id="5001708458823944412">Paroolide importimine Chromiumi</translation>
+<translation id="1656708950845133734">1. Klõpsake alloleval nupul <ph name="BUTTON_LABEL" />
+2. Klõpsake Windowsi seadetes nupul <ph name="BUTTON_2" />
+3. Kiireks juurdepääsuks klõpsake Windowsi märguandes nupul <ph name="BUTTON_3" />, et kinnitada Palmium tegumiribale</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> – Palmium Dev</translation>
+<translation id="7450541714075000668">Tekst on kopeeritud</translation>
+<translation id="1147541248444547710">Mikrofoni kasutamiseks andke Chromiumile <ph name="BEGIN_LINK" />süsteemiseadetes<ph name="END_LINK" /> juurdepääs</translation>
+<translation id="8921438205957254993">Chromiumi tulevaste värskenduste saamiseks on teil vaja operatsioonisüsteemi Windows 10 või uuemat versiooni. See arvuti kasutab operatsioonisüsteemi Windows 7.</translation>
+<translation id="9047554974848937088">Kas käivitada Palmium uuesti?</translation>
+<translation id="8031652644903219045">Ei saa installida sama Chromiumi versiooni, mis praegu töötab. Sulgege Palmium ja proovige uuesti.</translation>
+<translation id="941953408202738693">Tõenäoliselt töötavad saidid ootuspäraselt. Kui sulgete kõik Chromiumi aknad, logitakse teid välja enamikust saitidest, v.a Google'i kontost, kui olete Chromiumis sisse logitud.</translation>
+<translation id="7527373353833064142">Saate otsingupaneeli uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium käivitatakse uuesti 1 minuti pärast}other{Palmium käivitatakse uuesti # minuti pärast}}</translation>
+<translation id="8150098122755216466">Andmete kaitsmiseks laske Chromiumil eemaldada load saitidelt, mida te pole hiljuti külastanud.</translation>
+<translation id="7582826101081069259">Funktsiooni „Otsing Chrome'is“ uuesti avamine</translation>
+<translation id="6882688304003395967">Käivitage Palmium automaatselt, et kohe sirvimist alustada.</translation>
+<translation id="7583399374488819119">Brauseri <ph name="COMPANY_NAME" /> installiprogramm</translation>
+<translation id="7583487342282700781">Uus ikoon, sama otsetee: klõpsake, et otsingu külgpaneeli kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="7603292664535326725">Õnnestus! Nüüd saate otsingu külgpaneeli kaudu sirvimise ajal hõlpsasti küsimusi esitada</translation>
+<translation id="6124704637939804381">Palmium kasutab kaamerat ja mikrofoni.</translation>
+<translation id="4321504047429774438">Nüüd on teil Chromiumis rohkem funktsioone saadaval.</translation>
+<translation id="7624307931717240213">Kasutame teavet selle teenuse täiustamiseks. Vaadake privaatsuseeskirju ja teenusetingimusi.</translation>
+<translation id="7649070708921625228">Abi</translation>
+<translation id="6395761762418797020">Hankige Chromiumi rakendus</translation>
+<translation id="7658239707568436148">Tühista</translation>
+<translation id="325855049525176834">Palmium ei ole teie vaikebrauser</translation>
+<translation id="7092883459014437785">Sünkroonige ja isikupärastage Palmium kõigis oma seadmetes</translation>
+<translation id="6450215060345577738">Chromiumi värskendus</translation>
+<translation id="4530258745022841229">Teie töö on Chromiumis kaitstud</translation>
+<translation id="7716950018788545737">Ülesanne (ülesanded) on lõpetatud.</translation>
+<translation id="77283119132245232">Pakub brauseri <ph name="BROWSER_NAME" /> jaoks süsteemijälgimisteenuseid. Kui see teenus on keelatud, ei hõlma brauseri loodud jõudlusjäljed kogu süsteemi sündmusi (nt kontekstilüliti ja valmis lõime sündmused).</translation>
+<translation id="6710277899425955001">See kustutab sellest seadmest teie sirvimisandmed. Hiljem oma andmete toomiseks logige Chromiumi sisse kasutajana <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Installija ei suutnud luua ajutist kataloogi. Palun kontrollige vaba kettaruumi ja tarkvara installimise loa olemasolu.</translation>
+<translation id="6006818591831122987">Taasta Chromiumi vaiketeema</translation>
+<translation id="5100326468841712286">Chromiumis töötamise turvalisuse tagamiseks saab teie organisatsioon teatud teavet vaadata või hallata, kui olete Chromiumi sisse logitud.</translation>
+<translation id="2508707910604173603">Määrake Palmium vaikebrauseriks ja kinnitage see tegumiribale</translation>
+<translation id="5388421040624610363">Muutke Palmium kiiremaks</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> – Palmium Canary</translation>
+<translation id="2575186814117627039">Muutke teie internetiliiklusele juurdepääsu omavate inimeste jaoks keerulisemaks vaadata, milliseid saite külastate. Palmium kasutab DNS-ist (domeeninimesüsteemist) saidi IP-aadressi otsimiseks turvalist ühendust.</translation>
+<translation id="7810005234485217901">Saate pildiotsingu hõlpsaks juurdepääsuks kinnitada</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Saadaval on uus Chromiumi värskendus, mis rakendatakse taaskäivitamisel. Avatud on inkognito või isoleeritud aken. Taaskäivitamisel ei avata seda uuesti.}other{Saadaval on uus Chromiumi värskendus, mis rakendatakse taaskäivitamisel. Eri profiilide peale kokku on avatud # inkognito või isoleeritud akent. Taaskäivitamisel ei avata neid uuesti.}}</translation>
+<translation id="306615031947363982">Valige, mida Chromiumiga jagada</translation>
+<translation id="6763536503146961867">Selle kontoga Chromiumi profiil on selles seadmes juba olemas</translation>
+<translation id="7845233973568007926">Täname teid installimise eest. Enne brauseri <ph name="BUNDLE_NAME" /> kasutamist peate oma arvuti taaskäivitama.</translation>
+<translation id="5177003232695934371">Teie otsingumootorit muudeti väljaspool Chromiumi. Palmium lähtestas selle teie kaitsmiseks algsele vaikeväärtusele. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Kohandage Chromiumi, et anda sellele uus ilme</translation>
+<translation id="4485096745123412951">Kui sisestate teksti aadressiribale või otsingukasti, saadab Palmium teie sisestatud teksti teie vaikeotsingumootorisse, et saada paremaid soovitusi. See on inkognito režiimis välja lülitatud.</translation>
+<translation id="9113305324930002859">Chromiumi ei saanud uusimale versioonile värskendada, mistõttu jääte ilma uutest funktsioonidest ja turvaparandustest.</translation>
+<translation id="7080496186229737402">Kui parooli unustasite või soovite seda seadet muuta, <ph name="BEGIN_LINK" />kustutage oma kontol Chromiumi andmed<ph name="END_LINK" />.</translation>
+<translation id="3198439630284901649">Avage Gemini Chromiumis kiiresti just siis, kui seda vajate</translation>
+<translation id="8987148478038659602">Palmium uuendab võimalusel ebaturvalised ühendused automaatselt HTTPS-ile</translation>
+<translation id="3524904970962670834">Olite Chromiumisse sisse logitud kasutajana <ph name="USER_EMAIL_ADDRESS" />. Kasutage uuesti sisselogimiseks sama kontot.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Chromiumi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" />. Lisaks pääsete kõigis seadmetes juurde oma järjehoidjatele ja muule.</translation>
+<translation id="7947655529129620297">Saate otsingu külgpaneelile kinnitada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="3385743281462714709">See on Chromiumi sekundaarne install ja seda ei saa määrata vaikebrauseriks.</translation>
+<translation id="6424896781661393954">Tundmatutest allikatest pärinevad laiendused, rakendused ja teemad võivad teie seadet kahjustada. Palmium soovitab neid ainult järgmisest poest installida: <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /></translation>
+<translation id="8004582292198964060">Brauser</translation>
+<translation id="8008233848513969696">Sule otsingu külgpaneel</translation>
+<translation id="4060785981053476752">Kui annate Chromiumile juurdepääsu, saavad veebisaidid küsida teilt juurdepääsuluba.</translation>
+<translation id="8014387184082426885">Õnnestus! Nüüd saate otsingupaneeli kaudu sirvimise ajal hõlpsasti küsimusi esitada</translation>
+<translation id="8194972480256291557">Kinnitage Palmium tegumiribale, et sellele igal ajal kiiresti juurde pääseda.</translation>
+<translation id="80471789339884597">Täname teid installimise eest. Enne brauseri <ph name="BUNDLE_NAME" /> kasutamist peate taaskäivitama kõik brauserid.</translation>
+<translation id="8054112667659782652">Kuva alati pildiotsingu otsetee</translation>
+<translation id="6450005762681017061">Keela Chromiumi akendeta taustal käitamine</translation>
+<translation id="80790299200510644">Pildiotsing</translation>
+<translation id="8086881907087796310">Installimine ebaõnnestus, kuna arvuti ei vasta riistvara miinimumnõuetele.</translation>
+<translation id="8095439028686936591">ChromeOS on ajakohane</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> – Google Chrome for Testing</translation>
+<translation id="33502160916260248">Palmium vajab selle saidi puhul asukohale juurdepääsu luba</translation>
+<translation id="3884066561243940133">Järgmine kord, kui avate oma seadmes <ph name="DEVICE_TYPE" /> Chromiumi, kuvatakse teile hinnajälgimise märguannete lubamise viip.</translation>
+<translation id="8118331347066725040">Saatke Lensiga otsimise kohta tagasisidet</translation>
+<translation id="5497210688611368026">Muutke Palmium enda omaks</translation>
+<translation id="813913629614996137">Lähtestamine …</translation>
+<translation id="8158143604667288086">Saate funktsiooni „Otsing Chrome'is“ kinnitada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="2094668033289052069">Avage Gemini Chromiumis klaviatuuri otsetee abil.</translation>
+<translation id="8632911735094327442">Chromiumi täiendavad teenusetingimused</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Administraator nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Avatud on inkognito või isoleeritud aken. Taaskäivitamisel ei avata seda uuesti.}other{Administraator nõuab, et käivitaksite Chromiumi värskenduse rakendamiseks uuesti. Eri profiilide peale kokku on avatud # inkognito või isoleeritud akent. Taaskäivitamisel ei avata neid uuesti.}}</translation>
+<translation id="4658474365904969853">Palmium blokeeris faili, kuna see on ohtlik.</translation>
+<translation id="8177472873527554730">Lehe sisu ei õnnestu leida</translation>
+<translation id="5484505586165211562">Sisestage parool, et oma kontol <ph name="USER_EMAIL" /> Chromiumi andmeid kasutada ja salvestada</translation>
+<translation id="820759916613250543">Otsi sellest pildist pildiotsinguga</translation>
+<translation id="8221491193165283816">Tavaliselt blokeerite märguanded. Kui soovite lubada sellel saidil endale märguandeid saata, klõpsake siin.</translation>
+<translation id="4063013401578121302">Kaamera kasutamiseks andke Chromiumile <ph name="BEGIN_LINK" />süsteemiseadetes<ph name="END_LINK" /> juurdepääs</translation>
+<translation id="2152340993770284445">Palmium ei suuda tuvastada, kust see laiendus pärineb. Laiendus võib olla ebaturvaline. Eemaldage laiendus Chromiumist, et see ei saaks enam teie külastatavatel saitidel näha ja muuta teie andmeid, sealhulgas isiklikku teavet.</translation>
+<translation id="9116008463278067715">Kui pildil puudub kasulik kirjeldus, üritab Palmium selle ise luua. Kirjelduste loomiseks saadetakse pildid Google'ile. Võite selle seadetes igal ajal välja lülitada.</translation>
+<translation id="2634281200242673564">Kas logida Chromiumi sisse uuel profiilil?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Chromiumi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS" />. Lisaks pääsete juurde oma paroolidele ja muule järgmises seadmes: <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Kuva Gemini Chromiumis süsteemisalves ja lülita sisse klaviatuuri otseteed</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Palmium hoiatab teid<ph name="END_LINK" /> ebaturvaliste saitide ja allalaadimiste eest</translation>
+<translation id="6080118495041811514">Te pole hiljuti külastanud. Palmium eemaldas loa <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Ostke, tõlkige ja tuvastage, mida näete, kasutades Chromiumi iOS-i rakenduses oma kaamerat.</translation>
+<translation id="7832982059260682929">QR-kood Chromiumisse kasutajana <ph name="USER_NAME" /> sisselogimiseks</translation>
+<translation id="8313851650939857356">Käivitamisel ilmnes viga: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Teie organisatsioon suleb Chromiumi, kui seda ei kasutata <ph name="TIMEOUT_DURATION" /> jooksul.</translation>
+<translation id="4539799275371668656">Kasutaja <ph name="USER_EMAIL_ADDRESS" /> kasutas varem Chromiumi</translation>
+<translation id="4276863832506443737">Oskuste lubamine Chromiumis</translation>
+<translation id="6888006510771994722">Värskendage Palmium, et jätkata Chromiumi andmete kasutamist oma Google'i kontol <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="3672229950015641955">Chromiumi tulevaste värskenduste saamiseks on teil vaja operatsioonisüsteemi Windows 10 või uuemat versiooni. See arvuti kasutab operatsioonisüsteemi Windows 8.</translation>
+<translation id="8362914115861174987">Tõlke sihtkeel</translation>
+<translation id="8370517070665726704">Autoriõigus <ph name="YEAR" /> Google LLC. Kõik õigused on kaitstud.</translation>
+<translation id="8321143991757396514">Kõigis seadmetes paroolide ja muude võimaluste kasutamiseks logige sisse Chromiumi. See parool salvestatakse pärast sisselogimist teie Google'i kontole.</translation>
+<translation id="6808783695842417224">Seejärel peate Chromiumi taaskäivitama.</translation>
+<translation id="4323483622495858135">Palmium soovitab selle eemaldada. <ph name="BEGIN_LINK" />Lisateave toetatud laienduste kohta<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">Arendaja tühistas selle laienduse avaldamise ja see võib olla ebaturvaline. Eemaldage laiendus Chromiumist, et see ei saaks enam teie külastatavatel saitidel näha ja muuta teie andmeid, sealhulgas teie isiklikku teavet.</translation>
+<translation id="7630231338255126729">Selleks et teatud andmeid saaks teie Google'i kontole salvestada ja kõigis teie seadmetes kasutada, peab Palmium teie isiku kinnitama. Kui logite kohe välja, siis need andmed kustutatakse.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Käivitage Palmium uuesti päeva jooksul}other{Käivitage Palmium uuesti # päeva jooksul}}</translation>
+<translation id="8438543370129609977">Kui kasutate pildiotsingut, saadetakse lehe pealkiri, URL ja sisu (sh PDF-id) serverisse. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Lisateave Chromiumis pildiotsinguga otsimise kohta</translation>
+<translation id="5516617604849689653">Installeri arhiiv on rikutud või kehtetu. Laadige Palmium uuesti alla.</translation>
+<translation id="3386233691435729932">Chromiumi andmete kasutamiseks ja salvestamiseks oma Google’i kontole kinnitage, et see olete teie</translation>
+<translation id="3435896282098175010">Kuvatakse viibad Chromiumisse sisselogimiseks</translation>
+<translation id="8453092983182409025">Palmium on aegunud</translation>
+<translation id="8444773607735186206">Täname, et valisite Chromiumi oma vaikebrauseriks!</translation>
+<translation id="796271389415847698">Palmium saab teie paroole kontrollida, kui olete need salvestanud</translation>
+<translation id="8525579356836940628">Installimine on peatatud</translation>
+<translation id="8555465886620020932">Teenuse viga: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Mõned Chromiumi funktsioonid ja laiendused hõlmavad otseteid. Saate need soovi korral uuesti sisse lülitada.</translation>
+<translation id="8556420416730706394">Saate pildiotsingu hõlpsaks juurdepääsuks kinnitada; klõpsake külgpaneeli ülaosas nupul Kinnita</translation>
+<translation id="856656450041460113">Keeleloendi otsing</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Lõpeta vahelehe jagamine Otsinguga}other{Lõpeta # vahelehe jagamine Otsinguga}}</translation>
+<translation id="7226244058000744270">Chromiumi haldab mitu organisatsiooni</translation>
+<translation id="4504998224608851642">Autoriõigus <ph name="YEAR" /> Palmoland. Kõik õigused on kaitstud.</translation>
+<translation id="3463340428823828233">Chromiumi käivitamine …</translation>
+<translation id="8624541899164515475">Seaded, avaneb uuel vahelehel.</translation>
+<translation id="8647316383949836607">Õnnestus! Nüüd saate külgpaneelil oleva otsingu kaudu sirvimise ajal hõlpsasti küsimusi esitada</translation>
+<translation id="8648201657708811153">Brauserit Google Chrome for Testing ei saa teie vaikebrauseriks määrata.</translation>
+<translation id="9187461114829553968">Chromiumiga kõikjalt otsimine</translation>
+<translation id="6651461791506678925">Lisaks juhib see seda, mis leht kuvatakse Chromiumi käivitamisel või omnikastikeses otsingu tegemisel.</translation>
+<translation id="8111170194247160453">Selle vahelehe saatmiseks teise seadmesse logige teises seadmes Chromiumi sisse.</translation>
+<translation id="8712637175834984815">Selge</translation>
+<translation id="3522691147191055069">Kas logida Chromiumi sisse?</translation>
+<translation id="8747073452963259673">otsinguala vasak alanurk: <ph name="LEFT" />% vasakul, <ph name="BOTTOM" />% all</translation>
+<translation id="878572486461146056">Installimisviga: teie võrguadministraator on kehtestanud rühmareegli, mis takistab installimist: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Tuleta mulle hiljem meelde</translation>
+<translation id="140326903541506178">Jagage seda dokumenti Chromiumi Geminis, et saada kiire ülevaade ja esitada täpsustavaid küsimusi.</translation>
+<translation id="2315160957161499899">Kas logida Chromiumi sisse?</translation>
+<translation id="8826492472752484139">Klõpsake valikul „Paroolihaldur“</translation>
+<translation id="6110922425759985730">Selles keeles kuvatakse Chromiumi menüüd, seaded, hoiatused ja muu tekst</translation>
+<translation id="8862326446509486874">Teil ei ole süsteemi tasemel installimiseks sobivaid õigusi. Proovige installijat administraatorina uuesti käivitada.</translation>
+<translation id="459697287046455122">Chromiumi profiili lisamine</translation>
+<translation id="8877356488331771056">Teie organisatsioon nõuab, et logiksite Chromiumi sisse</translation>
+<translation id="1260155842005522312">Palmium vajab operatsioonisüsteemi Windows 10 versiooni 1809 või uuemat versiooni.</translation>
+<translation id="3062316551843994384">Palmium proovib kuvada paroole. Selle lubamiseks sisestage Windowsi parool.</translation>
+<translation id="8910309838319708610">Õnnestus! Nüüd saate otsingu AI-režiimi abil sirvimise ajal hõlpsasti küsimusi esitada</translation>
+<translation id="7305798420253638380">Palmium ei ole enam teie vaikebrauser. Kas määrata Palmium vaikebrauseriks?</translation>
+<translation id="1160803317511087087">Palmium pakub Chromiumi parimaid ohutusfunktsioone liikvel olles.</translation>
+<translation id="6538232599498082671">Chromiumi ei saa värskendada</translation>
+<translation id="8944232836376404813">Selle toiminguga kaasneb järgmine.
+          <ph name="LINE_BREAKS" />
+            • Lähtestatakse käivitamisel avatav leht, uus vaheleht, otsingumootor ja kinnitatud vahelehed.
+            <ph name="LINE_BREAK" />
+            • Keelatakse laiendused.
+            <ph name="LINE_BREAK" />
+            • Kustutatakse küpsised ja muud ajutised saidiandmed.
+            <ph name="LINE_BREAKS" />
+            Toiming ei mõjuta järjehoidjaid, ajalugu ega salvestatud paroole.</translation>
+<translation id="5860722776805881787">Kuva Chromiumi saidi otseteed</translation>
+<translation id="7758321269794959630">Palmium Enterprise'i logo</translation>
+<translation id="8131576766982600760">Chromiumi ei saa käivitada, kuna teie profiili avamisel läks midagi valesti. Proovige Palmium taaskäivitada.</translation>
+<translation id="1972660498221404619">Chromiumiga otsimiseks või <ph name="BEGIN_LINK" />seadetes<ph name="END_LINK" /> kohandamiseks.</translation>
+<translation id="3714014884132476326">Halda Chromiumi profiile</translation>
+<translation id="6941856280007952447">Kasutage klaviatuuri, et navigeerida Chromiumi Gemini ja avatud vahelehe vahel.</translation>
+<translation id="8604418696101213069">Palmium eemaldab sellest seadmest AI-mudelid. Mõned saidid ja Chromiumi funktsioonid ei pruugi töötada.</translation>
+<translation id="9018218886431812662">Installimine lõpetati</translation>
+<translation id="4300413597523191664">Logige Chromiumi sisse</translation>
+<translation id="324191384463093711">Kuva Chromiumiga otsing Maci menüüribal ja lülita sisse klaviatuuri otsetee</translation>
+<translation id="4291394931808183649">Palmium blokeeris selle allalaadimise, kuna arhiivifail sisaldab muid faile, mis võivad peita pahavara</translation>
+<translation id="7429268694491198187">Hoidke oma paroolid, järjehoidjad ja ajalugu seadmetes täiuslikult sünkroonituna. Määrake Palmium oma vaikebrauseriks, et oma lemmikfunktsioonidele hõlpsasti juurde pääseda. Kiireks juurdepääsuks kinnitatakse Palmium teie tegumiribale.</translation>
+<translation id="5797466852857490868">Seadmes <ph name="DEVICE" /> paroolidele ja muule sisule juurdepääsemiseks logige sisse Chromiumi.</translation>
+<translation id="4124039689795095170">Chromiumi sisselogimine teistesse Google'i teenustesse sisselogimisel</translation>
+<translation id="7828666643859957442">Palmium suleti automaatselt</translation>
+<translation id="8923506168840037038">Palmium on aegunud</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium käivitatakse uuesti tunni aja pärast}other{Palmium käivitatakse uuesti # tunni pärast}}</translation>
+<translation id="9106236359747881194">Valige otsimiseks tekst</translation>
+<translation id="9167015158464985126">Chromiumi tulevaste värskenduste saamiseks on teil vaja operatsioonisüsteemi Windows 10 või uuemat versiooni. See arvuti kasutab operatsioonisüsteemi Windows 8.1.</translation>
+<translation id="4033425932095792193">Ava link Chromiumi uuel &amp;vahekaardil</translation>
+<translation id="911206726377975832">Kas kustutada ka teie sirvimisandmed?</translation>
+<translation id="9118146721060781133">Tööriistariba nupul „Kontekstipõhised toimingud“ on uus ikoon. Klõpsake sellel, et kontekstipõhiste toimingute funktsiooni abil sirvimise ajal küsimusi esitada.</translation>
+<translation id="9148058034647219655">Välju</translation>
+<translation id="4226949492302910588">Jätkake sealt, kus pooleli jäite: Palmium saab teie vahelehed taastada iga kord, kui brauseri uuesti käivitate. Selle sisselülitamiseks avage</translation>
+<translation id="4195536753490395096">Teie süsteemiadministraator on konfigureerinud Chromiumi avama alternatiivset brauserit, et saada juurdepääs lehele <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Õnnestus! Nüüd saate funktsiooni „Otsing Chrome'is“ kaudu sirvimise ajal hõlpsasti küsimusi esitada</translation>
+<translation id="6734802041322504213">Taaskäivitage &amp;Chromiumi värskendamiseks</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Isikupärastage Palmium</translation>
+<translation id="3259964120711196643">Palmium ei pruugi õigesti töötada, kuna seda ei toetata enam Windows XP-s ega Windows Vistas</translation>
+<translation id="945522503751344254">Tagasiside saatmine</translation>
+<translation id="7823791019608736074">Kes kasutab Chromiumi?</translation>
+<translation id="1410512419599674994">Hankige Chromiumi parimad turbefunktsioonid</translation>
+<translation id="983803489796659991">Installimine ebaõnnestus, kuna värskendusserveril pole rakenduse kohta räsiandmeid.</translation>
+<translation id="8109881444633318057">Kasuta Chromiumi ilma kontota</translation>
+<translation id="536045169224023982">Palmoland</translation>
+<translation id="989970834842471429">Valige pildiotsinguga otsimiseks mis tahes tekst või pilt</translation>
+<translation id="6338927611600340594">Asukoha kasutamiseks andke Chromiumile <ph name="BEGIN_LINK" />süsteemiseadetes<ph name="END_LINK" /> juurdepääs</translation>
+</translationbundle>

@@ -3,14 +3,11 @@
 # found in the LICENSE file.
 
 [GENERAL]
-default_apps\ublock.crx: %(ChromeDir)s\default_apps\
-default_apps\ddkjiahejlhfcafbddmgiahcphecmpfh.json: %(ChromeDir)s\default_apps\
 #
 # Chrome Application dir entries, sorted alphabetically.
 #
 chrome.exe: %(ChromeDir)s\
 chrome_proxy.exe: %(ChromeDir)s\
-palmium-updater.exe: %(ChromeDir)s\
 #
 # Chrome version dir assembly manifest.
 # The name of this file must match the name of the version dir, so we cannot
@@ -36,6 +33,7 @@ libGLESv2.dll: %(VersionDir)s\
 libLiteRtWebGpuAccelerator.dll: %(VersionDir)s\
 notification_helper.exe: %(VersionDir)s\
 optimization_guide_internal.dll: %(VersionDir)s\
+palmium-updater.exe: %(VersionDir)s\
 resources.pak: %(VersionDir)s\
 vk_swiftshader.dll: %(VersionDir)s\
 vk_swiftshader_icd.json: %(VersionDir)s\
@@ -44,6 +42,8 @@ v8_context_snapshot.bin: %(VersionDir)s\
 #
 # Sub directories living in the version dir
 #
+default_apps\ublock.crx: %(VersionDir)s\default_apps\
+default_apps\ddkjiahejlhfcafbddmgiahcphecmpfh.json: %(VersionDir)s\default_apps\
 Extensions\*.*: %(VersionDir)s\Extensions\
 locales\*.pak: %(VersionDir)s\Locales
 

@@ -8,6 +8,7 @@
 
 #include <algorithm>
 #include <memory>
+#include <optional>
 #include <set>
 #include <string_view>
 #include <utility>
@@ -16,6 +17,14 @@
 #include "base/check.h"
 #include "base/command_line.h"
 #include "base/files/file_path.h"
+#include "base/base_paths.h"
+#include "base/files/file_enumerator.h"
+#include "base/files/file_util.h"
+#include "base/functional/bind.h"
+#include "base/json/json_reader.h"
+#include "base/path_service.h"
+#include "base/task/task_traits.h"
+#include "base/task/thread_pool.h"
 #include "base/i18n/language_tag.h"
 #include "base/i18n/tag_converters.h"
 #include "base/logging.h"
@@ -707,6 +716,80 @@ bool ExternalProviderImpl::HandleDoNotInstallForEnterprise(
   return true;
 }
 
+#if BUILDFLAG(IS_WIN)
+namespace {
+
+// Palmium: loads bundled extensions (uBlock Origin Lite) from
+// <chrome.exe dir>\\default_apps\\<id>.json. Self-contained so that it does not
+// depend on the generic pref loader (tolerates BOM, trailing commas, relative
+// crx paths) and logs why an extension was skipped.
+class PalmiumBundledLoader : public ExternalLoader {
+ public:
+  PalmiumBundledLoader() = default;
+
+  void StartLoading() override {
+    base::ThreadPool::PostTaskAndReplyWithResult(
+        FROM_HERE, {base::MayBlock(), base::TaskPriority::USER_VISIBLE},
+        base::BindOnce(&PalmiumBundledLoader::ReadPrefs),
+        base::BindOnce(&PalmiumBundledLoader::LoadFinished, this));
+  }
+
+ private:
+  ~PalmiumBundledLoader() override = default;
+
+  static base::DictValue ReadPrefs() {
+    base::DictValue prefs;
+    for (int path_key : {base::DIR_MODULE, base::DIR_EXE}) {
+      base::FilePath dir;
+      if (!base::PathService::Get(path_key, &dir)) {
+        continue;
+      }
+      dir = dir.Append(FILE_PATH_LITERAL("default_apps"));
+      base::FileEnumerator files(dir, false, base::FileEnumerator::FILES,
+                                 FILE_PATH_LITERAL("*.json"));
+      for (base::FilePath file = files.Next(); !file.empty();
+           file = files.Next()) {
+        std::string id = file.RemoveExtension().BaseName().AsUTF8Unsafe();
+        if (prefs.contains(id)) {
+          continue;
+        }
+        std::string contents;
+        if (!base::ReadFileToString(file, &contents)) {
+          LOG(WARNING) << "Palmium: cannot read " << file.AsUTF8Unsafe();
+          continue;
+        }
+        if (contents.size() >= 3 &&
+            contents.compare(0, 3, "\xEF\xBB\xBF") == 0) {
+          contents.erase(0, 3);
+        }
+        std::optional<base::DictValue> dict = base::JSONReader::ReadDict(
+            contents, base::JSON_ALLOW_TRAILING_COMMAS);
+        if (!dict) {
+          LOG(WARNING) << "Palmium: invalid JSON in " << file.AsUTF8Unsafe();
+          continue;
+        }
+        const std::string* crx = dict->FindString("external_crx");
+        if (crx) {
+          base::FilePath crx_path = base::FilePath::FromUTF8Unsafe(*crx);
+          if (!crx_path.IsAbsolute()) {
+            crx_path = dir.Append(crx_path);
+          }
+          if (!base::PathExists(crx_path)) {
+            LOG(WARNING) << "Palmium: missing " << crx_path.AsUTF8Unsafe();
+            continue;
+          }
+          dict->Set("external_crx", crx_path.AsUTF8Unsafe());
+        }
+        prefs.Set(id, std::move(*dict));
+      }
+    }
+    return prefs;
+  }
+};
+
+}  // namespace
+#endif  // BUILDFLAG(IS_WIN)
+
 // static
 void ExternalProviderImpl::CreateExternalProviders(
     VisitorInterface* service,
@@ -902,12 +985,11 @@ void ExternalProviderImpl::CreateExternalProviders(
 
     auto win_pref_provider = std::make_unique<ExternalProviderImpl>(
         service,
-        base::MakeRefCounted<ExternalPrefLoader>(
-            chrome::DIR_EXTERNAL_EXTENSIONS, ExternalPrefLoader::NONE, nullptr),
-        profile, ManifestLocation::kExternalPref,
-        ManifestLocation::kExternalPrefDownload,
-        Extension::WAS_INSTALLED_BY_DEFAULT);
+        base::MakeRefCounted<PalmiumBundledLoader>(), profile,
+        ManifestLocation::kExternalPref,
+        ManifestLocation::kExternalPrefDownload, Extension::NO_FLAGS);
     win_pref_provider->set_auto_acknowledge(true);
+    win_pref_provider->set_install_immediately(true);
     provider_list->push_back(std::move(win_pref_provider));
 #else
     provider_list->push_back(std::make_unique<ExternalProviderImpl>(

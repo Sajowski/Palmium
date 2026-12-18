@@ -1,0 +1,823 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="vi">
+<translation id="1006344083777662909">Bạn đang chia sẻ thẻ này với Tìm kiếm</translation>
+<translation id="1026101648481255140">Tiếp tục cài đặt</translation>
+<translation id="1029669172902658969">Chạy lại để cập nhật &amp;ChromiumOS</translation>
+<translation id="1212342684164393946">Palmium khuyên bạn nên xem xét tiện ích này</translation>
+<translation id="30572319798677473">Khi một trang web yêu cầu tải trước các đường liên kết trên trang ở chế độ riêng tư, Palmium sẽ sử dụng các máy chủ của Google. Điều này giúp ẩn danh tính của bạn khỏi trang web được tải trước, nhưng Google sẽ biết những trang web được tải trước.</translation>
+<translation id="1065672644894730302">Không thể đọc tùy chọn của bạn. Một số tính năng có thể không khả dụng và các thay đổi đối với tùy chọn sẽ không được lưu.</translation>
+<translation id="8862444232193894917">Cha mẹ bạn đã tắt tuỳ chọn "Quyền của các trang web, ứng dụng và tiện ích" đối với Palmium</translation>
+<translation id="3335204906557594186">Palmium cần có quyền truy cập vào mạng cục bộ của bạn để tìm và sử dụng thiết bị ở gần</translation>
+<translation id="2244894202325270176">Để tìm kiếm một tính năng hoặc tiện ích cụ thể của Palmium, hãy nhập lối tắt của tính năng hoặc tiện ích đó vào thanh địa chỉ, sau đó nhấn phím bạn chọn trên bàn phím</translation>
+<translation id="5861852787073550258">Hiện tính năng tìm kiếm bằng Palmium trên khay hệ thống và bật phím tắt</translation>
+<translation id="3862332126513602992">Palmium muốn xuất các mật khẩu của bạn. Hãy nhập mật khẩu Windows để cho phép thực hiện việc này.</translation>
+<translation id="112640046208448578">Xác định đồ vật hoặc địa điểm, sao chép hoặc dịch văn bản. Khi bạn sử dụng tính năng Tìm kiếm hình ảnh, ảnh chụp màn hình trang sẽ được gửi đến máy chủ. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Để kiểm tra xem mật khẩu của bạn có bị ảnh hưởng bởi các vụ rò rỉ dữ liệu và sự cố bảo mật khác hay không, hãy <ph name="BEGIN_LINK" />đăng nhập vào Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Quản trị viên yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật này. Có cửa sổ ẩn danh hoặc cửa sổ biệt lập đang mở. Cửa sổ ẩn danh hoặc cửa sổ biệt lập sẽ không mở lại sau khi bạn chạy lại.}other{Quản trị viên yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật này. Có # cửa sổ ẩn danh và cửa sổ biệt lập đang mở trên các hồ sơ. Những cửa sổ này sẽ không mở lại sau khi bạn chạy lại.}}</translation>
+<translation id="730909258670031082">Nhấp vào trình đơn Palmium</translation>
+<translation id="1157985233335035034">Ngôn ngữ gần đây</translation>
+<translation id="1184145431117212167">Không cài đặt được vì phiên bản Windows bạn đang sử dụng chưa được hỗ trợ.</translation>
+<translation id="1049718968647108359">Giới thiệu về Palmium</translation>
+<translation id="798942346149724070">Nhận thông báo theo dõi giá từ Palmium trên điện thoại</translation>
+<translation id="1203500561924088507">Cảm ơn bạn đã cài đặt. Bạn phải khởi động lại trình duyệt trước khi sử dụng <ph name="BUNDLE_NAME" />.</translation>
+<translation id="1208896746806402915">Biểu tượng mới, lối tắt không đổi: Nhấp vào biểu tượng này để đặt câu hỏi trong khi duyệt web bằng Tìm kiếm trong bảng điều khiển bên.</translation>
+<translation id="1232234696885483911">Khi bạn mở tính năng Tìm kiếm hình ảnh, thì tiêu đề, URL và nội dung của trang, bao gồm cả tệp PDF, sẽ được tự động gửi đến máy chủ. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Khi đăng nhập, bạn có thể sử dụng mật khẩu và nhiều nội dung khác từ Tài khoản Google của mình trong Palmium. Để thay đổi chế độ cài đặt này, hãy chuyển đến phần "Tài khoản của bạn trong Palmium".</translation>
+<translation id="8666847504472159798">Hiện Gemini trong Palmium trên thanh trình đơn của máy Mac</translation>
+<translation id="7436873351472871881">Để chọn một phần màn hình trong Gemini trong Palmium, hãy dùng phím tắt.</translation>
+<translation id="4750865994508677323">Mặc dù thẻ này không hoạt động nhưng bộ nhớ đã được giải phóng để giúp Palmium luôn hoạt động nhanh. Bạn có thể chọn luôn loại trừ trang web này khỏi trạng thái không hoạt động.</translation>
+<translation id="7653218612663713903">Palmium đã chặn tệp tải xuống này vì đây là tệp nguy hiểm</translation>
+<translation id="6962919913588330171">Khi đăng nhập vào các dịch vụ của Google như Gmail hoặc YouTube bằng <ph name="USER_EMAIL" />, bạn có thể tự động được đăng nhập vào Palmium bằng cùng một tài khoản</translation>
+<translation id="1290883685122687410">Lỗi thiết lập: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Nút "Tìm kiếm trong Chrome" trên thanh công cụ vừa có biểu tượng mới. Hãy nhấp vào biểu tượng này để đặt câu hỏi trong khi duyệt web bằng Tìm kiếm trong Chrome.</translation>
+<translation id="4146240425133989113">Thiết lập hồ sơ Palmium mới</translation>
+<translation id="7984507288819656954">Dùng thử với Gemini trong Palmium</translation>
+<translation id="3168013029572869169">Palmium cần có quyền truy cập Bluetooth để tìm 
+ các thiết bị Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Đăng nhập vào Palmium trên điện thoại</translation>
+<translation id="1330562121671411446">Phát hiện ngôn ngữ</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Chế độ Bảo vệ nâng cao yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. Có cửa sổ ẩn danh hoặc cửa sổ biệt lập đang mở. Cửa sổ ẩn danh hoặc cửa sổ biệt lập sẽ không mở lại sau khi bạn chạy lại.}other{Chế độ Bảo vệ nâng cao yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. Có # cửa sổ ẩn danh và cửa sổ biệt lập đang mở trên các hồ sơ. Những cửa sổ này sẽ không mở lại sau khi bạn chạy lại.}}</translation>
+<translation id="1345251407431278948">Đã ghim! Bạn có thể nhấn vào nút mới trên thanh công cụ để truy cập lại vào tính năng Tìm kiếm hình ảnh</translation>
+<translation id="1383876407941801731">Tìm kiếm</translation>
+<translation id="141901961143729572">Chia sẻ suy nghĩ của bạn</translation>
+<translation id="5839584811397946618">Để chia sẻ cửa sổ, hãy cho phép Palmium ghi màn hình trong phần Cài đặt hệ thống.</translation>
+<translation id="1478370723027452770">Nhận trợ giúp về Chrome for Testing</translation>
+<translation id="3152048277597403385">Để sử dụng thông tin đã lưu và nhiều dữ liệu khác trên <ph name="DEVICE" />, hãy đăng nhập vào Palmium</translation>
+<translation id="1497802159252041924">Lỗi cài đặt: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Trang này được bảo vệ</translation>
+<translation id="8432550259098780043">Chia sẻ một thẻ Palmium</translation>
+<translation id="9156870081198575192">Đăng nhập vào Palmium</translation>
+<translation id="1547469039832541117">Kết thúc tác vụ được làm nổi bật.</translation>
+<translation id="5948154267086811356">Ghim Palmium</translation>
+<translation id="1572572333538561328">Mở lại Chế độ AI của Tìm kiếm</translation>
+<translation id="2731484147516183917">Công cụ đảm bảo an toàn của Palmium</translation>
+<translation id="7163305647199462649">Palmium muốn xoá dữ liệu của bạn trong Trình quản lý mật khẩu. Nhập mật khẩu Windows của bạn để cho phép việc này.</translation>
+<translation id="4772778110901011756">Khi bạn tắt chế độ cài đặt này, Palmium sẽ xoá các mô hình AI trên thiết bị và không tải các mô hình đó xuống nữa. Một số trang web và tính năng của Palmium có thể không hoạt động.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Quản trị viên của bạn yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật}=1{Quản trị viên của bạn yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. Cửa sổ ẩn danh của bạn sẽ không mở lại.}other{Quản trị viên của bạn yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. # cửa sổ ẩn danh của bạn sẽ không mở lại.}}</translation>
+<translation id="7688435517613930121">Xem các chế độ kiểm soát quan trọng đối với quyền riêng tư và tính bảo mật trong Palmium</translation>
+<translation id="1640672724030957280">Đang tải xuống...</translation>
+<translation id="1648201623125974721">Biểu tượng mới, lối tắt không đổi: Nhấp vào biểu tượng này để đặt câu hỏi trong khi duyệt web bằng tính năng Thao tác theo ngữ cảnh.</translation>
+<translation id="1665602916345474427">Đã đăng nhập bằng tài khoản <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, gói thành viên. Mở trình đơn tài khoản</translation>
+<translation id="5183984802863888534">Bạn có thể sử dụng Palmium mỗi khi bạn nhấp vào đường liên kết trong thư/tin nhắn, tài liệu và các ứng dụng khác. Palmium cũng sẽ được ghim vào thanh tác vụ.</translation>
+<translation id="1709772298389099340">Cung cấp đặc quyền cấp cao cho <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">Thao tác này sẽ cho phép bạn chọn trong số các thiết bị có sẵn và hiển thị nội dung trên các thiết bị đó.</translation>
+<translation id="8266804678239545063">Palmium sắp xoá dữ liệu duyệt web</translation>
+<translation id="4554501844800217359">Palmium sẽ cố gắng nâng các hình thức chuyển hướng lên giao thức HTTPS</translation>
+<translation id="453292708136003964">Đã xóa dữ liệu Palmium</translation>
+<translation id="4730990582465834381">Palmium sẽ khởi động lại sau <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Khi không có giao thức HTTPS, Palmium sẽ sử dụng kết nối không an toàn mà không cảnh báo bạn</translation>
+<translation id="4989543864136317270">Cho phép Palmium chạy dưới nền</translation>
+<translation id="553361173306834566">Bạn có thể xoá các mô hình này bất cứ lúc nào. Palmium có thể tự động tải các mô hình này xuống lại khi một trang web hoặc tính năng cần đến.</translation>
+<translation id="7655694775332965131">Nhấp vào <ph name="BEGIN_BOLD" />Có<ph name="END_BOLD" /> trong thông báo của Windows để ghim Palmium vào thanh tác vụ giúp truy cập nhanh.</translation>
+<translation id="1961403768954973674">Cài đặt lại Palmium</translation>
+<translation id="3853505549439010128">Tận hưởng các tính năng an toàn tốt nhất của Palmium mọi lúc, mọi nơi nhờ ứng dụng Palmium trên điện thoại</translation>
+<translation id="5335819824434191622">Palmium đang cố gắng <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> đã đăng nhập. Để tách biệt hoạt động duyệt web của bạn, hãy đăng nhập vào Palmium bằng hồ sơ của riêng bạn qua địa chỉ <ph name="USER_EMAIL_ADDRESS" />. Bạn cũng có thể sử dụng các tiện ích và nhiều nội dung khác trên <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">Lần tới, khi mở Palmium trên <ph name="DEVICE_TYPE" />, bạn sẽ thấy lời nhắc sử dụng Trình quản lý mật khẩu của Google.</translation>
+<translation id="8357731539021632185">Để luôn có thể quay lại các trang web bạn đã đánh dấu trang, hãy quét mã QR bằng camera trên điện thoại để đăng nhập vào Palmium.</translation>
+<translation id="1838374766361614909">Xóa tìm kiếm</translation>
+<translation id="7597825297141495181">Để xoá dữ liệu duyệt web chỉ trên thiết bị này mà không xoá trong Tài khoản Google, hãy <ph name="BEGIN_LINK" />đăng xuất khỏi Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Tải Palmium xuống điện thoại để mở hoặc tạo nhóm thẻ mới trong khi di chuyển.</translation>
+<translation id="1858576284142106424">Đóng Chế độ AI của Tìm kiếm</translation>
+<translation id="1862852878885210965">Tìm kiếm bằng tính năng Tìm kiếm hình ảnh</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> đã đăng nhập. Để tách biệt hoạt động duyệt web của bạn, hãy đăng nhập vào Palmium bằng hồ sơ của riêng bạn qua địa chỉ <ph name="USER_EMAIL_ADDRESS" />. Bạn cũng có thể sử dụng dấu trang và nhiều dữ liệu khác trên <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731"><ph name="DEVICE_TYPE" /> của bạn đã cập nhật</translation>
+<translation id="1880495786739455486">Bạn có thể mở lại Tìm kiếm trong bảng điều khiển bên để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="1880677175115548835">Chọn văn bản</translation>
+<translation id="188102464690227119">Nút "Tìm kiếm trong bảng điều khiển bên" trên thanh công cụ vừa có biểu tượng mới. Hãy nhấp vào biểu tượng này để đặt câu hỏi trong khi duyệt web bằng Tìm kiếm trong bảng điều khiển bên.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> – Bạn đang chia sẻ thẻ này với Tìm kiếm</translation>
+<translation id="45725385048793062">Palmium sẽ tiết kiệm pin bằng cách hạn chế hoạt động trong nền và hiệu ứng hình ảnh, chẳng hạn như hiệu ứng cuộn mượt mà và tốc độ khung hình của video. <ph name="BEGIN_LINK" />Tìm hiểu thêm về Trình tiết kiệm pin<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Dịch vụ Trình cập nhật Palmium</translation>
+<translation id="8461448267830941433">Palmium không phản hồi. Chạy lại ngay bây giờ?</translation>
+<translation id="5238378406175795666">Tổ chức <ph name="MANAGER" /> của bạn yêu cầu bạn đăng nhập vào Palmium</translation>
+<translation id="193439633299369377">ChromiumOS cần được khởi động lại để áp dụng bản cập nhật.</translation>
+<translation id="4090789713002558959">Palmium đã chặn tệp tải xuống này vì loại tệp này ít được tải xuống và có thể nguy hiểm</translation>
+<translation id="992271353824719123">Palmium không thể xác định hoặc đặt trình duyệt mặc định</translation>
+<translation id="197326043290947695">Duyệt web thông minh hơn với tính năng Tìm kiếm hình ảnh</translation>
+<translation id="616294648674050398">Tìm hiểu lý do Palmium chặn một số tệp, mở trong thẻ mới</translation>
+<translation id="7438164279072543094">Dịch vụ này giúp cập nhật phần mềm Palmium của bạn. Nếu dịch vụ này bị vô hiệu hoá hoặc bị dừng, phần mềm Palmium của bạn sẽ không được cập nhật. Điều này có nghĩa là lỗ hổng bảo mật phát sinh sẽ không thể khắc phục được và các tính năng có thể không hoạt động. Dịch vụ này sẽ tự gỡ cài đặt khi không được phần mềm Palmium nào dùng.</translation>
+<translation id="2896659996514315043">Thao tác này sẽ xóa 1 mục khỏi thiết bị này. Để truy xuất dữ liệu của bạn sau, hãy đăng nhập vào Palmium dưới dạng <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Không cài đặt được. Vui lòng thử lại.</translation>
+<translation id="2039417478970545937">Cài đặt.</translation>
+<translation id="6690587196086001987">Chọn xem có bao gồm nhật ký duyệt web trên Palmium hay không để mang lại trải nghiệm phù hợp hơn trong các dịch vụ của Google</translation>
+<translation id="908844380438849716">Tích hợp sẵn trong Palmium để giúp bạn tạo, lưu và tự động điền mật khẩu mạnh. Thêm lối tắt để dễ dàng truy cập.</translation>
+<translation id="7185146601191758335">Nhấp vào nút Tuỳ chỉnh Palmium trên trang Thẻ mới để mang lại giao diện mới cho Palmium</translation>
+<translation id="6299294193216325644">Palmium đã chặn tệp tải xuống này vì tệp này chứa nội dung lừa đảo và có thể thực hiện các thay đổi không mong muốn đối với thiết bị của bạn</translation>
+<translation id="4675706238844233962">Lần tới, khi mở Palmium iOS, bạn sẽ thấy lời nhắc dùng thử <ph name="FEATURE_NAME" />.</translation>
+<translation id="568391022148719943">Mật khẩu và các dữ liệu khác trên Palmium mà bạn đã lưu trong Tài khoản Google của mình sẽ bị xoá khỏi thiết bị này. Để tiếp tục sử dụng các dữ liệu đó trong Palmium, hãy đăng nhập lại.</translation>
+<translation id="2043426085014798530">Bạn có thể chuyển sang phiên bản Gemini vốn được liên kết với Tài khoản Google của bạn và không do <ph name="DOMAIN" /> quản lý. Để chuyển đổi, bạn cần chạy lại Palmium.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Tổ chức của bạn sẽ tự động xoá dữ liệu duyệt web sau 1 phút bạn không dùng đến Palmium. Dữ liệu này có thể bao gồm nhật ký, nội dung tự động điền và tệp đã tải xuống. Các thẻ sẽ vẫn mở.}other{Tổ chức của bạn sẽ tự động xoá dữ liệu duyệt web sau # phút bạn không dùng đến Palmium. Dữ liệu này có thể bao gồm nhật ký, nội dung tự động điền và tệp đã tải xuống. Các thẻ sẽ vẫn mở.}}</translation>
+<translation id="2126108037660393668">Không xác minh được tệp tải xuống.</translation>
+<translation id="2135919691573380097">Báo cáo trang web này</translation>
+<translation id="2137162749895930932">Đóng màn hình dịch</translation>
+<translation id="2147218225094845757">Ẩn bảng điều khiển bên</translation>
+<translation id="7963575734250491182">Palmium đã chặn tệp tải xuống này vì trang web không sử dụng kết nối an toàn và tệp có thể đã bị can thiệp</translation>
+<translation id="2170098639895543546">Chọn nội dung bất kỳ trên trang</translation>
+<translation id="4624697697132223527">Tùy chỉnh Palmium</translation>
+<translation id="2174917724755363426">Chưa cài đặt xong. Bạn có chắc chắn muốn huỷ không?</translation>
+<translation id="8107752888237638984">Palmium – Đăng nhập vào mạng – <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Lỗi khi kiểm tra bản cập nhật: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Khi sử dụng cùng một tài khoản trong Palmium trên mọi thiết bị, bạn có thể truy cập vào nhiều dữ liệu của mình hơn và tiếp tục ngay tại nơi bạn đã dừng lại.</translation>
+<translation id="3465266614541325031">Xoá tài khoản khỏi Palmium</translation>
+<translation id="2199625713624030299">Đóng Tìm kiếm trong Chrome</translation>
+<translation id="3783315973609502830">Cô lập Palmium khỏi các ứng dụng khác</translation>
+<translation id="3872017341665317285">An toàn hơn khi di chuyển nhờ tính năng Duyệt web an toàn có tăng cường bảo vệ trên Palmium cho iOS</translation>
+<translation id="6653303899121853696">Đây là trang web nguy hiểm. Palmium đã xoá quyền thông báo.</translation>
+<translation id="2236949375853147973">Hoạt động của tôi</translation>
+<translation id="3612059984618432760">Để sử dụng địa chỉ và các dữ liệu khác trên mọi thiết bị của bạn, hãy đăng nhập vào Palmium. Địa chỉ này sẽ được lưu trong Tài khoản Google của bạn sau khi bạn đăng nhập.</translation>
+<translation id="5473874153454040486">Kỹ năng trong Palmium</translation>
+<translation id="2283803047247799269">Tìm kiếm thẻ này bằng tính năng Tìm kiếm hình ảnh</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium đề xuất tạm dừng thẻ làm chậm trình duyệt của bạn}other{Palmium đề xuất tạm dừng các thẻ làm chậm trình duyệt của bạn}}</translation>
+<translation id="2307973900865360088">Ghim vào thanh Dock</translation>
+<translation id="8108987106557374138">Kiểm tra đối chiếu các URL với danh sách trang web không an toàn được lưu trữ trong Palmium. Nếu một trang web cố ăn cắp mật khẩu của bạn hoặc nếu bạn tải một tệp gây hại xuống, thì Chrome cũng có thể gửi các URL đến tính năng Duyệt web an toàn, bao gồm cả các đoạn nội dung trên trang.</translation>
+<translation id="2356070529366658676">Yêu cầu</translation>
+<translation id="2359808026110333948">Tiếp tục</translation>
+<translation id="2026834574071173464">Tiện ích "<ph name="EXTENSION_NAME" />" muốn bạn đăng nhập vào Palmium</translation>
+<translation id="5773971577583472002">Tắt Palmium đối với các ứng dụng chạy trong nền</translation>
+<translation id="5126136205991240824">Để sử dụng tiện ích này bằng tài khoản <ph name="USER_EMAIL_ADDRESS" />, hãy đăng nhập vào Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Một hoặc nhiều tiện ích Palmium đã truy cập vào 1 thiết bị HID}=1{Một hoặc nhiều tiện ích Palmium đang truy cập vào 1 thiết bị HID}other{Một hoặc nhiều tiện ích Palmium đang truy cập vào # thiết bị HID}}</translation>
+<translation id="8309019375005771575">Palmium cần có quyền truy cập máy ảnh và micrô đối với trang web này</translation>
+<translation id="2403703063067034158">Lỗi khi khởi động: một phiên bản thiết lập khác đang chạy, vui lòng thử lại sau.</translation>
+<translation id="2239179777400912011">Mang theo các tính năng an toàn của Palmium mọi lúc, mọi nơi nhờ ứng dụng Palmium trên <ph name="DEVICE_TYPE" /></translation>
+<translation id="4349028442332566577">Mở đường liên kết trong Palmium từ ứng dụng bất kỳ và giữ cho trình duyệt luôn xuất hiện trên thanh tác vụ</translation>
+<translation id="5475772761858088798">Nhấp vào nút Tóm tắt để chia sẻ tài liệu này với Gemini trong Palmium nhằm xem nhanh nội dung tổng quan và đặt các câu hỏi nối tiếp</translation>
+<translation id="8091331066662672906">Với <ph name="BEGIN_LINK" />các công cụ của Palmium<ph name="END_LINK" />, bạn có thể duyệt web an toàn và luôn nắm quyền kiểm soát</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> đã đăng nhập. Để tách biệt hoạt động duyệt web của bạn, hãy đăng nhập vào Palmium bằng hồ sơ của riêng bạn qua địa chỉ <ph name="USER_EMAIL_ADDRESS" />. Bạn cũng có thể sử dụng mật khẩu và nhiều dữ liệu khác trên mọi thiết bị của mình.</translation>
+<translation id="7963719428526719510">Để sử dụng mật khẩu đã lưu trên các thiết bị, hãy quét mã QR bằng camera trên điện thoại để đăng nhập vào Palmium.</translation>
+<translation id="2451727308784734061">Sử dụng lối tắt để nhanh chóng truy cập vào Trình quản lý mật khẩu. Bạn có thể di chuyển lối tắt đến màn hình chính hoặc trình chạy ứng dụng của máy tính.</translation>
+<translation id="2388018132715599552">Palmium sắp đóng</translation>
+<translation id="6461397821597508176">Trong Palmium</translation>
+<translation id="2485422356828889247">Gỡ cài đặt</translation>
+<translation id="2513154137948333830">Yêu cầu khởi động lại: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">tổ chức của bạn</translation>
+<translation id="2542968102051442371">Chọn văn bản bằng tính năng Tìm kiếm hình ảnh</translation>
+<translation id="8157532219578165114">Palmium đang cố gắng thay thế các mật khẩu hiện tại. Nhập mật khẩu Windows của bạn để cho phép việc này.</translation>
+<translation id="3420073500580827974">Trình trợ giúp của Palmium</translation>
+<translation id="2575822587468774919">Chọn nội dung bạn muốn tìm bằng tính năng Tìm kiếm hình ảnh</translation>
+<translation id="1575348754368353723">Để sử dụng mật khẩu và các dữ liệu khác trên mọi thiết bị của bạn, hãy đăng nhập vào Palmium</translation>
+<translation id="5485505622354359202">Quét mã QR bằng điện thoại để tải Palmium xuống rồi đăng nhập vào Tài khoản Google của bạn.</translation>
+<translation id="8957560572641711724">để tìm kiếm bằng Palmium.</translation>
+<translation id="4972278293435418914">Tiếp tục sử dụng Palmium</translation>
+<translation id="259935314519650377">Không thể lưu trình cài đặt đã tải xuống vào bộ nhớ đệm. Lỗi: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Hệ thống</translation>
+<translation id="7658863740940627836">Tổ chức của bạn có thể xem và quản lý dữ liệu duyệt web (chẳng hạn như dấu trang, nhật ký và mật khẩu). Tổ chức không thể xem dữ liệu duyệt web trong các hồ sơ Palmium khác</translation>
+<translation id="85141688877370772">Xác minh danh tính của bạn để sử dụng và lưu dữ liệu Palmium trong tài khoản <ph name="ACCOUNT_EMAIL" /> của bạn</translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Chế độ Bảo vệ nâng cao yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật}=1{Chế độ Bảo vệ nâng cao yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. Cửa sổ ẩn danh của bạn sẽ không mở lại.}other{Chế độ Bảo vệ nâng cao yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. # cửa sổ ẩn danh của bạn sẽ không mở lại.}}</translation>
+<translation id="4552382086660332825">Khởi động Palmium</translation>
+<translation id="5000122221104477668">Đã xảy ra lỗi hệ điều hành khi cài đặt. Hãy tải xuống Palmium lại lần nữa.</translation>
+<translation id="8114423324939697181">Dễ dàng truy cập để sử dụng Gemini trong Palmium trên thiết bị của bạn, ngay cả khi Palmium đang ở trạng thái thu nhỏ.</translation>
+<translation id="7411319795955704904">Thẻ Palmium</translation>
+<translation id="5537563141121264002">Để bảo mật hơn, Palmium sẽ mã hóa dữ liệu của bạn.</translation>
+<translation id="1554844167207961418">Để sử dụng mật khẩu, dấu trang và các dữ liệu khác trên mọi thiết bị của bạn, hãy đăng nhập vào Palmium</translation>
+<translation id="2738871930057338499">Không thể kết nối với Internet. HTTP 403 bị cấm. Vui lòng kiểm tra cấu hình proxy.</translation>
+<translation id="2753623023919742414">Nhấp để tìm</translation>
+<translation id="5938092773438774340">Đặt Palmium làm trình xem PDF mặc định</translation>
+<translation id="2250543796943018473">Tiện ích này chứa phần mềm độc hại và không an toàn. Hãy xoá khỏi Palmium để tiện ích này không thể xem và thay đổi dữ liệu của bạn (bao gồm cả thông tin cá nhân) trên các trang web bạn truy cập nữa.</translation>
+<translation id="2799223571221894425">Chạy lại</translation>
+<translation id="8048130832078713040">Palmium của bạn</translation>
+<translation id="2816462166102338036">Sử dụng tính năng Tìm kiếm hình ảnh để tìm kiếm video này</translation>
+<translation id="2461825800316126802">Cảnh báo: Palmium không thể ngăn các tiện ích ghi lại nhật ký duyệt web của bạn. Để tắt tiện ích này trong Chế độ biệt lập, hãy bỏ chọn mục này.</translation>
+<translation id="2841525013647267359">Dịch từ</translation>
+<translation id="2846251086934905009">Lỗi cài đặt: Chưa hoàn tất trình cài đặt. Hoạt động cài đặt đã bị huỷ.</translation>
+<translation id="5961794935730389610">Giúp bạn an toàn trên Chrome và có thể dùng để cải thiện mức độ bảo mật cho bạn trong các ứng dụng khác của Google sau khi đăng nhập</translation>
+<translation id="2885378588091291677">Trình quản lý tác vụ</translation>
+<translation id="7563184616512765925">Giới thiệu về &amp;Palmium</translation>
+<translation id="2915996080311180594">Khởi động lại sau</translation>
+<translation id="376476821935849894">Dữ liệu của bạn được mã hoá bằng cụm mật khẩu. Nhập cụm mật khẩu để sử dụng và lưu dữ liệu trên Palmium vào Tài khoản Google của bạn.</translation>
+<translation id="2945997411976714835">Lỗi cài đặt: Trình cài đặt không thể bắt đầu quá trình.</translation>
+<translation id="7437516810909560508">Đăng nhập vào các trang web nhanh hơn bằng mật khẩu đã lưu cho Palmium trên iOS</translation>
+<translation id="2962881353230064314">Tổ chức bạn quản lý Palmium</translation>
+<translation id="7830813792418009722">Palmium đã được cập nhật</translation>
+<translation id="7549285077705808153">Nếu một trang web cố ăn cắp mật khẩu của bạn hoặc nếu bạn tải một tệp gây hại xuống, thì Palmium cũng có thể gửi các URL đến tính năng Duyệt web an toàn, bao gồm cả các đoạn nội dung trên trang</translation>
+<translation id="2336245069466860431">Đăng nhập vào Palmium để an toàn hơn trên mạng nhờ các lựa chọn của cha mẹ bạn</translation>
+<translation id="2550546239153425738">Bảo vệ bộ nhớ của Palmium khỏi các ứng dụng khác trên máy tính của bạn.</translation>
+<translation id="3003694935412297923">Tất cả tác vụ</translation>
+<translation id="5375047435208650017">{count,plural, =1{Palmium cần xác minh danh tính của bạn thì mới có thể lưu một số dữ liệu vào Tài khoản Google và cho phép bạn sử dụng dữ liệu đó trên tất cả các thiết bị. Nếu bạn đăng xuất ngay, dữ liệu này (1 mục) sẽ bị xoá.}other{Palmium cần xác minh danh tính của bạn thì mới có thể lưu một số dữ liệu vào Tài khoản Google và cho phép bạn sử dụng dữ liệu đó trên tất cả các thiết bị. Nếu bạn đăng xuất ngay, dữ liệu này ({count}) sẽ bị xoá.}}</translation>
+<translation id="4430432349883894505">Mở <ph name="URL" /> trong một thẻ mới trên Palmium.</translation>
+<translation id="4296053400819857447">Để sử dụng tiện ích và nhiều dữ liệu khác trên mọi thiết bị của bạn, hãy đăng nhập vào Palmium</translation>
+<translation id="9069070985465476856">Đang thêm vào Palmium...</translation>
+<translation id="3038232873781883849">Đang chờ cài đặt...</translation>
+<translation id="3045032126857188731">Ngôn ngữ dịch: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Đóng hộp thoại phản hồi</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> đã đăng nhập. Để tách biệt hoạt động duyệt web của bạn, hãy đăng nhập vào Palmium bằng hồ sơ của riêng bạn qua địa chỉ <ph name="USER_EMAIL_ADDRESS" />. Bạn cũng có thể sử dụng danh sách đọc và nhiều nội dung khác trên <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Các hồ sơ khác trên Palmium</translation>
+<translation id="1242480846405860334">Tiện ích là các phần bổ sung giúp bạn tuỳ chỉnh Palmium. Từ sắp xếp khoa học đến đơn giản hoá các công việc hằng ngày, tiện ích giúp bạn biến Palmium thành trình duyệt của riêng mình.</translation>
+<translation id="7242944517223596276">Giúp cải thiện Palmium bằng cách gửi báo cáo sự cố và <ph name="UMA_LINK" /> tới Google</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Một hoặc nhiều tiện ích Palmium đã truy cập vào 1 thiết bị USB}=1{Một hoặc nhiều tiện ích Palmium đang truy cập vào 1 thiết bị USB}other{Một hoặc nhiều tiện ích Palmium đang truy cập vào # thiết bị USB}}</translation>
+<translation id="5339430930115142959">Để sử dụng danh sách đọc và nhiều dữ liệu khác trên <ph name="DEVICE" />, hãy đăng nhập vào Palmium</translation>
+<translation id="6889775533171696129">Nhật ký duyệt web trên Palmium</translation>
+<translation id="5187795071973219862">Trình cài đặt không thể giải nén tệp lưu trữ. Hãy tải xuống Palmium lại lần nữa.</translation>
+<translation id="310459126943037700">Chưa thể kết thúc nhiệm vụ.</translation>
+<translation id="7399470163687276553">Đồng bộ hoá hoàn toàn mật khẩu, dấu trang và nhật ký trên các thiết bị. Dễ dàng sử dụng các tính năng bạn quen thuộc và yêu thích bằng cách cập nhật trình duyệt mặc định thành Palmium.</translation>
+<translation id="4952429329034228513">Palmium đang sử dụng micrô của bạn.</translation>
+<translation id="3137969841538672700">Kéo để tìm</translation>
+<translation id="2652050825147322636">Thẻ này đang sử dụng thêm tài nguyên. Để cải thiện hiệu suất, hãy cho phép Palmium dừng hoạt động của thẻ này.</translation>
+<translation id="1744320842253034005">Để chia sẻ màn hình, hãy cho phép Palmium ghi màn hình trong phần Cài đặt hệ thống</translation>
+<translation id="906892221427279005">Chạy lại Palmium</translation>
+<translation id="3161522574479303604">Tất cả ngôn ngữ</translation>
+<translation id="5684611147227632156">Mở đường liên kết trong cửa sổ ẩn danh của Palmium</translation>
+<translation id="3183555099201190073">Truy cập Tìm kiếm từ thẻ bất kỳ</translation>
+<translation id="8211783566608406002">Tùy chỉnh hồ sơ mới của bạn trên Palmium</translation>
+<translation id="4833788557244961824">Bạn có thể tiếp tục trò chuyện với Chế độ AI mà không cần chuyển đổi giữa các thẻ. Để bắt đầu, hãy đăng nhập vào Palmium. Bạn cũng có thể sử dụng mật khẩu và nhiều dữ liệu khác trên mọi thiết bị của mình.</translation>
+<translation id="9057708113965048623">Sau đó, Palmium có thể hỏi xem bạn có muốn sử dụng thông tin đã lưu để tự động điền vào biểu mẫu hay không</translation>
+<translation id="1458607819314630043">Palmium không thể đọc và ghi vào thư mục dữ liệu:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Để sử dụng tiện ích và nhiều dữ liệu khác trên <ph name="DEVICE" />, hãy đăng nhập vào Palmium</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Đã có bản cập nhật Palmium mới và bản cập nhật này sẽ áp dụng ngay khi bạn chạy lại Palmium. Cửa sổ biệt lập của bạn sẽ không mở lại.}other{Đã có bản cập nhật Palmium mới và bản cập nhật này sẽ áp dụng ngay khi bạn chạy lại Palmium. # cửa sổ biệt lập của bạn sẽ không mở lại.}}</translation>
+<translation id="3286538390144397061">Khởi động lại Ngay bây giờ</translation>
+<translation id="5689560907966713625">Khóa API của Google bị thiếu. Một số chức năng của Palmium sẽ bị tắt.</translation>
+<translation id="8045706734604709639">Tiếp tục chạy các ứng dụng dưới nền khi Palmium bị đóng</translation>
+<translation id="5708482748810004241">Palmium sẽ cảnh báo bạn trước khi tải trang web bằng kết nối không an toàn</translation>
+<translation id="3352986031709923790">góc trên cùng bên phải của khu vực tìm kiếm: <ph name="RIGHT" />% từ bên phải sang, <ph name="TOP" />% từ trên cùng xuống</translation>
+<translation id="8371249343834135171">Dữ liệu Palmium trong tài khoản của bạn</translation>
+<translation id="4683147183249363260">Sử dụng mật khẩu của bạn với Palmium trên điện thoại</translation>
+<translation id="3387527074123400161">ChromiumOS</translation>
+<translation id="4844651274121304647">Chuyển sang hồ sơ hiện có trên Palmium?</translation>
+<translation id="3412460710772753638">Trong Trình quản lý mật khẩu trên thiết bị này</translation>
+<translation id="1333095197731121321">Để sử dụng dấu trang và nhiều dữ liệu khác trên <ph name="DEVICE" />, hãy đăng nhập vào Palmium</translation>
+<translation id="3438772217992559640">Tìm kiếm thẻ này bằng tính năng Tìm kiếm hình ảnh</translation>
+<translation id="2918910015954873935">Mở rộng phạm vi của tính năng Duyệt web an toàn có tăng cường bảo vệ với Palmium trên điện thoại</translation>
+<translation id="1022416759872968143">Đang tuỳ chỉnh Palmium cho phù hợp với bạn...</translation>
+<translation id="6122835720162939453">Thao tác này sẽ xóa <ph name="ITEMS_COUNT" /> mục khỏi thiết bị này. Để truy xuất dữ liệu của bạn sau, hãy đăng nhập vào Palmium dưới dạng <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699">Phím tắt <ph name="SHORTCUT" /> có thể giúp chuyển đổi giữa các hồ sơ trên Palmium</translation>
+<translation id="2189224521941278934">Hãy đóng tất cả cửa sổ Palmium và thử lại.</translation>
+<translation id="6366485004461902914">Để chia sẻ cửa sổ, hãy cho phép Palmium ghi màn hình trong phần Cài đặt hệ thống</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> đã đăng nhập.  Để tách biệt hoạt động duyệt web của bạn, hãy đăng nhập vào Palmium bằng hồ sơ của riêng bạn qua địa chỉ <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">Mã QR để tải trình duyệt Palmium xuống thiết bị di động</translation>
+<translation id="1475955140266922866">Để chia sẻ màn hình, hãy cho phép Palmium ghi màn hình trong phần Cài đặt hệ thống.</translation>
+<translation id="3597003331831379823">Không thể chạy quy trình thiết lập bằng đặc quyền cấp cao. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Đăng nhập vào Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Gói thành viên.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Đã có bản cập nhật Palmium mới và bản cập nhật này sẽ áp dụng ngay khi bạn chạy lại Palmium.}=1{Đã có bản cập nhật Palmium mới và bản cập nhật này sẽ áp dụng ngay khi bạn chạy lại Palmium. Cửa sổ ẩn danh của bạn sẽ không mở lại.}other{Đã có bản cập nhật Palmium mới và bản cập nhật này sẽ áp dụng ngay khi bạn chạy lại Palmium. # cửa sổ ẩn danh của bạn sẽ không mở lại.}}</translation>
+<translation id="3667616615096815454">Không thể cài đặt, máy chủ không xác định được ứng dụng.</translation>
+<translation id="2592631185022220603">Sử dụng <ph name="BEGIN_LINK" />cụm mật khẩu của riêng bạn<ph name="END_LINK" /> để mã hoá tất cả dữ liệu Chrome trong Tài khoản Google Các địa chỉ và phương thức thanh toán từ Google Pay sẽ không được mã hoá. Nhật ký duyệt web trên Palmium sẽ không đồng bộ hoá.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Quản trị viên của bạn yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật này}=1{Quản trị viên của bạn yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật này. Cửa sổ ẩn danh của bạn sẽ không mở lại.}other{Quản trị viên của bạn yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật này. # cửa sổ ẩn danh của bạn sẽ không mở lại.}}</translation>
+<translation id="9105329835194926078">Mở đường liên kết trong thẻ mới của Palmium</translation>
+<translation id="1069386781518580628">Liên kết Palmium và các dịch vụ khác của Google cho mục đích cá nhân hoá và các mục đích khác</translation>
+<translation id="3729187154190517324">Mở rộng phạm vi tìm kiếm bằng cách thêm nhiều thẻ, tệp và công cụ bằng nút "Thêm một thẻ và các nội dung khác".</translation>
+<translation id="3751920144677881410">Từ nút "Bảng điều khiển bên của Tìm kiếm" trên thanh công cụ, bạn có thể mở lại bảng điều khiển bên của Tìm kiếm để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="7325647638910334224">Quản lý hồ sơ trên Palmium</translation>
+<translation id="7070318679549502902">Tìm hiểu lý do Palmium chặn một số nội dung tải xuống</translation>
+<translation id="4243883931158755970">Sử dụng bộ nhớ trên thiết bị. Palmium sẽ xoá các mô hình AI không dùng đến sau 45 ngày hoặc khi bộ nhớ sắp hết</translation>
+<translation id="6183691849931238734">Palmium sẽ thông báo cho bạn nếu có vấn đề cần bạn xem xét</translation>
+<translation id="1007177658746978651">Palmium tải trước các trang mà bạn có thể sẽ truy cập để các trang đó tải nhanh hơn khi bạn truy cập</translation>
+<translation id="3810973564298564668">Quản lý</translation>
+<translation id="3350959600560316525">Để sử dụng mật khẩu bạn đã lưu, hãy quét mã QR, tải Palmium dành cho iOS xuống rồi đăng nhập vào Tài khoản Google của bạn</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">Để sử dụng dấu trang và nhiều dữ liệu khác trên mọi thiết bị của bạn, hãy đăng nhập vào Palmium</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Quản trị viên yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật này. Cửa sổ biệt lập của bạn sẽ không mở lại.}other{Quản trị viên yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật này. # cửa sổ biệt lập của bạn sẽ không mở lại.}}</translation>
+<translation id="3885770153807205175">Bộ chọn ngôn ngữ</translation>
+<translation id="5438641917123119957">Tùy chỉnh và kiểm soát Palmium. Bạn cần lưu ý - nhấp để xem thông tin chi tiết.</translation>
+<translation id="3892148308691398805">Sao chép văn bản</translation>
+<translation id="7597124231375932832">Tiện ích này vi phạm chính sách của Cửa hàng Chrome trực tuyến và có thể không an toàn. Hãy xoá khỏi Palmium để tiện ích này không thể xem và thay đổi dữ liệu của bạn (bao gồm cả thông tin cá nhân) trên các trang web bạn truy cập nữa.</translation>
+<translation id="3909954316701345612">Biểu tượng mới, lối tắt không đổi: Nhấp vào biểu tượng này để đặt câu hỏi trong khi duyệt web bằng bảng điều khiển Tìm kiếm.</translation>
+<translation id="3941890832296813527">Lỗi cài đặt: Tên tệp của trình cài đặt không hợp lệ hoặc không được hỗ trợ.</translation>
+<translation id="6934998570581940167">Palmium đang cố gắng sao chép mật khẩu. Hãy nhập mật khẩu Windows của bạn để cho phép việc này.</translation>
+<translation id="6841685446500667235">Để sử dụng thông tin đã lưu và nhiều dữ liệu khác trên mọi thiết bị của bạn, hãy đăng nhập vào Palmium</translation>
+<translation id="4756732825496694392">Trình duyệt được quản lý này có thể sử dụng phiên bản Gemini do <ph name="DOMAIN" /> thiết lập cho công việc. Phiên bản đó có thể tìm thông tin và đưa ra câu trả lời neo bám vào các tệp và dịch vụ của tổ chức. Để chuyển đổi, bạn cần chạy lại Palmium.</translation>
+<translation id="395904275706073188">Không thể đọc các trang được bảo vệ. Hãy thử đọc một trang khác.</translation>
+<translation id="50522737614405408">Tìm hiểu cách Palmium bảo vệ bạn</translation>
+<translation id="3967822245660637423">Đã tải xuống xong</translation>
+<translation id="4041943699064589987">Khi bạn nhập vào thanh địa chỉ hoặc hộp tìm kiếm, Palmium sẽ gửi nội dung bạn nhập đến công cụ tìm kiếm, AI và công cụ hỗ trợ của tổ chức bạn để đưa ra đề xuất.</translation>
+<translation id="3975724895399328945">Giới thiệu về &amp;Google Chrome for Testing</translation>
+<translation id="399788104667917863">Ghim vào thanh công cụ</translation>
+<translation id="4016217212818346953">Giữ an toàn với Trình quản lý mật khẩu</translation>
+<translation id="4022972681110646219">Dịch màn hình</translation>
+<translation id="4023601594785368013">Ngôn ngữ gốc: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Mở đường liên kết trong Palmium từ ứng dụng bất kỳ. Ngoài ra, Palmium sẽ được ghim vào thanh tác vụ để bạn dễ dàng truy cập.</translation>
+<translation id="2199137660439493979">Giúp cải thiện Palmium bằng cách báo cáo <ph name="BEGIN_LINK" />cài đặt hiện tại<ph name="END_LINK" /></translation>
+<translation id="4055805654398742145">Trình quản lý mật khẩu</translation>
+<translation id="4062925381179797083">Nút "Bảng điều khiển Tìm kiếm" trên thanh công cụ vừa có biểu tượng mới. Hãy nhấp vào biểu tượng này để đặt câu hỏi trong khi duyệt web bằng bảng điều khiển Tìm kiếm.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Tổ chức sẽ tự động đóng Palmium sau 1 phút bạn không dùng đến. Dữ liệu duyệt web sẽ bị xoá. Dữ liệu này có thể bao gồm nhật ký, nội dung tự động điền và tệp đã tải xuống.}other{Tổ chức sẽ tự động đóng Palmium sau # phút bạn không dùng đến. Dữ liệu duyệt web sẽ bị xoá. Dữ liệu này có thể bao gồm nhật ký, nội dung tự động điền và tệp đã tải xuống.}}</translation>
+<translation id="2641961338888505895">Chế độ ẩn danh của Palmium</translation>
+<translation id="8716902718265206914">Chuyển đến trang Giới thiệu về Palmium</translation>
+<translation id="3554572761023068435">Tuỳ chỉnh Palmium để mang lại giao diện mới cho trình duyệt</translation>
+<translation id="6941190101307085482">Tuỳ chỉnh Palmium</translation>
+<translation id="4148957013307229264">Đang cài đặt...</translation>
+<translation id="217893966900810684">Cập nhật Palmium để đảm bảo an toàn</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> – Đăng nhập vào mạng – Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> đã đăng nhập. Để tách biệt hoạt động duyệt web của bạn, hãy đăng nhập vào Palmium bằng hồ sơ của riêng bạn qua địa chỉ <ph name="USER_EMAIL_ADDRESS" />. Bạn cũng có thể sử dụng danh sách đọc và nhiều nội dung khác trên mọi thiết bị của mình.</translation>
+<translation id="3059853877264695647">Khám phá các ứng dụng, trò chơi, tiện ích và chủ đề tuyệt vời cho Palmium.</translation>
+<translation id="8686751416993226147">Để sử dụng tiện ích này và các tiện ích khác trên tất cả máy tính của bạn, hãy đăng nhập vào Palmium</translation>
+<translation id="3665214559474788589">Để giúp bạn an toàn hơn trên mạng với các lựa chọn của cha mẹ, hãy chuyển sang hồ sơ Palmium mà bạn đã đăng nhập bằng <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Đang hủy...</translation>
+<translation id="4224210481850767180">Quá trình cài đặt đã bị huỷ.</translation>
+<translation id="227632721731765680">Cảnh báo cho bạn về các trang web nguy hiểm, kể cả trang web mà Google chưa từng biết, bằng cách phân tích nhiều dữ liệu trên các trang web hơn so với chế độ bảo vệ tiêu chuẩn. Bạn có thể chọn bỏ qua cảnh báo của Palmium.</translation>
+<translation id="3586460993310254111">Đăng xuất khỏi Palmium</translation>
+<translation id="7774309839910581890">Nhận trợ giúp về Palmium</translation>
+<translation id="4275788652681621337">Đóng bảng điều khiển bên</translation>
+<translation id="4281844954008187215">Điều khoản dịch vụ</translation>
+<translation id="4943279465965632256">Không thể cài đặt do lỗi chưa xác định. Nếu Palmium hiện đang chạy, hãy đóng Palmium và thử lại.</translation>
+<translation id="8931885680059909919">Xuất mật khẩu từ Palmium</translation>
+<translation id="4304713468139749426">Trình quản lý mật khẩu</translation>
+<translation id="4334241893986177674">Tìm kiếm thông tin trên ảnh chụp màn hình này</translation>
+<translation id="2051286056370035389">Khởi chạy Palmium khi Windows khởi động</translation>
+<translation id="4400772909124543403">Hiện không có bản cập nhật nào</translation>
+<translation id="4091009494289408250">Bạn vẫn muốn thoát khỏi Palmium?</translation>
+<translation id="4413205837991854510">Luôn hiện lối tắt Tìm kiếm hình ảnh</translation>
+<translation id="5300829196783627106">Cho phép Palmium chạy trong nền</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium khuyên bạn nên loại bỏ tiện ích này. <ph name="BEGIN_LINK" />Tìm hiểu thêm về các tiện ích được hỗ trợ<ph name="END_LINK" />}other{Palmium khuyên bạn nên loại bỏ các tiện ích này. <ph name="BEGIN_LINK" />Tìm hiểu thêm về các tiện ích được hỗ trợ<ph name="END_LINK" />.}}</translation>
+<translation id="1730089639661549106">Tùy chỉnh và điều khiển Palmium</translation>
+<translation id="4427306783828095590">Chế độ bảo vệ tăng cường giúp chặn phần mềm độc hại và hành vi lừa đảo hiệu quả hơn</translation>
+<translation id="4434353761996769206">Lỗi trình cài đặt: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> quản lý Palmium</translation>
+<translation id="6032272551790004249">Thêm hồ sơ Palmium</translation>
+<translation id="4447409407328223819">Giới thiệu về Chrome for Testing</translation>
+<translation id="7874088410016171551">Để sử dụng và lưu dữ liệu Palmium trong Tài khoản Google, hãy nhập cụm mật khẩu của bạn</translation>
+<translation id="4493028449971051158">Lỗi khi khởi động: vui lòng chạy trình cài đặt với tư cách quản trị viên.</translation>
+<translation id="4501471624619070934">Không cài đặt được do quyền truy cập bị giới hạn tại quốc gia này.</translation>
+<translation id="731053094999079895">Tiện ích này chưa công bố các phương thức bảo vệ quyền riêng tư, chẳng hạn như cách tiện ích thu thập và sử dụng dữ liệu. Palmium khuyên bạn nên xoá tiện ích này.</translation>
+<translation id="8482300576768671898">Chào mừng bạn đến với Palmium. Cửa sổ trình duyệt mới đã mở ra</translation>
+<translation id="657143840785194846">Palmium cần có quyền tạo bản đồ về các khu vực xung quanh và theo dõi tay bạn</translation>
+<translation id="7180717229705289927">Bạn đã đăng nhập bằng <ph name="USER_EMAIL_ADDRESS" /> trong một hồ sơ Palmium khác</translation>
+<translation id="3376043311072692508">Palmium tải trước các trang để giúp bạn duyệt web và tìm kiếm nhanh hơn. <ph name="BEGIN_LINK" />Tìm hiểu thêm về tính năng tải trước trang<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Cải thiện mức độ an toàn trên mạng cho mọi người khi bạn báo cáo một trang web mà bạn cho là có hại.</translation>
+<translation id="4685167152901227508">Palmium đã chặn tệp tải xuống này do không thể xác minh tệp (vì bạn đã tắt tính năng Duyệt web an toàn)</translation>
+<translation id="837046808146321306">Dùng thử Google Ống kính với Palmium trên điện thoại</translation>
+<translation id="4594305310729380060">Vào Trình quản lý mật khẩu trên thiết bị này</translation>
+<translation id="8531609781506152707">Ứng dụng Palmium</translation>
+<translation id="4598116752460667024">Tìm quy trình bất kỳ trong danh sách.</translation>
+<translation id="4602691126289526388">Dễ dàng đặt câu hỏi trong khi duyệt web bằng Tìm kiếm</translation>
+<translation id="8883519958864278220">Gần được cập nhật! Hãy khởi chạy lại Palmium để hoàn tất cập nhật.</translation>
+<translation id="2652654057922545981">Tăng tốc độ tải trang web bằng công cụ V8 của Palmium nhưng làm giảm khả năng chống lại các cuộc tấn công của Palmium</translation>
+<translation id="5071634228547930914">Mở tính năng Tìm kiếm bằng Palmium</translation>
+<translation id="3156921360899701787">Chia sẻ ảnh chụp màn hình nội dung bên ngoài Palmium, chẳng hạn như các ứng dụng hoặc tệp khác</translation>
+<translation id="7265189865720829226">Hồ sơ Palmium</translation>
+<translation id="1506934227031967323">Cảnh báo: Palmium không thể ngăn các tiện ích ghi lại nhật ký duyệt web của bạn. Để tắt tiện ích này trong chế độ Ẩn danh, hãy bỏ chọn tùy chọn này.</translation>
+<translation id="5339020387324163558">Nếu bạn cũng chia sẻ báo cáo sử dụng của Palmium, thì các báo cáo đó sẽ bao gồm cả những URL bạn truy cập</translation>
+<translation id="4673710618874938871">Đã đăng nhập bằng tài khoản <ph name="USER_NAME" />, gói thành viên. Mở trình đơn tài khoản</translation>
+<translation id="7086592261613625686">Dường như cấu hình này đang được quy trình Palmium khác (<ph name="PROCESS_ID" />) trên máy tính khác (<ph name="HOST_NAME" />) sử dụng. Palmium đã khóa cấu hình này để cấu hình không bị lỗi. Nếu bạn chắc chắn không có quy trình nào khác đang sử dụng cấu hình này, bạn có thể mở khóa cấu hình và chạy lại Palmium.</translation>
+<translation id="4680828127924988555">Huỷ cài đặt</translation>
+<translation id="4897771579543566410">Một số dữ liệu Palmium của bạn chưa được lưu vào Tài khoản Google. Hãy đợi một vài phút trước khi đăng xuất. Nếu bạn đăng xuất ngay, dữ liệu này sẽ bị xoá.</translation>
+<translation id="6248586637307962933">Khi đăng nhập, bạn có thể sử dụng mật khẩu và nhiều nội dung khác từ Tài khoản Google của mình trong Palmium. <ph name="SHORTCUT" /> có thể thay đổi chế độ cài đặt cho các dịch vụ của Google mà bạn sử dụng.</translation>
+<translation id="4997289944109770229">Ai đó trước đây đã đăng nhập vào Palmium trên máy tính này bằng <ph name="ACCOUNT_EMAIL_LAST" />. Vui lòng tạo người dùng Palmium mới để giữ riêng biệt thông tin của bạn.</translation>
+<translation id="4724676981607797757">Không cài đặt được do lỗi giao thức không được hỗ trợ.</translation>
+<translation id="8938444507138936949">Bạn vẫn muốn thoát khỏi Palmium?</translation>
+<translation id="1895086907945363627">Palmium vừa áp dụng một bản cập nhật bảo mật đặc biệt. Vui lòng khởi động lại ngay bây giờ và chúng tôi sẽ khôi phục các thẻ của bạn.</translation>
+<translation id="5053385582857922150">Gần đây bạn không truy cập trang web này. Palmium đã xoá <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> và <ph name="COUNT" /> quyền khác.</translation>
+<translation id="5757212851943526685">Truy cập thêm nhiều thông tin bạn đã lưu trong Palmium</translation>
+<translation id="4328015424016809483">Nếu Gemini trong Palmium đang mở, thì bảng điều khiển bên sẽ vẫn mở khi bạn tạo thẻ mới</translation>
+<translation id="479167709087336770">Dịch vụ này sử dụng cùng một trình kiểm tra chính tả dùng trong Google Tìm kiếm. Thông tin bạn nhập vào trình duyệt sẽ được gửi tới Google. Bạn luôn có thể thay đổi hành động này trong phần cài đặt.</translation>
+<translation id="8298245384002091028">Dùng Palmium mà không cần tài khoản</translation>
+<translation id="8988254613395963981">Quy tắc kết nối để Palmium cho phép lưu lượng truy cập mDNS.</translation>
+<translation id="8437485778839007030">Chạy lại để cập nhật &amp;Palmium</translation>
+<translation id="4918086044614829423">Chấp nhận</translation>
+<translation id="4918844574251943176">Đã sao chép hình ảnh</translation>
+<translation id="5833662412264369132">Để sử dụng danh sách đọc và nhiều dữ liệu khác trên mọi thiết bị của bạn, hãy đăng nhập vào Palmium</translation>
+<translation id="710124261407378233">Palmium đang chạy trong nền.</translation>
+<translation id="6934567985562009988">Nhấp để đóng hộp thoại đăng nhập vào Palmium</translation>
+<translation id="4722808109278964469">Với các hồ sơ trên Palmium, bạn có thể tách biệt mọi nội dung của mình khi dùng trình duyệt này. Hãy tạo hồ sơ cho bạn bè và gia đình hoặc phân tách nội dung công việc với nội dung giải trí.</translation>
+<translation id="786305628139259996">Tài khoản của bạn trong Palmium</translation>
+<translation id="5088350632679445418">Bắt đầu chuỗi mới bằng Tìm kiếm</translation>
+<translation id="3969441003959538528">Palmium cần có quyền theo dõi cử chỉ tay của bạn</translation>
+<translation id="3875192529481659055">Gần đây bạn không truy cập trang web này. Palmium đã xoá <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Đăng nhập vào Palmium</translation>
+<translation id="5174969993834422967">Bạn thường chặn các thông báo. Để trang web này có thể gửi thông báo cho bạn, hãy nhấp vào biểu tượng thông báo ở góc bên phải của thanh vị trí.</translation>
+<translation id="5174983315706567306">Dung lượng ổ đĩa không đủ.</translation>
+<translation id="5184662919967270437">Đang cập nhật thiết bị của bạn</translation>
+<translation id="757144376348739809">Tài khoản Palmium cần được xác thực lại</translation>
+<translation id="5281702434122122863">Đăng xuất khỏi Palmium</translation>
+<translation id="5234764350956374838">Đóng</translation>
+<translation id="5248765037108226189">Bạn có thể mở lại Tìm kiếm trong Chrome để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="6587936506145169787">Mở đường liên kết trong cửa sổ ẩn d&amp;anh của Palmium</translation>
+<translation id="5251599664870628153">Nút "Bảng điều khiển bên của Tìm kiếm" trên thanh công cụ vừa có biểu tượng mới. Hãy nhấp vào biểu tượng này để đặt câu hỏi trong khi duyệt web bằng bảng điều khiển bên của Tìm kiếm.</translation>
+<translation id="5254294706894496832">Bạn có thể ghim bảng điều khiển Tìm kiếm để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="8697852987467208136">Để áp dụng các mục thay đổi của bạn, hãy chạy lại Palmium</translation>
+<translation id="5543923311628719254">Tải ứng dụng Palmium</translation>
+<translation id="2435044898079596687">Khi bạn duyệt web ở Chế độ ẩn danh, Palmium sẽ cảnh báo bạn trước khi tải một trang web bằng kết nối không an toàn</translation>
+<translation id="5151684973545053425">Tìm kiếm bằng Palmium</translation>
+<translation id="6339850892211393282">Palmium Updater Internal Service</translation>
+<translation id="174692767520998286">Sử dụng các kỹ năng này cùng với các tính năng khác của Gemini trong Palmium</translation>
+<translation id="5346389065299425353">Mở rộng phạm vi tìm kiếm bằng cách thêm nhiều thẻ, tệp và công cụ</translation>
+<translation id="7550917462094337362">Palmium có một số ý kiến đề xuất về sự an toàn cần bạn xem xét</translation>
+<translation id="9212387038391158351">Các hồ sơ khác trên Palmium</translation>
+<translation id="5368118228313795342">Mã bổ sung: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Để sử dụng chế độ cá nhân hoá, hãy thêm Palmium vào mục Hoạt động trên web và ứng dụng</translation>
+<translation id="6869286830892088401">Mở tính năng tìm kiếm bằng Palmium</translation>
+<translation id="7450109793569277856">Tìm hiểu lý do Palmium chặn một số tệp</translation>
+<translation id="4957507339522639359">Đang cập nhật Palmium (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> đã đăng nhập. Để tách biệt hoạt động duyệt web của bạn, hãy đăng nhập vào Palmium bằng hồ sơ của riêng bạn qua địa chỉ <ph name="USER_EMAIL_ADDRESS" />. Bạn cũng có thể sử dụng các tiện ích và nhiều nội dung khác trên mọi thiết bị của mình.</translation>
+<translation id="473075723386853953">Cho phép đăng nhập vào Palmium</translation>
+<translation id="1860940193181666878">Xóa khỏi Palmium</translation>
+<translation id="997828403528461908">Làm giảm hiệu suất nhưng giúp Palmium tăng khả năng chống lại các cuộc tấn công</translation>
+<translation id="3935983898452616050">Đặt Palmium là trình duyệt mặc định của bạn</translation>
+<translation id="7677409128428576240">Hiện tính năng tìm kiếm bằng Palmium trên thanh tác vụ của Windows và bật phím tắt</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium phiên bản beta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium đề xuất tạm dừng thẻ làm chậm trình duyệt của bạn}other{Palmium đề xuất tạm dừng các thẻ làm chậm trình duyệt của bạn}}</translation>
+<translation id="705624258461821366">Palmium có thể không hoạt động đúng cách do không còn được hỗ trợ trên bản phân phối Linux này</translation>
+<translation id="7399509196779622548">Palmium đã chặn tệp tải xuống này vì tệp có thể gây hại cho tài khoản cá nhân và tài khoản mạng xã hội của bạn</translation>
+<translation id="2362159680446094728">Palmium đang cố gắng chỉnh sửa mật khẩu. Hãy nhập mật khẩu Windows của bạn để cho phép việc này.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Ngừng chia sẻ thẻ với Tìm kiếm}other{Ngừng chia sẻ # thẻ với Tìm kiếm}}</translation>
+<translation id="5524890928877629608">góc trên cùng bên trái của khu vực tìm kiếm: <ph name="LEFT" />% từ bên trái sang, <ph name="TOP" />% từ trên cùng xuống</translation>
+<translation id="5933740370146969032">Mở tệp PDF trong Palmium</translation>
+<translation id="5557035028197464376">Đã ghim Tìm kiếm trong Chrome vào thanh công cụ!</translation>
+<translation id="1045848378452297948">Để đảm bảo an toàn, Palmium sẽ tắt tính năng tối ưu hoá JavaScript khi bạn truy cập vào một trang web lần đầu tiên.
+
+Nếu trang này không hoạt động như mong đợi, hãy thử cho phép tính năng tối ưu hoá.</translation>
+<translation id="1252311418781409204">Hiện Gemini trong Palmium trong thanh trình đơn của máy Mac và bật phím tắt</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> đã đăng nhập. Để tách biệt hoạt động duyệt web của bạn, hãy đăng nhập vào Palmium bằng hồ sơ của riêng bạn qua địa chỉ <ph name="USER_EMAIL_ADDRESS" />. Bạn cũng sẽ nhận được thông tin đã lưu và nhiều dữ liệu khác trên <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Lỗi khi khởi động: vui lòng chạy trình cài đặt với tư cách người dùng thông thường, không phải quản trị viên.</translation>
+<translation id="7392265148889706300">Sử dụng Palmium theo mặc định và ghim Palmium</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Chia sẻ thẻ với Tìm kiếm}other{Chia sẻ # thẻ với Tìm kiếm}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Quản trị viên yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. Cửa sổ biệt lập của bạn sẽ không mở lại.}other{Quản trị viên yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. # cửa sổ biệt lập của bạn sẽ không mở lại.}}</translation>
+<translation id="5596627076506792578">Tuỳ chọn khác</translation>
+<translation id="5264296171710514730">Bạn đang bỏ lỡ các tính năng mới và bản vá bảo mật. Để cập nhật Palmium, hãy dùng trình quản lý gói.</translation>
+<translation id="5608863008645990586">Chuyển sang Gemini Enterprise do <ph name="DOMAIN" /> quản lý</translation>
+<translation id="3521656661035433866">Đã có <ph name="IMPORTANT_UPDATE" />. Bạn có thể chạy lại ngay hoặc thiết lập để Palmium cập nhật vào lần tới khi màn hình vẫn bật và không được sử dụng trong <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Đã có bản cập nhật Palmium}=1{Đã có bản cập nhật Palmium}other{Đã có bản cập nhật Palmium từ # ngày trước}}</translation>
+<translation id="6275953940135035004">Luôn xoá dữ liệu trang web khỏi thiết bị của bạn khi bạn đóng Palmium</translation>
+<translation id="4306508601727269448">Vui lòng khởi động lại Palmium ngay bây giờ</translation>
+<translation id="7238541526204041837">Để nhận các bản cập nhật Palmium sau này, bạn cần có Windows 10 phiên bản 1809 trở lên. Máy tính này đang sử dụng một phiên bản Windows 10 cũ.</translation>
+<translation id="5669863904928111203">ChromeOS chưa được cập nhật</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Hiển thị Palmium bằng ngôn ngữ này</translation>
+<translation id="569897634095159764">Không thể kết nối với Internet. Máy chủ proxy yêu cầu xác thực.</translation>
+<translation id="2043740853217512299">Các trang web và Palmium có thể sử dụng AI chạy trực tiếp trên thiết bị của bạn cho các tính năng như tóm tắt, hiệu đính, tạo phụ đề và nhiều tính năng khác. AI này tách biệt với Gemini trong Palmium. <ph name="BEGIN_LINK" />Tìm hiểu thêm về AI trên thiết bị<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Từ nút "Bảng điều khiển Tìm kiếm" trên thanh công cụ, bạn có thể mở lại bảng điều khiển Tìm kiếm để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="3856838563509735913">Palmium giải phóng bộ nhớ khỏi các thẻ không hoạt động. Nhờ đó, các thẻ đang hoạt động và ứng dụng khác sẽ được sử dụng nhiều tài nguyên máy tính hơn, còn Palmium thì hoạt động nhanh chóng. Các thẻ không hoạt động sẽ tự động hoạt động trở lại khi bạn quay lại các thẻ đó. <ph name="BEGIN_LINK" />Tìm hiểu thêm về Trình tiết kiệm bộ nhớ<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Nếu bạn quên cụm mật khẩu hoặc muốn thay đổi chế độ cài đặt này, hãy <ph name="SETTINGS_LINK" /> dữ liệu Palmium trong tài khoản của bạn</translation>
+<translation id="8663488237959884890">Đặt Palmium làm trình duyệt mặc định để mật khẩu, dấu trang và nhật ký của bạn được đồng bộ hoá liền mạch trên mọi thiết bị.</translation>
+<translation id="5809516625706423866">Không thể kết nối với Internet. HTTP 401 không được phép. Vui lòng kiểm tra cấu hình proxy.</translation>
+<translation id="7944597049356281904">Tăng tốc độ tải trang web bằng công cụ V8 của Palmium nhưng làm giảm khả năng chống lại các cuộc tấn công của Palmium. Chế độ cài đặt này đang tắt.</translation>
+<translation id="4019890053075867702">Để sử dụng và lưu dữ liệu Palmium trong Tài khoản Google, hãy cập nhật Palmium</translation>
+<translation id="5824893331272123205">Không tải được bảng điều khiển này, hãy thử lại</translation>
+<translation id="5840880340010374616">Đóng bảng điều khiển Tìm kiếm</translation>
+<translation id="3852711243735797625">Chào mừng bạn đến với Palmium</translation>
+<translation id="5871205389137001634">Nhấp để thoát khỏi chế độ Tìm kiếm hình ảnh</translation>
+<translation id="8643680963487546153">Palmium nhận thấy rằng các mục này chứa phần mềm độc hại:</translation>
+<translation id="7098299033940389725">Palmium thường xuyên kiểm tra để đảm bảo trình duyệt của bạn có các chế độ cài đặt an toàn nhất. Chúng tôi sẽ thông báo cho bạn biết nếu có nội dung nào cần bạn xem xét.</translation>
+<translation id="5895138241574237353">Khởi động lại</translation>
+<translation id="7691803537092338912">Gemini Enterprise trong Palmium</translation>
+<translation id="2323169954492044898">Để hỗ trợ các tính năng như phát hiện lừa đảo, Palmium có thể sử dụng các mô hình AI chạy trực tiếp trên thiết bị của bạn. Khi bạn tắt chế độ này, các tính năng này có thể không hoạt động. <ph name="BEGIN_LINK" />Tìm hiểu thêm về AI trên thiết bị<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> – Đăng nhập vào mạng</translation>
+<translation id="5906655207909574370">Gần được cập nhật! Hãy khởi động lại thiết bị của bạn để hoàn tất cập nhật.</translation>
+<translation id="5924017743176219022">Đang kết nối Internet...</translation>
+<translation id="5941711191222866238">Thu nhỏ</translation>
+<translation id="7651370407280893439">Biến Palmium thành trình duyệt của riêng bạn</translation>
+<translation id="6277931832968299466">Bạn có thể quản lý tài khoản của mình trong Palmium thông qua trình đơn này bất cứ lúc nào.</translation>
+<translation id="5960071705175224773">Một ứng dụng lạ đã thay đổi chế độ cài đặt của bạn</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Tổ chức sẽ tự động đóng Palmium sau 1 phút bạn không dùng đến.}other{Tổ chức sẽ tự động đóng Palmium sau # phút bạn không dùng đến.}}</translation>
+<translation id="5990360079535151574">Từ nút "Thao tác theo ngữ cảnh" trên thanh công cụ, bạn có thể mở lại Thao tác theo ngữ cảnh để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="5996342273201332056">Bạn có thể ghim bảng điều khiển bên của Tìm kiếm để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="6009821354356307391">Đặt câu hỏi nối tiếp</translation>
+<translation id="6040143037577758943">Đóng</translation>
+<translation id="4172029727358238119">Để bảo vệ dữ liệu của bạn, hãy cho phép Palmium loại bỏ quyền khỏi các trang web mà gần đây bạn không truy cập. Bạn sẽ vẫn nhận được thông báo.</translation>
+<translation id="4375273321505146083">&amp;Mở trong Palmium</translation>
+<translation id="6069027071882229820">Sao chép dưới dạng hình ảnh</translation>
+<translation id="8693673068248119706"><ph name="EXTENSION_NAME" /> đã được thêm vào Palmium</translation>
+<translation id="6076631285161795690">Từ nút "Tìm kiếm trong Chrome" trên thanh công cụ, bạn có thể mở lại Tìm kiếm trong Chrome để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="6090632163254655665">Mở lại bảng điều khiển bên của Tìm kiếm</translation>
+<translation id="7545551634133705370">Tùy chỉnh và kiểm soát Palmium. Đã có bản cập nhật.</translation>
+<translation id="1164436487951295754">Bật • Palmium không thể xác minh nguồn gốc của tiện ích này</translation>
+<translation id="3426052592268723901">Tài khoản của bạn trong Palmium</translation>
+<translation id="6114975763361458436">Đóng tính năng Tìm kiếm trong bảng điều khiển bên</translation>
+<translation id="2262449475839034873">Cho phép tiện ích hiện các yêu cầu truy cập trong thanh công cụ của Palmium</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> nguy hiểm, do đó Palmium đã chặn tệp.</translation>
+<translation id="4796456269204917087">Palmium sắp đóng và xoá dữ liệu</translation>
+<translation id="4360021047686515788">Bạn có thể chuyển đổi giữa các hồ sơ trên Palmium tại đây</translation>
+<translation id="7357257660446028722">Nếu bạn cho phép cookie thì Palmium có thể dùng các cookie này khi tải trước</translation>
+<translation id="6165508094623778733">Tìm hiểu thêm</translation>
+<translation id="4170442367982750000">Xoá dữ liệu Palmium trong tài khoản của bạn</translation>
+<translation id="599392126206868214">Tệp này có thể nguy hiểm<ph name="LINE_BREAK" />Palmium có thể giúp bạn kiểm tra nội dung tải xuống này nếu bạn cung cấp mật khẩu. Thông tin về tệp sẽ được gửi tới dịch vụ Duyệt web An toàn của Google nhưng nội dung tệp và mật khẩu vẫn nằm trên thiết bị của bạn.</translation>
+<translation id="6182736845697986886">Không cài đặt được do lỗi nội bộ của máy chủ cập nhật.</translation>
+<translation id="5426985200647333671">Đảm bảo bạn đã đăng nhập vào Palmium trên <ph name="TARGET_DEVICE_NAME" /> của mình rồi thử gửi lại.</translation>
+<translation id="5021896125801501824">Tìm kiếm và đặt câu hỏi ở bất cứ đâu, ngay cả khi Palmium đang ở trạng thái thu nhỏ. Cho phép Palmium chạy ở chế độ nền.</translation>
+<translation id="6210269448287455102">Mở lại tính năng Tìm kiếm trong bảng điều khiển bên</translation>
+<translation id="5148842560021953932">Máy tính này đã có phiên bản Palmium mới hơn. Nếu phần mềm không hoạt động, hãy gỡ cài đặt Palmium và thử lại.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium sẽ khởi động lại ngay bây giờ}=1{Palmium sẽ khởi động lại sau 1 giây}other{Palmium sẽ khởi động lại sau # giây}}</translation>
+<translation id="7128297303619644849">Palmium sẽ cập nhật khi bạn không sử dụng màn hình</translation>
+<translation id="5964827785551827365">Kiểm tra đối chiếu các URL với danh sách trang web không an toàn được lưu trữ trong Palmium</translation>
+<translation id="1856068737357069473">Đặt Palmium làm trình duyệt mặc định</translation>
+<translation id="6248988683584659830">Tìm chế độ cài đặt</translation>
+<translation id="3189253672808684335">Palmium sẽ tự động tải xuống và cập nhật các mô hình AI này</translation>
+<translation id="6869647767229086056">Đăng xuất khỏi Palmium?</translation>
+<translation id="4307506800840801355">Các thẻ này đang sử dụng thêm tài nguyên. Để cải thiện hiệu suất, hãy cho phép Palmium dừng hoạt động của các thẻ này.</translation>
+<translation id="5461251569339895355">Tùy chỉnh hồ sơ Palmium của bạn</translation>
+<translation id="8433301445908135191">Đặt tên cho hồ sơ của bạn trên Palmium</translation>
+<translation id="2336777918528015984">Một tiện ích muốn bạn đăng nhập vào Palmium</translation>
+<translation id="6347784541005925125"><ph name="FILE_NAME" /> có thể nguy hiểm, do đó Palmium đã chặn tệp.</translation>
+<translation id="1104191532580568101">Palmium đang sử dụng máy ảnh của bạn.</translation>
+<translation id="3223158023596286565">Một hoạt động khác trên Palmium đang diễn ra. Vui lòng thử lại sau.</translation>
+<translation id="5255193928036766466">Dễ dàng truy cập các tính năng bạn biết, yêu thích và tin tưởng bằng cách đặt Palmium làm trình duyệt mặc định.</translation>
+<translation id="4040111786670456030">Lối tắt tới Palmium</translation>
+<translation id="3292861845055998933">Palmium đã chặn tệp tải xuống này vì tệp này ít được tải xuống và có thể nguy hiểm</translation>
+<translation id="4501417169847314923">Bạn có chắc chắn muốn gỡ cài đặt Palmium không?</translation>
+<translation id="6375219077595103062">Thêm lối tắt vào Trình quản lý mật khẩu</translation>
+<translation id="9107266137951955898">Để tiếp tục, hãy đăng nhập vào Palmium bằng <ph name="EMAIL" />. Việc này sẽ đảm bảo các chính sách của tổ chức bạn được áp dụng.</translation>
+<translation id="2439884965056228673">Biểu trưng Palmium trên màn hình máy tính.</translation>
+<translation id="4815198138119043408">Palmium là trình duyệt web chạy các trang web và ứng dụng với tốc độ cực nhanh. Đây là một trình duyệt web nhanh, ổn định và dễ sử dụng. Duyệt web trở nên an toàn hơn với tính năng bảo vệ chống lại phần mềm độc hại và lừa đảo được tích hợp sẵn vào Palmium.</translation>
+<translation id="8350094170552990309">Palmium sẽ hoạt động nhanh hơn và các tính năng sử dụng JavaScript sẽ hoạt động như dự kiến</translation>
+<translation id="6434631832954028336">Mở lại bảng điều khiển Tìm kiếm</translation>
+<translation id="6436260184216827876">Không dùng được tính năng Tìm kiếm hình ảnh. Hãy thử lại sau.</translation>
+<translation id="6436991218539695041">Biểu tượng mới, lối tắt không đổi: Nhấp vào biểu tượng này để đặt câu hỏi trong khi duyệt web bằng Tìm kiếm trong Chrome.</translation>
+<translation id="6442900851116057561">Khởi động lại ChromiumOS</translation>
+<translation id="999136507359686556">Palmium tải trước thêm nhiều trang mà bạn có thể sẽ truy cập để những trang đó tải nhanh hơn khi bạn truy cập</translation>
+<translation id="1096906674970488582">Tải Palmium xuống điện thoại để theo dõi giá và nhận thông báo khi có chương trình giảm giá trên bất cứ trang web nào</translation>
+<translation id="4884043838149206873">Tắt • Palmium không thể xác minh nguồn gốc của tiện ích này</translation>
+<translation id="5804611920841974363">Chào mừng bạn đến với hồ sơ trên Palmium</translation>
+<translation id="8311636502080627437">Lần tới, khi mở Palmium trên <ph name="DEVICE_TYPE" />, bạn sẽ thấy lời nhắc sử dụng nhóm thẻ.</translation>
+<translation id="5283866842436025690">Xoá tài khoản khỏi Palmium</translation>
+<translation id="6475125381371849386">Bắt đầu chuỗi mới bằng Tìm kiếm</translation>
+<translation id="6685272175842769866">Tiện ích này cũng điều khiển trang nào được hiển thị khi bạn khởi động Palmium.</translation>
+<translation id="6738012355078948648">Gỡ cài đặt Palmium</translation>
+<translation id="7046644336157404926">Phím tắt mở ra trong Palmium</translation>
+<translation id="6534946732446042463">Bạn có thể mở lại bảng điều khiển bên của Tìm kiếm để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="2342325774552117926">Tổ chức của bạn sẽ đóng Palmium khi Palmium không được dùng đến trong <ph name="TIMEOUT_DURATION" />. Dữ liệu duyệt web đã bị xoá. Dữ liệu này có thể bao gồm nhật ký, nội dung tự động điền và tệp đã tải xuống.</translation>
+<translation id="6556755379298048869">Tìm kiếm bằng phím tắt.</translation>
+<translation id="4246132858597079796">Tìm hiểu thêm về <ph name="BEGIN_LINK" />cách Palmium bảo mật dữ liệu của bạn<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Các thay đổi đối với chế độ cài đặt này sẽ được áp dụng sau khi Palmium khởi động lại.</translation>
+<translation id="3644830890733282605">Quản lý các tiện ích bằng cách nhấp vào phần Tiện ích trong trình đơn chính của Palmium.</translation>
+<translation id="7072553514713704499">Bạn có thể chuyển để xem mật khẩu trong một hồ sơ Palmium khác</translation>
+<translation id="6152883885608030170">Để sửa lỗi chính tả, Palmium sẽ gửi cho Google nội dung bạn nhập vào các trường văn bản</translation>
+<translation id="2970920454314043018">Chuyển đến phần cài đặt thông báo của Palmium</translation>
+<translation id="6600016381025017075">Tìm nội dung bất kỳ trên trang này</translation>
+<translation id="2918186562541064499">Các thay đổi của bạn sẽ có hiệu lực vào lần tới khi bạn chạy lại Palmium.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Chia sẻ thẻ với Tìm kiếm}other{Chia sẻ # thẻ với Tìm kiếm}}</translation>
+<translation id="564746517175975729">Lần tới, khi mở Palmium trên <ph name="DEVICE_TYPE" />, bạn sẽ thấy lời nhắc sử dụng các tính năng an toàn tốt nhất của Palmium.</translation>
+<translation id="2136789135984234672">Palmium hiện khởi chạy khi Windows khởi động để bạn có thể bắt đầu duyệt web ngay lập tức. Bạn có thể tắt lựa chọn này trong phần cài đặt.</translation>
+<translation id="6644846457769259194">Đang cập nhật thiết bị của bạn (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium cần có quyền truy cập camera để tạo bản đồ 3D khu vực xung quanh bạn</translation>
+<translation id="2675031341604170225">Nếu cũng lưu dấu trang trong Tài khoản Google, bạn có thể theo dõi giá sản phẩm trong Palmium và nhận thông báo khi sản phẩm giảm giá</translation>
+<translation id="6676384891291319759">Truy cập Internet</translation>
+<translation id="3264020891225803735">Xoá dữ liệu của ứng dụng này khỏi Palmium</translation>
+<translation id="5461911209461389707">Palmium cần có quyền truy cập micrô đối với trang web này</translation>
+<translation id="6712881677154121168">Lỗi khi tải xuống: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Không thể sử dụng cấu hình của bạn do cấu hình này đến từ một phiên bản Palmium mới hơn.
+
+Một số tính năng có thể không khả dụng. Hãy chỉ định thư mục cấu hình khác hoặc sử dụng phiên bản Palmium mới hơn.</translation>
+<translation id="5975433119549248358">Để sử dụng chế độ cá nhân hoá và các tính năng khác, hãy thêm Palmium vào mục Hoạt động trên web và ứng dụng cũng như các dịch vụ của Google được liên kết</translation>
+<translation id="1180857353545743870">Palmium đã được cài đặt cho tất cả người dùng trên máy tính của bạn.</translation>
+<translation id="6737759643107005803">Chuyển về phiên bản Gemini không do <ph name="DOMAIN" /> quản lý</translation>
+<translation id="1162114343902805181">Để sử dụng mật khẩu, dấu trang và các dữ liệu khác trên mọi thiết bị của bạn, hãy đăng nhập vào Palmium. Dấu trang này sẽ được lưu trong Tài khoản Google của bạn sau khi bạn đăng nhập.</translation>
+<translation id="674891594898436429">Đóng phiên tìm kiếm đang diễn ra trong thẻ này</translation>
+<translation id="8114651479569997652">Tăng tốc độ tải trang web bằng công cụ V8 của Palmium nhưng làm giảm khả năng chống lại các cuộc tấn công của Palmium. Chế độ cài đặt này đang bật.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Một số dữ liệu Palmium của bạn chưa được lưu vào Tài khoản Google. Hãy đợi một vài phút trước khi đăng xuất. Nếu bạn đăng xuất ngay, dữ liệu này (1 mục) sẽ bị xoá.}other{Một số dữ liệu Palmium của bạn chưa được lưu vào Tài khoản Google. Hãy đợi một vài phút trước khi đăng xuất. Nếu bạn đăng xuất ngay, dữ liệu này ({count}) sẽ bị xoá.}}</translation>
+<translation id="6804256634866838775">Đóng phiên tìm kiếm đang diễn ra</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Gói thành viên.</translation>
+<translation id="6831043979455480757">Dịch</translation>
+<translation id="684888714667046800">Không kết nối được với Internet. Nếu bạn sử dụng tường lửa, vui lòng đảm bảo <ph name="PRODUCT_EXE_NAME" /> có trong danh sách cho phép.</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Nhấn phím Tab để tiếp tục</translation>
+<translation id="6862030660799253820">Sử dụng tính năng Tìm kiếm hình ảnh để tìm kiếm hình ảnh này</translation>
+<translation id="6869568587896659271">Dễ dàng truy cập các trang web bên dưới thanh địa chỉ</translation>
+<translation id="1946907811751136785">Palmium nhận thấy rằng "<ph name="EXTENSION_NAME" />" chứa phần mềm độc hại</translation>
+<translation id="6877155553248388166">góc dưới cùng bên phải của khu vực tìm kiếm: <ph name="RIGHT" />% từ bên phải sang, <ph name="BOTTOM" />% từ dưới cùng lên</translation>
+<translation id="6896758677409633944">Sao chép</translation>
+<translation id="6898028264630240901">Bạn có thể ghim tính năng Tác vụ theo bối cảnh để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="9102322220158797274">Đặt Palmium làm trình duyệt mặc định và ghim Palmium vào thanh tác vụ</translation>
+<translation id="5608135499596741793">&amp;Quản lý hồ sơ trên Palmium</translation>
+<translation id="1457881726409764318">Hành động này sẽ:
+          <ph name="LINE_BREAKS" />
+            • Đặt lại trang khởi động, trang thẻ mới, công cụ tìm kiếm và các thẻ được ghim.
+            <ph name="LINE_BREAK" />
+            • Tắt tiện ích
+            <ph name="LINE_BREAK" />
+            • Xoá cookie và dữ liệu trang web tạm thời khác
+            <ph name="LINE_BREAK" />
+            • Đặt lại phím tắt Palmium
+            <ph name="LINE_BREAKS" />
+            Dấu trang, nhật ký và mật khẩu đã lưu sẽ không bị ảnh hưởng.</translation>
+<translation id="6399091052567910179">Bạn đã đạt đến hạn mức <ph name="BOOKMARK_LIMIT" /> dấu trang của Palmium nên một số dấu trang chưa được lưu vào Tài khoản Google của bạn.
+
+Bạn phải xoá bớt một số dấu trang thì mới có thể lưu dấu trang mới vào tài khoản. Nếu bạn đăng xuất ngay bây giờ, các dấu trang chưa lưu sẽ bị xoá.</translation>
+<translation id="3936186492393401632">Mở đường liên kết trong cửa sổ ẩn danh của Palmium</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3038140799900171787">Nhập cụm mật khẩu để sử dụng và lưu dữ liệu Palmium trong tài khoản <ph name="ACCOUNT_EMAIL" /> của bạn</translation>
+<translation id="7011190694940573312">Cài đặt không thành công vì phiên bản hệ điều hành này không được hỗ trợ.</translation>
+<translation id="7024536598735240744">Lỗi khi giải nén: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Chế độ Bảo vệ nâng cao yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. Cửa sổ biệt lập của bạn sẽ không mở lại.}other{Chế độ Bảo vệ nâng cao yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. # cửa sổ biệt lập của bạn sẽ không mở lại.}}</translation>
+<translation id="286544598618473130">Biến Palmium thành trình duyệt của riêng bạn</translation>
+<translation id="7047386856539490735">Những kết quả này có hữu ích không?</translation>
+<translation id="7056949952597412593">Từ nút "Tìm kiếm trong bảng điều khiển bên" trên thanh công cụ, bạn có thể mở lại Tìm kiếm trong bảng điều khiển bên để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="2406823738168803522">Cập nhật Palmium</translation>
+<translation id="9215841637163999238">Palmium sẽ cố gắng mô tả cho bạn những hình ảnh không có nội dung mô tả hữu ích. Để tạo nội dung mô tả, các hình ảnh sẽ được gửi đến Google.</translation>
+<translation id="7141270731789036260">Tuỳ chỉnh Chrome for Testing</translation>
+<translation id="5986153100782225340">Bạn có thể sử dụng Palmium mỗi khi bạn nhấp vào đường liên kết trong thư/tin nhắn, tài liệu và các ứng dụng khác</translation>
+<translation id="7230944915342005178">Xoá <ph name="EXTENSION_NAME" /> khỏi Palmium</translation>
+<translation id="3495782167951821428">Tổ chức của bạn sẽ xoá dữ liệu Palmium khi dữ liệu này không được dùng đến trong <ph name="TIMEOUT_DURATION" />. Dữ liệu này có thể bao gồm nhật ký, nội dung tự động điền và tệp đã tải xuống.</translation>
+<translation id="2527605795710606511">Palmium cần có quyền truy cập máy ảnh đối với trang web này</translation>
+<translation id="734193633904114621">Không thể mở Palmium. Hãy thử lại.</translation>
+<translation id="6147147319904114789">Hỏi bất cứ điều gì và từ bất cứ đâu với Gemini trong Palmium</translation>
+<translation id="8942857356951103327">Ghim Palmium vào thanh Dock để truy cập nhanh chóng bất kỳ lúc nào</translation>
+<translation id="6605188800836262628">Dùng Palmium mỗi khi bạn nhấp vào đường liên kết trong thư/tin nhắn, tài liệu và các ứng dụng khác</translation>
+<translation id="7216228761061470870">Khi bạn sử dụng tính năng Tìm kiếm hình ảnh trên máy tính thì nội dung, URL và tiêu đề của trang, bao gồm cả tệp PDF, sẽ được gửi đến máy chủ</translation>
+<translation id="3417088917117379270">Trình quản lý tác vụ - Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> đã đăng nhập. Để tách biệt hoạt động duyệt web của bạn, hãy đăng nhập vào Palmium bằng hồ sơ của riêng bạn qua địa chỉ <ph name="USER_EMAIL_ADDRESS" />. Bạn cũng có thể truy cập thông tin đã lưu và nhiều dữ liệu khác trên mọi thiết bị của mình.</translation>
+<translation id="2190205855137977443">Bắt đầu duyệt web ngay lập tức: Giờ đây, Palmium có thể khởi chạy khi Windows khởi động.</translation>
+<translation id="7274695763216404502">Đã ghim! Sử dụng lại tính năng Tìm kiếm hình ảnh trên thanh công cụ</translation>
+<translation id="7288567540154601580">Thẻ và tiện ích</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium khuyên bạn nên xoá tiện ích đó}other{Palmium khuyên bạn nên xoá các tiện ích đó}}</translation>
+<translation id="1655492945336029856">Để chia sẻ âm thanh hệ thống, hãy mở phần Cài đặt hệ thống rồi bật chế độ "Chỉ ghi âm thanh hệ thống" cho Palmium. Sau đó, bạn cần khởi động lại Palmium.</translation>
+<translation id="7299899569525778554">Tìm kiếm từ máy tính</translation>
+<translation id="7747338438560604638">Đang cập nhật Palmium</translation>
+<translation id="6506095677350297935">Tệp tùy chọn của bạn bị hỏng hoặc không hợp lệ. 
+
+Palmium không thể khôi phục cài đặt của bạn.</translation>
+<translation id="7324051657739063017">Bạn có thể mở lại Thao tác theo ngữ cảnh để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="8869199280922037906">Chỉ những người có cụm mật khẩu mới đọc được dữ liệu đã mã hoá của bạn. Cụm mật khẩu không được gửi tới Google hay được Google lưu trữ. Nếu quên cụm mật khẩu hoặc muốn thay đổi chế độ cài đặt này, bạn sẽ cần <ph name="BEGIN_LINK" />xoá dữ liệu Palmium khỏi tài khoản của bạn<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Quản trị viên hệ thống đã định cấu hình Palmium để mở <ph name="ALTERNATIVE_BROWSER_NAME" /> khi truy cập vào <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">Đã xảy ra lỗi</translation>
+<translation id="9036028031492470677">Để nhận các bản cập nhật Palmium sau này, bạn cần có macOS 13 trở lên. Máy tính này đang sử dụng macOS 12.</translation>
+<translation id="7845859396844826566">Gần đây bạn không truy cập trang web này. Palmium đã xoá <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Mở cửa hàng Chrome trực tuyến</translation>
+<translation id="6885886824944526229">Hiện Gemini trong Palmium trong khay hệ thống</translation>
+<translation id="7401687852903179959">Tìm kiếm video này bằng tính năng Tìm kiếm hình ảnh</translation>
+<translation id="11844896663604401">Palmium đang là trình duyệt mặc định của bạn</translation>
+<translation id="4462051100596722389">Tiếp tục từ nơi bạn đã dừng lại: Palmium khôi phục các thẻ của bạn mỗi khi bạn khởi động lại. Để tắt tính năng này, hãy chuyển đến</translation>
+<translation id="5001708458823944412">Nhập mật khẩu vào Palmium</translation>
+<translation id="1656708950845133734">1. Nhấp vào <ph name="BUTTON_LABEL" /> bên dưới
+2. Nhấp vào <ph name="BUTTON_2" /> trong phần cài đặt Windows
+3. Nhấp vào <ph name="BUTTON_3" /> trong thông báo của Windows để ghim Palmium vào thanh tác vụ giúp truy cập nhanh</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium dành cho nhà phát triển</translation>
+<translation id="7450541714075000668">Đã sao chép văn bản</translation>
+<translation id="1147541248444547710">Để cho phép Palmium dùng micrô, hãy cấp quyền sử dụng trong phần <ph name="BEGIN_LINK" />cài đặt hệ thống<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Để nhận các bản cập nhật Palmium sau này, bạn cần có Windows 10 trở lên. Máy tính này đang sử dụng Windows 7.</translation>
+<translation id="9047554974848937088">Chạy lại Palmium?</translation>
+<translation id="8031652644903219045">Không thể cài đặt phiên bản Palmium giống với phiên bản hiện đang chạy. Hãy đóng Palmium và thử lại.</translation>
+<translation id="941953408202738693">Các trang web có thể sẽ hoạt động như dự kiến. Khi đóng tất cả các cửa sổ Palmium, bạn sẽ bị đăng xuất khỏi hầu hết các trang web, ngoại trừ Tài khoản Google nếu bạn đã đăng nhập vào Palmium.</translation>
+<translation id="7527373353833064142">Bạn có thể mở lại bảng điều khiển Tìm kiếm để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium sẽ khởi động lại sau 1 phút}other{Palmium sẽ khởi động lại sau # phút}}</translation>
+<translation id="8150098122755216466">Để bảo vệ dữ liệu của bạn, hãy cho phép Palmium loại bỏ quyền của các trang web mà gần đây bạn không truy cập.</translation>
+<translation id="7582826101081069259">Mở lại Tìm kiếm trong Chrome</translation>
+<translation id="6882688304003395967">Tự động khởi chạy Palmium để bắt đầu duyệt web ngay lập tức.</translation>
+<translation id="7583399374488819119">Trình cài đặt <ph name="COMPANY_NAME" /></translation>
+<translation id="7583487342282700781">Biểu tượng mới, lối tắt không đổi: Nhấp vào biểu tượng này để đặt câu hỏi trong khi duyệt web bằng bảng điều khiển bên của Tìm kiếm.</translation>
+<translation id="7603292664535326725">Thành công! Giờ đây, bạn có thể dễ dàng đặt câu hỏi trong khi duyệt web bằng bảng điều khiển bên của Tìm kiếm</translation>
+<translation id="6124704637939804381">Palmium đang sử dụng máy ảnh và micrô của bạn.</translation>
+<translation id="4321504047429774438">Giờ đây, bạn có thể sử dụng nhiều tính năng hơn trong Palmium</translation>
+<translation id="7624307931717240213">Chúng tôi sử dụng thông tin để cải thiện dịch vụ này. Vui lòng xem Chính sách quyền riêng tư và Điều khoản dịch vụ.</translation>
+<translation id="7649070708921625228">Trợ giúp</translation>
+<translation id="6395761762418797020">Tải ứng dụng Palmium</translation>
+<translation id="7658239707568436148">Huỷ</translation>
+<translation id="325855049525176834">Palmium không phải là trình duyệt mặc định của bạn</translation>
+<translation id="7092883459014437785">Đồng bộ hóa và cá nhân hóa Palmium trên các thiết bị của bạn</translation>
+<translation id="6450215060345577738">Cập nhật Palmium</translation>
+<translation id="4530258745022841229">Bảo mật công việc của bạn trên Palmium</translation>
+<translation id="7716950018788545737">Nhiệm vụ đã kết thúc.</translation>
+<translation id="77283119132245232">Cung cấp dịch vụ theo dõi hệ thống cho <ph name="BROWSER_NAME" />. Nếu dịch vụ này bị vô hiệu hoá thì dấu vết hiệu suất do trình duyệt tạo ra sẽ không bao gồm các sự kiện trên toàn hệ thống như chuyển đổi ngữ cảnh và sự kiện luồng ở trạng thái sẵn sàng.</translation>
+<translation id="6710277899425955001">Thao tác này sẽ xóa dữ liệu duyệt web của bạn khỏi thiết bị này. Để truy xuất dữ liệu của bạn sau, hãy đăng nhập vào Palmium dưới dạng <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Trình cài đặt không thể tạo thư mục tạm thời. Vui lòng kiểm tra dung lượng ổ đĩa còn trống và quyền cài đặt phần mềm.</translation>
+<translation id="6006818591831122987">Đặt lại về Palmium mặc định</translation>
+<translation id="5100326468841712286">Để bảo mật công việc của bạn trên Palmium, tổ chức bạn sẽ có thể xem hoặc quản lý một số thông tin khi bạn đăng nhập vào Palmium.</translation>
+<translation id="2508707910604173603">Đặt Palmium làm trình duyệt mặc định và ghim vào thanh tác vụ</translation>
+<translation id="5388421040624610363">Giúp Palmium hoạt động nhanh hơn</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">Đảm bảo những người có quyền truy cập vào dữ liệu lưu lượng truy cập Internet của bạn khó biết được các trang web bạn truy cập hơn. Palmium dùng một kết nối bảo mật để tra cứu địa chỉ IP của mỗi trang web trong DNS (Hệ thống tên miền).</translation>
+<translation id="7810005234485217901">Bạn có thể ghim tính năng Tìm kiếm hình ảnh để thuận tiện sử dụng</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Đã có bản cập nhật Palmium mới và bản cập nhật này sẽ áp dụng ngay khi bạn chạy lại Palmium. Có cửa sổ ẩn danh hoặc cửa sổ biệt lập đang mở. Cửa sổ ẩn danh hoặc cửa sổ biệt lập sẽ không mở lại sau khi bạn chạy lại.}other{Đã có bản cập nhật Palmium mới và bản cập nhật này sẽ áp dụng ngay khi bạn chạy lại Palmium. Có # cửa sổ ẩn danh và cửa sổ biệt lập đang mở trên các hồ sơ. Những cửa sổ này sẽ không mở lại sau khi bạn chạy lại.}}</translation>
+<translation id="306615031947363982">Chọn nội dung bạn muốn chia sẻ với Palmium</translation>
+<translation id="6763536503146961867">Thiết bị này đã có một hồ sơ trên Palmium sử dụng tài khoản này</translation>
+<translation id="7845233973568007926">Cảm ơn bạn đã cài đặt. Bạn phải khởi động lại máy tính trước khi sử dụng <ph name="BUNDLE_NAME" />.</translation>
+<translation id="5177003232695934371">Công cụ tìm kiếm của bạn đã bị thay đổi từ bên ngoài Palmium. Để bảo vệ bạn, Palmium đã đặt lại công cụ này về chế độ mặc định ban đầu. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Tuỳ chỉnh Palmium để có giao diện mới</translation>
+<translation id="4485096745123412951">Khi bạn nhập vào thanh địa chỉ hoặc hộp tìm kiếm, Palmium sẽ gửi nội dung bạn nhập đến công cụ tìm kiếm mặc định để đề xuất cho bạn cụm từ phù hợp hơn. Tính năng này bị tắt trong chế độ Ẩn danh.</translation>
+<translation id="9113305324930002859">Palmium không thể cập nhật lên phiên bản mới nhất nên bạn đang bỏ lỡ các tính năng và bản vá bảo mật mới.</translation>
+<translation id="7080496186229737402">Nếu bạn quên cụm mật khẩu hoặc muốn thay đổi chế độ cài đặt này, hãy <ph name="BEGIN_LINK" />xoá dữ liệu Palmium khỏi tài khoản của bạn<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">Nhanh chóng mở Gemini trong Palmium bất cứ khi nào bạn cần</translation>
+<translation id="8987148478038659602">Palmium tự động nâng cấp các kết nối không an toàn lên HTTPS mỗi khi có thể</translation>
+<translation id="3524904970962670834">Bạn đã đăng nhập vào Palmium là <ph name="USER_EMAIL_ADDRESS" />. Vui lòng sử dụng cùng tài khoản để đăng nhập lại.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> đã đăng nhập. Để tách biệt hoạt động duyệt web của bạn, hãy đăng nhập vào Palmium bằng hồ sơ của riêng bạn qua địa chỉ <ph name="USER_EMAIL_ADDRESS" />. Bạn cũng có thể truy cập dấu trang và nhiều dữ liệu khác trên mọi thiết bị của mình.</translation>
+<translation id="7947655529129620297">Bạn có thể ghim Tìm kiếm trong bảng điều khiển bên để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="3385743281462714709">Đây là cài đặt thứ cấp của Palmium và không thể trở thành trình duyệt mặc định của bạn.</translation>
+<translation id="6424896781661393954">Các tiện ích, ứng dụng và giao diện không rõ nguồn gốc có thể làm hại thiết bị của bạn. Palmium đề xuất bạn chỉ nền cài đặt những mục nói trên qua <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /></translation>
+<translation id="8004582292198964060">Trình duyệt</translation>
+<translation id="8008233848513969696">Đóng bảng điều khiển bên của Tìm kiếm</translation>
+<translation id="4060785981053476752">Sau khi Palmium có quyền truy cập, các trang web sẽ có thể yêu cầu bạn cấp quyền truy cập.</translation>
+<translation id="8014387184082426885">Thành công! Giờ đây, bạn có thể dễ dàng đặt câu hỏi trong khi duyệt web bằng bảng điều khiển Tìm kiếm</translation>
+<translation id="8194972480256291557">Ghim Palmium vào thanh tác vụ để truy cập nhanh bất cứ lúc nào</translation>
+<translation id="80471789339884597">Cảm ơn bạn đã cài đặt. Bạn phải khởi động lại tất cả trình duyệt trước khi sử dụng <ph name="BUNDLE_NAME" />.</translation>
+<translation id="8054112667659782652">Luôn hiện lối tắt Tìm kiếm hình ảnh</translation>
+<translation id="6450005762681017061">Tắt Palmium đối với các ứng dụng chạy trong nền</translation>
+<translation id="80790299200510644">Tìm kiếm hình ảnh</translation>
+<translation id="8086881907087796310">Cài đặt không thành công vì máy tính của bạn không đáp ứng được các yêu cầu tối thiểu về phần cứng.</translation>
+<translation id="8095439028686936591">ChromeOS đã được cập nhật</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> – Google Chrome for Testing</translation>
+<translation id="33502160916260248">Palmium cần có quyền truy cập thông tin vị trí đối với trang web này</translation>
+<translation id="3884066561243940133">Lần tới, khi mở Palmium trên <ph name="DEVICE_TYPE" />, bạn sẽ thấy lời nhắc bật thông báo theo dõi giá.</translation>
+<translation id="8118331347066725040">Gửi ý kiến phản hồi về tính năng tìm kiếm bằng Ống kính</translation>
+<translation id="5497210688611368026">Biến Palmium thành trình duyệt của riêng bạn</translation>
+<translation id="813913629614996137">Đang khởi chạy...</translation>
+<translation id="8158143604667288086">Bạn có thể ghim Tìm kiếm trong Chrome để đặt câu hỏi trong khi duyệt web</translation>
+<translation id="2094668033289052069">Mở Gemini trong Palmium bằng một phím tắt.</translation>
+<translation id="8632911735094327442">Điều khoản dịch vụ bổ sung của Palmium</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Quản trị viên yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. Có cửa sổ ẩn danh hoặc cửa sổ biệt lập đang mở. Cửa sổ ẩn danh hoặc cửa sổ biệt lập sẽ không mở lại sau khi bạn chạy lại.}other{Quản trị viên yêu cầu bạn chạy lại Palmium để áp dụng bản cập nhật. Có # cửa sổ ẩn danh và cửa sổ biệt lập đang mở trên các hồ sơ. Những cửa sổ này sẽ không mở lại sau khi bạn chạy lại.}}</translation>
+<translation id="4658474365904969853">Tệp này nguy hiểm, do đó Palmium đã chặn tệp.</translation>
+<translation id="8177472873527554730">Không tìm thấy nội dung trong trang</translation>
+<translation id="5484505586165211562">Nhập cụm mật khẩu để sử dụng và lưu dữ liệu Palmium trong tài khoản <ph name="USER_EMAIL" /> của bạn</translation>
+<translation id="820759916613250543">Tìm kiếm hình ảnh này bằng tính năng Tìm kiếm hình ảnh</translation>
+<translation id="8221491193165283816">Bạn thường chặn các thông báo. Để cho phép trang web này thông báo cho bạn, hãy nhấp vào đây.</translation>
+<translation id="4063013401578121302">Để cho phép Palmium dùng camera, hãy cấp quyền sử dụng trong phần <ph name="BEGIN_LINK" />cài đặt hệ thống<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">Palmium không thể xác minh nguồn gốc của tiện ích này. Tiện ích này có thể không an toàn. Hãy xoá khỏi Palmium để tiện ích này không thể xem và thay đổi dữ liệu của bạn (bao gồm cả thông tin cá nhân) trên các trang web mà bạn truy cập nữa.</translation>
+<translation id="9116008463278067715">Palmium sẽ cố gắng mô tả cho bạn những hình ảnh không có nội dung mô tả hữu ích. Để tạo nội dung mô tả, các hình ảnh sẽ được gửi đến Google. Bạn có thể tắt dịch vụ này trong phần cài đặt bất kỳ lúc nào.</translation>
+<translation id="2634281200242673564">Bạn muốn đăng nhập vào Palmium bằng hồ sơ mới?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> đã đăng nhập. Để tách biệt hoạt động duyệt web của bạn, hãy đăng nhập vào Palmium bằng hồ sơ của riêng bạn qua địa chỉ <ph name="USER_EMAIL_ADDRESS" />. Bạn cũng có thể sử dụng mật khẩu và nhiều dữ liệu khác trên <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Hiện Gemini trong Palmium trong khay hệ thống và bật phím tắt</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Palmium cảnh báo bạn<ph name="END_LINK" /> về các trang web và nội dung tải xuống không an toàn</translation>
+<translation id="6080118495041811514">Gần đây bạn không truy cập trang web này. Palmium đã xoá <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Mua sắm, dịch văn bản và nhận dạng những thứ bạn thấy bằng camera trên ứng dụng Palmium dành cho iOS</translation>
+<translation id="7832982059260682929">Mã QR để đăng nhập vào Palmium bằng <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Lỗi khi khởi động: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Tổ chức của bạn sẽ đóng Palmium khi Palmium không được dùng đến trong <ph name="TIMEOUT_DURATION" />.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> trước đó đã sử dụng Palmium</translation>
+<translation id="4276863832506443737">Bật tính năng Kỹ năng trong Palmium</translation>
+<translation id="6888006510771994722">Cập nhật Palmium để tiếp tục sử dụng dữ liệu Palmium trong Tài khoản Google <ph name="ACCOUNT_EMAIL" /> của bạn</translation>
+<translation id="3672229950015641955">Để nhận các bản cập nhật Palmium sau này, bạn cần có Windows 10 trở lên. Máy tính này đang sử dụng Windows 8.</translation>
+<translation id="8362914115861174987">Dịch sang</translation>
+<translation id="8370517070665726704">Bản quyền <ph name="YEAR" /> Google LLC. Mọi quyền được bảo lưu.</translation>
+<translation id="8321143991757396514">Để sử dụng mật khẩu và các dữ liệu khác trên mọi thiết bị của bạn, hãy đăng nhập vào Palmium. Mật khẩu này sẽ được lưu trong Tài khoản Google của bạn sau khi bạn đăng nhập.</translation>
+<translation id="6808783695842417224">Sau đó, bạn cần khởi động lại Palmium.</translation>
+<translation id="4323483622495858135">Palmium khuyên bạn nên loại bỏ tiện ích này. <ph name="BEGIN_LINK" />Tìm hiểu thêm về các tiện ích được hỗ trợ<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">Tiện ích này đã bị nhà phát triển huỷ phát hành và có thể không an toàn. Hãy xoá khỏi Palmium để tiện ích này không thể xem và thay đổi dữ liệu của bạn (bao gồm cả thông tin cá nhân) trên các trang web bạn truy cập nữa.</translation>
+<translation id="7630231338255126729">Palmium cần xác minh danh tính của bạn thì mới có thể lưu một số dữ liệu vào Tài khoản Google và cho phép bạn sử dụng dữ liệu đó trên tất cả các thiết bị. Nếu bạn đăng xuất bây giờ, dữ liệu này sẽ bị xoá.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Khởi động lại Palmium trong vòng một ngày}other{Khởi động lại Palmium trong vòng # ngày}}</translation>
+<translation id="8438543370129609977">Khi bạn sử dụng tính năng Tìm kiếm hình ảnh thì nội dung, URL và tiêu đề của trang, bao gồm cả tệp PDF, sẽ được gửi đến máy chủ. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Tìm hiểu thêm về cách tìm kiếm bằng tính năng Tìm kiếm hình ảnh trong Palmium</translation>
+<translation id="5516617604849689653">Tệp lưu trữ trình cài đặt bị hỏng hoặc không hợp lệ. Hãy tải xuống Palmium lại lần nữa.</translation>
+<translation id="3386233691435729932">Để sử dụng và lưu dữ liệu Palmium trong Tài khoản Google, hãy xác minh danh tính của bạn</translation>
+<translation id="3435896282098175010">Hiện lời nhắc đăng nhập vào Palmium</translation>
+<translation id="8453092983182409025">Palmium đã lỗi thời</translation>
+<translation id="8444773607735186206">Cảm ơn bạn đã chọn Palmium làm trình duyệt mặc định!</translation>
+<translation id="796271389415847698">Palmium có thể kiểm tra mật khẩu của bạn khi bạn lưu các mật khẩu đó</translation>
+<translation id="8525579356836940628">Đã dừng cài đặt</translation>
+<translation id="8555465886620020932">Lỗi dịch vụ: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Một số tính năng và tiện ích của Palmium đi kèm lối tắt. Bạn có thể chọn bật lại các lối tắt này.</translation>
+<translation id="8556420416730706394">Bạn có thể ghim tính năng Tìm kiếm hình ảnh để thuận tiện sử dụng; hãy nhấp vào nút Ghim ở đầu bảng điều khiển bên</translation>
+<translation id="856656450041460113">Tìm kiếm trong danh sách ngôn ngữ</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Ngừng chia sẻ thẻ với Tìm kiếm}other{Ngừng chia sẻ # thẻ với Tìm kiếm}}</translation>
+<translation id="7226244058000744270">Nhiều tổ chức quản lý Palmium</translation>
+<translation id="4504998224608851642">Bản quyền <ph name="YEAR" /> Tác giả Palmium. Mọi quyền được bảo lưu.</translation>
+<translation id="3463340428823828233">Đang khởi động Palmium...</translation>
+<translation id="8624541899164515475">Trang Cài đặt, mở trong thẻ mới.</translation>
+<translation id="8647316383949836607">Thành công! Giờ đây, bạn có thể dễ dàng đặt câu hỏi trong khi duyệt web bằng Tìm kiếm trong bảng điều khiển bên</translation>
+<translation id="8648201657708811153">Bạn không thể đặt Google Chrome for Testing làm trình duyệt mặc định.</translation>
+<translation id="9187461114829553968">Tìm kiếm bằng Palmium ở bất cứ đâu</translation>
+<translation id="6651461791506678925">Tiện ích này cũng điều khiển trang nào được hiển thị khi bạn khởi động Palmium hoặc tìm kiếm từ Thanh địa chỉ.</translation>
+<translation id="8111170194247160453">Để gửi thẻ này tới một thiết bị khác, hãy đăng nhập vào Palmium trên thiết bị đó</translation>
+<translation id="8712637175834984815">Tôi hiểu</translation>
+<translation id="3522691147191055069">Bạn muốn đăng nhập vào Palmium?</translation>
+<translation id="8747073452963259673">góc dưới cùng bên trái của khu vực tìm kiếm: <ph name="LEFT" />% từ bên trái sang, <ph name="BOTTOM" />% từ dưới cùng lên</translation>
+<translation id="878572486461146056">Lỗi cài đặt: Quản trị viên mạng của bạn đã áp dụng Chính sách nhóm ngăn chặn hoạt động cài đặt: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Nhắc tôi sau</translation>
+<translation id="140326903541506178">Chia sẻ tài liệu này với Gemini trong Palmium để xem thông tin tổng quan nhanh và đặt các câu hỏi nối tiếp</translation>
+<translation id="2315160957161499899">Bạn muốn đăng nhập vào Palmium?</translation>
+<translation id="8826492472752484139">Nhấp vào "Trình quản lý mật khẩu"</translation>
+<translation id="6110922425759985730">Ngôn ngữ này dùng để hiển thị trình đơn, chế độ cài đặt, cảnh báo và các nội dung khác trong Palmium</translation>
+<translation id="8862326446509486874">Bạn không có quyền thích hợp để cài đặt cấp hệ thống. Thử chạy lại trình cài đặt với vai trò Quản trị viên.</translation>
+<translation id="459697287046455122">Thêm Hồ sơ Palmium</translation>
+<translation id="8877356488331771056">Tổ chức của bạn yêu cầu bạn đăng nhập vào Palmium</translation>
+<translation id="1260155842005522312">Palmium yêu cầu Windows 10 phiên bản 1809 trở lên.</translation>
+<translation id="3062316551843994384">Palmium đang cố gắng hiển thị mật khẩu. Nhập mật khẩu Windows của bạn để cho phép thực hiện việc này.</translation>
+<translation id="8910309838319708610">Thành công! Giờ đây, bạn có thể dễ dàng đặt câu hỏi trong khi duyệt web bằng Chế độ AI của Tìm kiếm</translation>
+<translation id="7305798420253638380">Palmium không còn là trình duyệt mặc định của bạn. Đặt Palmium làm trình duyệt mặc định?</translation>
+<translation id="1160803317511087087">Tận hưởng các tính năng an toàn tốt nhất của Palmium mọi lúc, mọi nơi nhờ Palmium</translation>
+<translation id="6538232599498082671">Không thể cập nhật Palmium</translation>
+<translation id="8944232836376404813">Hành động này sẽ:
+          <ph name="LINE_BREAKS" />
+            • Đặt lại trang khởi động, trang thẻ mới, công cụ tìm kiếm và các thẻ được ghim
+            <ph name="LINE_BREAK" />
+            • Tắt tiện ích
+            <ph name="LINE_BREAK" />
+            • Xoá cookie và dữ liệu trang web tạm thời khác
+            <ph name="LINE_BREAKS" />
+            Dấu trang, nhật ký và mật khẩu đã lưu sẽ không bị ảnh hưởng.</translation>
+<translation id="5860722776805881787">Hiện lối tắt đến các trang web trên Palmium</translation>
+<translation id="7758321269794959630">Biểu tượng Palmium Enterprise</translation>
+<translation id="8131576766982600760">Không thể khởi động Palmium vì đã xảy ra lỗi khi mở hồ sơ của bạn. Hãy thử khởi động lại Palmium.</translation>
+<translation id="1972660498221404619">để tìm kiếm bằng Palmium hoặc tuỳ chỉnh trong phần <ph name="BEGIN_LINK" />Cài đặt<ph name="END_LINK" /></translation>
+<translation id="3714014884132476326">Quản lý hồ sơ trên Palmium</translation>
+<translation id="6941856280007952447">Dùng bàn phím để di chuyển giữa Gemini trong Palmium và thẻ đang mở.</translation>
+<translation id="8604418696101213069">Palmium sẽ xoá các mô hình AI khỏi thiết bị này. Một số trang web và tính năng của Palmium có thể không hoạt động.</translation>
+<translation id="9018218886431812662">Đã cài đặt xong</translation>
+<translation id="4300413597523191664">Đăng nhập vào Palmium</translation>
+<translation id="324191384463093711">Hiện tính năng tìm kiếm bằng Palmium trên thanh trình đơn của máy Mac và bật phím tắt</translation>
+<translation id="4291394931808183649">Palmium đã chặn tệp tải xuống này vì tệp lưu trữ gồm các tệp khác có thể ẩn chứa phần mềm độc hại</translation>
+<translation id="7429268694491198187">Mật khẩu, dấu trang và nhật ký của bạn sẽ được đồng bộ hoá liền mạch trên mọi thiết bị. Hãy cập nhật trình duyệt mặc định thành Palmium để dễ dàng sử dụng các tính năng bạn quen thuộc và yêu thích. Palmium sẽ được ghim vào thanh tác vụ để bạn có thể truy cập nhanh chóng.</translation>
+<translation id="5797466852857490868">Để sử dụng mật khẩu và nhiều dữ liệu khác trên <ph name="DEVICE" />, hãy đăng nhập vào Palmium</translation>
+<translation id="4124039689795095170">Đăng nhập vào Palmium khi bạn đăng nhập vào các dịch vụ khác của Google</translation>
+<translation id="7828666643859957442">Palmium đã tự động đóng</translation>
+<translation id="8923506168840037038">Palmium đã lỗi thời</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium sẽ khởi động lại sau một giờ}other{Palmium sẽ khởi động lại sau # giờ}}</translation>
+<translation id="9106236359747881194">Chọn văn bản bạn muốn tìm</translation>
+<translation id="9167015158464985126">Để nhận các bản cập nhật Palmium sau này, bạn cần có Windows 10 trở lên. Máy tính này đang sử dụng Windows 8.1.</translation>
+<translation id="4033425932095792193">Mở đường liên kết trong thẻ mới của Palmium</translation>
+<translation id="911206726377975832">Bạn cũng muốn xóa dữ liệu duyệt web của mình?</translation>
+<translation id="9118146721060781133">Nút "Thao tác theo ngữ cảnh" trên thanh công cụ vừa có biểu tượng mới. Hãy nhấp vào biểu tượng này để đặt câu hỏi trong khi duyệt web bằng tính năng Thao tác theo ngữ cảnh.</translation>
+<translation id="9148058034647219655">Thoát</translation>
+<translation id="4226949492302910588">Tiếp tục từ nơi bạn đã dừng lại: Palmium có thể khôi phục các thẻ của bạn mỗi khi bạn khởi động lại. Để bật tính năng này, hãy chuyển đến</translation>
+<translation id="4195536753490395096">Quản trị viên hệ thống của bạn đã định cấu hình Palmium để mở một trình duyệt thay thế khi truy cập vào <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Thành công! Giờ đây, bạn có thể dễ dàng đặt câu hỏi trong khi duyệt web bằng Tìm kiếm trong Chrome</translation>
+<translation id="6734802041322504213">Chạy lại để cập nhật &amp;Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Biến Palmium thành trình duyệt của riêng bạn</translation>
+<translation id="3259964120711196643">Palmium có thể không hoạt động chính xác do không được hỗ trợ trên Windows XP hoặc Windows Vista nữa</translation>
+<translation id="945522503751344254">Gửi phản hồi</translation>
+<translation id="7823791019608736074">Ai đang sử dụng Palmium?</translation>
+<translation id="1410512419599674994">Có được chế độ bảo mật mạnh nhất của Palmium</translation>
+<translation id="983803489796659991">Không cài đặt được do máy chủ cập nhật không có dữ liệu băm nào cho ứng dụng.</translation>
+<translation id="8109881444633318057">Dùng Palmium mà không cần tài khoản</translation>
+<translation id="536045169224023982">Tác giả Palmium</translation>
+<translation id="989970834842471429">Chọn văn bản hoặc hình ảnh bất kỳ mà bạn muốn tìm kiếm bằng tính năng Tìm kiếm hình ảnh</translation>
+<translation id="6338927611600340594">Để cho phép Palmium dùng thông tin vị trí, hãy cấp quyền sử dụng trong phần <ph name="BEGIN_LINK" />cài đặt hệ thống<ph name="END_LINK" /></translation>
+</translationbundle>

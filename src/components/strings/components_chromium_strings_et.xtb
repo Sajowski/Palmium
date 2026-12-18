@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="et">
+<translation id="130631256467250065">Muudatused jõustuvad järgmine kord, kui seadme taaskäivitate.</translation>
+<translation id="5866853865299794537">Chromiumi nõuanne: salvestage paroolid</translation>
+<translation id="8728644861134493146">Minge
+          Chromiumi menüüsse &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          ja veenduge, et konfiguratsioon on määratud valikule „Puhverserverita” või „Otse”.</translation>
+<translation id="5090471771983986661">Krahhiaruandlus ei ole Chromiumis saadaval.</translation>
+<translation id="6433641439080871078">Vaatate turvalist Chromiumi lehte</translation>
+<translation id="3411556616828698986">Palmium proovib muuta makseviiside sisestamise seadeid.</translation>
+<translation id="5691779683018644365">Chromiumi logo</translation>
+<translation id="5338717964701147409">Chromiumi nõuanne: täiustatud ohutu sirvimine</translation>
+<translation id="8288191178049265036">Palmium üritab muuta makseviise.</translation>
+<translation id="3949281740780501811">Chromiumi aluseks on avatud lähtekoodiga projekt <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> ja muu <ph name="BEGIN_LINK_OSS" />avatud lähtekoodiga tarkvara<ph name="END_LINK_OSS" />.</translation>
+<translation id="6335021983138186734">Palmium blokeeris selle lehe</translation>
+<translation id="9108320486734883830">Lubage Chromiumi juurdepääs võrgule tulemüüri või viirusetõrje
+         seadetes.</translation>
+<translation id="4949828774841497663">Avage Applications &gt; System Settings &gt; Network, valige
+          aktiivne võrk, klõpsake nupul Details... ja tühistage mis tahes puhverserverite valikud,
+          mis võisid olla valitud.</translation>
+<translation id="7711700899042200193">Meeldetuletus: Chromiumi parimad ohutusfunktsioonid on teie taskus</translation>
+<translation id="4824964725235646846">Avage
+          Chromiumi menüü &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          Võrk ja internet &gt; Puhverserver
+          ning tühistage valik „Tuvasta seaded automaatselt“.</translation>
+<translation id="6266202460376462729">Need lehed on mõeldud kasutamiseks Chromiumi arendajatele ning neid ei pruugita aktiivselt hooldada ega testida. Silumislehtede lubamiseks navigeerige lingile <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, klõpsake selleks ettenähtud nupul ja seejärel navigeerige uuesti praegusele lehele.</translation>
+<translation id="682387559912217736">Chromiumi võimaldab pakkuda ka muu <ph name="BEGIN_LINK_OSS" />avatud lähtekoodiga tarkvara<ph name="END_LINK_OSS" />.</translation>
+<translation id="2918186562541064499">Teie muudatused jõustuvad järgmine kord, kui Chromiumi taaskäivitate.</translation>
+<translation id="3296050609057494916">Palmium vajab sidumise jätkamiseks juurdepääsu Bluetoothile. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Kasutage Chromiumi rakendust, et Chromiumi ohutus liikvel olles kaasa võtta.</translation>
+<translation id="4112527199693317738">Chromiumi võimaldab pakkuda <ph name="BEGIN_LINK_CHROMIUM" />Chromiumi<ph name="END_LINK_CHROMIUM" /> avatud lähtekoodi projekt.</translation>
+<translation id="1958474597699735452">Avage
+        Chromiumi menüü &gt;
+        <ph name="SETTINGS_TITLE" />
+        &gt;
+        <ph name="ADVANCED_TITLE" />
+        ja tühistage valik „<ph name="NO_PREFETCH_DESCRIPTION" />”.
+        Kui see probleemi ei lahenda, soovitame selle valiku
+        toimivuse parandamiseks uuesti teha.</translation>
+<translation id="8597726643333341451">Vaatate turvalist brauseri Chrome for Testing lehte</translation>
+<translation id="2236459624890609252">Palmium ei sulgunud õigesti.</translation>
+<translation id="504289644307469760">Chromiumi nõuanne: otsige Lensiga</translation>
+</translationbundle>

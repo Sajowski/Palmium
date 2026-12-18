@@ -1,0 +1,821 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="az">
+<translation id="1006344083777662909">Bu tabı Axtarış ilə paylaşırsınız</translation>
+<translation id="1026101648481255140">Quraşdırmaya davam edin</translation>
+<translation id="1029669172902658969">&amp;ChromiumOS'i güncəlləmək üçün yenidən başladın</translation>
+<translation id="1212342684164393946">Palmium bu artırmanı nəzərdən keçirməyi tövsiyə edir</translation>
+<translation id="30572319798677473">Sayt səhifədə keçidləri məxfi qaydada əvvəlcədən yükləmək istədikdə Palmium Google serverlərindən istifadə edir. Bu, kimliyinizi əvvəlcədən yüklənmiş saytdan gizlədir, lakin Google hansı saytların əvvəlcədən yükləndiyini öyrənir.</translation>
+<translation id="1065672644894730302">Tərcihləriniz oxuna bilmir.
+
+Bəzi funksiyalar əlçatmaz ola bilər ki, nəticədə tərcihlərə edilən dəyişikliklər saxlanmaya bilər.</translation>
+<translation id="8862444232193894917">Valideyn Palmium-da "Sayt, tətbiq və artırmalar üçün icazələr"i deaktiv edib</translation>
+<translation id="3335204906557594186">Palmium yaxınlıqdakı cihazları tapmaq və istifadə etmək üçün lokal şəbəkəyə giriş tələb edir</translation>
+<translation id="2244894202325270176">Xüsusi Palmium funksiyası və ya artırmasını axtarmaq üçün ünvan panelinə onun qısayolunu, sonra isə seçdiyiniz klaviatura düyməsini daxil edin</translation>
+<translation id="5861852787073550258">Palmium ilə axtarış bildiriş sahəsində göstərilsin və klaviatura qısayolunu aktivləşdirin</translation>
+<translation id="3862332126513602992">Palmium parollarınızı eksport etmək istəyir. Buna icazə vermək üçün Windows parolunu yazın.</translation>
+<translation id="112640046208448578">Əşya və ya yerləri müəyyənləşdirin və mətni kopiyalayın, yaxud tərcümə edin. Şəkil Axtarışından istifadə etdiyiniz zaman səhifənin skrinşotu serverə göndərilir. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Parollarınızın data pozuntuları və digər güvənlik məsələlərinə qarşı güvəndə olduğunu yoxlamaq üçün <ph name="BEGIN_LINK" />Palmium'a daxil olun<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Administrator bu güncəlləməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. Açıq Anonim və ya İzolə edilmiş pəncərə var. Yenidən başlatdıqdan sonra təkrar açılmayacaq.}other{Administrator bu güncəlləməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. Profillər üzrə # Anonim və İzolə edilmiş pəncərə açıqdır. Yenidən başlatdıqdan sonra onlar yenidən açılmayacaq.}}</translation>
+<translation id="730909258670031082">Palmium menyusuna klikləyin</translation>
+<translation id="1157985233335035034">Son dillər</translation>
+<translation id="1184145431117212167">Windows versiyanız dəstəklənmədiyi üçün quraşdırma alınmadı.</translation>
+<translation id="1049718968647108359">Palmium haqqında</translation>
+<translation id="798942346149724070">Telefonda Palmium ilə qiymət izləmə xəbərdarlıqları əldə edin</translation>
+<translation id="1203500561924088507">Quraşdırdığınız üçün təşəkkür edirik. <ph name="BUNDLE_NAME" /> istifadə etməzdən əvvəl brauzerinizi yenidən başlatmalısınız.</translation>
+<translation id="1208896746806402915">Yeni ikon, eyni qısayol: Yan paneldə Axtarış funksiyası ilə axtarış edərkən sual vermək üçün klikləyin.</translation>
+<translation id="1232234696885483911">Şəkil Axtarışını açdığınız zaman səhifənin başlığı, URL və kontent, o cümlədən PDF-lər avtomatik olaraq serverə göndəriləcək. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Daxil olduğunuz müddətdə Palmium-da Google Hesabınızdan əldə edilən parolları və s. istifadə edə bilərsiniz. Bunu dəyişmək üçün "Palmium-da hesabınız" bölməsinə keçin.</translation>
+<translation id="8666847504472159798">Mac menyu panelində Palmium-da Gemini göstərilsin</translation>
+<translation id="7436873351472871881">Palmium-da Gemini-da ekranın bir hissəsini seçmək üçün klaviatura qısayolundan istifadə edin.</translation>
+<translation id="4750865994508677323">Bu tab deaktiv olduqda Palmium-u sürətli saxlamaq üçün yaddaş boşaldıldı. Bu saytın deaktiv olmasını həmişə istisna edə bilərsiniz.</translation>
+<translation id="7653218612663713903">Bu fayl təhlükəli olduğu üçün Palmium endirməni blokladı</translation>
+<translation id="6962919913588330171"><ph name="USER_EMAIL" /> ilə Gmail və ya YouTube kimi Google xidmətlərinə daxil olduqda eyni hesab ilə Palmium-a avtomatik daxil ola bilərsiniz</translation>
+<translation id="1290883685122687410">Ayarlama xətası: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Alətlər panelindəki "Chrome-da axtarış" düyməsinin yeni ikonu var. Chrome-da Axtarış ilə axtarış edərkən sual vermək üçün ona klikləyin.</translation>
+<translation id="4146240425133989113">Yeni Palmium profilinizi ayarlayın</translation>
+<translation id="7984507288819656954">Palmium-da Gemini ilə sınayın</translation>
+<translation id="3168013029572869169">Palmium Bluetooth cihazlarını araşdırmaq üçün 
+ Bluetooth-a giriş tələb edir. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Telefonda Palmium-a daxil olun</translation>
+<translation id="1330562121671411446">Dili aşkar edin</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Qabaqcıl Qoruma güncəllənməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. Açıq Anonim və ya İzolə edilmiş pəncərə var. Yenidən başlatdıqdan sonra təkrar açılmayacaq.}other{Qabaqcıl Qoruma güncəllənməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. Profillər üzrə # Anonim və İzolə edilmiş pəncərə açıqdır. Yenidən başlatdıqdan sonra onlar yenidən açılmayacaq.}}</translation>
+<translation id="1345251407431278948">Bərkidildi! Alətlər panelindəki yeni düymə ilə Şəkil Axtarışına yenidən daxil ola bilərsiniz</translation>
+<translation id="1383876407941801731">Axtar</translation>
+<translation id="141901961143729572">Fikirlərinizi paylaşın</translation>
+<translation id="5839584811397946618">Pəncərəni paylaşmaq üçün Sistem Ayarlarında Palmium üzrə ekranın qeydə alınmasına icazə verin.</translation>
+<translation id="1478370723027452770">Sınaq üçün Chrome ilə bağlı kömək alın</translation>
+<translation id="3152048277597403385"><ph name="DEVICE" /> cihazından yadda saxlanmış məlumatları və s. əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="1497802159252041924">Quraşdırma xətası: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Bu səhifə qorunur</translation>
+<translation id="8432550259098780043">Palmium tabı paylaşın</translation>
+<translation id="9156870081198575192">Palmium-a daxil olun</translation>
+<translation id="1547469039832541117">Vurğulanan tapşırığı sonlandırır.</translation>
+<translation id="5948154267086811356">Palmium-u bərkidin</translation>
+<translation id="1572572333538561328">Sİ rejimində axtarışı yenidən açın</translation>
+<translation id="2731484147516183917">Palmium-un güvənlik alətləri</translation>
+<translation id="7163305647199462649">Palmium Parol Meneceri datanızı silmək istəyir. İcazə vermək üçün Windows parolunu yazın.</translation>
+<translation id="4772778110901011756">Deaktiv olduqda Palmium cihazdakı Sİ modellərini silir və onları yenidən endirmir. Bəzi saytlar və Palmium funksiyaları işləməyə bilər.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Administrator güncəlləməni tətbiq etmək üçün Palmium'u yenidən başlatmanızı tələb edir}=1{Administrator güncəlləməni tətbiq etmək üçün Palmium'u yenidən başlatmanızı tələb edir. Anonim pəncərəniz yenidən açılmayacaq.}other{Administrator güncəlləməni tətbiq etmək üçün Palmium'u yenidən başlatmanızı tələb edir. # Anonim pəncərəniz yenidən açılmayacaq.}}</translation>
+<translation id="7688435517613930121">Palmium'da əsas məxfilik və təhlükəsizlik nəzarətlərini nəzərdən keçirin</translation>
+<translation id="1640672724030957280">Endirilir...</translation>
+<translation id="1648201623125974721">Yeni ikona, eyni qısayol: Kontekstual tapşırıqlar ilə axtarış edərkən sual vermək üçün klikləyin.</translation>
+<translation id="1665602916345474427"><ph name="USER_NAME" />, <ph name="USER_EMAIL" /> olaraq daxil olmusunuz, üzvlük. Hesab menyusunu açın</translation>
+<translation id="5183984802863888534">İstənilən vaxt mesaj, sənəd və digər tətbiqlərdəki keçidlərə kliklədikdə Palmium-dan istifadə edə bilərsiniz. Tapşırıq panelinə də bərkidiləcək.</translation>
+<translation id="1709772298389099340"><ph name="BROWSER_NAME" /> üçün artırılmış imtiyazlar təmin edir.</translation>
+<translation id="1722488837206509557">Bu, əlçatan cihazlardan seçim etmək və oradakı kontenti göstərmək imkanı verəcək.</translation>
+<translation id="8266804678239545063">Palmium tezliklə baxış datasını siləcək</translation>
+<translation id="4554501844800217359">Palmium naviqasiyaları HTTPS-ə təkmilləşdirməyə cəhd edəcək</translation>
+<translation id="453292708136003964">Təmizlənmiş Palmium datası</translation>
+<translation id="4730990582465834381">Palmium <ph name="REMAINING_TIME" /> sonra yenidən başladılacaq</translation>
+<translation id="3858385707619405215">HTTPS əlçatan olmadıqda Palmium xəbərdarlıq etmədən təhlükəli bağlantı istifadə edəcək</translation>
+<translation id="4989543864136317270">Palmium'a fonda işləməyə icazə verin</translation>
+<translation id="553361173306834566">Onları istənilən vaxt silə bilərsiniz. Sayt və ya funksiya tələb etdikdə Palmium onları avtomatik olaraq yenidən endirə bilər.</translation>
+<translation id="7655694775332965131">Sürətli giriş üçün Palmium-u tapşırıqlar panelinizə bərkitmək məqsədilə Windows bildirişində <ph name="BEGIN_BOLD" />Bəli<ph name="END_BOLD" /> seçiminə klikləyin.</translation>
+<translation id="1961403768954973674">Palmium'u yenidən quraşdırın</translation>
+<translation id="3853505549439010128">Telefonunuzdakı Palmium tətbiqi ilə istənilən vaxt, istənilən yerdə Palmium-un ən yaxşı təhlükəsizlik funksiyalarını əldə edin</translation>
+<translation id="5335819824434191622">Palmium cəhd edir: <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> artıq daxil olub. Axtarışı ayrı saxlamaq üçün öz profilinizdə Palmium-a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olun. <ph name="DEVICE" /> cihazından artırmalarınızı və daha çoxunu da əldə edəcəksiniz.</translation>
+<translation id="1128914849514450689">Növbəti dəfə <ph name="DEVICE_TYPE" /> cihazında Palmium-u açdığınız zaman Google Parol Menecerindən istifadə etmək üçün göstəriş görəcəksiniz.</translation>
+<translation id="8357731539021632185">Əlfəcinlərə əlavə etdiyiniz saytlara hər zaman qayıtmaq üçün telefonunuzun kamerası ilə QR kodunu skan edərək Palmium-a daxil olun.</translation>
+<translation id="1838374766361614909">Axtarışı təmizləyin</translation>
+<translation id="7597825297141495181">Baxış datasını yalnız bu cihazdan silib, Google Hesabında saxlamaq üçün <ph name="BEGIN_LINK" />Palmium-dan çıxın<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Yolda olarkən yeni tab qrupları açmaq və ya yaratmaq üçün telefonunuza Palmium endirin.</translation>
+<translation id="1858576284142106424">Axtarış üzrə Sİ rejimini bağlayın</translation>
+<translation id="1862852878885210965">Şəkil Axtarışı ilə axtarın</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> artıq daxil olub. Baxışı ayrı saxlamaq üçün öz profilinizdə Palmium-a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olun. <ph name="DEVICE" /> cihazından əlfəcinlərinizi və daha çoxunu da əldə edəcəksiniz.</translation>
+<translation id="1871615898038944731"><ph name="DEVICE_TYPE" /> cihazı güncəldir</translation>
+<translation id="1880495786739455486">Axtarış edərkən sual vermək üçün Axtarışı yan paneldə yenidən aça bilərsiniz</translation>
+<translation id="1880677175115548835">Mətn seçin</translation>
+<translation id="188102464690227119">Alətlər panelindəki "Yan paneldə axtarın" düyməsinin yeni ikonu var. Yan paneldə Axtarış ilə axtarış edərkən sual vermək üçün ona klikləyin.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - Bu tabı Axtarış ilə paylaşırsınız</translation>
+<translation id="45725385048793062">Palmium arxa fon fəaliyyətini, habelə rahat sürüşdürmə və video çərçivə səviyyəsi kimi vizual effektləri məhdudlaşdırmaqla batareya enerjisinə qənaət edir. <ph name="BEGIN_LINK" />Enerjiyə Qənaət haqqında ətraflı məlumat<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Palmium Güncəlləyici Xidməti</translation>
+<translation id="8461448267830941433">Palmium cavab vermir. İndi yenidən başladılsın?</translation>
+<translation id="5238378406175795666">Təşkilatınız, <ph name="MANAGER" />, Palmium-a daxil olmağınızı tələb edir</translation>
+<translation id="193439633299369377">Güncəlləşmənin tətbiq olunması üçün ChromiumOS yenidən başladılmalıdır.</translation>
+<translation id="4090789713002558959">Bu fayl növü adətən endirilmədiyi və təhlükəli ola biləcəyi üçün Palmium endirməni blokladı</translation>
+<translation id="992271353824719123">Palmium defolt brauzeri müəyyən edə və ya ayarlaya bilmir</translation>
+<translation id="197326043290947695">Şəkil Axtarışı ilə daha səmərəli şəkildə axtarın</translation>
+<translation id="616294648674050398">Palmium-un bəzi faylları bloklama səbəbini öyrənin, yeni tabda açılır</translation>
+<translation id="7438164279072543094">Palmium proqram təminatını güncəl saxlayır. Bu xidmət deaktiv edilərsə və ya dayandırılarsa, Palmium proqram təminatınız güncəl saxlanılmayacaq, yəni yarana biləcək təhlükəsizlik problemləri aradan qaldırıla bilməz və funksiyalar işləməyə bilər. Bu xidmət ondan istifadə edən Palmium proqram təminatı olmadıqda özünü sistemdən silir.</translation>
+<translation id="2896659996514315043">1 element cihazdan silinəcək. Sonradan datanızı bərpa etmək üçün <ph name="USER_EMAIL" /> kimi Chromiuma daxil olun.</translation>
+<translation id="2018879682492276940">Quraşdırma alınmadı. Yenidən sınayın.</translation>
+<translation id="2039417478970545937">Ayarlar.</translation>
+<translation id="6690587196086001987">Google xidmətlərində daha çox fərdiləşdirilmiş təcrübə üçün Palmium tarixçəsinin daxil edilib-edilməməsini seçin</translation>
+<translation id="908844380438849716">Güclü parollar yaratmağa, onları yadda saxlamağa və avtomatik doldurmağa kömək etmək üçün Palmium-a daxil edilib. Asan giriş üçün qısayol əlavə edin.</translation>
+<translation id="7185146601191758335">Palmium-un görünüşünü dəyişmək üçün Yeni tab səhifəsində Palmium-u fərdiləşdirin düyməsinə klikləyin</translation>
+<translation id="6299294193216325644">Bu fayl aldadıcı olduğu və cihaza gözlənilməz dəyişikliklər edə biləcəyi üçün Palmium endirməni blokladı</translation>
+<translation id="4675706238844233962">Növbəti dəfə Palmium iOS-u açdığınız zaman <ph name="FEATURE_NAME" /> tətbiqini sınamaq üçün göstəriş görəcəksiniz.</translation>
+<translation id="568391022148719943">Google hesabınızda yadda saxladığınız parollar və digər Palmium datası bu cihazdan silinəcək. Onları Palmium-da yenidən istifadə etmək üçün təkrar daxil olun.</translation>
+<translation id="2043426085014798530">Əvvəlcə Google Hesabınızla əlaqələndirilmiş və <ph name="DOMAIN" /> tərəfindən idarə olunmayan Gemini-a keçə bilərsiniz. Keçid üçün Palmium-u yenidən başlatmaq lazımdır.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Palmium 1 dəqiqə istifadə edilmədikdə təşkilat baxış datasını avtomatik silir. Bura tarixçə, avtodoldurma və endirmələr daxil ola bilər. Tablar açıq qalacaq.}other{Palmium # dəqiqə istifadə edilmədikdə təşkilat baxış datasını avtomatik silir. Bura tarixçə, avtodoldurma və endirmələr daxil ola bilər. Tablar açıq qalacaq.}}</translation>
+<translation id="2126108037660393668">Endirilmiş fayl doğrulanmadı.</translation>
+<translation id="2135919691573380097">Bu saytı şikayət edin</translation>
+<translation id="2137162749895930932">Tərcümə ekranını bağlayın</translation>
+<translation id="2147218225094845757">Yan paneli gizlədin</translation>
+<translation id="7963575734250491182">Sayt güvənli bağlantı istifadə etmədiyi və bu fayla müdaxilə edilmiş ola biləcəyi üçün Palmium endirməni blokladı</translation>
+<translation id="2170098639895543546">Səhifədə istədiyinizi seçin</translation>
+<translation id="4624697697132223527">Palmium'u fərdiləşdirin</translation>
+<translation id="2174917724755363426">Quraşdırma tamamlanmayıb. Ləğv etmək istədiyinizə əminsiniz?</translation>
+<translation id="8107752888237638984">Palmium - Şəbəkəyə Giriş - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Yeniləmə yoxlaması xətası: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Bütün cihazlarınızda Palmium-da eyni hesabdan istifadə etdiyiniz zaman daha çox datanızı əldə edə və qaldığınız yerdən davam edə bilərsiniz.</translation>
+<translation id="3465266614541325031">Hesabı Palmium-dan silin</translation>
+<translation id="2199625713624030299">Chrome-da axtarışı bağlayın</translation>
+<translation id="3783315973609502830">Palmium-u digər tətbiqlərdən təcrid edin</translation>
+<translation id="3872017341665317285">iOS üçün Palmium-da Qabaqcıl Güvənli Baxış ilə yolda daha təhlükəsiz olun</translation>
+<translation id="6653303899121853696">Təhlükəli sayt. Palmium bildirişləri sildi.</translation>
+<translation id="2236949375853147973">Fəaliyyətim</translation>
+<translation id="3612059984618432760">Ünvanları və s. datanı bütün cihazlarınızda əldə etmək üçün Palmium-a daxil olun. Daxil olduqdan sonra bu ünvan Google Hesabında yadda saxlanılacaq.</translation>
+<translation id="5473874153454040486">Palmium-dakı bacarıqlar</translation>
+<translation id="2283803047247799269">Bu tabı Şəkil Axtarışı ilə axtarın</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium brauzeri yavaşladan tabı durdurmağı tövsiyə edir}other{Palmium brauzeri yavaşladan tabları durdurmağı tövsiyə edir}}</translation>
+<translation id="2307973900865360088">Dokda saxlayın</translation>
+<translation id="8108987106557374138">URL'ləri Palmium'da saxlanılan təhlükəli saytların siyahısı ilə yoxlayır Sayt parolunuzu oğurlamağa çalışdıqda və ya zərərli fayl endirdiyinizdə Palmium səhifə məzmunundan kiçik nümunələr də daxil olmaqla, URL'ləri Təhlükəsiz Baxışa göndərə bilər.</translation>
+<translation id="2356070529366658676">Soruşun</translation>
+<translation id="2359808026110333948">Davam edin</translation>
+<translation id="2026834574071173464">"<ph name="EXTENSION_NAME" />" artırması Palmium-a daxil olmağınızı istəyir</translation>
+<translation id="5773971577583472002">Tətbiqlər üçün arxa fonda işləyən Palmium-u deaktiv edin</translation>
+<translation id="5126136205991240824"><ph name="USER_EMAIL_ADDRESS" /> kimi bu artırmanı istifadə etmək üçün Palmium-a daxil olun.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Bir və ya bir neçə Palmium artırması 1 HID cihazına daxil olurdu}=1{Bir və ya bir neçə Palmium artırması 1 HID cihazına daxil olur}other{Bir və ya bir neçə Palmium artırması # HID cihazına daxil olur}}</translation>
+<translation id="8309019375005771575">Palmium bu sayt üçün kamera və mikrofon icazəsi tələb edir</translation>
+<translation id="2403703063067034158">Başlatma xətası: başqa ayarlama nümunəsi icra edilir. Sonra yenidən cəhd edin.</translation>
+<translation id="2239179777400912011"><ph name="DEVICE_TYPE" /> cihazındakı Palmium tətbiqi ilə Palmium-un təhlükəsizlik imkanlarından istənilən vaxt, istənilən yerdə istifadə edin</translation>
+<translation id="4349028442332566577">İstənilən tətbiqdəki keçidləri Palmium-da açın və brauzeri tapşırıqlar panelində əlçatan saxlayın</translation>
+<translation id="5475772761858088798">Sürətli icmal əldə etmək və əlavə suallar vermək məqsədilə bu sənədi Palmium-da Gemini ilə paylaşmaq üçün İcmallaşdırın düyməsinə klikləyin</translation>
+<translation id="8091331066662672906"><ph name="BEGIN_LINK" />Palmium alətləri ilə<ph name="END_LINK" /> təhlükəsiz nəzər sala və nəzarət edə bilərsiniz</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> artıq daxil olub. Baxışı ayrı saxlamaq üçün öz profilinizdə Palmium-a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olun. Bütün cihazlarınızda parollarınızı və daha çoxunu da əldə edəcəksiniz.</translation>
+<translation id="7963719428526719510">Yadda saxlanılmış parolları cihazlarda istifadə etmək üçün telefonunuzun kamerası ilə QR kodunu skanlayaraq Palmium-a daxil olun.</translation>
+<translation id="2451727308784734061">Qısayol ilə Parol menecerinə tez daxil olun. Qısayolu kompüterin əsas ekranına və ya tətbiq işəsalanına köçürə bilərsiniz.</translation>
+<translation id="2388018132715599552">Palmium tezliklə bağlanacaq</translation>
+<translation id="6461397821597508176">Palmium'da</translation>
+<translation id="2485422356828889247">Sistemdən silin</translation>
+<translation id="2513154137948333830">Yenidən yükləmə tələb edilir: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">təşkilatınız</translation>
+<translation id="2542968102051442371">Şəkil Axtarışı ilə mətn seçin</translation>
+<translation id="8157532219578165114">Palmium mövcud parolları əvəz etmək istəyir. İcazə vermək üçün Windows parolunu yazın.</translation>
+<translation id="3420073500580827974">Palmium Yardım</translation>
+<translation id="2575822587468774919">Şəkil Axtarışı ilə axtarmaq üçün istədiyinizi seçin</translation>
+<translation id="1575348754368353723">Parolları və s. datanı bütün cihazlarınızda əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="5485505622354359202">Palmium-u endirmək və Google Hesabınıza daxil olmaq üçün QR kodunu telefonunuzla skan edin.</translation>
+<translation id="8957560572641711724">Palmium ilə axtarmaq üçün.</translation>
+<translation id="4972278293435418914">Palmium istifadəsinə davam edin</translation>
+<translation id="259935314519650377">Endirilmiş quraşdırıcı keşlənmədi. Xəta: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Sistem</translation>
+<translation id="7658863740940627836">Təşkilat əlfəcin, tarixçə və parollar kimi axtarış datasını görə və idarə edə bilər. Digər Palmium profillərindəki axtarış datasını görə bilməz</translation>
+<translation id="85141688877370772">Palmium datasını hesabınızda (<ph name="ACCOUNT_EMAIL" />) istifadə etmək və yadda saxlamaq üçün kimliyinizi doğrulayın</translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Qabaqcıl Qoruma güncəllənməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir}=1{Qabaqcıl Qoruma güncəllənməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. Anonim pəncərəniz yenidən açılmayacaq.}other{Qabaqcıl Qoruma güncəllənməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. # Anonim pəncərəniz yenidən açılmayacaq.}}</translation>
+<translation id="4552382086660332825">Palmium-u başladın</translation>
+<translation id="5000122221104477668">Quraşdırma zamanı əməliyyat sistemi xətası baş verdi. Palmium'u yenidən endirin.</translation>
+<translation id="8114423324939697181">Palmium-un ölçüsü minimuma endirilmiş olsa belə, cihazınızda Palmium-da Gemini-dan istifadə üçün asan giriş.</translation>
+<translation id="7411319795955704904">Palmium Paneli</translation>
+<translation id="5537563141121264002">Əlavə təhlükəsizlik üçün, Palmium datanızı şifrələyəcək.</translation>
+<translation id="1554844167207961418">Parolları, əlfəcinləri və s. datanı bütün cihazlarınızda əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="2738871930057338499">İnternetə qoşulmaq olmur. HTTP 403 qadağan edilib. Proksi konfiqurasiyasını yoxlayın.</translation>
+<translation id="2753623023919742414">Klikləyərək axtarın</translation>
+<translation id="5938092773438774340">Palmium-u defolt PDF görüntüləyicisi kimi təyin edin</translation>
+<translation id="2250543796943018473">Bu artırmada zərərli proqram var və təhlükəlidir. Onu Palmium-dan silin ki, daxil olduğunuz saytlardakı dataya, o cümlədən şəxsi məlumatlara baxa və onları dəyişə bilməsin.</translation>
+<translation id="2799223571221894425">Yenidən başladın</translation>
+<translation id="8048130832078713040">Sizin Palmium</translation>
+<translation id="2816462166102338036">Bu videonu Şəkil Axtarışı ilə axtarın</translation>
+<translation id="2461825800316126802">Xəbərdarlıq: Palmium artırmaların brauzer tarixçənizi qeydə almasının qarşısını ala bilməz. Bu artırmanı Təcrid rejimində deaktiv etmək üçün bu seçimi silin.</translation>
+<translation id="2841525013647267359">Mənbə dil:</translation>
+<translation id="2846251086934905009">Quraşdırma xətası: Quraşdırıcı prosesi tamamlanmadı. Quraşdırma dayandırıldı.</translation>
+<translation id="5961794935730389610">Daxil olduğunuzda Palmium'da sizi qoruyur və digər Google tətbiqlərində təhlükəsizliyinizi artırmaq üçün istifadə edilə bilər</translation>
+<translation id="2885378588091291677">Tapşırıq Meneceri</translation>
+<translation id="7563184616512765925">Palmium haqqında</translation>
+<translation id="2915996080311180594">Sonra yenidən başladın</translation>
+<translation id="376476821935849894">Data parol ifadəsi ilə şifrələnib. Google Hesabında Palmium datasını istifadə etmək və yadda saxlamaq üçün onu daxil edin.</translation>
+<translation id="2945997411976714835">Quraşdırma xətası: Quraşdırıcı prosesini başlatmaq mümkün olmadı.</translation>
+<translation id="7437516810909560508">iOS-da Palmium üçün yadda saxlanmış parollardan istifadə edərək saytlara daha sürətli daxil olun</translation>
+<translation id="2962881353230064314">Təşkilatınız Palmium-u idarə edir</translation>
+<translation id="7830813792418009722">Palmium güncəldir</translation>
+<translation id="7549285077705808153">Sayt parolunuzu oğurlamağa çalışdıqda və ya zərərli fayl endirdiyinizdə Palmium səhifə məzmunundan kiçik nümunələr də daxil olmaqla, URL'ləri Təhlükəsiz Baxışa göndərə bilər</translation>
+<translation id="2336245069466860431">Onlayn təhlükəsizliyinizi valideyninizin seçimləri ilə qorumaq üçün Palmium-a daxil olun</translation>
+<translation id="2550546239153425738">Palmium-un yaddaşını kompüterinizdəki digər tətbiqlərdən qoruyur.</translation>
+<translation id="3003694935412297923">Bütün tapşırıqlar</translation>
+<translation id="5375047435208650017">{count,plural, =1{Müəyyən datanın Google Hesabınızda yadda saxlanılması və bütün cihazlarda istifadə edilməsi üçün Palmium kimliyinizi doğrulamalıdır. İndi çıxsanız, bu data (1 element) silinəcək.}other{Müəyyən datanın Google Hesabınızda yadda saxlanılması və bütün cihazlarda istifadə edilməsi üçün Palmium kimliyinizi doğrulamalıdır. İndi çıxsanız, bu data ({count} element) silinəcək.}}</translation>
+<translation id="4430432349883894505">Palmium-da yeni tabda <ph name="URL" /> açın.</translation>
+<translation id="4296053400819857447">Bütün cihazlarda artırmaları və s. əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="9069070985465476856">Xrom durub ...</translation>
+<translation id="3038232873781883849">Quraşdırılması gözlənilir...</translation>
+<translation id="3045032126857188731">Tərcümə edilmiş dil: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Rəy dialoqunu bağlayın</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> artıq daxil olub. Axtarışı ayrı saxlamaq üçün öz profilinizdə Palmium-a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olun. <ph name="DEVICE" /> cihazından oxu siyahınızı və daha çoxunu da əldə edəcəksiniz.</translation>
+<translation id="4304705075553041619">Digər Palmium profilləri</translation>
+<translation id="1242480846405860334">Artırmalar Palmium-u fərdiləşdirməyə imkan verən əlavələrdir. Artırmalar nizamlı qalmaqdan tutmuş gündəlik tapşırıqları sadələşdirməyə qədər Palmium-u özünüzə uyğunlaşdırmağa kömək edir.</translation>
+<translation id="7242944517223596276">Qəza raportlarını və <ph name="UMA_LINK" /> linkini Google'a göndərməklə Palmium'un daha keyfiyyətli olmasına yardım olun</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Bir və ya bir neçə Palmium artırması 1 USB cihazına daxil olurdu}=1{Bir və ya bir neçə Palmium artırması 1 USB cihazına daxil olur}other{Bir və ya bir neçə Palmium artırması # USB cihazına daxil olur}}</translation>
+<translation id="5339430930115142959"><ph name="DEVICE" /> cihazından oxu siyahısı və s. əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="6889775533171696129">Palmium tarixçəsi</translation>
+<translation id="5187795071973219862">Quraşdırıcı arxivi dekompres edə bilmədi. Palmium'u yenidən endirməyiniz xahiş olunur.</translation>
+<translation id="310459126943037700">Tapşırıq(lar) sonlandırılmadı.</translation>
+<translation id="7399470163687276553">Parollarınızı, əlfəcinlərinizi və tarixçənizi cihazlar arasında mükəmməl şəkildə sinxronlaşdırın. Defolt brauzerinizi Palmium-a güncəlləməklə bildiyiniz və sevdiyiniz funksiyalara asanlıqla daxil olun.</translation>
+<translation id="4952429329034228513">Palmium mikrofonunuzu istifadə edir.</translation>
+<translation id="3137969841538672700">Sürüşdürərək axtarın</translation>
+<translation id="2652050825147322636">Bu tab əlavə resurslardan istifadə edir. Performansı təkmilləşdirmək üçün Palmium-a onu deaktiv etmək imkanı verin.</translation>
+<translation id="1744320842253034005">Ekranı paylaşmaq üçün Sistem Ayarlarında Palmium üzrə ekranın qeydə alınmasına icazə verin</translation>
+<translation id="906892221427279005">Palmium'u yenidən başladın</translation>
+<translation id="3161522574479303604">Bütün dillər</translation>
+<translation id="5684611147227632156">Linki Gizli Palmium Pəncərəsində açın</translation>
+<translation id="3183555099201190073">İstənilən tabdan Axtarışa daxil olun</translation>
+<translation id="8211783566608406002">Yeni Palmium profilinizi fərdiləşdirin</translation>
+<translation id="4833788557244961824">Tabları dəyişmədən Sİ rejimi ilə söhbətə davam edə bilərsiniz. Başlamaq üçün Palmium-a daxil olun. Bütün cihazlarınızda parollarınızı və daha çoxunu da əldə edəcəksiniz.</translation>
+<translation id="9057708113965048623">Sonra Palmium formaları avtomatik doldurmaq üçün yadda saxlanmış məlumatdan istifadə etmək istəyib-istəmədiyinizi soruşa bilər</translation>
+<translation id="1458607819314630043">Palmium öz data direktivini oxuya və yaza bilməz:  <ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703"><ph name="DEVICE" /> cihazından artırmaları və s. əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Palmium üçün yeni güncəllənmə əlçatandır. Palmium yenidən işə başladıqdan sonra tətbiq ediləcək. İzolə edilmiş pəncərəniz yenidən açılmayacaq.}other{Palmium üçün yeni güncəllənmə əlçatandır. Palmium yenidən işə başladıqdan sonra tətbiq ediləcək. # İzolə edilmiş pəncərəniz yenidən açılmayacaq.}}</translation>
+<translation id="3286538390144397061">İndi yenidən başladın</translation>
+<translation id="5689560907966713625">Google API açarları çatışmır. Palmium'un bəzi funksionallığı deaktiv ediləcək.</translation>
+<translation id="8045706734604709639">Palmium bağlı olduqda arxa fon tətbiqləri işləsin?</translation>
+<translation id="5708482748810004241">Palmium təhlükəli bağlantı ilə sayt yükləməzdən əvvəl xəbərdarlıq edəcək</translation>
+<translation id="3352986031709923790">axtarış sahəsinin yuxarı sağ küncü: <ph name="RIGHT" />% sağ, <ph name="TOP" />% yuxarı</translation>
+<translation id="8371249343834135171">Hesabdakı Palmium datası</translation>
+<translation id="4683147183249363260">Telefonda Palmium ilə parollardan istifadə edin</translation>
+<translation id="3387527074123400161">ChromiumOS</translation>
+<translation id="4844651274121304647">Mövcud Palmium profilinə keçirilsin?</translation>
+<translation id="3412460710772753638">Bu cihazda Parol Menecerində</translation>
+<translation id="1333095197731121321"><ph name="DEVICE" /> cihazından əlfəcinləri və s. əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="3438772217992559640">Bu tabı Şəkil Axtarışı ilə axtarın</translation>
+<translation id="2918910015954873935">Telefonda Palmium ilə qabaqcıl güvənli baxışı genişləndirin</translation>
+<translation id="1022416759872968143">Palmium sizin üçün hazırlanır...</translation>
+<translation id="6122835720162939453"><ph name="ITEMS_COUNT" /> element bu cihazdan silinəcək. Sonradan datanızı bərpa etmək üçün Chromiuma <ph name="USER_EMAIL" /> kimi daxil olun.</translation>
+<translation id="5756419452506986699"><ph name="SHORTCUT" /> Palmium profilləri arasında keçid edə bilər</translation>
+<translation id="2189224521941278934">Bütün Palmium pəncərələrini bağlayın və yenidən cəhd edin.</translation>
+<translation id="6366485004461902914">Pəncərəni paylaşmaq üçün Sistem Ayarlarında Palmium üzrə ekranın qeydə alınmasına icazə verin</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> artıq giriş edib.  Baxışı ayrı saxlamaq üçün öz profilinizdə Palmium-a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olun.</translation>
+<translation id="213965623288951612">Mobil cihazlarda Palmium brauzerini endirmək üçün QR kodu</translation>
+<translation id="1475955140266922866">Ekranı paylaşmaq üçün Sistem Ayarlarında Palmium üçün ekranın qeydə alınmasına icazə verin.</translation>
+<translation id="3597003331831379823">Artırılmış imtiyazlar ilə ayarlamanı işə salmaq alınmadı. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Palmium-a daxil olun</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Üzvlük.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Palmium üçün yeni güncəlləmə əlçatandır. Palmium yenidən işə başladıqdan sonra tətbiq ediləcək.}=1{Palmium üçün yeni güncəlləmə əlçatandır. Palmium yenidən işə başladıqdan sonra tətbiq ediləcək. Anonim pəncərəniz yenidən açılmayacaq.}other{Palmium üçün yeni güncəlləmə əlçatandır. Palmium yenidən işə başladıqdan sonra tətbiq ediləcək. # Anonim pəncərəniz yenidən açılmayacaq.}}</translation>
+<translation id="3667616615096815454">Quraşdırmaq olmur. Tətbiq serverə məlum deyil.</translation>
+<translation id="2592631185022220603">Google Hesabındakı bütün Palmium datasını şifrələmək üçün <ph name="BEGIN_LINK" />öz parol ifadələrinizdən<ph name="END_LINK" /> istifadə edin. Google Pay-dən ödəniş metodu və ünvanlar şifrələnməyəcək. Palmium-dan brauzer tarixçəsi sinxronlaşdırılmayacaq.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Administrator bu güncəlləməni tətbiq etmək üçün Palmium'u yenidən başlatmanızı tələb edir}=1{Administrator bu güncəlləməni tətbiq etmək üçün Palmium'u yenidən başlatmanızı tələb edir. Anonim pəncərəniz yenidən açılmayacaq.}other{Administrator bu güncəlləməni tətbiq etmək üçün Palmium'u yenidən başlatmanızı tələb edir. # Anonim pəncərəniz yenidən açılmayacaq.}}</translation>
+<translation id="9105329835194926078">Linki yeni Palmium tabında açın</translation>
+<translation id="1069386781518580628">Fərdiləşdirmə və digər məqsədlər üçün Palmium və digər Google xidmətlərini əlaqələndirin</translation>
+<translation id="3729187154190517324">"Tab və daha çoxunu əlavə edin" düyməsi vasitəsilə bir neçə tab, fayl və alət əlavə etməklə axtarışınızı dərinləşdirin.</translation>
+<translation id="3751920144677881410">Alətlər panelindəki "Axtarış yan paneli" düyməsindən istifadə edərək axtarış zamanı sual vermək üçün Axtarış yan panelini yenidən aça bilərsiniz</translation>
+<translation id="7325647638910334224">Palmium profillərini idarə edin</translation>
+<translation id="7070318679549502902">Palmium-un bəzi endirmələri bloklama səbəbini öyrənin</translation>
+<translation id="4243883931158755970">Cihaz yaddaşından istifadə edir. Palmium istifadə olunmayan Sİ modellərini 45 gündən sonra və ya yaddaş az olduqda silir</translation>
+<translation id="6183691849931238734">Nəzərdən keçirilməli məqam olsa, Palmium sizə bildirəcək</translation>
+<translation id="1007177658746978651">Tez yüklənməsi üçün Palmium daxil ola biləcəyiniz səhifələri əvvəlcədən yükləyir</translation>
+<translation id="3810973564298564668">İdarə edin</translation>
+<translation id="3350959600560316525">Yadda saxlanmış parolları istifadə etmək üçün QR kodunu izləyin, iOS üçün Palmium endirin və Google Hesabına daxil olun</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">Bütün cihazlarda əlfəcinləri və s. əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Administrator bu güncəlləməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. İzolə edilmiş pəncərəniz yenidən açılmayacaq.}other{Administrator bu güncəlləməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. # İzolə edilmiş pəncərəniz yenidən açılmayacaq.}}</translation>
+<translation id="3885770153807205175">Dil seçicisi</translation>
+<translation id="5438641917123119957">Palmium'u fərdiləşdirin və nəzarət edin. Buna baxmalısınız - ətraflı məlumat üçün klikləyin.</translation>
+<translation id="3892148308691398805">Mətni kopyalayın</translation>
+<translation id="7597124231375932832">Bu artırma Chrome Veb Dükanı siyasətini pozur və təhlükəli ola bilər. Onu Palmium-dan silin ki, daxil olduğunuz saytlardakı dataya, o cümlədən şəxsi məlumatlara baxa və onları dəyişə bilməsin.</translation>
+<translation id="3909954316701345612">Yeni ikon, eyni qısayol: Axtarış paneli ilə axtarış edərkən sual vermək üçün klikləyin.</translation>
+<translation id="3941890832296813527">Quraşdırma xətası: Quraşdırıcı fayl adı yanlışdır və ya dəstəklənmir.</translation>
+<translation id="6934998570581940167">Palmium parolları kopyalamağa çalışır. Buna icazə vermək üçün Windows parolunuzu yazın.</translation>
+<translation id="6841685446500667235">Bütün cihazlarda yadda saxlanan məlumatları və s. əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="4756732825496694392">Bu idarə olunan brauzer <ph name="DOMAIN" /> tərəfindən iş üçün ayarlanmış Gemini-dan istifadə edə bilər. O, məlumat tapa və təşkilatın faylları və xidmətləri əsasında cavablar təqdim edə bilər. Keçid üçün Palmium-u yenidən başlatmaq lazımdır.</translation>
+<translation id="395904275706073188">Qorunan səhifələri oxumaq mümkün deyil. Fərqli səhifə yoxlayın.</translation>
+<translation id="50522737614405408">Palmium-un təhlükəsizlik təminatı haqqında</translation>
+<translation id="3967822245660637423">Endirmə tamamdır</translation>
+<translation id="4041943699064589987">Ünvan zolağına və ya axtarış xanasına yazdığınız zaman Palmium təkliflər təqdim etmək üçün yazdıqlarınızı təşkilatın axtarış, Sİ və agent alətlərinə göndərir.</translation>
+<translation id="3975724895399328945">Sınaq üçün Google Chrome haqqında</translation>
+<translation id="399788104667917863">Alətlər panelinə bərkidin</translation>
+<translation id="4016217212818346953">Parol Meneceri ilə təhlükəsizliyinizi təmin edin</translation>
+<translation id="4022972681110646219">Ekranı tərcümə edin</translation>
+<translation id="4023601594785368013">Orijinal dil: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Palmium-da istənilən tətbiqdən linkləri açın. Asan giriş üçün o, işləmə panelinə bərkidilir.</translation>
+<translation id="2199137660439493979"><ph name="BEGIN_LINK" />Cari ayarları<ph name="END_LINK" /> bildirməklə Chormium'u təkmilləşdirməyə kömək edin</translation>
+<translation id="4055805654398742145">Parol Meneceri</translation>
+<translation id="4062925381179797083">Alətlər panelindəki "Axtarış paneli" düyməsinin yeni ikonu var. Axtarış paneli ilə axtarış edərkən sual vermək üçün ona klikləyin.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Palmium 1 dəqiqə istifadə edilmədikdə təşkilat onu avtomatik bağlayır. Baxış datası silinir. Bura tarixçə, avto doldurma və endirmələr daxil ola bilər.}other{Palmium # dəqiqə istifadə edilmədikdə təşkilat onu avtomatik bağlayır. Baxış datası silinir. Bura tarixçə, avto doldurma və endirmələr daxil ola bilər.}}</translation>
+<translation id="2641961338888505895">Palmium Anonim</translation>
+<translation id="8716902718265206914">Palmium haqqında səhifəsinə keçin</translation>
+<translation id="3554572761023068435">Brauzerə yeni görünüş tətbiq etmək üçün Palmium-u fərdiləşdirin</translation>
+<translation id="6941190101307085482">Palmium-u fərdiləşdirin</translation>
+<translation id="4148957013307229264">Quraşdırılır...</translation>
+<translation id="217893966900810684">Təhlükəsizliyi təmin etmək üçün Palmium-u güncəlləyin</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - Şəbəkəyə Giriş - Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> artıq daxil olub. Axtarışı ayrı saxlamaq üçün öz profilinizdə Palmium-a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olun. Bütün cihazlarınızda oxu siyahınızı və daha çoxunu da əldə edəcəksiniz.</translation>
+<translation id="3059853877264695647">Palmium üçün möhtəşəm tətbiqlər, oyunlar, artırmalar və temalar kəşf edin.</translation>
+<translation id="8686751416993226147">Bu artırmanı və digərlərini bütün kompüterlərinizdə əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="3665214559474788589">Onlayn təhlükəsizliyinizi valideyninizin seçimləri ilə qorumaq üçün artıq <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olduğunuz Palmium profilinə keçin</translation>
+<translation id="4222932583846282852">Ləğv edilir...</translation>
+<translation id="4224210481850767180">Quraşdırma ləğv edildi.</translation>
+<translation id="227632721731765680">Standart qoruma ilə müqayisədə saytlardan daha çox data təhlil edərək təhlükəli, hətta Google-un bilmədiyi saytlar haqqında xəbərdar edir. Palmium xəbərdarlıqlarını ötürə bilərsiniz.</translation>
+<translation id="3586460993310254111">Palmium-dan çıxın</translation>
+<translation id="7774309839910581890">Palmium ilə yardım alın</translation>
+<translation id="4275788652681621337">Yan paneli bağlayın</translation>
+<translation id="4281844954008187215">Xidmət Şərtləri</translation>
+<translation id="4943279465965632256">Naməlum xəta üzündən quraşdırmaq alınmadı. Əgər Palmium hazırda işləyirsə, lütfən, qapadın və yenidən cəhd edin.</translation>
+<translation id="8931885680059909919">Parolları Palmium-dan eksport edin</translation>
+<translation id="4304713468139749426">Parol Meneceri</translation>
+<translation id="4334241893986177674">Bu skrinşotu axtarın</translation>
+<translation id="2051286056370035389">Windows işə düşdükdə Palmium-u işə salın</translation>
+<translation id="4400772909124543403">Güncəllənmə əlçatan deyil</translation>
+<translation id="4091009494289408250">Palmium'dan istənilən halda çıxılsın?</translation>
+<translation id="4413205837991854510">Şəkil Axtarışı qısayolunu həmişə göstərin</translation>
+<translation id="5300829196783627106">Palmium'a Arxa Fonda İşləmək İcazəsi Verin</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium onu silməyinizi tövsiyə edir. <ph name="BEGIN_LINK" />Dəstəklənən artırmalar haqqında ətraflı məlumat əldə edin<ph name="END_LINK" />}other{Palmium onları silməyinizi tövsiyə edir. <ph name="BEGIN_LINK" />Dəstəklənən artırmalar haqqında ətraflı məlumat əldə edin<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Fərdiləşdirin və Palmium'u kontrol edin</translation>
+<translation id="4427306783828095590">Təkmil qoruma ilə fişinq və zərərli proqramların bloklanması üçün daha çox iş görülür</translation>
+<translation id="4434353761996769206">Quraşdırıcı xətası: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> Palmium-u idarə edir</translation>
+<translation id="6032272551790004249">Palmium profili əlavə edin</translation>
+<translation id="4447409407328223819">Sınaq üçün Chrome haqqında</translation>
+<translation id="7874088410016171551">Google Hesabında Palmium datasını istifadə etmək və saxlamaq üçün parol ifadəsi daxil edin</translation>
+<translation id="4493028449971051158">Başlatma xətası: quraşdırıcını administrator kimi işə salın.</translation>
+<translation id="4501471624619070934">Bu ölkədə giriş məhdudlaşdırıldığı üçün quraşdırma alınmadı.</translation>
+<translation id="731053094999079895">Bu artırma datanın toplanma və istifadə qaydası kimi məxfilik təcrübələrini dərc etməyib. Palmium onu silməyinizi tövsiyə edir.</translation>
+<translation id="8482300576768671898">Palmium'a xoş gəlmisiniz; yeni brauzer pəncərəsi açılıb</translation>
+<translation id="657143840785194846">Palmium ətrafın xəritəsini çəkmək və əllərinizi izləmək üçün icazə tələb edir</translation>
+<translation id="7180717229705289927">Artıq başqa Palmium profilində <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olmusunuz</translation>
+<translation id="3376043311072692508">Palmium səhifələri əvvəlcədən yükləyərək baxış və axtarışı sürətləndirir. <ph name="BEGIN_LINK" />Səhifələri əvvəlcədən yükləmək haqqında ətraflı məlumat<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Zərərli olduğunu düşündüyünüz saytı şikayət etdiyiniz zaman hər kəs üçün onlayn təhlükəsizliyi artırın.</translation>
+<translation id="4685167152901227508">Güvənli Baxış deaktiv olduğu və bu fayl doğrulanmadığı üçün Palmium endirməni blokladı</translation>
+<translation id="837046808146321306">Telefonda Palmium ilə Google Linzanı sınayın</translation>
+<translation id="4594305310729380060">Bu cihazda Parol Menecerinə</translation>
+<translation id="8531609781506152707">Palmium Tətbiqləri</translation>
+<translation id="4598116752460667024">Siyahıdan istənilən prosesi axtarın.</translation>
+<translation id="4602691126289526388">Axtarış funksiyası ilə axtarış edərkən asanlıqla suallar verin</translation>
+<translation id="8883519958864278220">Güncəllənmək üzrədir. Güncəlləşməni tamamlamaq üçün Palmium'u yenidən işə salın.</translation>
+<translation id="2652654057922545981">Palmium-un V8 mühərriki ilə saytları sürətləndirir, lakin Palmium-un hücumlara qarşı müqavimətini bir qədər azaldır</translation>
+<translation id="5071634228547930914">Palmium ilə Axtarışı açın</translation>
+<translation id="3156921360899701787">Digər tətbiqlər və ya fayllar kimi Palmium-dan kənar kontentin skrinşotunu paylaşın</translation>
+<translation id="7265189865720829226">Palmium profili</translation>
+<translation id="1506934227031967323">Xəbərdarlıq: Palmium artırmaların brauzer tarixçənizi yazmasının qarşısını ala bilməz. Bu artırmanı Anonim rejimdə deaktiv etmək üçün bu seçimi ləğv edin.</translation>
+<translation id="5339020387324163558">Palmium istifadə hesabatlarını da paylaşırsınızsa, bu hesabatlara ziyarət etdiyiniz keçidlər daxil olacaq</translation>
+<translation id="4673710618874938871"><ph name="USER_NAME" /> olaraq daxil olmusunuz, üzvlük. Hesab menyusunu açın</translation>
+<translation id="7086592261613625686">Profil başqa kompüterdə başqa Palmium prosesi tərəfindən (<ph name="PROCESS_ID" />)istifadə olunur (<ph name="HOST_NAME" />). Palmium profili xəta almaması üçün qapadıb. Əgər bu profilin başqa proseslər tərəfindən istifadə olunmadığına əminsinizsə, profili blokdan çıxarın və Palmium'u yenidən başladın.</translation>
+<translation id="4680828127924988555">Quraşdırmanı ləğv edin</translation>
+<translation id="4897771579543566410">Müəyyən Palmium datası Google Hesabında yadda saxlanılmayıb. Çıxmazdan əvvəl bir neçə dəqiqə gözləyin. İndi çıxsanız, bu data silinəcək.</translation>
+<translation id="6248586637307962933">Daxil olduğunuz müddətdə Palmium-da Google Hesabınızdan əldə edilən parolları və s. istifadə edə bilərsiniz. <ph name="SHORTCUT" /> Google xidmətləri ayarlarınızı dəyişə bilər.</translation>
+<translation id="4997289944109770229">Kimsə bu kompüterdə <ph name="ACCOUNT_EMAIL_LAST" /> kimi Palmium'a daxil olub. Məlumatınızı ayrı saxlamaq üçün yeni Palmium istifadəçisi yaradın.</translation>
+<translation id="4724676981607797757">Dəstəklənməyən protokol xətası səbəbindən quraşdırma alınmadı.</translation>
+<translation id="8938444507138936949">Palmium'dan istənilən halda çıxılsın?</translation>
+<translation id="1895086907945363627">Palmium üçün xüsusi güvənlik güncəllənməsi indicə tətbiq edildi. Yenidən başladaraq açıq qalmış tablarınızı bərpa edə bilərsiniz.</translation>
+<translation id="5053385582857922150">Bu yaxınlarda daxil olmamısınız. Palmium sildi: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> və daha <ph name="COUNT" /> icazə.</translation>
+<translation id="5757212851943526685">Yadda saxlanılmış Palmium məlumatlarınızdan daha çoxunu əldə edin</translation>
+<translation id="4328015424016809483">Palmium-da Gemini açıqdırsa, yeni tablar yaradılarkən yan panel açıq qalır</translation>
+<translation id="479167709087336770">Bu, Google axtarışda istifadə edilən eyni orfoqrafiya yoxlayandan istifadə edir. Brauzerdə yazdığınız mətn Google'a göndərilir. Bunu istənilən vaxt ayarlardan dəyişə bilərsiniz.</translation>
+<translation id="8298245384002091028">Hesab olmadan Palmium istifadə edin</translation>
+<translation id="8988254613395963981">mDNS trafikinə imkan vermək üçün Palmium üçün daxil olan qayda.</translation>
+<translation id="8437485778839007030">&amp;Palmium'u Güncəlləmək üçün yenidən başladın</translation>
+<translation id="4918086044614829423">Qəbul edin</translation>
+<translation id="4918844574251943176">Şəkil kopyalandı</translation>
+<translation id="5833662412264369132">Bütün cihazlarda oxu siyahısı və s. əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="710124261407378233">Palmium arxa fon rejimindədir.</translation>
+<translation id="6934567985562009988">Klikləyərək Palmium giriş dialoqunu bağlayın</translation>
+<translation id="4722808109278964469">Palmium profilləri ilə bütün Palmium elementlərinizi ayıra bilərsiniz. Dostlarınız və ailəniz üçün profillər yaradın, yaxud iş və əyləncə olaraq ayırın.</translation>
+<translation id="786305628139259996">Palmium-dakı Hesabınız</translation>
+<translation id="5088350632679445418">Axtarış ilə yeni mövzu başladın</translation>
+<translation id="3969441003959538528">Palmium əllərinizi izləmək üçün icazə istəyir</translation>
+<translation id="3875192529481659055">Bu yaxınlarda daxil olmamısınız. Palmium sildi: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Palmium'a daxil olun</translation>
+<translation id="5174969993834422967">Adətən bildirişləri bloklayırsınız. Bu saytın sizi xəbərdar etməsi üçün məkan panelinin sağ küncündəki bildiriş işarəsinə klikləyin.</translation>
+<translation id="5174983315706567306">Kifayət qədər disk ölçüsü yoxdur.</translation>
+<translation id="5184662919967270437">Cihazınız güncəllənir</translation>
+<translation id="757144376348739809">Palmium hesabı təkrar doğrulama tələb edir</translation>
+<translation id="5281702434122122863">Palmium hesabından çıxın</translation>
+<translation id="5234764350956374838">Kənarlaşdırın</translation>
+<translation id="5248765037108226189">Axtarış edərkən sual vermək üçün Chrome-da Axtarışı yenidən aça bilərsiniz</translation>
+<translation id="6587936506145169787">Keçidi anonim Palmium pəncərəsində açın</translation>
+<translation id="5251599664870628153">Alətlər panelindəki "Axtarış yan paneli" düyməsinin yeni ikonu var. Axtarış yan paneli ilə axtarış edərkən sual vermək üçün ona klikləyin.</translation>
+<translation id="5254294706894496832">Axtarış edərkən sual vermək üçün Axtarış panelini bərkidə bilərsiniz</translation>
+<translation id="8697852987467208136">Dəyişiklikləri tətbiq etmək üçün Palmium'u yenidən başladın</translation>
+<translation id="5543923311628719254">Palmium tətbiqini əldə edin</translation>
+<translation id="2435044898079596687">Anonim rejimdə nəzər saldıqda Palmium təhlükəli bağlantı ilə sayt yükləməzdən əvvəl xəbərdarlıq edəcək</translation>
+<translation id="5151684973545053425">Palmium ilə axtarın</translation>
+<translation id="6339850892211393282">Palmium Güncəlləyici Daxili Xidməti</translation>
+<translation id="174692767520998286">Onları Palmium-da digər Gemini funksiyaları ilə birlikdə istifadə edin</translation>
+<translation id="5346389065299425353">Bir neçə tab, fayl və alət əlavə edərək axtarışı dərinləşdirin</translation>
+<translation id="7550917462094337362">Palmium nəzərdən keçirilməli güvənlik tövsiyələri tapdı</translation>
+<translation id="9212387038391158351">Digər Palmium profilləri</translation>
+<translation id="5368118228313795342">Əlavə kod: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Fərdiləşdirmə üçün Palmium-u Veb və Tətbiq fəaliyyətinə daxil edin</translation>
+<translation id="6869286830892088401">Palmium ilə axtarışı açın</translation>
+<translation id="7450109793569277856">Palmium-un bəzi faylları bloklama səbəbini öyrənin</translation>
+<translation id="4957507339522639359">Palmium güncəllənir (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> artıq daxil olub. Axtarışı ayrı saxlamaq üçün öz profilinizdə Palmium-a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olun. Bütün cihazlarınızda artırmalarınızı və daha çoxunu da əldə edəcəksiniz.</translation>
+<translation id="473075723386853953">Palmium girişinə icazə verin</translation>
+<translation id="1860940193181666878">Palmium'dan silin</translation>
+<translation id="997828403528461908">Performansı azaldır, lakin Palmium-u hücumlara qarşı davamlı edir</translation>
+<translation id="3935983898452616050">Palmium'u defolt brauzer təyin edin</translation>
+<translation id="7677409128428576240">Palmium ilə axtarışı Windows tapşırıq panelində göstərin və klaviatura qısayolunu aktivləşdirin</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium Beta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium brauzeri yavaşladan tabı durdurmağı tövsiyə edir}other{Palmium brauzeri yavaşladan tabları durdurmağı tövsiyə edir}}</translation>
+<translation id="705624258461821366">Palmium düzgün işləməyə bilər, çünki daha Linux sistemi üzərində dəstəklənmir</translation>
+<translation id="7399509196779622548">Palmium bu endirməni blokladı. Çünki fayl şəxsi və sosial şəbəkə hesablarını zədələyə bilər</translation>
+<translation id="2362159680446094728">Palmium parolları redaktə etməyə çalışır. Buna icazə vermək üçün Windows parolunuzu yazın.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Tabın Axtarış ilə paylaşımını ləğv edin}other{# tabın Axtarış ilə paylaşımını ləğv edin}}</translation>
+<translation id="5524890928877629608">axtarış sahəsinin yuxarı sol küncü: <ph name="LEFT" />% sol, <ph name="TOP" />% yuxarı</translation>
+<translation id="5933740370146969032">PDF-ləri Palmium'da açın</translation>
+<translation id="5557035028197464376">Chrome-da axtarış alətlər panelinə bərkidildi!</translation>
+<translation id="1045848378452297948">Təhlükəsizlik üçün ilk dəfə daxil olduqda Palmium JavaScript optimallaşdırmasını deaktiv edir.
+
+Bu səhifə gözlənildiyi kimi işləmirsə, optimallaşdırmaya icazə verməyə cəhd edin.</translation>
+<translation id="1252311418781409204">Mac menyu panelində Palmium-da Gemini göstərilsin və klaviatura qısayolunu aktivləşdirin</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> artıq daxil olub. Baxışı ayrı saxlamaq üçün öz profilinizdə Palmium-a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olun. <ph name="DEVICE" /> cihazından yadda saxlanılmış məlumatları və daha çoxunu da əldə edəcəksiniz.</translation>
+<translation id="5579324208890605088">Başlatma xətası: quraşdırıcını administrator kimi deyil, adi istifadəçi kimi işə salın.</translation>
+<translation id="7392265148889706300">Defolt olaraq Palmium-dan istifadə edin və onu bərkidin</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Tabı Axtarış ilə paylaşın}other{# tabı Axtarış ilə paylaşın}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Administrator güncəllənməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. İzolə edilmiş pəncərəniz yenidən açılmayacaq.}other{Administrator güncəllənməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. # İzolə edilmiş pəncərəniz yenidən açılmayacaq.}}</translation>
+<translation id="5596627076506792578">Əlavə seçimlər</translation>
+<translation id="5264296171710514730">Yeni funksiyaları və təhlükəsizlik düzəlişlərini əldən verirsiniz. Palmium-u güncəlləmək üçün paket menecerindən istifadə edin.</translation>
+<translation id="5608863008645990586"><ph name="DOMAIN" /> tərəfindən idarə olunan Gemini Enterprise-a keçin</translation>
+<translation id="3521656661035433866"><ph name="IMPORTANT_UPDATE" /> hazırdır. İndi yenidən başlada və ya Palmium-u növbəti dəfə ekranınız <ph name="IDLE_DURATION" /> aktiv və istifadəsiz qaldıqda güncəllənməyə ayarlaya bilərsiniz.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Palmium güncəlləməsi əlçatandır}=1{Palmium güncəlləməsi əlçatandır}other{Palmium güncəlləməsi # gün ərzində əlçatan olub}}</translation>
+<translation id="6275953940135035004">Palmium-u bağladıqda sayt datasını cihazdan silin</translation>
+<translation id="4306508601727269448">Palmium'u indi başladın</translation>
+<translation id="7238541526204041837">Gələcək Palmium güncəllənmələrini əldə etmək üçün Windows 10 versiya 1809 və ya daha yeni versiya tələb olunur. Bu kompüter Windows 10-un köhnə versiyasından istifadə edir.</translation>
+<translation id="5669863904928111203">ChromeOS köhnəlib</translation>
+<translation id="5690427481109656848">Google MMC</translation>
+<translation id="6021315452276422674">Palmium'u bu dildə görüntüləyin</translation>
+<translation id="569897634095159764">İnternetə qoşulmaq olmur. Proksi serveri identifikasiya tələb edir.</translation>
+<translation id="2043740853217512299">Saytlar və Palmium xülasələr, son redaktə, altyazılar və daha çoxu kimi funksiyalar üçün birbaşa cihazınızda işləyən Sİ-dən istifadə edə bilər. Bu, Palmium-da Gemini-dan ayrıdır. <ph name="BEGIN_LINK" />Cihazda Sİ haqqında ətraflı məlumat<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Alətlər panelindəki "Axtarış paneli" düyməsindən istifadə edərək axtarış zamanı sual vermək üçün Axtarış panelini yenidən aça bilərsiniz</translation>
+<translation id="3856838563509735913">Palmium deaktiv tabların yaddaşını boşaldır. Bu, aktiv tablara və digər tətbiqlərə daha çox kompüter resursu verir və Palmium-u sürətləndirir. Qayıtdığınız zaman deaktiv tablar avtomatik olaraq yenidən aktivləşir. <ph name="BEGIN_LINK" />Yaddaşa Qənaət haqqında ətraflı məlumat<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Parol ifadəsini unutsanız, yaxud bu ayarı dəyişmək istəsəniz, hesabdakı Palmium datasını <ph name="SETTINGS_LINK" /></translation>
+<translation id="8663488237959884890">Palmium-u defolt brauzer kimi təyin etməklə parollarınızı, əlfəcinlərinizi və tarixçənizi cihazlar arasında mükəmməl şəkildə sinxronlaşdırın.</translation>
+<translation id="5809516625706423866">İnternetə qoşulmaq olmur. HTTP 401 üçün icazə verilməyib. Proksi konfiqurasiyasını yoxlayın.</translation>
+<translation id="7944597049356281904">Palmium-un V8 mühərriki ilə saytları sürətləndirir, lakin Palmium-un hücumlara qarşı müqavimətini bir qədər azaldır. Bu ayar deaktivdir.</translation>
+<translation id="4019890053075867702">Google Hesabınızda Palmium datasından istifadə etmək və datanı yadda saxlamaq üçün Palmium-u güncəlləyin</translation>
+<translation id="5824893331272123205">Bu paneli yükləmək mümkün olmadı, yenidən cəhd edin</translation>
+<translation id="5840880340010374616">Axtarış panelini bağlayın</translation>
+<translation id="3852711243735797625">Palmium'a xoş gəlmisiniz</translation>
+<translation id="5871205389137001634">Şəkil axtarışından çıxmaq üçün klikləyin</translation>
+<translation id="8643680963487546153">Palmium bu elementlərdə zərərli proqram olduğunu aşkar edib:</translation>
+<translation id="7098299033940389725">Palmium brauzerin ən təhlükəsiz ayarlara malik olub-olmadığını müntəzəm yoxlayır. Nəzərdən keçirilməli məqam olsa, sizə bildirəcəyik.</translation>
+<translation id="5895138241574237353">Yenidən başladın</translation>
+<translation id="7691803537092338912">Palmium-da Gemini Enterprise</translation>
+<translation id="2323169954492044898">Dələduzluq aşkarlanması kimi funksiyaları dəstəkləmək üçün Palmium birbaşa cihazınızdakı Sİ modellərindən istifadə edə bilər. Cihazda Sİ deaktiv olduqda bu funksiyalar işləməyə bilər. <ph name="BEGIN_LINK" />Cihazda Sİ haqqında ətraflı məlumat<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - Şəbəkəyə Giriş</translation>
+<translation id="5906655207909574370">Güncəllənmək üzrədir! Güncəlləməni tamamlamaq üçün cihazı yenidən başladın.</translation>
+<translation id="5924017743176219022">İnternetə qoşulur...</translation>
+<translation id="5941711191222866238">Minimallaşdırın</translation>
+<translation id="7651370407280893439">Palmium-u özünüzə uyğunlaşdırın</translation>
+<translation id="6277931832968299466">Bu menyudan Palmium-da hesabınızı idarə edə bilərsiniz.</translation>
+<translation id="5960071705175224773">Ayarlarınız naməlum tətbiq tərəfindən dəyişdirildi</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Palmium 1 dəqiqə istifadə edilmədikdə təşkilat onu avtomatik bağlayır.}other{Palmium # dəqiqə istifadə edilmədikdə təşkilat onu avtomatik bağlayır.}}</translation>
+<translation id="5990360079535151574">Alətlər panelindəki "Kontekstual tapşırıqlar" düyməsi ilə axtarış edərkən sual vermək üçün Kontekstual tapşırıqları yenidən aça bilərsiniz</translation>
+<translation id="5996342273201332056">Axtarış edərkən sual vermək üçün Axtarış yan panelini bərkidə bilərsiniz</translation>
+<translation id="6009821354356307391">Əlavə sual soruşun</translation>
+<translation id="6040143037577758943">Qapat</translation>
+<translation id="4172029727358238119">Datanı qorumaq üçün Palmium-un son vaxtlar daxil olmadığınız saytlardan icazələri silməsinə icazə verin. Bildirişlər dayanmır.</translation>
+<translation id="4375273321505146083">Palmium'də açın</translation>
+<translation id="6069027071882229820">Şəkil kimi kopiyalayın</translation>
+<translation id="8693673068248119706"><ph name="EXTENSION_NAME" /> Palmium'a əlavə edildi</translation>
+<translation id="6076631285161795690">Alətlər panelindəki "Chrome-da axtarış" düyməsindən istifadə edərək axtarış zamanı suallar vermək üçün Chrome-da axtarışı yenidən aça bilərsiniz</translation>
+<translation id="6090632163254655665">Axtarış yan panelini yenidən açın</translation>
+<translation id="7545551634133705370">Palmium'u fərdiləşdirin və idarə edin. Güncəlləmə əlçatandır.</translation>
+<translation id="1164436487951295754">Yanılı • Palmium bu artırmanın mənbəyini doğrulaya bilmir</translation>
+<translation id="3426052592268723901">Palmium-dakı hesabınız</translation>
+<translation id="6114975763361458436">Yan paneldə Axtarışı bağlayın</translation>
+<translation id="2262449475839034873">Palmium alətlər panelində artırmanın giriş sorğularını göstərməsinə icazə verin</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> təklükəli olduğu üçün Palmium onu blok etdi.</translation>
+<translation id="4796456269204917087">Palmium tezliklə bağlanacaq və datanı siləcək</translation>
+<translation id="4360021047686515788">Burada Palmium profilləri arasında keçid edə bilərsiniz</translation>
+<translation id="7357257660446028722">Kukilərə icazə versəniz, əvvəlcədən yükləmə zamanı Palmium onlardan istifadə edə bilər</translation>
+<translation id="6165508094623778733">Ətraflı öyrənin</translation>
+<translation id="4170442367982750000">Hesabdakı Palmium datasını silin</translation>
+<translation id="599392126206868214">Bu fayl təhlükəli ola bilər<ph name="LINE_BREAK" />Parolu təqdim etsəniz, Palmium bu endirməni yoxlaya bilər. Fayl haqqında məlumat Google güvənli baxışa göndərilir, lakin fayl kontenti və parol cihazda qalır.</translation>
+<translation id="6182736845697986886">Yeniləmə serverində daxili xəta səbəbindən quraşdırma alınmadı.</translation>
+<translation id="5426985200647333671"><ph name="TARGET_DEVICE_NAME" /> cihazınızda Palmium'a daxil olduğunuza əmin olun və sonra yenidən göndərin.</translation>
+<translation id="5021896125801501824">Palmium-un ölçüsü minimuma endirilmiş olsa belə, istənilən yerdən axtarış edin və suallar verin. Palmium-un arxa fonda işləməsinə icazə verir.</translation>
+<translation id="6210269448287455102">Yan paneldə Axtarışı yenidən açın</translation>
+<translation id="5148842560021953932">Bu kompüterdə Palmium'um daha son versiyası var. Proqram təminatı işləmirsə, Chroimum'u sistemdən silin və yenidən cəhd edin.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium indi yenidən başlayacaq}=1{Palmium 1 saniyəyə yenidən başlayacaq}other{Palmium # saniyəyə yenidən başlayacaq}}</translation>
+<translation id="7128297303619644849">Palmium ekranınız istifadə edilmədikdə güncəllənəcək</translation>
+<translation id="5964827785551827365">URL'ləri Palmium'da saxlanılan təhlükəli saytların siyahısı ilə yoxlayır</translation>
+<translation id="1856068737357069473">Palmium'u defolt brauzer edin</translation>
+<translation id="6248988683584659830">Axtarış ayarları</translation>
+<translation id="3189253672808684335">Palmium bu Sİ modellərini avtomatik endirir və güncəlləyir</translation>
+<translation id="6869647767229086056">Palmium'dan çıxılsın?</translation>
+<translation id="4307506800840801355">Bu tablar əlavə resurslar istifadə edir. Performansı təkmilləşdirmək üçün Palmium-a onları deaktiv etmək imkanı verin.</translation>
+<translation id="5461251569339895355">Palmium profilinizi fərdiləşdirin</translation>
+<translation id="8433301445908135191">Palmium profilinizə ad verin</translation>
+<translation id="2336777918528015984">Artırma Palmium-a daxil olmağınızı istəyir</translation>
+<translation id="6347784541005925125"><ph name="FILE_NAME" /> təklükəli ola bilər, bu səbəbdən Palmium onu blok etdi.</translation>
+<translation id="1104191532580568101">Palmium kameranızı istifadə edir.</translation>
+<translation id="3223158023596286565">Palmium'da digər əməliyyat davam edir. Sonra yenidən cəhd edin.</translation>
+<translation id="5255193928036766466">Palmium-u defolt brauzeriniz kimi ayarlamaqla bildiyiniz, sevdiyiniz və etibar etdiyiniz funksiyalara asanlıqla daxil olun.</translation>
+<translation id="4040111786670456030">Palmium qısayolu</translation>
+<translation id="3292861845055998933">Bu fayl adətən endirilmədiyi və təhlükəli ola biləcəyi üçün Palmium endirməni blokladı</translation>
+<translation id="4501417169847314923">Palmium'u silmək istəyirsiniz?</translation>
+<translation id="6375219077595103062">Parol meneceri üçün qısayol əlavə edin</translation>
+<translation id="9107266137951955898">Davam etmək üçün Palmium-a <ph name="EMAIL" /> kimi daxil olun. Bu, təşkilat siyasətlərinin tətbiq edilməsini təmin edir.</translation>
+<translation id="2439884965056228673">Kompüter ekranında Palmium loqosu.</translation>
+<translation id="4815198138119043408">Palmium veb səhifələri və tətbiqləri ildırım sürəti ilə işlədən veb brauzerdir. Palmium sürətlidir, stabildir və istifadəyə rahatdır. Palmium ilə internetdən fırıldaqlardan və viruslardan uzaq şəkildə istifadə edin.</translation>
+<translation id="8350094170552990309">Palmium daha sürətli işləyir və JavaScript istifadə edən funksiyalar nəzərdə tutulan kimi işləməlidir (tövsiyə olunur)</translation>
+<translation id="6434631832954028336">Axtarış panelini yenidən açın</translation>
+<translation id="6436260184216827876">Şəkil Axtarışı əlçatan deyil. Sonra cəhd edin.</translation>
+<translation id="6436991218539695041">Yeni ikon, eyni qısayol: Chrome-da Axtarış ilə axtarış edərkən sual vermək üçün klikləyin.</translation>
+<translation id="6442900851116057561">ChromiumOS'i yenidən başladın</translation>
+<translation id="999136507359686556">Tez yüklənməsi üçün Palmium daxil ola biləcəyiniz digər səhifələri əvvəlcədən yükləyir</translation>
+<translation id="1096906674970488582">İstənilən saytda qiymətləri izləmək və qiymət endikdə xəbərdarlıq əldə etmək üçün telefonunuza Palmium endirin</translation>
+<translation id="4884043838149206873">Sönülü • Palmium bu artırmanın mənbəyini doğrulaya bilməz</translation>
+<translation id="5804611920841974363">Palmium profillərinə xoş gəlmisiniz</translation>
+<translation id="8311636502080627437">Növbəti dəfə <ph name="DEVICE_TYPE" /> cihazında Palmium-u açdığınız zaman tab qruplarından istifadə etmək üçün göstəriş görəcəksiniz.</translation>
+<translation id="5283866842436025690">Hesabı Palmium-dan silin</translation>
+<translation id="6475125381371849386">Axtarış ilə yeni mövzu başladın</translation>
+<translation id="6685272175842769866">Həmçinin, Palmium açılanda hansı səhifənin göstərildiyini idarə edir.</translation>
+<translation id="6738012355078948648">Palmium'u sistemdən silin</translation>
+<translation id="7046644336157404926">Qısayollar Palmium-da açılır</translation>
+<translation id="6534946732446042463">Axtarış edərkən sual vermək üçün Axtarış yan panelini yenidən aça bilərsiniz</translation>
+<translation id="2342325774552117926">Palmium <ph name="TIMEOUT_DURATION" /> istifadə edilməsə, təşkilat onu bağlayır. Baxış datası silindi. Bura tarixçə, avto doldurma və endirmələr daxil ola bilər.</translation>
+<translation id="6556755379298048869">Klaviatura qısayolu ilə axtarın.</translation>
+<translation id="4246132858597079796"><ph name="BEGIN_LINK" />Palmium-un datanı məxfi saxlaması<ph name="END_LINK" /> haqqında ətraflı</translation>
+<translation id="4395261842556218770">Bu ayara edilən dəyişikliklər Palmium yenidən başladıqda tətbiq olunacaq.</translation>
+<translation id="3644830890733282605">Palmium-un əsas menyusunda Artırmalar seçiminə klikləməklə artırmalarınızı idarə edin.</translation>
+<translation id="7072553514713704499">Dəyişməklə parollara başqa Palmium profilindən baxa bilərsiniz</translation>
+<translation id="6152883885608030170">Palmium, yazı səhvlərini düzəltmək üçün mətn sahələrinə yazdığınız mətni Google'a göndərir</translation>
+<translation id="2970920454314043018">Palmium bildiriş ayarlarına keçin</translation>
+<translation id="6600016381025017075">Bu səhifədə istədiyinizi axtarın</translation>
+<translation id="2918186562541064499">Dəyişiklikləriniz gələn dəfə Palmium'u başlatdıqda qüvvəyə minəcək.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Tabı Axtarış ilə paylaşın}other{# tabı Axtarış ilə paylaşın}}</translation>
+<translation id="564746517175975729">Növbəti dəfə <ph name="DEVICE_TYPE" /> cihazında Palmium-u açdığınız zaman Palmium-un ən yaxşı təhlükəsizlik funksiyalarını əldə etmək üçün göstəriş görəcəksiniz.</translation>
+<translation id="2136789135984234672">Palmium artıq Windows işə düşdükdə işə salınır. Beləliklə, dərhal nəzər salmağa başlaya bilərsiniz. Bunu ayarlarda söndürə bilərsiniz.</translation>
+<translation id="6644846457769259194">Cihazınız güncəllənir (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium ətrafınızın 3D xəritəsini yaratmaq üçün kameranıza giriş icazəsi tələb edir</translation>
+<translation id="2675031341604170225">Palmium-da məhsul qiymətlərini izləmək və qiymət enəndə bildiriş almaq üçün əlfəcinləri Google Hesabında da saxlayın</translation>
+<translation id="6676384891291319759">İnternet</translation>
+<translation id="3264020891225803735">Bu tətbiqin datasını Palmium-dan silin</translation>
+<translation id="5461911209461389707">Palmium bu sayt üçün mikrofon icazəsi tələb edir</translation>
+<translation id="6712881677154121168">Endirmə xətası: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Profiliniz yeni versiya Google Palmium'dan olduğu üçün istifadə edilə bilməz.
+
+Bəzi funksiyalar əlçatmaz ola bilər. Xüsusi profil direktoriyası göstərin və ya yeni Palmium versiyası işlədin.</translation>
+<translation id="5975433119549248358">Fərdiləşdirmə və digər funksiyaları əldə etmək üçün Palmium-u Veb və Tətbiq fəaliyyəti, habelə əlaqələndirilmiş Google xidmətlərinə daxil edin</translation>
+<translation id="1180857353545743870">Palmium kompüterinizdəki bütün istifadəçilər üçün artıq quraşdırılıb.</translation>
+<translation id="6737759643107005803"><ph name="DOMAIN" /> tərəfindən idarə olunmayan Gemini-a qayıdın</translation>
+<translation id="1162114343902805181">Əlfəcinləri və digər məlumatları bütün cihazlarınızda əldə etmək üçün Palmium-a daxil olun. Daxil olduqdan sonra bu əlfəcin Google Hesabınızda yadda saxlanılacaq.</translation>
+<translation id="674891594898436429">Bu tabda aktiv axtarışı bağlayın</translation>
+<translation id="8114651479569997652">Palmium-un V8 mühərriki ilə saytları sürətləndirir, lakin Palmium-un hücumlara qarşı müqavimətini bir qədər azaldır. Bu ayar aktivdir.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Müəyyən Palmium datası Google Hesabınızda yadda saxlanılmayıb. Çıxmazdan əvvəl bir neçə dəqiqə gözləyin. İndi çıxsanız, bu data (1 element) silinəcək.}other{Müəyyən Palmium datası Google Hesabınızda yadda saxlanılmayıb. Çıxmazdan əvvəl bir neçə dəqiqə gözləyin. İndi çıxsanız, bu data ({count} element) silinəcək.}}</translation>
+<translation id="6804256634866838775">Aktiv axtarışı bağlayın</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Üzvlük.</translation>
+<translation id="6831043979455480757">Tərcümə et</translation>
+<translation id="684888714667046800">İnternetə qoşulmaq olmur. Qoruyucu divar istifadə edirsinizsə, <ph name="PRODUCT_EXE_NAME" /> icazə verilənlər siyahısında olmalıdır.</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Davam etmək üçün tab</translation>
+<translation id="6862030660799253820">Bu şəkli Şəkil Axtarışı ilə axtarın</translation>
+<translation id="6869568587896659271">Ünvan panelinin altındakı veb-saytlara asan giriş</translation>
+<translation id="1946907811751136785">Palmium "<ph name="EXTENSION_NAME" />" artırmasında zərərli proqram olduğunu aşkar edib</translation>
+<translation id="6877155553248388166">axtarış sahəsinin aşağı sağ küncü: <ph name="RIGHT" />% sağ, <ph name="BOTTOM" />% aşağı</translation>
+<translation id="6896758677409633944">Kopyalayın</translation>
+<translation id="6898028264630240901">Axtarış edərkən sual vermək üçün Kontekstual tapşırıqları bərkidə bilərsiniz</translation>
+<translation id="9102322220158797274">Palmium-u defolt brauzer kimi ayarlayın və tapşırıqlar panelinə bərkidin</translation>
+<translation id="5608135499596741793">&amp;Palmium profillərini idarə edin</translation>
+<translation id="1457881726409764318">Bu əməliyyatın nəticəsində:
+          <ph name="LINE_BREAKS" />
+            • Başlanğıc səhifəniz, yeni tab səhifəniz, axtarış sisteminiz və bərkidilmiş tablarınız sıfırlanacaq
+            <ph name="LINE_BREAK" />
+            • Artırmalar deaktiv ediləcək
+            <ph name="LINE_BREAK" />
+            • Kukilər və digər müvəqqəti sayt datası silinəcək
+            <ph name="LINE_BREAK" />
+            • Palmium qısayolları sıfırlanacaq
+            <ph name="LINE_BREAKS" />
+            Əlfəcinlər, tarixçə və yadda saxlanılmış parollara təsiri olmayacaq.</translation>
+<translation id="6399091052567910179">Palmium-un <ph name="BOOKMARK_LIMIT" /> əlfəcin limitinə çatdınız, ona görə də əlfəcinlərinizin bir hissəsi hələ Google Hesabınızda yadda saxlanılmayıb.
+
+Bəzilərini silənə qədər yeni əlfəcinləri hesabınızda yadda saxlamaq olmur. İndi çıxsanız, yadda saxlanılmamış əlfəcinlər silinəcək.</translation>
+<translation id="3936186492393401632">Linki gizli Palmium pəncərəsində açın</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3038140799900171787">Palmium datasını hesabınızda (<ph name="ACCOUNT_EMAIL" />) istifadə etmək və yadda saxlamaq üçün parol ifadəsini daxil edin</translation>
+<translation id="7011190694940573312">Əməliyyat sisteminin bu versiyası dəstəklənmədiyi üçün quraşdırma alınmadı.</translation>
+<translation id="7024536598735240744">Paketin açılması xətası: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Qabaqcıl Qoruma güncəllənməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. İzolə edilmiş pəncərəniz yenidən açılmayacaq.}other{Qabaqcıl Qoruma güncəllənməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. # İzolə edilmiş pəncərəniz yenidən açılmayacaq.}}</translation>
+<translation id="286544598618473130">Palmium'u Fərdiləşdirin</translation>
+<translation id="7047386856539490735">Bu nəticələr faydalıdır?</translation>
+<translation id="7056949952597412593">Alətlər panelindəki "Yan paneldə axtarış" düyməsindən istifadə edərək axtarış zamanı suallar vermək üçün yan paneldə Axtarışı yenidən aça bilərsiniz</translation>
+<translation id="2406823738168803522">Palmium'u güncəlləşdirin</translation>
+<translation id="9215841637163999238">Şəklin təsviri faydalı deyilsə, Palmium Sizin üçün təsviri təmin etməyə çalışacaq. Təsvir yaratmaq üçün şəkillər Google'a göndərilir.</translation>
+<translation id="7141270731789036260">Sınaq üçün Chrome-u fərdiləşdirin</translation>
+<translation id="5986153100782225340">İstənilən vaxt mesaj, sənəd və digər tətbiqlərdə keçidlərə kliklədikdə Palmium-dan istifadə edə bilərsiniz</translation>
+<translation id="7230944915342005178"><ph name="EXTENSION_NAME" /> artırmasını Palmium-dan silin</translation>
+<translation id="3495782167951821428">Palmium datası <ph name="TIMEOUT_DURATION" /> istifadə edilməsə, təşkilat onu silir. Bura tarixçə, avto doldurma və endirmələr daxil ola bilər.</translation>
+<translation id="2527605795710606511">Palmium bu sayt üçün kamera icazəsi tələb edir</translation>
+<translation id="734193633904114621">Palmium başlamadı. Yenidən sınayın.</translation>
+<translation id="6147147319904114789">Palmium-da Gemini ilə istədiyinizi soruşun</translation>
+<translation id="8942857356951103327">İstənilən vaxt ona tez daxil olmaq üçün Palmium-u Dokda saxlayın</translation>
+<translation id="6605188800836262628">Mesaj, sənəd və digər tətbiqlərdə keçidlərə kliklədikdə Palmium istifadə edin</translation>
+<translation id="7216228761061470870">Masaüstündə Şəkil axtarışından istifadə etdikdə səhifə başlığı, URL və kontent, o cümlədən PDF-lər serverə göndərilir</translation>
+<translation id="3417088917117379270">Tapşırıq Meneceri - Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> artıq daxil olub. Baxışı ayrı saxlamaq üçün öz profilinizdə Palmium-a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olun. Bütün cihazlarınızda yadda saxladığınız məlumatları və daha çoxunu da əldə edəcəksiniz.</translation>
+<translation id="2190205855137977443">Dərhal nəzər salmağa başlayın: Palmium artıq Windows işə düşdükdə işə salına bilər.</translation>
+<translation id="7274695763216404502">Bərkidildi! Alətlər panelində yenidən Şəkil Axtarışından istifadə edin</translation>
+<translation id="7288567540154601580">Tab və artırmalar</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium onu silməyinizi tövsiyə edir}other{Palmium onları silməyinizi tövsiyə edir}}</translation>
+<translation id="1655492945336029856">Sistem audiosunu paylaşmaq üçün Sistem Ayarlarını açın və Palmium-da "Yalnız Sistem Audiosunun Qeydə Alınması"na icazə verin. Sonra Palmium-u yenidən başlatmalı olacaqsınız.</translation>
+<translation id="7299899569525778554">Masaüstündə axtarın</translation>
+<translation id="7747338438560604638">Palmium güncəlləşir</translation>
+<translation id="6506095677350297935">Tərcih faylınız zədələnib və ya yanlışdır.  Palmium ayarlarınızı bərpa edə bilmir.</translation>
+<translation id="7324051657739063017">Axtarış edərkən sual vermək üçün Kontekstual tapşırıqları yenidən aça bilərsiniz</translation>
+<translation id="8869199280922037906">Yalnız parol ifadəsini bilən şəxs şifrələnmiş datanı oxuya bilər. Google parol ifadəsini əldə etmir və ya saxlamır. Parol ifadəsini unutmusunuzsa və ya bu ayarı dəyişmək istəyirsinizsə, <ph name="BEGIN_LINK" />hesabınızdakı Palmium datasını silməlisiniz<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Sistem administratorunun konfiqurasiyasına əsasən Palmium <ph name="TARGET_URL_HOSTNAME" /> ünvanına daxil olmaq üçün <ph name="ALTERNATIVE_BROWSER_NAME" /> tətbiqini aça bilər.</translation>
+<translation id="7352651011704765696">Xəta oldu</translation>
+<translation id="9036028031492470677">Palmium güncəlləmələrini əldə etmək üçün macOS 13 və ya yeni versiya tələb olunur. Bu kompüter macOS 12 versiyasından istifadə edir.</translation>
+<translation id="7845859396844826566">Bu yaxınlarda daxil olmamısınız. Palmium sildi: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Chrome Veb Mağazanı Açın</translation>
+<translation id="6885886824944526229">Palmium-da Gemini bildiriş sahəsində göstərilsin</translation>
+<translation id="7401687852903179959">Bu videonu Şəkil Axtarışı ilə axtarın</translation>
+<translation id="11844896663604401">Palmium artıq defolt brauzerinizdir</translation>
+<translation id="4462051100596722389">Qaldığınız yerdən davam edin: Palmium hər dəfə yenidən başladıldıqda tablarınızı bərpa edir. Bunu deaktiv etmək üçün keçin:</translation>
+<translation id="5001708458823944412">Parolları Palmium-a import edin</translation>
+<translation id="1656708950845133734">1. Aşağıdakı <ph name="BUTTON_LABEL" /> düyməsinə klikləyin
+2. Windows ayarlarında <ph name="BUTTON_2" /> düyməsinə klikləyin
+3. Sürətli giriş üçün Palmium-u tapşırıqlar panelinə bərkitmək məqsədilə Windows bildirişində <ph name="BUTTON_3" /> düyməsinə klikləyin</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium Dev</translation>
+<translation id="7450541714075000668">Mətn kopyalandı</translation>
+<translation id="1147541248444547710">Mikrofondan istifadə etmək üçün Palmium-a <ph name="BEGIN_LINK" />sistem ayarlarında<ph name="END_LINK" /> giriş imkanı verin</translation>
+<translation id="8921438205957254993">Palmium güncəlləmələrini əldə etmək üçün Windows 10 və ya daha yeni versiya tələb olunur. Bu kompüter Windows 7 istifadə edir.</translation>
+<translation id="9047554974848937088">Palmium yenidən başladılsın?</translation>
+<translation id="8031652644903219045">Hazırda istifadə olunan Palmium versiyasını quraşdıra bilməzsiniz. Lütfən, Palmium'u qapadın və yenidən cəhd edin.</translation>
+<translation id="941953408202738693">Saytlar gözlənilən kimi işləyəcək. Palmium-a daxil olsanız, Google Hesabı istisna olmaqla bütün Palmium pəncərələrini bağladıqda əksər saytlardan çıxacaqsınız.</translation>
+<translation id="7527373353833064142">Axtarış edərkən sual vermək üçün Axtarış panelini yenidən aça bilərsiniz</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium 1 dəqiqəyə yenidən başlayacaq}other{Palmium # dəqiqəyə yenidən başlayacaq}}</translation>
+<translation id="8150098122755216466">Datanı qorumaq üçün Palmium-un son vaxtlar daxil olmadığınız saytlardan icazələri silməsinə icazə verin.</translation>
+<translation id="7582826101081069259">Chrome-da Axtarışı yenidən açın</translation>
+<translation id="6882688304003395967">Dərhal nəzər salmağa başlamaq üçün Palmium-u avtomatik işə salın.</translation>
+<translation id="7583399374488819119"><ph name="COMPANY_NAME" /> Quraşdırıcısı</translation>
+<translation id="7583487342282700781">Yeni ikon, eyni qısayol: Axtarış yan paneli ilə axtarış edərkən sual vermək üçün klikləyin.</translation>
+<translation id="7603292664535326725">Uğurlu oldu! Artıq Axtarış yan paneli ilə axtarış edərkən asanlıqla sual verə bilərsiniz</translation>
+<translation id="6124704637939804381">Palmium kameranızı və mikrofonunuzu işlədir.</translation>
+<translation id="4321504047429774438">Artıq Palmium-da sizin üçün daha çox funksiya əlçatandır</translation>
+<translation id="7624307931717240213">Məlumatdan bu xidməti təkmilləşdirmək üçün istifadə edirik. Məxfilik Siyasətinə və Xidmət Şərtlərinə baxın.</translation>
+<translation id="7649070708921625228">Yardım</translation>
+<translation id="6395761762418797020">Palmium tətbiqini əldə edin</translation>
+<translation id="7658239707568436148">Ləğv edin</translation>
+<translation id="325855049525176834">Palmium defolt brauzeriniz deyil</translation>
+<translation id="7092883459014437785">Palmium'u cihazlarda sinxronizasiya edin və fərdiləşdirin</translation>
+<translation id="6450215060345577738">Palmium güncəllənməsi</translation>
+<translation id="4530258745022841229">İşiniz Palmium-da təhlükəsiz şəkildə saxlanılır</translation>
+<translation id="7716950018788545737">Tapşırıq(lar) sonlandırıldı.</translation>
+<translation id="77283119132245232"><ph name="BROWSER_NAME" /> üçün sistem izləmə xidmətləri təqdim edir. Bu xidmət deaktiv edilərsə, brauzer tərəfindən yaradılan performans izlərinə kontekst keçidi və hazır mövzu tədbirləri kimi sistem miqyaslı tədbirlər daxil olmayacaq.</translation>
+<translation id="6710277899425955001">Brauzinq datanız bu cihazdan silinəcək. Sonradan datanızı bərpa etmək üçün Chromiuma <ph name="USER_EMAIL" /> kimi daxil olun.</translation>
+<translation id="7747138024166251722">Quraşdırıcı müvəqqəti direktoriya yarada bilmədi. Proqramı quraşdırmaq üçün boş disk yeri və icazə tapın.</translation>
+<translation id="6006818591831122987">Defolt Palmium-a sıfırlayın</translation>
+<translation id="5100326468841712286">Palmium-dakı işinizi qorumaq məqsədilə təşkilatınız Palmium-a daxil olduqda müəyyən məlumatlara baxa və ya onları idarə edə biləcək.</translation>
+<translation id="2508707910604173603">Palmium-u defolt kimi ayarlayın və işləmə panelinə bərkidin</translation>
+<translation id="5388421040624610363">Palmium'u sürətli edin</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">İnternet trafikinizə girişi olanların daxil olduğunuz saytları görməsini çətinləşdirin. Palmium saytın IP ünvanını DNS-də (Domen adı sistemi) axtarmaq üçün güvənli bağlantıdan istifadə edir.</translation>
+<translation id="7810005234485217901">Asan giriş üçün Şəkil Axtarışını bərkidə bilərsiniz</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Palmium üçün yeni güncəllənmə əlçatandır. Palmium yenidən işə başladıqdan sonra tətbiq ediləcək. Açıq Anonim və ya İzolə edilmiş pəncərə var. Yenidən başlatdıqdan sonra təkrar açılmayacaq.}other{Palmium üçün yeni güncəllənmə əlçatandır. Palmium yenidən işə başladıqdan sonra tətbiq ediləcək. Profillər üzrə # Anonim və İzolə edilmiş pəncərə açıqdır. Yenidən başlatdıqdan sonra onlar yenidən açılmayacaq.}}</translation>
+<translation id="306615031947363982">Palmium ilə paylaşılacaq kontenti seçin</translation>
+<translation id="6763536503146961867">Bu hesab ilə Palmium profili artıq bu cihazda mövcuddur</translation>
+<translation id="7845233973568007926">Quraşdırdığınız üçün təşəkkür edirik. <ph name="BUNDLE_NAME" /> istifadə etməzdən əvvəl kompüterinizi yenidən başlatmalısınız.</translation>
+<translation id="5177003232695934371">Defolt axtarış sisteminiz Palmium-dan kənarda dəyişdirildi. Palmium sizi qorumaq üçün onu orijinal defoltuna sıfırladı. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Palmium-un görünüşünü dəyişmək üçün fərdiləşdirin</translation>
+<translation id="4485096745123412951">Ünvan panelinə və ya axtarış xanasına mətn daxil etdiyiniz zaman Palmium sizə daha yaxşı təkliflər təqdim etmək üçün yazdıqlarınızı defolt axtarış sisteminizə göndərir. Bu, Anonim rejimdə deaktivdir.</translation>
+<translation id="9113305324930002859">Palmium ən son versiyaya güncəllənə bilmədi. Yeni funksiyaları və təhlükəsizlik həllərini əldən verirsiniz.</translation>
+<translation id="7080496186229737402">Parol ifadəsini unutmusunuzsa, yaxud bu ayarı dəyişmək istəyirsinizsə, <ph name="BEGIN_LINK" />hesabınızdakı Palmium datasını silin<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">İstədiyiniz zaman Palmium-da Gemini-ı cəld açın</translation>
+<translation id="8987148478038659602">Palmium mümkün olduqda güvənsiz bağlantıları avtomatik olaraq HTTPS-ə təkmilləşdirir</translation>
+<translation id="3524904970962670834">Palmium'a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olmuşdunuz. Lütfən, yenidən daxil olmaq üçün eyni hesabdan istifadə edin.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> artıq daxil olub. Baxışı ayrı saxlamaq üçün öz profilinizdə Palmium-a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olun. Bütün cihazlarınızda əlfəcinlərinizi və daha çoxunu da əldə edəcəksiniz.</translation>
+<translation id="7947655529129620297">Axtarış edərkən sual vermək üçün yan paneldə Axtarışı bərkidə bilərsiniz</translation>
+<translation id="3385743281462714709">Bu Palmium'un ikinci quraşdırmasıdır və defolt brauzer kimi ayarlana bilmir.</translation>
+<translation id="6424896781661393954">Naməlum mənbələrdən olan artırmalar, tətbiqlər və temalar cihazınıza zərər verə bilər. Palmium onları yalnız buradan quraşdırmağı tövsiyə edir: <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /></translation>
+<translation id="8004582292198964060">Brauzer</translation>
+<translation id="8008233848513969696">Axtarış yan panelini bağlayın</translation>
+<translation id="4060785981053476752">Palmium'un giriş imkanı olduqda veb saytlar giriş üçün Sizdən icazə istəyəcək.</translation>
+<translation id="8014387184082426885">Uğurlu oldu! Artıq Axtarış paneli ilə axtarış edərkən asanlıqla sual verə bilərsiniz</translation>
+<translation id="8194972480256291557">İstənilən vaxt tez daxil olmaq üçün Palmium-u tapşırıqlar panelinə bərkidin</translation>
+<translation id="80471789339884597">Quraşdırdığınız üçün təşəkkür edirik. <ph name="BUNDLE_NAME" /> istifadə etməzdən əvvəl bütün brauzerlərinizi yenidən başlatmalısınız.</translation>
+<translation id="8054112667659782652">Şəkil Axtarışı qısayolunu həmişə göstərin</translation>
+<translation id="6450005762681017061">Tətbiqlər üçün arxa fonda işləyən Palmium-u deaktiv edin</translation>
+<translation id="80790299200510644">Şəkil axtarışı</translation>
+<translation id="8086881907087796310">Kompüteriniz minimum avadanlıq tələblərinə cavab vermədiyi üçün quraşdırma alınmadı.</translation>
+<translation id="8095439028686936591">ChromeOS güncəldir</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Sınaq üçün Chrome</translation>
+<translation id="33502160916260248">Palmium bu sayt üçün məkan icazəsi tələb edir</translation>
+<translation id="3884066561243940133">Növbəti dəfə <ph name="DEVICE_TYPE" /> cihazında Palmium-u açdığınız zaman qiymət izləmə xəbərdarlıqlarını aktivləşdirmək üçün göstəriş görəcəksiniz.</translation>
+<translation id="8118331347066725040">Linza ilə axtarış üçün rəy göndərin</translation>
+<translation id="5497210688611368026">Palmium-u fərdiləşdirin</translation>
+<translation id="813913629614996137">Başladılır...</translation>
+<translation id="8158143604667288086">Axtarış edərkən sual vermək üçün Chrome-da Axtarışı bərkidə bilərsiniz</translation>
+<translation id="2094668033289052069">Klaviatura qısayolu ilə Gemini-ı Palmium-da açın.</translation>
+<translation id="8632911735094327442">Palmium üzrə Əlavə Xidmət Şərtləri</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Administrator güncəllənməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. Açıq Anonim və ya İzolə edilmiş pəncərə var. Yenidən başlatdıqdan sonra təkrar açılmayacaq.}other{Administrator güncəllənməni tətbiq etmək üçün Palmium-u yenidən başlatmağınızı tələb edir. Profillər üzrə # Anonim və İzolə edilmiş pəncərə açıqdır. Yenidən başlatdıqdan sonra onlar yenidən açılmayacaq.}}</translation>
+<translation id="4658474365904969853">Bu fayl təklükəlidir, bu səbəbdən Palmium onu blok etdi.</translation>
+<translation id="8177472873527554730">Səhifədə kontenti tapmaq olmur</translation>
+<translation id="5484505586165211562">Palmium datasını hesabınızda (<ph name="USER_EMAIL" />) istifadə etmək və yadda saxlamaq üçün parol ifadəsini daxil edin</translation>
+<translation id="820759916613250543">Bu şəkli Şəkil Axtarışı ilə axtarın</translation>
+<translation id="8221491193165283816">Bildirişləri, adətən, bloklayırsınız. Bu saytın sizə bildirişlər göndərməsinə icazə vermək üçün buraya klikləyin.</translation>
+<translation id="4063013401578121302">Kameradan istifadə etmək üçün Palmium-a <ph name="BEGIN_LINK" />sistem ayarlarında<ph name="END_LINK" /> giriş imkanı verin</translation>
+<translation id="2152340993770284445">Palmium bu artırmanın mənbəyini yoxlaya bilmir və artırma güvənsiz ola bilər. Onu Palmium-dan silin ki, daxil olduğunuz saytlardakı dataya, o cümlədən şəxsi məlumatlara baxa və onları dəyişə bilməsin.</translation>
+<translation id="9116008463278067715">Şəklin təsviri faydalı deyilsə, Palmium Sizin üçün təsviri təmin etməyə çalışacaq. Təsvir yaratmaq üçün şəkillər Google'a göndərilir. Bunu istənilən vaxt ayarlardan deaktiv edə bilərsiniz.</translation>
+<translation id="2634281200242673564">Yeni profildə Palmium-a daxil olursunuz?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> artıq daxil olub. Baxışı ayrı saxlamaq üçün öz profilinizdə Palmium-a <ph name="USER_EMAIL_ADDRESS" /> kimi daxil olun. <ph name="DEVICE" /> hesabından parolları və daha çoxunu da əldə edəcəksiniz.</translation>
+<translation id="7524246484666400912">Palmium-da Gemini bildiriş sahəsində göstərilsin və klaviatura qısayolunu aktivləşdirin</translation>
+<translation id="8529894337423005624">Palmium təhlükəli sayt və endirmələr haqqında <ph name="BEGIN_LINK" />xəbərdarlıq edir<ph name="END_LINK" /></translation>
+<translation id="6080118495041811514">Bu yaxınlarda daxil olmamısınız. Palmium sildi: <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Palmium iOS tətbiqində kamera ilə alış-veriş edin, tərcümə edin və gördüklərinizi müəyyənləşdirin</translation>
+<translation id="7832982059260682929">Palmium-a <ph name="USER_NAME" /> kimi daxil olmaq üçün QR kodu</translation>
+<translation id="8313851650939857356">Başlatma xətası: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Palmium <ph name="TIMEOUT_DURATION" /> istifadə edilməsə, təşkilat onu bağlayır.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> əvvəl Palmium istifadə edirdi</translation>
+<translation id="4276863832506443737">Palmium-dakı bacarıqları aktivləşdirin</translation>
+<translation id="6888006510771994722">Palmium datasını Google Hesabınızda (<ph name="ACCOUNT_EMAIL" />) istifadə etmək üçün Palmium-u güncəlləyin</translation>
+<translation id="3672229950015641955">Palmium güncəlləmələrini əldə etmək üçün Windows 10 və ya daha yeni versiya tələb olunur. Bu kompüter Windows 8 istifadə edir.</translation>
+<translation id="8362914115861174987">Hədəf dil:</translation>
+<translation id="8370517070665726704">Müəllif hüquqları <ph name="YEAR" /> Google MMC. Bütün hüquqlar qorunur.</translation>
+<translation id="8321143991757396514">Parolları və s. datanı bütün cihazlarınızda əldə etmək üçün Palmium-a daxil olun. Daxil olduqdan sonra bu parol Google Hesabında yadda saxlanılacaq.</translation>
+<translation id="6808783695842417224">Sonra Palmium-u yenidən başlatmalı olacaqsınız.</translation>
+<translation id="4323483622495858135">Palmium onu silməyinizi tövsiyə edir. <ph name="BEGIN_LINK" />Dəstəklənən artırmalar haqqında ətraflı məlumat əldə edin<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">Bu artırmanın yayımı tərtibatçı tərəfindən ləğv edildi və təhlükəli ola bilər. Onu Palmium-dan silin ki, daxil olduğunuz saytlardakı dataya, o cümlədən şəxsi məlumatlara baxa və onları dəyişə bilməsin.</translation>
+<translation id="7630231338255126729">Müəyyən datanın Google Hesabında yadda saxlanılması və bütün cihazlarda istifadə edilməsi üçün Palmium kimliyinizi doğrulamalıdır. İndi çıxsanız, bu data silinəcək.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Palmium'u bir gün ərzində yenidən başladın}other{Palmium'u # gün ərzində yenidən başladın}}</translation>
+<translation id="8438543370129609977">Şəkil axtarışından istifadə edəndə səhifə başlığı, URL və kontent, o cümlədən PDF sənədləri serverə göndərilir. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Palmium-da Şəkil Axtarışı ilə axtarış haqqında ətraflı məlumat</translation>
+<translation id="5516617604849689653">Quraşdırıcı arxivi zədələnib və ya yanlışdır. Lütfən, Palmium'u yenidən endirin.</translation>
+<translation id="3386233691435729932">Palmium datasını Google Hesabınızda istifadə etmək və yadda saxlamaq üçün kimliyinizi doğrulayın</translation>
+<translation id="3435896282098175010">Palmium-a giriş sorğularını göstərir</translation>
+<translation id="8453092983182409025">Palmium'um vaxtı keçib</translation>
+<translation id="8444773607735186206">Palmium-u defolt brauzer seçdiyiniz üçün təşəkkür edirik!</translation>
+<translation id="796271389415847698">Palmium yadda saxlanan parolları yoxlaya bilər</translation>
+<translation id="8525579356836940628">Quraşdırma dayandırılıb</translation>
+<translation id="8555465886620020932">Xidmət xətası: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Bəzi Palmium funksiyaları və artırmaları qısayollara malikdir. Onları yenidən aktiv etməyi seçə bilərsiniz.</translation>
+<translation id="8556420416730706394">Asan giriş üçün Şəkil Axtarışını bərkidə bilərsiniz; yan panelin yuxarısındakı Bərkitmə düyməsinə klikləyin</translation>
+<translation id="856656450041460113">Dil siyahısını axtarın</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Tabın Axtarış ilə paylaşımını ləğv edin}other{# tabın Axtarış ilə paylaşımını ləğv edin}}</translation>
+<translation id="7226244058000744270">Bir neçə təşkilat Palmium-u idarə edir</translation>
+<translation id="4504998224608851642">Müəlliflik Hüququ <ph name="YEAR" /> Palmium Müəllifləri. Bütün hüquqlar qorunur.</translation>
+<translation id="3463340428823828233">Palmium başlayır...</translation>
+<translation id="8624541899164515475">Ayarlar, yeni tabda açılır.</translation>
+<translation id="8647316383949836607">Uğurlu oldu! Artıq yan paneldə Axtarış funksiyası ilə axtarış edərkən asanlıqla suallar verə bilərsiniz</translation>
+<translation id="8648201657708811153">Sınaq üçün Google Chrome defolt brauzer ola bilməz.</translation>
+<translation id="9187461114829553968">İstənilən yerdən Palmium ilə axtarın</translation>
+<translation id="6651461791506678925">O, həmçinin Palmium'u başlatdığınız zaman və ya Omnibox'dan axtarış etdiyiniz zaman göstərilən səhifəyə nəzarət edir.</translation>
+<translation id="8111170194247160453">Bu tabı başqa cihaza göndərmək üçün orada Palmium-a daxil olun</translation>
+<translation id="8712637175834984815">Anladım</translation>
+<translation id="3522691147191055069">Palmium-a daxil olunsun?</translation>
+<translation id="8747073452963259673">axtarış sahəsinin aşağı sol küncü: <ph name="LEFT" />% sol, <ph name="BOTTOM" />% aşağı</translation>
+<translation id="878572486461146056">Quraşdırma xətası: Şəbəkə administratoru quraşdırmanın qarşısını alan Qrup Siyasəti tətbiq edib: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Sonra xatırladın</translation>
+<translation id="140326903541506178">Sürətli icmal əldə etmək və əlavə suallar vermək üçün sənədi Palmium-da Gemini ilə paylaşın</translation>
+<translation id="2315160957161499899">Palmium-a daxil olursunuz?</translation>
+<translation id="8826492472752484139">"Parol meneceri" üzərinə klikləyin</translation>
+<translation id="6110922425759985730">Bu dil Palmium-da menyuları, ayarları, xəbərdarlıqları və digər mətnləri göstərmək üçün istifadə olunur</translation>
+<translation id="8862326446509486874">Sistem səviyyəli quraşdırma üçün uyğun hüquqlarınız yoxdur. Quraşdırıcını yenidən Administrator olaraq işə salmağa cəhd edin.</translation>
+<translation id="459697287046455122">Palmium profili əlavə edin</translation>
+<translation id="8877356488331771056">Təşkilatınız Palmium-a daxil olmağınızı tələb edir</translation>
+<translation id="1260155842005522312">Palmium Windows 10 versiya 1809 və ya daha yeni versiya tələb edir.</translation>
+<translation id="3062316551843994384">Palmium parolları göstərməyə çalışır. buna icazə vermək üçün Windows parolunuzu yazın.</translation>
+<translation id="8910309838319708610">Uğurlu oldu! Artıq Axtarış Sİ rejimi ilə axtarış edərkən asanlıqla suallar verə bilərsiniz</translation>
+<translation id="7305798420253638380">Palmium artıq defolt brauzeriniz deyil. Palmium defolt brauzer edilsin?</translation>
+<translation id="1160803317511087087">Palmium vasitəsilə Palmium-un ən yaxşı təhlükəsizlik funksiyalarını istənilən vaxt, istənilən yerdə əldə edin</translation>
+<translation id="6538232599498082671">Palmium'u güncəlləmək alınmadı</translation>
+<translation id="8944232836376404813">Bu əməliyyatın nəticəsində:
+          <ph name="LINE_BREAKS" />
+            • Başlanğıc səhifəniz, yeni tab səhifəniz, axtarış sisteminiz və bərkidilmiş tablarınız sıfırlanacaq
+            <ph name="LINE_BREAK" />
+            • Artırmalar deaktiv ediləcək
+            <ph name="LINE_BREAK" />
+            • Kukilər və digər müvəqqəti sayt datası silinəcək
+            <ph name="LINE_BREAKS" />
+            Əlfəcinlər, tarixçə və yadda saxlanılmış parollara təsiri olmayacaq.</translation>
+<translation id="5860722776805881787">Palmium sayt qısayolları göstərilsin</translation>
+<translation id="7758321269794959630">Palmium Enterprise loqosu</translation>
+<translation id="8131576766982600760">Profilinizi açarkən xəta baş verdiyinə görə Palmium-u işə salmaq olmur. Palmium-u yenidən başladın.</translation>
+<translation id="1972660498221404619">Palmium ilə axtarmaq və ya <ph name="BEGIN_LINK" />Ayarlarda<ph name="END_LINK" /> fərdiləşdirmək üçün</translation>
+<translation id="3714014884132476326">Palmium profillərini idarə edin</translation>
+<translation id="6941856280007952447">Palmium-da Gemini və açıq tab arasında hərəkət etmək üçün klaviaturadan istifadə edin.</translation>
+<translation id="8604418696101213069">Palmium Sİ modellərini bu cihazdan siləcək. Bəzi saytlar və Palmium funksiyaları işləməyə bilər.</translation>
+<translation id="9018218886431812662">Quraşdırma tamamlandı</translation>
+<translation id="4300413597523191664">Palmium'a daxil olun</translation>
+<translation id="324191384463093711">Mac menyu panelində Palmium ilə axtarış göstərilsin və klaviatura qısayolunu aktivləşdirin</translation>
+<translation id="4291394931808183649">Palmium bu endirməni blokladı. Çünki arxiv faylına zərərli proqram gizlədə biləcək digər fayllar daxildir</translation>
+<translation id="7429268694491198187">Parollarınızı, əlfəcinlərinizi və tarixçənizi cihazlar arasında mükəmməl şəkildə sinxronlaşdırın. Defolt brauzerinizi Palmium-a güncəlləməklə bildiyiniz və sevdiyiniz funksiyalara asanlıqla daxil olun. Sürətli giriş üçün Palmium tapşırıqlar panelinə bərkidiləcək.</translation>
+<translation id="5797466852857490868"><ph name="DEVICE" /> cihazından parolları və s. əldə etmək üçün Palmium-a daxil olun</translation>
+<translation id="4124039689795095170">Digər Google xidmətlərinə daxil olduqda Palmium-a daxil olun</translation>
+<translation id="7828666643859957442">Palmium avtomatik bağlandı</translation>
+<translation id="8923506168840037038">Palmium'un vaxtı keçib</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium 1 saata yenidən başlayacaq}other{Palmium # saata yenidən başlayacaq}}</translation>
+<translation id="9106236359747881194">Axtarmaq üçün mətn seçin</translation>
+<translation id="9167015158464985126">Palmium güncəlləmələrini əldə etmək üçün Windows 10 və ya daha yeni versiya tələb olunur. Bu kompüter Windows 8.1 istifadə edir.</translation>
+<translation id="4033425932095792193">Linki Yeni Palmium tabında açın</translation>
+<translation id="911206726377975832">Brauzinq datanız da silinsin?</translation>
+<translation id="9118146721060781133">Alətlər panelindəki "Kontekstual tapşırıqlar" düyməsinin yeni ikonası var. Kontekstual tapşırıqlar ilə axtarış edərkən sual vermək üçün ona klikləyin.</translation>
+<translation id="9148058034647219655">Çıxış</translation>
+<translation id="4226949492302910588">Qaldığınız yerdən davam edin: Palmium hər dəfə yenidən başladıldıqda tablarınızı bərpa edə bilər. Bunu aktiv etmək üçün keçin:</translation>
+<translation id="4195536753490395096">Sistem administratoru Palmium'u <ph name="TARGET_URL_HOSTNAME" /> ünvanına daxil olmaq məqsədilə alternativ brauzer açmaq üçün konfiqurasiya edib.</translation>
+<translation id="9165824416732784256">Uğurlu oldu! Artıq Chrome-da Axtarış ilə axtarış edərkən asanlıqla suallar verə bilərsiniz</translation>
+<translation id="6734802041322504213">&amp;Palmium'u güncəlləmək üçün yenidən başladın</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Palmium-u fərdiləşdirin</translation>
+<translation id="3259964120711196643">Palmium düzgün işləməyə bilər, çünki daha Windows XP və ya Windows Vista'da dəstəklənmir</translation>
+<translation id="945522503751344254">Geri əlaqə göndərin</translation>
+<translation id="7823791019608736074">Palmium'u kim istifadə edir?</translation>
+<translation id="1410512419599674994">Palmium’un ən güclü güvənlik sistemini əldə edin</translation>
+<translation id="983803489796659991">Yeniləmə serverində tətbiq heş datası olmadığı üçün quraşdırma alınmadı.</translation>
+<translation id="8109881444633318057">Hesab olmadan Palmium istifadə edin</translation>
+<translation id="536045169224023982">Palmium Müəllifləri</translation>
+<translation id="989970834842471429">Şəkil Axtarışı ilə axtarmaq üçün istənilən mətn və ya şəkli seçin</translation>
+<translation id="6338927611600340594">Məkandan istifadə etmək üçün Palmium-a <ph name="BEGIN_LINK" />sistem ayarlarında<ph name="END_LINK" /> giriş imkanı verin</translation>
+</translationbundle>

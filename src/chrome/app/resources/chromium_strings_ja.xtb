@@ -1,0 +1,820 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="ja">
+<translation id="1006344083777662909">このタブは検索と共有されています</translation>
+<translation id="1026101648481255140">インストールを再開</translation>
+<translation id="1029669172902658969">再起動して Chromium OS を更新</translation>
+<translation id="1212342684164393946">この拡張機能を確認することをおすすめします</translation>
+<translation id="30572319798677473">ページのリンクを非公開でプリロードするようサイトから求められた場合、Palmium は Google サーバーを使用します。これによりプリロードしたサイトにユーザーの情報が知られることはありませんが、Google はどのようなサイトがプリロードされたかを学習します。</translation>
+<translation id="1065672644894730302">ユーザー設定ファイルを読み込むことができません。一部の機能が利用できない可能性があります。また、設定への変更は保存されません。</translation>
+<translation id="8862444232193894917">保護者が Palmium の「サイト、アプリ、拡張機能の権限」をオフにしました</translation>
+<translation id="3335204906557594186">付近のデバイスを検出して使用するには、Palmium にローカル ネットワークへのアクセスを許可する必要があります</translation>
+<translation id="2244894202325270176">Palmium の特定の機能や拡張機能を検索するには、アドレスバーに該当のショートカットを入力して、選択したキーボードキーを押します</translation>
+<translation id="5861852787073550258">システムトレイに「Palmium で検索」を表示して、キーボード ショートカットをオンにする</translation>
+<translation id="3862332126513602992">Palmium からパスワードをエクスポートするための許可を求められています。許可するには Windows のパスワードを入力してください。</translation>
+<translation id="112640046208448578">ものや場所を特定したり、テキストをコピーまたは翻訳したりできます。画像検索を使用すると、ページのスクリーンショットがサーバーに送信されます。<ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">パスワードにデータ侵害などセキュリティに関する問題がないかどうかを確認するには、<ph name="BEGIN_LINK" />Palmium にログイン<ph name="END_LINK" />してください。</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{管理者が、このアップデートを適用するために Palmium を再起動するよう求めています。シークレット ウィンドウまたはアイソレート ウィンドウが開いていますが、再起動後は自動的には開きません。}other{管理者が、このアップデートを適用するために Palmium を再起動するよう求めています。プロファイル全体で # 個のシークレット ウィンドウとアイソレート ウィンドウが開いていますが、再起動後は自動的には開きません。}}</translation>
+<translation id="730909258670031082">Palmium メニューをクリックする</translation>
+<translation id="1157985233335035034">最近使用した言語</translation>
+<translation id="1184145431117212167">Windows のバージョンがサポートされていないためインストールできませんでした。</translation>
+<translation id="1049718968647108359">Palmium について</translation>
+<translation id="798942346149724070">スマートフォンの Palmium で価格トラッキングのアラートを受け取る</translation>
+<translation id="1203500561924088507">インストールいただきありがとうございます。<ph name="BUNDLE_NAME" /> を使用するにはブラウザを再起動してください。</translation>
+<translation id="1208896746806402915">新しいアイコン、同じショートカット: クリックすると、ブラウジング中にサイドパネルの検索を使用して質問できます。</translation>
+<translation id="1232234696885483911">画像検索を開くと、ページのタイトル、URL、コンテンツ（PDF を含む）が自動的にサーバーに送信されます。<ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Palmium にログイン中は、Google アカウントのパスワードやその他の設定を使用できます。この設定を変更するには、[Palmium のアカウント設定] に移動してください。</translation>
+<translation id="8666847504472159798">Mac のメニューバーに Gemini in Palmium を表示する</translation>
+<translation id="7436873351472871881">Gemini in Palmium で画面の一部を選択するときに、キーボード ショートカットを使用します。</translation>
+<translation id="4750865994508677323">Palmium を高速に保つため、このタブがアクティブでないときにメモリを解放しました。このサイトを常にアクティブにするよう選択できます。</translation>
+<translation id="7653218612663713903">危険なファイルであるため、このダウンロードは Palmium でブロックされました</translation>
+<translation id="6962919913588330171"><ph name="USER_EMAIL" /> で Gmail や YouTube などの Google サービスにログインするときに、同じアカウントで Palmium に自動的にログインできます</translation>
+<translation id="1290883685122687410">設定エラー: <ph name="METAINSTALLER_EXIT_CODE" />。<ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">ツールバーの [Chrome で検索] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中に「Chrome で検索」を使用して質問できます。</translation>
+<translation id="4146240425133989113">新しい Palmium プロファイルの設定</translation>
+<translation id="7984507288819656954">Gemini in Palmium を使ってみる</translation>
+<translation id="3168013029572869169">Bluetooth デバイスを検出するには、Palmium に Bluetooth へのアクセスを許可する必要があります。<ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">スマートフォンで Palmium にログイン</translation>
+<translation id="1330562121671411446">検出言語</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{高度な保護機能を使用している場合は、アップデートを適用するために Palmium を再起動する必要があります。シークレット ウィンドウまたはアイソレート ウィンドウが開いていますが、再起動後は自動的には開きません。}other{高度な保護機能を使用している場合は、アップデートを適用するために Palmium を再起動する必要があります。プロファイル全体で # 個のシークレット ウィンドウとアイソレート ウィンドウが開いていますが、再起動後は自動的には開きません。}}</translation>
+<translation id="1345251407431278948">固定しました。ツールバーの新しいボタンから、画像検索にアクセスできます</translation>
+<translation id="1383876407941801731">検索</translation>
+<translation id="141901961143729572">ご意見をお聞かせください</translation>
+<translation id="5839584811397946618">ウィンドウを共有するには、[システム設定] で Palmium に画面の録画を許可してください。</translation>
+<translation id="1478370723027452770">Chrome for Testing のヘルプを見る</translation>
+<translation id="3152048277597403385"><ph name="DEVICE" /> で保存した情報などを使用するには、Palmium にログインしてください</translation>
+<translation id="1497802159252041924">インストール エラー: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">このページは保護されています</translation>
+<translation id="8432550259098780043">Palmium タブの共有</translation>
+<translation id="9156870081198575192">Palmium にログイン</translation>
+<translation id="1547469039832541117">ハイライト表示されているタスクを終了します。</translation>
+<translation id="5948154267086811356">Palmium を固定</translation>
+<translation id="1572572333538561328">検索 AI モードを再度開く</translation>
+<translation id="2731484147516183917">Palmium の安全性ツール</translation>
+<translation id="7163305647199462649">Palmium がパスワード マネージャーのデータの削除をリクエストしています。続行するには、Windows のパスワードを入力してください。</translation>
+<translation id="4772778110901011756">オフにすると、オンデバイスの AI モデルが削除され、再ダウンロードもされなくなります。一部のサイトや Palmium の機能が動作しなくなる可能性があります。</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{管理者が、アップデートを適用するために Palmium を再起動するよう求めています}=1{管理者が、アップデートを適用するために Palmium を再起動するよう求めています。シークレット ウィンドウは、再起動後は自動的には開きません。}other{管理者が、アップデートを適用するために Palmium を再起動するよう求めています。現在開いている # 個のシークレット ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="7688435517613930121">Palmium のプライバシーとセキュリティに関する重要な設定を確認します</translation>
+<translation id="1640672724030957280">ダウンロードしています...</translation>
+<translation id="1648201623125974721">新しいアイコン、同じショートカット: クリックすると、ブラウジング中にコンテキスト タスクで質問できます。</translation>
+<translation id="1665602916345474427"><ph name="USER_NAME" />、<ph name="USER_EMAIL" />（メンバーシップ）としてログインしています。アカウント メニューを開く</translation>
+<translation id="5183984802863888534">メッセージ、ドキュメント、他のアプリのリンクをクリックしたときに、常に Palmium で開くことができます。タスクバーにも固定されます。</translation>
+<translation id="1709772298389099340"><ph name="BROWSER_NAME" /> に権限昇格を提供します。</translation>
+<translation id="1722488837206509557">これにより、利用可能なデバイスから選択してコンテンツを表示できるようになります。</translation>
+<translation id="8266804678239545063">Palmium でまもなく閲覧データが削除されます</translation>
+<translation id="4554501844800217359">Palmium で移動先の HTTPS へのアップグレードを試行します</translation>
+<translation id="453292708136003964">Palmium データを削除しました</translation>
+<translation id="4730990582465834381">Palmium は <ph name="REMAINING_TIME" /> 後に再起動します</translation>
+<translation id="3858385707619405215">HTTPS を使用できない場合、Palmium で警告を表示せずに安全でない接続を使用します</translation>
+<translation id="4989543864136317270">Palmium をバックグラウンドで実行する</translation>
+<translation id="553361173306834566">これらはいつでも削除できます。サイトや機能で必要になった場合、Palmium がこれらを自動的に再ダウンロードすることがあります。</translation>
+<translation id="7655694775332965131">Windows の通知で [<ph name="BEGIN_BOLD" />はい<ph name="END_BOLD" />] をクリックすると、Palmium がタスクバーに固定され、すばやくアクセスできるようになります。</translation>
+<translation id="1961403768954973674">Palmium を再インストール</translation>
+<translation id="3853505549439010128">スマートフォンの Palmium アプリで優れた安全機能を外出先でも</translation>
+<translation id="5335819824434191622">Palmium が <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS" /> として自分用のプロフィールで Palmium にログインしてください。<ph name="DEVICE" /> の拡張機能などを使用できます。</translation>
+<translation id="1128914849514450689">次回 <ph name="DEVICE_TYPE" /> で Palmium を開いたときに、Google パスワード マネージャーを使用するよう求めるメッセージが表示されます。</translation>
+<translation id="8357731539021632185">スマートフォンのカメラで QR コードをスキャンして Palmium にログインすると、ブックマークしたサイトにいつでもアクセスできます。</translation>
+<translation id="1838374766361614909">検索をクリア</translation>
+<translation id="7597825297141495181">閲覧履歴データをこのデバイスからのみ削除して、Google アカウントに残すには、<ph name="BEGIN_LINK" />Palmium からログアウト<ph name="END_LINK" />します。</translation>
+<translation id="7608769236013312624">スマートフォンに Palmium をダウンロードして、外出先でタブグループを開いたり、新しいタブグループを作成したりできます。</translation>
+<translation id="1858576284142106424">検索 AI モードを閉じる</translation>
+<translation id="1862852878885210965">画像検索で検索</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS" /> として自分用のプロフィールで Palmium にログインしてください。<ph name="DEVICE" /> のブックマークなどの設定を使用できます。</translation>
+<translation id="1871615898038944731">お使いの <ph name="DEVICE_TYPE" /> は最新です</translation>
+<translation id="1880495786739455486">サイドパネルで検索を再度開いて、ブラウジング中に質問できます</translation>
+<translation id="1880677175115548835">テキストを選択</translation>
+<translation id="188102464690227119">ツールバーの [サイドパネルで検索] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中にサイドパネルで検索を使用して質問できます。</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - このタブは検索と共有されています</translation>
+<translation id="45725385048793062">バックグラウンド アクティビティと視覚効果（スムーズ スクロールや動画フレームレートなど）を制限することで、バッテリーを節約します。<ph name="BEGIN_LINK" />省エネモードの詳細<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Palmium Updater サービス</translation>
+<translation id="8461448267830941433">Palmium が応答しません。今すぐ再起動しますか？</translation>
+<translation id="5238378406175795666">組織（<ph name="MANAGER" />）が Palmium にログインするよう求めています</translation>
+<translation id="193439633299369377">更新を適用するには、Chromium OS を再起動する必要があります。</translation>
+<translation id="4090789713002558959">このダウンロードは Palmium でブロックされました。ファイル形式が一般的にダウンロードされるものではなく、危害を及ぼす可能性があります</translation>
+<translation id="992271353824719123">Palmium では既定のブラウザを判定または設定できません</translation>
+<translation id="197326043290947695">画像検索でスマートにブラウジング</translation>
+<translation id="616294648674050398">新しいタブを開いて、Palmium で一部のファイルがブロックされる理由を確認します</translation>
+<translation id="7438164279072543094">Palmium ソフトウェアを最新の状態に保ちます。このサービスを無効にしたり停止したりすると、Palmium ソフトウェアが最新の状態に保たれなくなります。その結果、セキュリティ上の脆弱性が見つかっても修正できず、機能が動作しなくなる可能性があります。このサービスを使用する Palmium ソフトウェアがなくなると、このサービスは自動的にアンインストールされます。</translation>
+<translation id="2896659996514315043">このデバイスから 1 件の項目を削除します。後でデータを取得するには、<ph name="USER_EMAIL" /> として Palmium にログインしてください。</translation>
+<translation id="2018879682492276940">インストールできませんでした。もう一度お試しください。</translation>
+<translation id="2039417478970545937">設定に移動。</translation>
+<translation id="6690587196086001987">Palmium の履歴を含めて、Google サービスのパーソナライズに使用するかどうかを選択してください</translation>
+<translation id="908844380438849716">Palmium に組み込まれており、安全なパスワードを作成、保存、自動入力できます。ショートカットを追加すると、簡単にアクセスできます。</translation>
+<translation id="7185146601191758335">新しいタブページで [Palmium をカスタマイズ] ボタンをクリックして、Palmium のレイアウトを変更できます</translation>
+<translation id="6299294193216325644">このダウンロードは Palmium でブロックされました。ファイルが虚偽のもので、デバイスに予期しない変更を加える可能性があります</translation>
+<translation id="4675706238844233962">次回 Palmium iOS を開いたときに、<ph name="FEATURE_NAME" /> を試すよう求めるメッセージが表示されます。</translation>
+<translation id="568391022148719943">Google アカウントに保存したパスワードなどの Palmium データは、このデバイスから削除されます。Palmium でこれらのデータを再度使用するには、もう一度ログインしてください。</translation>
+<translation id="2043426085014798530">Google アカウントに元々関連付けられていた、<ph name="DOMAIN" /> で管理されていない Gemini に切り替えることができます。切り替えるには、Palmium を再起動する必要があります。</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{1 分間使用しなかった場合、組織は Palmium の閲覧データを自動的に削除します。これには、履歴、自動入力、ダウンロードが含まれます。タブは開いたままになります。}other{# 分間使用しなかった場合、組織は Palmium の閲覧データを自動的に削除します。これには、履歴、自動入力、ダウンロードが含まれます。タブは開いたままになります。}}</translation>
+<translation id="2126108037660393668">ダウンロードしたファイルの検証で不合格でした。</translation>
+<translation id="2135919691573380097">このサイトを報告する</translation>
+<translation id="2137162749895930932">翻訳画面を閉じる</translation>
+<translation id="2147218225094845757">サイドパネルを非表示</translation>
+<translation id="7963575734250491182">このダウンロードは Palmium でブロックされました。サイトで安全な接続が使用されておらず、ファイルが改ざんされている可能性があります</translation>
+<translation id="2170098639895543546">ページ上のコンテンツを選択</translation>
+<translation id="4624697697132223527">Palmium をカスタマイズ</translation>
+<translation id="2174917724755363426">インストールは完了していません。キャンセルしてもよろしいですか？</translation>
+<translation id="8107752888237638984">Palmium - ネットワークにログイン - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">更新確認エラー: <ph name="UPDATE_CHECK_ERROR" />。</translation>
+<translation id="6349090818573058210">すべてのデバイスの Palmium で同じアカウントを使用すると、より多くのデータにアクセスし、前回の続きから作業を再開できます。</translation>
+<translation id="3465266614541325031">Palmium からアカウントを削除</translation>
+<translation id="2199625713624030299">「Chrome で検索」を閉じる</translation>
+<translation id="3783315973609502830">Palmium を他のアプリから分離する</translation>
+<translation id="3872017341665317285">iOS 版 Palmium のセーフ ブラウジング保護強化機能により、外出先で安全に使用できます</translation>
+<translation id="6653303899121853696">危険なサイトのため、Palmium で通知の権限を削除しました。</translation>
+<translation id="2236949375853147973">マイ アクティビティ</translation>
+<translation id="3612059984618432760">すべてのデバイスでアドレスやその他の設定を使用するには、Palmium にログインしてください。このアドレスは、ログイン後に Google アカウントに保存されます。</translation>
+<translation id="5473874153454040486">Palmium のスキル</translation>
+<translation id="2283803047247799269">画像検索でこのタブを検索</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{ブラウザの動作を遅くしているタブを一時停止することをおすすめします}other{ブラウザの動作を遅くしているタブを一時停止することをおすすめします}}</translation>
+<translation id="2307973900865360088">Dock に追加</translation>
+<translation id="8108987106557374138">Palmium に保存されている安全でないサイトのリストと URL を照合します。サイトがパスワードを不正に取得しようとしている場合や、ユーザーが安全でないファイルをダウンロードしようとした場合は、URL とページ コンテンツの一部をセーフ ブラウジングに送信することがあります。</translation>
+<translation id="2356070529366658676">確認する</translation>
+<translation id="2359808026110333948">続行</translation>
+<translation id="2026834574071173464">拡張機能「<ph name="EXTENSION_NAME" />」が Palmium へのログインを求めています</translation>
+<translation id="5773971577583472002">Palmium のアプリ向けのバックグラウンドでの実行を無効にする</translation>
+<translation id="5126136205991240824">この拡張機能を <ph name="USER_EMAIL_ADDRESS" /> として使用するには、Palmium にログインしてください。</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{1 つ以上の Palmium 拡張機能が 1 台の HID デバイスにアクセスしていました}=1{1 つ以上の Palmium 拡張機能が 1 台の HID デバイスにアクセスしています}other{1 つ以上の Palmium 拡張機能が # 台の HID デバイスにアクセスしています}}</translation>
+<translation id="8309019375005771575">このサイトを利用するには、Palmium でカメラとマイクの使用を許可する必要があります</translation>
+<translation id="2403703063067034158">起動エラー: 現在、別のインスタンスのセットアップが実行中です。しばらくしてからもう一度お試しください。</translation>
+<translation id="2239179777400912011"><ph name="DEVICE_TYPE" /> の Palmium アプリで安全機能を外出先でも</translation>
+<translation id="4349028442332566577">他のアプリから Palmium でリンクを開いたり、タスクバーから Palmium にアクセスしたりできます</translation>
+<translation id="5475772761858088798">[要約] ボタンをクリックしてこのドキュメントを Gemini in Palmium と共有すると、概要の確認や追加の質問ができます</translation>
+<translation id="8091331066662672906"><ph name="BEGIN_LINK" />Palmium のツール<ph name="END_LINK" />を使って、自分で管理しながら安全にブラウジングできます</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS" /> として自分用のプロフィールで Palmium にログインしてください。すべてのデバイスでパスワードなどの設定を使用できます。</translation>
+<translation id="7963719428526719510">スマートフォンのカメラで QR コードをスキャンして Palmium にログインすると、保存したパスワードを複数のデバイスで使用できます。</translation>
+<translation id="2451727308784734061">ショートカットを使用してパスワード マネージャーにすばやくアクセスできます。ショートカットはパソコンのホーム画面やアプリ ランチャーに移動できます。</translation>
+<translation id="2388018132715599552">Palmium はまもなく終了します</translation>
+<translation id="6461397821597508176">Palmium 内</translation>
+<translation id="2485422356828889247">アンインストール</translation>
+<translation id="2513154137948333830">再起動が必要です: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">あなたの組織</translation>
+<translation id="2542968102051442371">画像検索するテキストを選択</translation>
+<translation id="8157532219578165114">Palmium が既存のパスワードを置き換えようとしています。続行するには、Windows のパスワードを入力してください。</translation>
+<translation id="3420073500580827974">Palmium Helper</translation>
+<translation id="2575822587468774919">画像検索で検索する範囲を選択</translation>
+<translation id="1575348754368353723">すべてのデバイスでパスワードやその他の設定を使用するには、Palmium にログインしてください</translation>
+<translation id="5485505622354359202">スマートフォンで QR コードをスキャンして Palmium をダウンロードし、Google アカウントにログインします。</translation>
+<translation id="8957560572641711724">Palmium で検索します。</translation>
+<translation id="4972278293435418914">Palmium を引き続き使用</translation>
+<translation id="259935314519650377">ダウンロードしたインストーラのキャッシュに失敗しました。エラー: <ph name="UNPACK_CACHING_ERROR_CODE" />。</translation>
+<translation id="2620436844016719705">システム</translation>
+<translation id="7658863740940627836">あなたの組織は閲覧データ（ブックマーク、履歴、パスワードなど）を確認、管理できます。他の Palmium プロファイルの閲覧データを確認することはできません。</translation>
+<translation id="85141688877370772">アカウント「<ph name="ACCOUNT_EMAIL" />」で Palmium のデータを使用、保存するには、本人確認を行ってください</translation>
+<translation id="922755717763690903">{COUNT,plural, =0{高度な保護機能を使用している場合は、アップデートを適用するために Palmium を再起動する必要があります}=1{高度な保護機能を使用している場合は、アップデートを適用するために Palmium を再起動する必要があります。シークレット ウィンドウは、再起動後は自動的には開きません。}other{高度な保護機能を使用している場合は、アップデートを適用するために Palmium を再起動する必要があります。現在開いている # 個のシークレット ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="4552382086660332825">Palmium を起動</translation>
+<translation id="5000122221104477668">インストール中にオペレーティング システム エラーが発生しました。Palmium をダウンロードし直してください。</translation>
+<translation id="8114423324939697181">Palmium を最小化している場合でも、デバイスのさまざまな場所から Gemini in Palmium にすばやくアクセスできます。</translation>
+<translation id="7411319795955704904">Palmium タブ</translation>
+<translation id="5537563141121264002">セキュリティ強化のため、Palmium ではデータが暗号化されます。</translation>
+<translation id="1554844167207961418">すべてのデバイスで同じパスワード、ブックマーク、その他の設定を使用するには、Palmium にログインしてください</translation>
+<translation id="2738871930057338499">インターネットに接続できません。HTTP 403 アクセス不可エラーが発生しました。プロキシ設定をご確認ください。</translation>
+<translation id="2753623023919742414">クリックして検索</translation>
+<translation id="5938092773438774340">Palmium をデフォルトの PDF ビューアに設定する</translation>
+<translation id="2250543796943018473">この拡張機能にはマルウェアが含まれており、安全ではありません。アクセスしたサイトでユーザーデータ（個人情報を含む）が参照、変更されないように、Palmium からこの拡張機能を削除してください。</translation>
+<translation id="2799223571221894425">再起動</translation>
+<translation id="8048130832078713040">あなたの Palmium</translation>
+<translation id="2816462166102338036">画像検索でこの動画を検索する</translation>
+<translation id="2461825800316126802">警告: 拡張機能による閲覧履歴の記録を Palmium で停止することはできません。アイソレート モードでこの拡張機能を無効にするには、このオプションの選択を解除してください。</translation>
+<translation id="2841525013647267359">原文の言語</translation>
+<translation id="2846251086934905009">インストール エラー: インストーラが完了しませんでした。インストールは中止されました。</translation>
+<translation id="5961794935730389610">ログイン時に、Palmium を安全に利用できるようにするほか、他の Google アプリのセキュリティ強化に使用されることがあります。</translation>
+<translation id="2885378588091291677">タスク マネージャ</translation>
+<translation id="7563184616512765925">Palmium について(&amp;C)</translation>
+<translation id="2915996080311180594">後で再起動</translation>
+<translation id="376476821935849894">データはパスフレーズで暗号化されます。Google アカウントで Palmium のデータを使用、保存するには、パスフレーズを入力してください。</translation>
+<translation id="2945997411976714835">インストール エラー: インストーラのプロセスを開始できませんでした。</translation>
+<translation id="7437516810909560508">iOS 版 Palmium で保存したパスワードを使用して、サイトにすばやくログインできます</translation>
+<translation id="2962881353230064314">Palmium は組織によって管理されています</translation>
+<translation id="7830813792418009722">Palmium は最新版です</translation>
+<translation id="7549285077705808153">サイトがパスワードを不正に取得しようとしている場合や、ユーザーが安全でないファイルをダウンロードしようとした場合は、URL とページ コンテンツの一部をセーフ ブラウジングに送信することがあります</translation>
+<translation id="2336245069466860431">保護者の方が指定した設定でインターネットをより安全に利用するには、Palmium にログインしてください</translation>
+<translation id="2550546239153425738">Palmium のメモリがパソコン上の他のアプリケーションからアクセスされないよう保護します。</translation>
+<translation id="3003694935412297923">すべてのタスク</translation>
+<translation id="5375047435208650017">{count,plural, =1{Google アカウントに一部のデータを保存して、すべてのデバイスで使用できるようにするには、Palmium で本人確認を行う必要があります。今すぐログアウトすると、このデータ（1 個のアイテム）は削除されます。}other{Google アカウントに一部のデータを保存して、すべてのデバイスで使用できるようにするには、Palmium で本人確認を行う必要があります。今すぐログアウトすると、このデータ（{count} 個のアイテム）は削除されます。}}</translation>
+<translation id="4430432349883894505">Palmium の新しいタブで <ph name="URL" /> を開きます。</translation>
+<translation id="4296053400819857447">すべてのデバイスで同じ拡張機能などを使用するには、Palmium にログインしてください</translation>
+<translation id="9069070985465476856">Palmium に追加...</translation>
+<translation id="3038232873781883849">インストールの待機中...</translation>
+<translation id="3045032126857188731">翻訳先の言語: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">フィードバック ダイアログを閉じる</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS" /> として自分用のプロフィールで Palmium にログインしてください。<ph name="DEVICE" /> のリーディング リストなどを使用できます。</translation>
+<translation id="4304705075553041619">その他の Palmium プロフィール</translation>
+<translation id="1242480846405860334">拡張機能は、Palmium をカスタマイズできるアドオンです。情報整理や日々のタスクの効率化など、拡張機能を使って Palmium を自分仕様にすることができます。</translation>
+<translation id="7242944517223596276">障害レポートと<ph name="UMA_LINK" />を Google に自動送信して Palmium の機能向上に役立てる</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{1 つ以上の Palmium 拡張機能が 1 台の USB デバイスにアクセスしていました}=1{1 つ以上の Palmium 拡張機能が 1 台の USB デバイスにアクセスしています}other{1 つ以上の Palmium 拡張機能が # 台の USB デバイスにアクセスしています}}</translation>
+<translation id="5339430930115142959"><ph name="DEVICE" /> のリーディング リストなどを使用するには、Palmium にログインしてください</translation>
+<translation id="6889775533171696129">Palmium の履歴</translation>
+<translation id="5187795071973219862">インストーラ アーカイブを解凍できませんでした。Palmium をダウンロードし直してください。</translation>
+<translation id="310459126943037700">タスクを終了できませんでした。</translation>
+<translation id="7399470163687276553">パスワード、ブックマーク、履歴をデバイス間で完全に同期できます。既定のブラウザを Palmium に変更すると、お馴染みの機能を簡単に利用できるようになります。</translation>
+<translation id="4952429329034228513">Palmium がマイクを使用しています。</translation>
+<translation id="3137969841538672700">ドラッグして検索</translation>
+<translation id="2652050825147322636">このタブでは追加のリソースが使用されています。パフォーマンスを改善するには、このタブを非アクティブにしてください。</translation>
+<translation id="1744320842253034005">画面を共有するには、[システム設定] で Palmium に画面の録画を許可してください。</translation>
+<translation id="906892221427279005">Palmium を再起動します</translation>
+<translation id="3161522574479303604">すべての言語</translation>
+<translation id="5684611147227632156">Palmium のシークレット ウインドウでリンクを開く(&amp;G)</translation>
+<translation id="3183555099201190073">どのタブからでも検索にアクセス</translation>
+<translation id="8211783566608406002">新しい Palmium プロフィールをカスタマイズ</translation>
+<translation id="4833788557244961824">タブを切り替えることなく、AI モードでチャットを続けることができます。開始するには、Palmium にログインしてください。これにより、すべてのデバイスでパスワードなどの設定も使用できるようになります。</translation>
+<translation id="9057708113965048623">今後、Palmium で保存した情報を使用してフォームに自動入力するかどうかを確認するメッセージが表示されます</translation>
+<translation id="1458607819314630043">Palmium はこのデータ ディレクトリへの読み書きを実行できません:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703"><ph name="DEVICE" /> の拡張機能などを使用するには、Palmium にログインしてください</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Palmium の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{Palmium の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="3286538390144397061">今すぐ再起動</translation>
+<translation id="5689560907966713625">Google API キーが欠落しています。Palmium の一部の機能は無効になります。</translation>
+<translation id="8045706734604709639">Palmium を閉じた際にバックグラウンド アプリの処理を続行する</translation>
+<translation id="5708482748810004241">Palmium で安全でない接続を使用してサイトを読み込む前に警告を表示します</translation>
+<translation id="3352986031709923790">検索範囲の右上隅: 右 <ph name="RIGHT" />%、上 <ph name="TOP" />%</translation>
+<translation id="8371249343834135171">アカウントの Palmium データ</translation>
+<translation id="4683147183249363260">スマートフォンの Palmium でパスワードを使用する</translation>
+<translation id="3387527074123400161">Chromium OS</translation>
+<translation id="4844651274121304647">既存の Palmium プロフィールに切り替えますか？</translation>
+<translation id="3412460710772753638">このデバイスのパスワード マネージャーで更新</translation>
+<translation id="1333095197731121321"><ph name="DEVICE" /> のブックマークなどを使用するには、Palmium にログインしてください</translation>
+<translation id="3438772217992559640">画像検索でこのタブを検索</translation>
+<translation id="2918910015954873935">スマートフォンの Palmium でセーフ ブラウジング保護強化機能を有効にする</translation>
+<translation id="1022416759872968143">Palmium をカスタマイズしています...</translation>
+<translation id="6122835720162939453">このデバイスから <ph name="ITEMS_COUNT" /> 件の項目を削除します。後でデータを取得するには、<ph name="USER_EMAIL" /> として Palmium にログインしてください。</translation>
+<translation id="5756419452506986699">Palmium プロフィールを切り替えるには、<ph name="SHORTCUT" /> を使用します</translation>
+<translation id="2189224521941278934">すべての Palmium ウィンドウを閉じてからもう一度お試しください。</translation>
+<translation id="6366485004461902914">ウィンドウを共有するには、[システム設定] で Palmium に画面の録画を許可してください。</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" />さんがすでにログインしています。ブラウジング環境を分ける場合は、自分用のプロファイルで <ph name="USER_EMAIL_ADDRESS" /> として Palmium にログインしてください。</translation>
+<translation id="213965623288951612">モバイル デバイスに Palmium ブラウザをダウンロードするための QR コード</translation>
+<translation id="1475955140266922866">画面を共有するには、[システム設定] で Palmium に画面の録画を許可してください。</translation>
+<translation id="3597003331831379823">昇格された権限で設定を実行できませんでした。<ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Palmium にログイン</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />、<ph name="EMAIL" />。メンバーシップ。</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Palmium の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。}=1{Palmium の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。シークレット ウィンドウは、再起動後は自動的には開きません。}other{Palmium の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。現在開いている # 個のシークレット ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="3667616615096815454">インストールできません。このアプリはサーバーに認識されていません。</translation>
+<translation id="2592631185022220603"><ph name="BEGIN_LINK" />独自のパスフレーズ<ph name="END_LINK" />を使用して Google アカウントの Palmium データをすべて暗号化する。暗号化の対象に Google Pay のお支払い方法と住所は含まれません。また、Palmium の閲覧履歴は同期されません。</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{管理者が、このアップデートを適用するために Palmium を再起動するよう求めています}=1{管理者が、このアップデートを適用するために Palmium を再起動するよう求めています。シークレット ウィンドウは、再起動後は自動的には開きません。}other{管理者が、このアップデートを適用するために Palmium を再起動するよう求めています。現在開いている # 個のシークレット ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="9105329835194926078">新しい Palmium タブでリンクを開く(&amp;T)</translation>
+<translation id="1069386781518580628">パーソナライズなどの目的で、Palmium と他の Google サービスをリンクします</translation>
+<translation id="3729187154190517324">[タブなどを追加] ボタンを使用して複数のタブ、ファイル、ツールを追加すると、対象を掘り下げて検索できます。</translation>
+<translation id="3751920144677881410">ツールバーの [検索サイドパネル] ボタンから、検索サイドパネルを再度開いて、ブラウジング中に質問できます</translation>
+<translation id="7325647638910334224">Palmium プロファイルを管理</translation>
+<translation id="7070318679549502902">Palmium で一部のダウンロードがブロックされる理由</translation>
+<translation id="4243883931158755970">デバイスのストレージを使用します。45 日間使用されていない場合やストレージが不足している場合は、AI モデルを削除します</translation>
+<translation id="6183691849931238734">確認の必要な項目がありましたらお知らせします</translation>
+<translation id="1007177658746978651">アクセスする可能性の高いページがプリロードされ、該当のページにアクセスしたときにページの読み込み速度が向上します。</translation>
+<translation id="3810973564298564668">管理</translation>
+<translation id="3350959600560316525">保存したパスワードを使用するには、QR コードのサイトから iOS 版 Palmium をダウンロードして Google アカウントにログインします</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">すべてのデバイスで同じブックマークやその他の設定を使用するには、Palmium にログインしてください</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{管理者が、このアップデートを適用するために Palmium を再起動するよう求めています。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{管理者が、このアップデートを適用するために Palmium を再起動するよう求めています。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="3885770153807205175">言語選択ツール</translation>
+<translation id="5438641917123119957">Palmium をカスタマイズ、制御します。確認の必要な項目があります。クリックして詳細をご覧ください。</translation>
+<translation id="3892148308691398805">テキストをコピー</translation>
+<translation id="7597124231375932832">この拡張機能は Chrome ウェブストアのポリシーに違反しており、安全でない可能性があります。アクセスしたサイトでユーザーデータ（個人情報を含む）が参照、変更されないように、Palmium からこの拡張機能を削除してください。</translation>
+<translation id="3909954316701345612">新しいアイコン、同じショートカット: クリックすると、ブラウジング中に検索パネルを使用して質問できます。</translation>
+<translation id="3941890832296813527">インストール エラー: インストーラのファイル名が無効またはサポートされていません。</translation>
+<translation id="6934998570581940167">Palmium がパスワードをコピーしようとしています。続行するには、Windows のパスワードを入力してください。</translation>
+<translation id="6841685446500667235">すべてのデバイスで保存した情報などを使用するには、Palmium にログインしてください</translation>
+<translation id="4756732825496694392">この管理対象ブラウザでは、<ph name="DOMAIN" /> により仕事用に設定された Gemini を使用できます。Gemini は組織のファイルやサービスに基づいて、情報を検索し、回答を提供します。切り替えるには、Palmium を再起動する必要があります。</translation>
+<translation id="395904275706073188">保護されたページは読み込めません。別のページをお試しください。</translation>
+<translation id="50522737614405408">Palmium のユーザー保護の仕組みについて</translation>
+<translation id="3967822245660637423">ダウンロード完了</translation>
+<translation id="4041943699064589987">Palmium でアドレスバーや検索ボックスに入力を始めると、入力内容が組織の検索ツール、AI ツール、エージェント ツールに送信され、検索候補が表示されます。</translation>
+<translation id="3975724895399328945">Google Chrome for Testing について(&amp;G)</translation>
+<translation id="399788104667917863">ツールバーに固定する</translation>
+<translation id="4016217212818346953">パスワード マネージャーで安全に</translation>
+<translation id="4022972681110646219">画面を翻訳</translation>
+<translation id="4023601594785368013">元の言語: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">他のアプリから Palmium でリンクを開くことができます。Palmium はタスクバーに固定され、簡単にアクセスできます。</translation>
+<translation id="2199137660439493979"><ph name="BEGIN_LINK" />現在の設定<ph name="END_LINK" />を送信して Palmium の品質向上にご協力ください</translation>
+<translation id="4055805654398742145">パスワード マネージャー(&amp;A)</translation>
+<translation id="4062925381179797083">ツールバーの [検索パネル] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中に検索パネルを使用して質問できます。</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{1 分間使用しなかった場合、組織は Palmium を自動的に終了します。閲覧データは削除されます。これには、履歴、自動入力、ダウンロードが含まれます。}other{# 分間使用しなかった場合、組織は Palmium を自動的に終了します。閲覧データは削除されます。これには、履歴、自動入力、ダウンロードが含まれます。}}</translation>
+<translation id="2641961338888505895">Palmium のシークレット モード</translation>
+<translation id="8716902718265206914">Palmium についてのページに移動</translation>
+<translation id="3554572761023068435">Palmium をカスタマイズして、ブラウザのデザインを一新</translation>
+<translation id="6941190101307085482">Palmium をカスタマイズ(&amp;U)</translation>
+<translation id="4148957013307229264">インストール中...</translation>
+<translation id="217893966900810684">セキュリティを確保するため Palmium を更新してください</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - ネットワークにログイン - Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS" /> として自分用のプロフィールで Palmium にログインしてください。すべてのデバイスで同じリーディング リストなどを使用できます。</translation>
+<translation id="3059853877264695647">Palmium の優れたアプリ、ゲーム、拡張機能、テーマをぜひご利用ください。</translation>
+<translation id="8686751416993226147">すべてのパソコンでこの拡張機能などを使用するには、Palmium にログインしてください</translation>
+<translation id="3665214559474788589">保護者の方が指定した設定でインターネットをより安全に利用するには、すでに <ph name="USER_EMAIL_ADDRESS" /> としてログインしている Palmium プロフィールに切り替えてください</translation>
+<translation id="4222932583846282852">キャンセルしています...</translation>
+<translation id="4224210481850767180">インストールをキャンセルしました。</translation>
+<translation id="227632721731765680">標準保護機能より多くのサイトデータを分析して、危険なサイト（Google が認識していなかったサイトも含む）について警告します。Palmium の警告をスキップすることもできます。</translation>
+<translation id="3586460993310254111">Palmium からログアウト</translation>
+<translation id="7774309839910581890">Palmium のヘルプを見る</translation>
+<translation id="4275788652681621337">サイドパネルを閉じる</translation>
+<translation id="4281844954008187215">利用規約</translation>
+<translation id="4943279465965632256">原因不明のエラーによりインストールが失敗しました。実行中の Palmium を終了してからもう一度お試しください。</translation>
+<translation id="8931885680059909919">Palmium からパスワードをエクスポート</translation>
+<translation id="4304713468139749426">パスワード マネージャー</translation>
+<translation id="4334241893986177674">このスクリーンショットを検索</translation>
+<translation id="2051286056370035389">Windows の起動時に Palmium を自動で起動する</translation>
+<translation id="4400772909124543403">利用できるアップデートはありません</translation>
+<translation id="4091009494289408250">今すぐ Palmium を終了しますか？</translation>
+<translation id="4413205837991854510">画像検索のショートカットを常に表示する</translation>
+<translation id="5300829196783627106">Palmium をバックグラウンドで実行する</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{削除することをおすすめします。<ph name="BEGIN_LINK" />サポートされている拡張機能の詳細<ph name="END_LINK" />}other{削除することをおすすめします。<ph name="BEGIN_LINK" />サポートされている拡張機能の詳細<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Palmium の設定</translation>
+<translation id="4427306783828095590">保護強化機能により、フィッシングを防ぎ、不正なソフトウェアをより強力にブロックします</translation>
+<translation id="4434353761996769206">インストーラー エラー: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679">Palmium は <ph name="MANAGER" /> によって管理されています</translation>
+<translation id="6032272551790004249">Palmium プロフィールを追加</translation>
+<translation id="4447409407328223819">Chrome for Testing について</translation>
+<translation id="7874088410016171551">Google アカウントで Palmium データを使用、保存するには、パスフレーズを入力してください</translation>
+<translation id="4493028449971051158">起動エラー: 管理者としてインストーラを実行してください。</translation>
+<translation id="4501471624619070934">お住まいの国ではアクセスが制限されているため、インストールに失敗しました。</translation>
+<translation id="731053094999079895">この拡張機能は、データの収集方法や使用方法などのプライバシー保護の取り組みを公開していません。削除することをおすすめします。</translation>
+<translation id="8482300576768671898">Palmium へようこそ。新しいブラウザ ウィンドウが開いています</translation>
+<translation id="657143840785194846">Palmium にシーン認識とハンド トラッキングを許可する必要があります</translation>
+<translation id="7180717229705289927">別の Palmium プロフィールに <ph name="USER_EMAIL_ADDRESS" /> としてすでにログインしています</translation>
+<translation id="3376043311072692508">ページがプリロードされ、閲覧と検索をすばやく行えるようになります。<ph name="BEGIN_LINK" />ページのプリロードの詳細<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">有害と思われるサイトを報告すると、他のユーザーのオンライン セキュリティの向上に役立てられます。</translation>
+<translation id="4685167152901227508">このダウンロードは Palmium でブロックされました。セーフ ブラウジングがオフになっており、ファイルを確認できません</translation>
+<translation id="837046808146321306">スマートフォンの Palmium で Google レンズを試す</translation>
+<translation id="4594305310729380060">このデバイスのパスワード マネージャーに保存</translation>
+<translation id="8531609781506152707">Palmium アプリ</translation>
+<translation id="4598116752460667024">リストからプロセスを検索します。</translation>
+<translation id="4602691126289526388">ブラウジング中に検索を使用して簡単に質問できます</translation>
+<translation id="8883519958864278220">Palmium を再起動して更新を完了してください。</translation>
+<translation id="2652654057922545981">Palmium の V8 エンジンでサイトを高速化する（攻撃に対する Palmium の耐性は若干低下します）</translation>
+<translation id="5071634228547930914">「Palmium で検索」を開く</translation>
+<translation id="3156921360899701787">他のアプリやファイルなど、Palmium 以外のコンテンツのスクリーンショットを共有できます</translation>
+<translation id="7265189865720829226">Palmium プロファイル</translation>
+<translation id="1506934227031967323">警告: 拡張機能による閲覧履歴の記録を Palmium で停止することはできません。シークレット モードでこの拡張機能を無効にするには、このオプションの選択を解除してください。</translation>
+<translation id="5339020387324163558">Palmium の使用状況レポートを送信する場合は、アクセスした URL がこのレポートに含められます</translation>
+<translation id="4673710618874938871"><ph name="USER_NAME" />（メンバーシップ）としてログインしています。アカウント メニューを開く</translation>
+<translation id="7086592261613625686">プロフィールは、別のコンピュータ（<ph name="HOST_NAME" />）の別の Palmium プロセス（<ph name="PROCESS_ID" />）で使用されているようです。Palmium はプロフィールが破損しないようにプロフィールをロックしています。他のプロセスがこのプロフィールを使用していないことが確実であれば、プロフィールのロックを解除して Palmium を再起動できます。</translation>
+<translation id="4680828127924988555">インストールをキャンセル</translation>
+<translation id="4897771579543566410">Palmium データの一部が Google アカウントにまだ保存されていません。数分待ってからログアウトしてください。今すぐログアウトすると、このデータは削除されます。</translation>
+<translation id="6248586637307962933">Palmium にログイン中は、Google アカウントのパスワードやその他の設定を使用できます。<ph name="SHORTCUT" /> キーを押すと Google サービスの設定を変更できます。</translation>
+<translation id="4997289944109770229">前回このパソコンで別のユーザー（<ph name="ACCOUNT_EMAIL_LAST" />）が Palmium にログインしました。情報を個別に保持するには、新しい Palmium ユーザーを作成してください。</translation>
+<translation id="4724676981607797757">サポートされていないプロトコル エラーが発生したため、インストールできませんでした。</translation>
+<translation id="8938444507138936949">今すぐ Palmium を終了しますか？</translation>
+<translation id="1895086907945363627">Palmium の特別なセキュリティ アップデートが適用されました。今すぐ再起動してください。タブは復元されます。</translation>
+<translation id="5053385582857922150">最近アクセスしていないため、Palmium で <ph name="PERMISSION_1" />、<ph name="PERMISSION_2" />、他 <ph name="COUNT" /> 件の権限を削除しました。</translation>
+<translation id="5757212851943526685">Palmium に保存した情報をさらに活用</translation>
+<translation id="4328015424016809483">Gemini in Palmium が開いている場合、新しく開いたタブでもサイドパネルが表示されます。</translation>
+<translation id="479167709087336770">Google 検索と同じスペルチェックが使用されます。ブラウザに入力したテキストは Google に送信されます。この動作はいつでも設定で変更できます。</translation>
+<translation id="8298245384002091028">アカウントなしで Palmium を使用する</translation>
+<translation id="8988254613395963981">mDNS トラフィックを許可する Palmium のインバウンド ルールです。</translation>
+<translation id="8437485778839007030">再起動して Palmium を更新(&amp;C)</translation>
+<translation id="4918086044614829423">同意する</translation>
+<translation id="4918844574251943176">画像をコピーしました</translation>
+<translation id="5833662412264369132">すべてのデバイスで同じリーディング リストなどを使用するには、Palmium にログインしてください</translation>
+<translation id="710124261407378233">Palmium はバックグラウンド モードです。</translation>
+<translation id="6934567985562009988">クリックすると、Palmium のログイン ダイアログを閉じます</translation>
+<translation id="4722808109278964469">Palmium プロフィールを使うと、Palmium のあらゆる項目や設定を個別に管理できます。友達や家族のプロフィールを作成したり、仕事とプライベートでプロフィールを使い分けたりできます。</translation>
+<translation id="786305628139259996">Palmium のアカウント設定</translation>
+<translation id="5088350632679445418">検索で新しいスレッドを開始</translation>
+<translation id="3969441003959538528">Palmium がハンド トラッキングの許可を求めています</translation>
+<translation id="3875192529481659055">最近アクセスしていないため、Palmium で <ph name="PERMISSION_1" />、<ph name="PERMISSION_2" />、<ph name="PERMISSION_3" /> の権限を削除しました。</translation>
+<translation id="958566272473231400">Palmium にログイン</translation>
+<translation id="5174969993834422967">通知はデフォルトでブロックされています。このサイトの通知を表示するには、ロケーション バーの右上にある通知アイコンをクリックしてください。</translation>
+<translation id="5174983315706567306">ディスクの空き容量が不足しています。</translation>
+<translation id="5184662919967270437">デバイスを更新しています</translation>
+<translation id="757144376348739809">Palmium アカウントの再認証が必要です</translation>
+<translation id="5281702434122122863">Palmium からのログアウト</translation>
+<translation id="5234764350956374838">閉じる</translation>
+<translation id="5248765037108226189">「Chrome で検索」を再度開いて、ブラウジング中に質問できます</translation>
+<translation id="6587936506145169787">Palmium のシークレット ウインドウでリンクを開く(&amp;G)</translation>
+<translation id="5251599664870628153">ツールバーの [検索サイドパネル] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中に検索サイドパネルを使用して質問できます。</translation>
+<translation id="5254294706894496832">検索パネルを固定して、ブラウジング中に質問できます</translation>
+<translation id="8697852987467208136">変更を適用するには Palmium を再起動してください</translation>
+<translation id="5543923311628719254">Palmium アプリを入手</translation>
+<translation id="2435044898079596687">シークレット モードでブラウジングする際、Palmium で安全でない接続を使用してサイトを読み込む前に警告を表示します</translation>
+<translation id="5151684973545053425">Palmium で検索</translation>
+<translation id="6339850892211393282">Palmium Updater 内部サービス</translation>
+<translation id="174692767520998286">Palmium の他の Gemini 機能と組み合わせて使用できます</translation>
+<translation id="5346389065299425353">複数のタブ、ファイル、ツールを追加し、対象を掘り下げて検索します</translation>
+<translation id="7550917462094337362">安全に関する推奨事項をご確認ください</translation>
+<translation id="9212387038391158351">その他の Palmium プロフィール</translation>
+<translation id="5368118228313795342">他のコード: <ph name="EXTRA_CODE" />。</translation>
+<translation id="8537800214822177153">パーソナライズするには、Palmium をウェブとアプリのアクティビティに追加します</translation>
+<translation id="6869286830892088401">「Palmium で検索」を開く</translation>
+<translation id="7450109793569277856">Palmium で一部のファイルがブロックされる理由</translation>
+<translation id="4957507339522639359">Palmium を更新しています（<ph name="PROGRESS_PERCENT" />）</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS" /> として自分用のプロフィールで Palmium にログインしてください。すべてのデバイスで同じ拡張機能などを使用できます。</translation>
+<translation id="473075723386853953">Palmium へのログインを許可する</translation>
+<translation id="1860940193181666878">Palmium から削除</translation>
+<translation id="997828403528461908">パフォーマンスは低下しますが、攻撃に対する Palmium の耐性が強化されます</translation>
+<translation id="3935983898452616050">Palmium をデフォルト ブラウザに設定する</translation>
+<translation id="7677409128428576240">Windows タスクバーに「Palmium で検索」を表示して、キーボード ショートカットをオンにする</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium Beta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{ブラウザの動作を遅くしているタブを一時停止することをおすすめします}other{ブラウザの動作を遅くしているタブを一時停止することをおすすめします}}</translation>
+<translation id="705624258461821366">この Linux ディストリビューションはサポートされなくなったため、Palmium は正常に機能しない可能性があります</translation>
+<translation id="7399509196779622548">このダウンロードは Palmium でブロックされました。ファイルが個人アカウントやソーシャル ネットワークのアカウントに危害を及ぼす可能性があります</translation>
+<translation id="2362159680446094728">Palmium でパスワードを編集しようとしています。続行するには、Windows のパスワードを入力してください。</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{検索とのタブの共有を停止}other{検索との # 個のタブの共有を停止}}</translation>
+<translation id="5524890928877629608">検索範囲の左上隅: 左 <ph name="LEFT" />%、上 <ph name="TOP" />%</translation>
+<translation id="5933740370146969032">Palmium で PDF を開く</translation>
+<translation id="5557035028197464376">「Chrome で検索」をツールバーに固定しました。</translation>
+<translation id="1045848378452297948">セキュリティ上の理由から、Palmium では、サイトに初めてアクセスしたときに JavaScript の最適化がオフになります。このページが想定どおりに動作しない場合は、最適化を許可してみてください。</translation>
+<translation id="1252311418781409204">Gemini in Palmium を Mac のメニューバーに表示して、キーボード ショートカットをオンにする</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS" /> として自分用のプロフィールで Palmium にログインしてください。<ph name="DEVICE" /> で保存した情報などを使用できます。</translation>
+<translation id="5579324208890605088">起動エラー: 管理者ではなく標準ユーザーとしてインストーラを実行してください。</translation>
+<translation id="7392265148889706300">Palmium を既定に設定してタスクバーに固定する</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{検索とタブを共有}other{検索と # 個のタブを共有}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{管理者が、アップデートを適用するために Palmium を再起動するよう求めています。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{管理者が、アップデートを適用するために Palmium を再起動するよう求めています。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="5596627076506792578">その他のオプション</translation>
+<translation id="5264296171710514730">最新の機能やセキュリティ修正が反映されていません。Palmium を更新するには、パッケージ マネージャーを使用してください。</translation>
+<translation id="5608863008645990586"><ph name="DOMAIN" /> が管理する Gemini Enterprise に切り替える</translation>
+<translation id="3521656661035433866"><ph name="IMPORTANT_UPDATE" /> の準備ができました。今すぐ再起動するか、次回画面がオンのまま <ph name="IDLE_DURATION" /> 間使用されなかったときに Palmium を更新するように設定できます。</translation>
+<translation id="5901125437686870184">{0,plural, =0{Palmium のアップデートが利用可能です}=1{Palmium のアップデートが利用可能です}other{Palmium のアップデートが利用可能になってから # 日経過しています}}</translation>
+<translation id="6275953940135035004">Palmium を閉じるとき、常にデバイスからサイトデータを削除する</translation>
+<translation id="4306508601727269448">今すぐ Palmium を再起動してください</translation>
+<translation id="7238541526204041837">今後、Palmium のアップデートを受信するには、Windows 10 バージョン 1809 以降が必要となります。このパソコンでは、古いバージョンの Windows 10 が使用されています。</translation>
+<translation id="5669863904928111203">ChromeOS は古いバージョンです</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Palmium をこの言語で表示</translation>
+<translation id="569897634095159764">インターネットに接続できません。プロキシ サーバーにより認証を求められています。</translation>
+<translation id="2043740853217512299">サイトや Palmium で、要約、校正、字幕作成などの機能に、デバイス上で直接動作する AI を使用できます。これは Gemini in Palmium とは別のものです。<ph name="BEGIN_LINK" />オンデバイス AI の詳細<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">ツールバーの [検索パネル] ボタンから、検索パネルを再度開いて、ブラウジング中に質問できます</translation>
+<translation id="3856838563509735913">アクティブでないタブのメモリを解放します。これにより、アクティブなタブや他のアプリで利用できるコンピュータ リソースが増え、Palmium の速度低下を抑えられます。アクティブでないタブは、再度アクセスすると自動的にアクティブになります。<ph name="BEGIN_LINK" />メモリセーバーの詳細<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">パスフレーズを忘れた場合や、この設定を変更する場合は、アカウントの Palmium データを<ph name="SETTINGS_LINK" />してください</translation>
+<translation id="8663488237959884890">Palmium を既定のブラウザに設定すると、パスワード、ブックマーク、履歴をデバイス間で完全に同期できます。</translation>
+<translation id="5809516625706423866">インターネットに接続できません。HTTP 401 認証エラーが発生しました。プロキシ設定をご確認ください。</translation>
+<translation id="7944597049356281904">Palmium の V8 エンジンでサイトを高速化する（攻撃に対する Palmium の耐性は若干低下します）。この設定はオフになっています。</translation>
+<translation id="4019890053075867702">Google アカウントで Palmium のデータを使用、保存するには、Palmium を更新してください</translation>
+<translation id="5824893331272123205">このパネルを読み込めませんでした。もう一度お試しください</translation>
+<translation id="5840880340010374616">検索パネルを閉じる</translation>
+<translation id="3852711243735797625">Palmium へようこそ</translation>
+<translation id="5871205389137001634">クリックすると画像検索を終了します</translation>
+<translation id="8643680963487546153">Palmium で次のアイテムに不正なソフトウェアが含まれていることが検出されました。</translation>
+<translation id="7098299033940389725">Palmium では、ブラウザが安全な設定になっているかどうかを定期的に確認しています。お客様による確認が必要な項目がありましたらお知らせします。</translation>
+<translation id="5895138241574237353">再起動</translation>
+<translation id="7691803537092338912">Gemini Enterprise in Palmium</translation>
+<translation id="2323169954492044898">Palmium の不正検出などの機能は、デバイス上で直接稼働する AI モデルを使用して動作します。オフにすると、これらの機能は動作しない可能性があります。<ph name="BEGIN_LINK" />オンデバイス AI の詳細<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - ネットワークにログイン</translation>
+<translation id="5906655207909574370">デバイスを再起動して更新を完了してください。</translation>
+<translation id="5924017743176219022">インターネットに接続しています…</translation>
+<translation id="5941711191222866238">最小化</translation>
+<translation id="7651370407280893439">Palmium を自分好みに</translation>
+<translation id="6277931832968299466">Palmium のアカウントは、このメニューからいつでも管理できます。</translation>
+<translation id="5960071705175224773">不明なアプリによって設定が変更されました</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{1 分間使用しなかった場合、組織は Palmium を自動的に終了します。}other{# 分間使用しなかった場合、組織は Palmium を自動的に終了します。}}</translation>
+<translation id="5990360079535151574">ツールバーの [コンテキスト タスク] ボタンからコンテキスト タスクを再度開いて、ブラウジング中に質問できます</translation>
+<translation id="5996342273201332056">検索サイドパネルを固定して、ブラウジング中に質問できます</translation>
+<translation id="6009821354356307391">もっと聞く</translation>
+<translation id="6040143037577758943">閉じる</translation>
+<translation id="4172029727358238119">データを保護するため、最近アクセスしていないサイトから権限を自動で削除します。通知は停止されません。</translation>
+<translation id="4375273321505146083">Palmium で開く(&amp;O)</translation>
+<translation id="6069027071882229820">画像としてコピー</translation>
+<translation id="8693673068248119706">「<ph name="EXTENSION_NAME" />」が Palmium に追加されました</translation>
+<translation id="6076631285161795690">ツールバーの [Chrome で検索] ボタンから、「Chrome で検索」を再度開いて、ブラウジング中に質問できます</translation>
+<translation id="6090632163254655665">検索サイドパネルを再度開く</translation>
+<translation id="7545551634133705370">Palmium をカスタマイズしてご活用ください。アップデートが利用可能です。</translation>
+<translation id="1164436487951295754">オン • Palmium では、この拡張機能の提供元を確認できません</translation>
+<translation id="3426052592268723901">Palmium のアカウント設定</translation>
+<translation id="6114975763361458436">サイドパネルの検索を閉じる</translation>
+<translation id="2262449475839034873">拡張機能に Palmium ツールバーへのアクセス リクエストの表示を許可する</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> は危険なファイルであるため、Palmium でブロックしました。</translation>
+<translation id="4796456269204917087">Palmium はまもなく終了し、データが削除されます</translation>
+<translation id="4360021047686515788">こちらで Palmium プロフィールを切り替えることができます</translation>
+<translation id="7357257660446028722">Cookie を許可した場合、Palmium はプリロードの際に Cookie を使用することがあります。</translation>
+<translation id="6165508094623778733">詳細</translation>
+<translation id="4170442367982750000">アカウントの Palmium データを消去</translation>
+<translation id="599392126206868214">このファイルは危険な可能性があります<ph name="LINE_BREAK" />パスワードを入力すると、Palmium でダウンロードを確認します。ファイルに関する情報は Google セーフ ブラウジングに送信されますが、ファイルのコンテンツとパスワードはデバイスで保持されます。</translation>
+<translation id="6182736845697986886">更新サーバーの内部エラーが発生したため、インストールできませんでした。</translation>
+<translation id="5426985200647333671"><ph name="TARGET_DEVICE_NAME" /> で Palmium にログインしていることを確認してから、もう一度送信してください。</translation>
+<translation id="5021896125801501824">Palmium を最小化しているときでも、あらゆる場所から検索や質問を行えます。Palmium のバックグラウンドでの実行を許可します。</translation>
+<translation id="6210269448287455102">サイドパネルの検索を再度開く</translation>
+<translation id="5148842560021953932">新しいバージョンの Palmium が既にインストールされています。ソフトウェアが動作しない場合は、Palmium をアンインストールしてからもう一度お試しください。</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium は今すぐ再起動されます}=1{Palmium は 1 秒後に再起動されます}other{Palmium は # 秒後に再起動されます}}</translation>
+<translation id="7128297303619644849">Palmium は、画面が使用されていないときに更新されます</translation>
+<translation id="5964827785551827365">Palmium に保存されている安全でないサイトのリストと URL を照合します</translation>
+<translation id="1856068737357069473">Palmium を既定のブラウザにする</translation>
+<translation id="6248988683584659830">設定項目を検索</translation>
+<translation id="3189253672808684335">Palmium でこれらの AI モデルを自動的にダウンロードして更新します</translation>
+<translation id="6869647767229086056">Palmium からログアウトしますか？</translation>
+<translation id="4307506800840801355">これらのタブでは追加のリソースが使用されています。パフォーマンスを改善するには、Palmium でこれらのタブを非アクティブにしてください。</translation>
+<translation id="5461251569339895355">Palmium プロフィールをカスタマイズ</translation>
+<translation id="8433301445908135191">Palmium プロフィールの名前を設定</translation>
+<translation id="2336777918528015984">拡張機能が Palmium へのログインを求めています</translation>
+<translation id="6347784541005925125"><ph name="FILE_NAME" /> は危険なファイルの可能性があるため、Palmium でブロックしました。</translation>
+<translation id="1104191532580568101">Palmium がカメラを使用しています。</translation>
+<translation id="3223158023596286565">Palmium で別の処理が行われています。しばらくしてからもう一度お試しください。</translation>
+<translation id="5255193928036766466">Palmium を既定のブラウザに設定すると、お馴染みの信頼できる機能を簡単に利用できるようになります。</translation>
+<translation id="4040111786670456030">Palmium のショートカット</translation>
+<translation id="3292861845055998933">このダウンロードは Palmium でブロックされました。ファイルが一般的にダウンロードされるものではなく、危害を及ぼす可能性があります</translation>
+<translation id="4501417169847314923">Palmium をアンインストールしてもよろしいですか？</translation>
+<translation id="6375219077595103062">パスワード マネージャーのショートカットを追加します</translation>
+<translation id="9107266137951955898">続行するには、<ph name="EMAIL" /> として Palmium にログインしてください。これにより、組織のポリシーが適用されます。</translation>
+<translation id="2439884965056228673">パソコンの画面に表示された Palmium のロゴ。</translation>
+<translation id="4815198138119043408">Palmium は、ウェブページやアプリケーションを高速に実行できるスピードと、高い安定性を兼ね備えた非常に使いやすいウェブブラウザです。不正なソフトウェアやフィッシングに対する保護機能が組み込まれており、ウェブを安全にブラウジングできます。</translation>
+<translation id="8350094170552990309">Palmium の動作が速くなり、JavaScript を使用する機能が設計どおりに動作します</translation>
+<translation id="6434631832954028336">検索パネルを再度開く</translation>
+<translation id="6436260184216827876">画像検索は使用できません。しばらくしてからもう一度お試しください。</translation>
+<translation id="6436991218539695041">新しいアイコン、同じショートカット: クリックすると、ブラウジング中に「Chrome で検索」を使用して質問できます。</translation>
+<translation id="6442900851116057561">Chromium OS を再起動してください</translation>
+<translation id="999136507359686556">アクセスする可能性の高いページがさらに多くプリロードされ、該当のページにアクセスしたときにページの読み込み速度が向上します。</translation>
+<translation id="1096906674970488582">スマートフォンに Palmium をダウンロードして、価格をトラッキングしたり、サイトで値下げがあった際に通知を受け取ったりできます</translation>
+<translation id="4884043838149206873">オフ • Palmium では、この拡張機能の提供元を確認できません</translation>
+<translation id="5804611920841974363">Palmium プロフィールへようこそ</translation>
+<translation id="8311636502080627437">次回 <ph name="DEVICE_TYPE" /> で Palmium を開いたときに、タブグループを使用するよう促すメッセージが表示されます。</translation>
+<translation id="5283866842436025690">Palmium からアカウントを削除</translation>
+<translation id="6475125381371849386">検索で新しいスレッドを開始</translation>
+<translation id="6685272175842769866">この拡張機能では、Palmium の起動時に表示されるページも制御されます。</translation>
+<translation id="6738012355078948648">Palmium をアンインストール</translation>
+<translation id="7046644336157404926">Palmium でショートカットを開く</translation>
+<translation id="6534946732446042463">検索サイドパネルを再度開いて、ブラウジング中に質問できます</translation>
+<translation id="2342325774552117926"><ph name="TIMEOUT_DURATION" /> 使用しなかったため、Palmium は組織によって終了されます。閲覧データは削除されました。これには、履歴、自動入力、ダウンロードが含まれます。</translation>
+<translation id="6556755379298048869">キーボード ショートカットを使用して検索します。</translation>
+<translation id="4246132858597079796"><ph name="BEGIN_LINK" />Palmium でユーザーデータのプライバシーを保護する方法<ph name="END_LINK" />についての詳細</translation>
+<translation id="4395261842556218770">この設定の変更内容は、Palmium を再起動すると適用されます。</translation>
+<translation id="3644830890733282605">Palmium メインメニューの [拡張機能] をクリックして拡張機能を管理できます。</translation>
+<translation id="7072553514713704499">別の Palmium プロフィールに切り替えて、そのプロフィールのパスワードを表示できます</translation>
+<translation id="6152883885608030170">スペルミスを修正するために、テキスト欄に入力したテキストが Palmium から Google に送信されます</translation>
+<translation id="2970920454314043018">Palmium の通知設定に移動</translation>
+<translation id="6600016381025017075">このページの内容を検索</translation>
+<translation id="2918186562541064499">変更内容は次に Palmium を再起動したときに有効になります。</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{検索とタブを共有}other{検索と # 個のタブを共有}}</translation>
+<translation id="564746517175975729">次回 <ph name="DEVICE_TYPE" /> で Palmium を開いたときに、Palmium の最高の安全機能を使用するよう促すメッセージが表示されます。</translation>
+<translation id="2136789135984234672">Windows の起動時に Palmium を自動で起動して、すぐにブラウジングを開始できるようになりました。この動作は設定でオフにできます。</translation>
+<translation id="6644846457769259194">デバイスを更新しています（<ph name="PROGRESS_PERCENT" />）</translation>
+<translation id="5214087306400055081">周囲の 3D マップを作成するには、Palmium にカメラの使用を許可する必要があります</translation>
+<translation id="2675031341604170225">ブックマークを Google アカウントにも保存している場合は、Palmium で商品価格をトラッキングして、値下げがあったときに通知を受け取ることができます</translation>
+<translation id="6676384891291319759">インターネットにアクセス</translation>
+<translation id="3264020891225803735">Palmium からこのアプリのデータを削除する</translation>
+<translation id="5461911209461389707">このサイトを利用するには、Palmium でマイクの使用を許可する必要があります</translation>
+<translation id="6712881677154121168">ダウンロード エラー: <ph name="DOWNLOAD_ERROR" />。</translation>
+<translation id="6668658528703900813">バージョンが新しい Palmium のプロフィールは使用できません。
+
+一部の機能が利用できない可能性があります。別の場所のプロフィールを指定するか、新しいバージョンの Palmium をご使用ください。</translation>
+<translation id="5975433119549248358">パーソナライズなどの機能を利用するには、Palmium をウェブとアプリのアクティビティと、リンクされた Google サービスに追加します</translation>
+<translation id="1180857353545743870">Palmium は既にパソコンのすべてのユーザーに対してインストールされています。</translation>
+<translation id="6737759643107005803"><ph name="DOMAIN" /> で管理されていない Gemini に切り替える</translation>
+<translation id="1162114343902805181">すべてのデバイスで同じブックマークやその他の設定を使用するには、Palmium にログインしてください。このブックマークは、ログイン後に Google アカウントに保存されます。</translation>
+<translation id="674891594898436429">このタブのアクティビティ検索を閉じる</translation>
+<translation id="8114651479569997652">Palmium の V8 エンジンでサイトを高速化する（攻撃に対する Palmium の耐性は若干低下します）。この設定はオンになっています。</translation>
+<translation id="7591495256109208897">{count,plural, =1{Palmium データの一部が Google アカウントにまだ保存されていません。数分待ってからログアウトしてください。今すぐログアウトすると、このデータ（1 個のアイテム）は削除されます。}other{Palmium データの一部が Google アカウントにまだ保存されていません。数分待ってからログアウトしてください。今すぐログアウトすると、このデータ（{count} 個のアイテム）は削除されます。}}</translation>
+<translation id="6804256634866838775">アクティビティ検索を閉じる</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />。メンバーシップ。</translation>
+<translation id="6831043979455480757">翻訳</translation>
+<translation id="684888714667046800">インターネットに接続できません。ファイアウォールを使用している場合は、<ph name="PRODUCT_EXE_NAME" /> が許可リストに含まれていることを確認してください。</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">タブキーで続行</translation>
+<translation id="6862030660799253820">画像検索でこの画像を検索する</translation>
+<translation id="6869568587896659271">アドレスバーの下からウェブサイトに簡単にアクセスできます</translation>
+<translation id="1946907811751136785">Palmium で「<ph name="EXTENSION_NAME" />」に不正なソフトウェアが含まれていることが検出されました</translation>
+<translation id="6877155553248388166">検索範囲の右下隅: 右 <ph name="RIGHT" />%、下 <ph name="BOTTOM" />%</translation>
+<translation id="6896758677409633944">コピー</translation>
+<translation id="6898028264630240901">コンテキスト タスクを固定して、ブラウジング中に質問できます</translation>
+<translation id="9102322220158797274">Palmium を既定のブラウザに設定して、タスクバーに固定する</translation>
+<translation id="5608135499596741793">Palmium プロフィールを管理(&amp;M)</translation>
+<translation id="1457881726409764318">この操作を行うと、次のようになります。
+          <ph name="LINE_BREAKS" />
+            • 起動ページ、新しいタブページ、検索エンジン、固定タブがリセットされます
+            <ph name="LINE_BREAK" />
+            • 拡張機能が無効になります
+            <ph name="LINE_BREAK" />
+            • Cookie や他の一時的なサイトデータが削除されます
+            <ph name="LINE_BREAK" />
+            • Palmium のショートカットがリセットされます
+            <ph name="LINE_BREAKS" />
+            ブックマーク、履歴、保存したパスワードへの影響はありません。</translation>
+<translation id="6399091052567910179">Palmium のブックマーク数の上限（<ph name="BOOKMARK_LIMIT" /> 個）に達したため、Google アカウントにまだ保存されていないブックマークがあります。
+
+新しいブックマークをアカウントに保存するには、既存のブックマークを削除してください。今すぐログアウトすると、保存されていないブックマークは削除されます。</translation>
+<translation id="3936186492393401632">Palmium のシークレット ウインドウでリンクを開く(&amp;G)</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3038140799900171787">アカウント「<ph name="ACCOUNT_EMAIL" />」で Palmium のデータを使用、保存するには、パスフレーズを入力してください</translation>
+<translation id="7011190694940573312">このバージョンのオペレーティング システムはサポートされていないため、インストールできませんでした。</translation>
+<translation id="7024536598735240744">解凍エラー: <ph name="UNPACK_ERROR" />。</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{高度な保護機能を使用している場合は、アップデートを適用するために Palmium を再起動する必要があります。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{高度な保護機能を使用している場合は、アップデートを適用するために Palmium を再起動する必要があります。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="286544598618473130">Palmium を独自にカスタマイズ</translation>
+<translation id="7047386856539490735">この結果は役に立ちましたか？</translation>
+<translation id="7056949952597412593">ツールバーの [サイドパネルで検索] ボタンから、サイドパネルで検索を再度開いて、ブラウジング中に質問できます</translation>
+<translation id="2406823738168803522">Palmium を更新</translation>
+<translation id="9215841637163999238">画像に有効な説明が設定されていない場合に、Palmium で説明を自動的に生成できるよう Google に画像が送信されます。</translation>
+<translation id="7141270731789036260">Chrome for Testing をカスタマイズ</translation>
+<translation id="5986153100782225340">メッセージ、ドキュメント、他のアプリのリンクをクリックしたときに、常に Palmium で開くことができます</translation>
+<translation id="7230944915342005178">Palmium から <ph name="EXTENSION_NAME" /> を削除</translation>
+<translation id="3495782167951821428"><ph name="TIMEOUT_DURATION" /> 使用しなかったため、Palmium のデータは組織によって削除されます。これには、履歴、自動入力、ダウンロードが含まれます。</translation>
+<translation id="2527605795710606511">このサイトを利用するには、Palmium でカメラの使用を許可する必要があります</translation>
+<translation id="734193633904114621">Palmium を起動できませんでした。もう一度お試しください。</translation>
+<translation id="6147147319904114789">Gemini in Palmium なら、その場で何でも質問できます</translation>
+<translation id="8942857356951103327">Palmium を Dock に追加すると、いつでもすばやくアクセスできます</translation>
+<translation id="6605188800836262628">メッセージ、ドキュメント、他のアプリのリンクをクリックしたときに、常に Palmium で開くよう設定できます</translation>
+<translation id="7216228761061470870">パソコンで画像検索を使用すると、ページのタイトル、URL、コンテンツ（PDF を含む）がサーバーに送信されます</translation>
+<translation id="3417088917117379270">タスク マネージャ - Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS" /> として自分用のプロフィールで Palmium にログインしてください。すべてのデバイスで保存した情報などを使用できます。</translation>
+<translation id="2190205855137977443">すぐにブラウジングを開始: Windows の起動時に Palmium を自動で起動できるようになりました。</translation>
+<translation id="7274695763216404502">固定しました。ツールバーから画像検索を使用できます</translation>
+<translation id="7288567540154601580">タブと拡張機能</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{削除することをおすすめします}other{削除することをおすすめします}}</translation>
+<translation id="1655492945336029856">システム音声を共有するには、[システム設定] を開き、Palmium に [システムオーディオ録音のみ] を許可してください。その後、Palmium を再起動する必要があります。</translation>
+<translation id="7299899569525778554">デスクトップから検索</translation>
+<translation id="7747338438560604638">Palmium を更新しています</translation>
+<translation id="6506095677350297935">ユーザー設定ファイルが壊れているか無効です。
+
+設定を復元できません。</translation>
+<translation id="7324051657739063017">コンテキスト タスクを再度開いて、ブラウジング中に質問できます</translation>
+<translation id="8869199280922037906">パスフレーズを知っているユーザーだけが暗号化されたデータを見ることができます。パスフレーズは Google には送信されず、保存されることもありません。パスフレーズを忘れた場合や、この設定を変更する場合は、<ph name="BEGIN_LINK" />アカウントの Palmium データを削除<ph name="END_LINK" />する必要があります。</translation>
+<translation id="8570724900551272676">システム管理者が、<ph name="TARGET_URL_HOSTNAME" /> へのアクセスに <ph name="ALTERNATIVE_BROWSER_NAME" /> を開くよう Palmium を設定しています。</translation>
+<translation id="7352651011704765696">問題が発生しました</translation>
+<translation id="9036028031492470677">今後、Palmium のアップデートを受信するには、macOS 13 以降が必要となります。このコンピュータでは macOS 12 が実行されています。</translation>
+<translation id="7845859396844826566">最近アクセスしていないため、Palmium で <ph name="PERMISSION_1" /> と <ph name="PERMISSION_2" /> の権限を削除しました。</translation>
+<translation id="73786666777299047">Chrome ウェブストアを開きます</translation>
+<translation id="6885886824944526229">システムトレイに Gemini in Palmium を表示する</translation>
+<translation id="7401687852903179959">画像検索でこの動画を検索</translation>
+<translation id="11844896663604401">Palmium を既定のブラウザに設定しました</translation>
+<translation id="4462051100596722389">前回開いていたページを開く: Palmium で再起動するたびにタブが復元されます。この機能をオフにするには、</translation>
+<translation id="5001708458823944412">Palmium にパスワードをインポート</translation>
+<translation id="1656708950845133734">1. 下の [<ph name="BUTTON_LABEL" />] をクリックします
+2.Windows の設定で [<ph name="BUTTON_2" />] をクリックします
+3.Windows の通知で [<ph name="BUTTON_3" />] をクリックすると、Palmium がタスクバーに固定され、すばやくアクセスできるようになります</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium Dev</translation>
+<translation id="7450541714075000668">テキストをコピーしました</translation>
+<translation id="1147541248444547710">マイクを使用するには、<ph name="BEGIN_LINK" />システム設定<ph name="END_LINK" />で Palmium にアクセスを許可してください</translation>
+<translation id="8921438205957254993">今後、Palmium のアップデートを受信するには、Windows 10 以降が必要となります。このパソコンでは Windows 7 が実行されています。</translation>
+<translation id="9047554974848937088">Palmium を再起動しますか？</translation>
+<translation id="8031652644903219045">実行中の Palmium と同じバージョンをインストールすることはできません。Palmium を閉じてからもう一度お試しください。</translation>
+<translation id="941953408202738693">ほとんどの場合、サイトは適切に機能します。Palmium のウィンドウをすべて閉じると、ほとんどのサイトからログアウトします。ただし Palmium にログインしている場合、Google アカウントからはログアウトしません。</translation>
+<translation id="7527373353833064142">検索パネルを再度開いて、ブラウジング中に質問できます</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium は 1 分後に再起動されます}other{Palmium は # 分後に再起動されます}}</translation>
+<translation id="8150098122755216466">データを保護するため、最近アクセスしていないサイトから権限を自動で削除します。</translation>
+<translation id="7582826101081069259">「Chrome で検索」を再度開く</translation>
+<translation id="6882688304003395967">Palmium を自動で起動して、すぐにブラウジングを開始できます。</translation>
+<translation id="7583399374488819119"><ph name="COMPANY_NAME" /> インストーラ</translation>
+<translation id="7583487342282700781">新しいアイコン、同じショートカット: クリックすると、ブラウジング中に検索サイドパネルで質問できます。</translation>
+<translation id="7603292664535326725">これで完了です。検索サイドパネルを使用して、ブラウジング中に簡単に質問できるようになりました</translation>
+<translation id="6124704637939804381">Palmium がカメラとマイクを使用しています。</translation>
+<translation id="4321504047429774438">Palmium で新機能をご利用いただけるようになりました</translation>
+<translation id="7624307931717240213">情報はこのサービスの改善に役立てられます。プライバシー ポリシーと利用規約をご確認ください。</translation>
+<translation id="7649070708921625228">ヘルプ</translation>
+<translation id="6395761762418797020">Palmium アプリを入手</translation>
+<translation id="7658239707568436148">キャンセル</translation>
+<translation id="325855049525176834">Palmium はデフォルトのブラウザとして設定されていません</translation>
+<translation id="7092883459014437785">同期してカスタマイズした Palmium をどのデバイスでも使用できます</translation>
+<translation id="6450215060345577738">Palmium の更新</translation>
+<translation id="4530258745022841229">Palmium で作業を保護</translation>
+<translation id="7716950018788545737">タスクを終了しました。</translation>
+<translation id="77283119132245232"><ph name="BROWSER_NAME" /> のシステム トレース サービスを提供します。このサービスを無効にした場合、ブラウザによって作成されるパフォーマンス トレースに、コンテキスト切り替えやスレッドの準備完了などのシステム全体のイベントは含められません。</translation>
+<translation id="6710277899425955001">このデバイスから閲覧データを削除します。後でデータを取得するには、<ph name="USER_EMAIL" /> として Palmium にログインしてください。</translation>
+<translation id="7747138024166251722">インストーラーの一時ディレクトリを作成できませんでした。ディスクの空き領域とソフトウェアのインストール許可があることを確認してください。</translation>
+<translation id="6006818591831122987">デフォルトの Palmium にリセット</translation>
+<translation id="5100326468841712286">Palmium での作業を保護するため、Palmium へのログイン中、組織は特定の情報を表示または管理できます。</translation>
+<translation id="2508707910604173603">Palmium を既定に設定してタスクバーに固定する</translation>
+<translation id="5388421040624610363">Palmium を高速化する</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">あなたのインターネット トラフィックにアクセスできるユーザーに、あなたがアクセスしたサイトを知られないようにします。Palmium では、安全な接続を使用して、DNS（ドメイン ネーム システム）でサイトの IP アドレスを検索します。</translation>
+<translation id="7810005234485217901">画像検索を固定して簡単にアクセスできます</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Palmium の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。シークレット ウィンドウまたはアイソレート ウィンドウが開いていますが、再起動後は自動的には開きません。}other{Palmium の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。プロファイル全体で # 個のシークレット ウィンドウとアイソレート ウィンドウが開いていますが、再起動後は自動的には開きません。}}</translation>
+<translation id="306615031947363982">Palmium と共有する内容を選択</translation>
+<translation id="6763536503146961867">このアカウントの Palmium プロファイルは、このデバイスにすでに存在します</translation>
+<translation id="7845233973568007926">インストールいただきありがとうございます。<ph name="BUNDLE_NAME" /> を使用するにはコンピュータを再起動してください。</translation>
+<translation id="5177003232695934371">検索エンジンが Palmium の外部から変更されました。ユーザーを保護するため、Palmium で元のデフォルトにリセットしました。<ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Palmium をカスタマイズしてレイアウトを変更</translation>
+<translation id="4485096745123412951">Palmium でアドレスバーや検索ボックスに入力を始めると、入力内容がデフォルトの検索エンジンに送信され、より関連性の高い検索候補が表示されます。シークレット モードの場合、この設定はオフになっています。</translation>
+<translation id="9113305324930002859">Palmium を最新版に更新できませんでした。新しい機能とセキュリティ修正は適用されていません。</translation>
+<translation id="7080496186229737402">パスフレーズを忘れた場合や、この設定を変更する場合は、<ph name="BEGIN_LINK" />アカウントの Palmium データを削除<ph name="END_LINK" />してください。</translation>
+<translation id="3198439630284901649">必要なときに Gemini in Palmium をすばやく開くことができます。</translation>
+<translation id="8987148478038659602">可能な場合に安全でない接続を HTTPS に自動的にアップグレードします</translation>
+<translation id="3524904970962670834">Palmium に <ph name="USER_EMAIL_ADDRESS" /> としてログインしていました。再度ログインするには同じアカウントを使用してください。</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS" /> として自分用のプロフィールで Palmium にログインしてください。すべてのデバイスでブックマークなどの設定を使用できます。</translation>
+<translation id="7947655529129620297">サイドパネルで検索を固定して、ブラウジング中に質問できます</translation>
+<translation id="3385743281462714709">この Palmium はセカンダリ インストールのため、既定のブラウザには設定できません。</translation>
+<translation id="6424896781661393954">提供元不明の拡張機能、アプリ、テーマはデバイスに危害を及ぼす可能性があります。<ph name="IDS_EXTENSION_WEB_STORE_TITLE" /> で公開されているアイテムのみをインストールすることをおすすめします</translation>
+<translation id="8004582292198964060">ブラウザ</translation>
+<translation id="8008233848513969696">検索サイドパネルを閉じる</translation>
+<translation id="4060785981053476752">Palmium にアクセスを許可すると、ウェブサイトからアクセスをリクエストできるようになります。</translation>
+<translation id="8014387184082426885">これで完了です。検索パネルを使用して、ブラウジング中に簡単に質問できるようになりました</translation>
+<translation id="8194972480256291557">Palmium をタスクバーに固定すると、いつでもすばやくアクセスできます</translation>
+<translation id="80471789339884597">インストールいただきありがとうございます。<ph name="BUNDLE_NAME" /> を使用するにはすべてのブラウザを再起動してください。</translation>
+<translation id="8054112667659782652">画像検索のショートカットを常に表示する</translation>
+<translation id="6450005762681017061">Palmium のアプリ向けのバックグラウンドでの実行を無効にする</translation>
+<translation id="80790299200510644">画像検索</translation>
+<translation id="8086881907087796310">パソコンがハードウェアの最小要件を満たしていないため、インストールできませんでした。</translation>
+<translation id="8095439028686936591">ChromeOS は最新のバージョンです</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome for Testing</translation>
+<translation id="33502160916260248">このサイトを利用するには、Palmium で位置情報の使用を許可する必要があります</translation>
+<translation id="3884066561243940133">次回 <ph name="DEVICE_TYPE" /> で Palmium を開いたときに、価格トラッキングのアラートを有効にするよう促すメッセージが表示されます。</translation>
+<translation id="8118331347066725040">Google レンズでの検索に関するフィードバックを送信する</translation>
+<translation id="5497210688611368026">Palmium を自分好みに</translation>
+<translation id="813913629614996137">初期化しています...</translation>
+<translation id="8158143604667288086">「Chrome で検索」を固定して、ブラウジング中に質問できます</translation>
+<translation id="2094668033289052069">Gemini in Palmium を開くときに、キーボード ショートカットを使用します。</translation>
+<translation id="8632911735094327442">Palmium 追加利用規約</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{管理者が、アップデートを適用するために Palmium を再起動するよう求めています。シークレット ウィンドウまたはアイソレート ウィンドウが開いていますが、再起動後は自動的には開きません。}other{管理者が、アップデートを適用するために Palmium を再起動するよう求めています。プロファイル全体で # 個のシークレット ウィンドウとアイソレート ウィンドウが開いていますが、再起動後は自動的には開きません。}}</translation>
+<translation id="4658474365904969853">このファイルは危険なファイルであるため、Palmium でブロックしました。</translation>
+<translation id="8177472873527554730">ページにコンテンツが見つかりません</translation>
+<translation id="5484505586165211562">アカウント「<ph name="USER_EMAIL" />」で Palmium のデータを使用、保存するには、パスフレーズを入力してください</translation>
+<translation id="820759916613250543">画像検索でこの画像を検索</translation>
+<translation id="8221491193165283816">通知はデフォルトでブロックされています。このサイトの通知を表示するには、ここをクリックしてください。</translation>
+<translation id="4063013401578121302">カメラを使用するには、<ph name="BEGIN_LINK" />システム設定<ph name="END_LINK" />で Palmium にアクセスを許可してください</translation>
+<translation id="2152340993770284445">Palmium では、この拡張機能の提供元を確認できないため、安全でない可能性があります。アクセスしたサイトでユーザーデータ（個人情報を含む）が参照、変更されないように、Palmium からこの拡張機能を削除してください。</translation>
+<translation id="9116008463278067715">画像に有効な説明が設定されていない場合に、Palmium で説明を自動的に生成できるよう Google に画像が送信されます。この機能は設定でいつでも無効にできます。</translation>
+<translation id="2634281200242673564">新しいプロフィールで Palmium にログインしますか？</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS" /> として自分用のプロフィールで Palmium にログインしてください。<ph name="DEVICE" /> のパスワードなどの設定を使用できます。</translation>
+<translation id="7524246484666400912">システムトレイに Gemini in Palmium を表示して、キーボード ショートカットをオンにする</translation>
+<translation id="8529894337423005624">安全でないサイトやダウンロードが見つかると <ph name="BEGIN_LINK" />Palmium が警告<ph name="END_LINK" />します</translation>
+<translation id="6080118495041811514">最近アクセスしていないため、Palmium で<ph name="PERMISSION" />の権限を削除しました。</translation>
+<translation id="8583495636962581606">Palmium iOS アプリで、カメラに映ったものを購入、翻訳、特定できます</translation>
+<translation id="7832982059260682929"><ph name="USER_NAME" /> として Palmium にログインするための QR コード</translation>
+<translation id="8313851650939857356">起動エラー: <ph name="STARTUP_ERROR" />。</translation>
+<translation id="1305964223412753795"><ph name="TIMEOUT_DURATION" /> 使用しなかったため、Palmium は組織によって終了されます。</translation>
+<translation id="4539799275371668656">Palmium の前回の使用者は <ph name="USER_EMAIL_ADDRESS" /> です</translation>
+<translation id="4276863832506443737">Palmium でスキルを有効にする</translation>
+<translation id="6888006510771994722">Google アカウント「<ph name="ACCOUNT_EMAIL" />」で Palmium のデータを引き続き使用するには、Palmium を更新してください</translation>
+<translation id="3672229950015641955">今後、Palmium のアップデートを受信するには、Windows 10 以降が必要となります。このパソコンでは Windows 8 が実行されています。</translation>
+<translation id="8362914115861174987">訳文の言語</translation>
+<translation id="8370517070665726704">Copyright <ph name="YEAR" /> Google LLC. All rights reserved.</translation>
+<translation id="8321143991757396514">すべてのデバイスでパスワードやその他の設定を使用するには、Palmium にログインしてください。このパスワードは、ログイン後に Google アカウントに保存されます。</translation>
+<translation id="6808783695842417224">その後、Palmium を再起動する必要があります。</translation>
+<translation id="4323483622495858135">削除することをおすすめします。<ph name="BEGIN_LINK" />サポートされている拡張機能の詳細<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">この拡張機能はデベロッパーが非公開にしており、安全でない可能性があります。アクセスしたサイトでユーザーデータ（個人情報を含む）が参照、変更されないように、Palmium からこの拡張機能を削除してください。</translation>
+<translation id="7630231338255126729">Google アカウントに一部のデータを保存してすべてのデバイスで使用できるようにするには、Palmium で本人確認を行う必要があります。今すぐログアウトすると、このデータは削除されます。</translation>
+<translation id="7429446263582423848">{0,plural, =1{1 日以内に Palmium を再起動してください}other{# 日以内に Palmium を再起動してください}}</translation>
+<translation id="8438543370129609977">画像検索を使用すると、ページのタイトル、URL、コンテンツ（PDF を含む）がサーバーに送信されます。<ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Palmium で画像検索を使用して検索する方法を確認</translation>
+<translation id="5516617604849689653">インストーラ アーカイブが壊れているか無効です。Palmium をダウンロードし直してください。</translation>
+<translation id="3386233691435729932">Google アカウントで Palmium のデータを使用、保存するには、本人確認を行ってください</translation>
+<translation id="3435896282098175010">Palmium へのログインを促すメッセージが表示されます</translation>
+<translation id="8453092983182409025">Palmium は古いバージョンです</translation>
+<translation id="8444773607735186206">Palmium を既定のブラウザとしてお選びいただきありがとうございます。</translation>
+<translation id="796271389415847698">パスワードを保存すると、Palmium による確認が可能になります</translation>
+<translation id="8525579356836940628">インストールが停止しました</translation>
+<translation id="8555465886620020932">サービスエラー: <ph name="SERVICE_ERROR" />。</translation>
+<translation id="3443121765090244128">Palmium の一部の機能と拡張機能にはショートカットが用意されており、有効にするよう選択できます。</translation>
+<translation id="8556420416730706394">画像検索を固定して簡単にアクセスできます。固定するには、サイドパネルの上部にある [固定] ボタンをクリックします</translation>
+<translation id="856656450041460113">言語リストを検索</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{検索とのタブの共有を停止}other{検索との # 個のタブの共有を停止}}</translation>
+<translation id="7226244058000744270">Palmium は複数の組織によって管理されています</translation>
+<translation id="4504998224608851642">Copyright <ph name="YEAR" /> Palmoland. All rights reserved.</translation>
+<translation id="3463340428823828233">Palmium を起動しています...</translation>
+<translation id="8624541899164515475">設定、新しいタブで開きます。</translation>
+<translation id="8647316383949836607">これで完了です。ブラウジング中にサイドパネルで検索を使用して、簡単に質問できるようになりました</translation>
+<translation id="8648201657708811153">Google Chrome for Testing は、既定のブラウザには設定できません。</translation>
+<translation id="9187461114829553968">どこからでも Palmium で検索</translation>
+<translation id="6651461791506678925">この拡張機能では、Palmium の起動時、またはアドレスバーからの検索時に表示されるページも制御されます。</translation>
+<translation id="8111170194247160453">このタブを別のデバイスに送信するには、送信先のデバイスで Palmium にログインしてください</translation>
+<translation id="8712637175834984815">理解しました</translation>
+<translation id="3522691147191055069">Palmium にログインしますか？</translation>
+<translation id="8747073452963259673">検索範囲の左下隅: 左 <ph name="LEFT" />%、下 <ph name="BOTTOM" />%</translation>
+<translation id="878572486461146056">インストール エラー: ネットワーク管理者により、インストールを許可しないというグループ ポリシーが適用されています: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">後で通知</translation>
+<translation id="140326903541506178">このドキュメントを Gemini in Palmium と共有すると、概要の確認や追加の質問ができます</translation>
+<translation id="2315160957161499899">Palmium にログインしますか？</translation>
+<translation id="8826492472752484139">[パスワード マネージャー] をクリックする</translation>
+<translation id="6110922425759985730">この言語が Palmium のメニュー、設定、アラートなどのテキストの表示に使用されます</translation>
+<translation id="8862326446509486874">権限が不十分なためシステムレベルのインストールができません。管理者権限でインストールしてください。</translation>
+<translation id="459697287046455122">Palmium プロフィールを追加</translation>
+<translation id="8877356488331771056">組織が Palmium にログインするよう求めています</translation>
+<translation id="1260155842005522312">Palmium のご利用には Windows 10 バージョン 1809 以上が必要です。</translation>
+<translation id="3062316551843994384">Palmium でパスワードを表示しようとしています。続行するには、Windows のパスワードを入力してください。</translation>
+<translation id="8910309838319708610">これで完了です。ブラウジング中に検索 AI モードを使用して、簡単に質問できるようになりました</translation>
+<translation id="7305798420253638380">Palmium は既定のブラウザではなくなりました。Palmium を既定のブラウザにしますか？</translation>
+<translation id="1160803317511087087">Palmium の優れた安全機能を外出先でも</translation>
+<translation id="6538232599498082671">Palmium を更新できません</translation>
+<translation id="8944232836376404813">この操作を行うと、次のようになります。
+          <ph name="LINE_BREAKS" />
+            • 起動ページ、新しいタブページ、検索エンジン、固定タブがリセットされます
+            <ph name="LINE_BREAK" />
+            • 拡張機能が無効になります
+            <ph name="LINE_BREAK" />
+            • Cookie や他の一時的なサイトデータが削除されます
+            <ph name="LINE_BREAKS" />
+            ブックマーク、履歴、保存したパスワードへの影響はありません。</translation>
+<translation id="5860722776805881787">Palmium サイトのショートカットを表示する</translation>
+<translation id="7758321269794959630">Palmium Enterprise ロゴ</translation>
+<translation id="8131576766982600760">プロファイルを開く際にエラーが発生したため、Palmium を起動できません。Palmium を再起動してみてください。</translation>
+<translation id="1972660498221404619">Palmium で検索するか、[<ph name="BEGIN_LINK" />設定<ph name="END_LINK" />] でカスタマイズします</translation>
+<translation id="3714014884132476326">Palmium プロファイルを管理</translation>
+<translation id="6941856280007952447">キーボードを使用して、Gemini in Palmium と開いているタブを切り替えます。</translation>
+<translation id="8604418696101213069">このデバイスから AI モデルを削除します。一部のサイトや Palmium の機能が動作しなくなる可能性があります。</translation>
+<translation id="9018218886431812662">インストールが完了しました</translation>
+<translation id="4300413597523191664">Palmium にログイン</translation>
+<translation id="324191384463093711">「Palmium で検索」を Mac のメニューバーに表示して、キーボード ショートカットをオンにする</translation>
+<translation id="4291394931808183649">このダウンロードは Palmium でブロックされました。アーカイブ ファイルに他のファイルが含まれており、マルウェアが隠されている可能性があります</translation>
+<translation id="7429268694491198187">パスワード、ブックマーク、履歴をデバイス間で完全に同期できます。既定のブラウザを Palmium に変更すると、お馴染みの機能を簡単に利用できるようになります。Palmium はタスクバーに固定され、すばやくアクセスできます。</translation>
+<translation id="5797466852857490868"><ph name="DEVICE" /> のパスワードなどを使用するには、Palmium にログインしてください</translation>
+<translation id="4124039689795095170">他の Google サービスにログインしたときに Palmium にログインする</translation>
+<translation id="7828666643859957442">Palmium は自動的に終了しました</translation>
+<translation id="8923506168840037038">Palmium は古いバージョンです</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium は 1 時間後に再起動されます}other{Palmium は # 時間後に再起動されます}}</translation>
+<translation id="9106236359747881194">検索するテキストを選択</translation>
+<translation id="9167015158464985126">今後、Palmium のアップデートを受信するには、Windows 10 以降が必要となります。このパソコンでは Windows 8.1 が実行されています。</translation>
+<translation id="4033425932095792193">新しい Palmium タブでリンクを開く(&amp;T)</translation>
+<translation id="911206726377975832">閲覧データも削除しますか？</translation>
+<translation id="9118146721060781133">ツールバーの [コンテキスト タスク] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中にコンテキスト タスクで質問できます。</translation>
+<translation id="9148058034647219655">終了</translation>
+<translation id="4226949492302910588">前回開いていたページを開く: Palmium で再起動するたびにタブを復元できます。この機能をオンにするには、</translation>
+<translation id="4195536753490395096">システム管理者が、<ph name="TARGET_URL_HOSTNAME" /> へのアクセスに代替ブラウザを開くよう Palmium を設定しています。</translation>
+<translation id="9165824416732784256">これで完了です。ブラウジング中に「Chrome で検索」を使用して、簡単に質問できるようになりました</translation>
+<translation id="6734802041322504213">再起動して Palmium を更新(&amp;C)</translation>
+<translation id="4543936956728180270">Palmium（mDNS インバウンド）</translation>
+<translation id="3937073970260633980">Palmium を独自にカスタマイズ</translation>
+<translation id="3259964120711196643">Windows XP と Windows Vista はサポートされなくなったため、Palmium は正常に機能しない可能性があります</translation>
+<translation id="945522503751344254">フィードバックを送信</translation>
+<translation id="7823791019608736074">Palmium はどなたが使用しますか？</translation>
+<translation id="1410512419599674994">Palmium の最高のセキュリティ強度で保護</translation>
+<translation id="983803489796659991">更新サーバーにアプリケーションのハッシュデータがないため、インストールできませんでした。</translation>
+<translation id="8109881444633318057">アカウントなしで Palmium を使用する</translation>
+<translation id="536045169224023982">Palmium 開発者</translation>
+<translation id="989970834842471429">画像検索で検索するテキストや画像を選択</translation>
+<translation id="6338927611600340594">位置情報を使用するには、<ph name="BEGIN_LINK" />システム設定<ph name="END_LINK" />で Palmium にアクセスを許可してください</translation>
+</translationbundle>

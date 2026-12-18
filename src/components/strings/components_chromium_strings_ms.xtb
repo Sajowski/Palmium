@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="ms">
+<translation id="130631256467250065">Perubahan anda akan dilaksanakan apabila anda memulakan semula peranti anda pada masa akan datang.</translation>
+<translation id="5866853865299794537">Petua Palmium: Simpan Kata Laluan</translation>
+<translation id="8728644861134493146">Akses
+          menu Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          dan pastikan konfigurasi anda ditetapkan kepada "tiada proksi" atau "terus".</translation>
+<translation id="5090471771983986661">Laporan keranapan tidak tersedia dalam Palmium.</translation>
+<translation id="6433641439080871078">Anda sedang melihat halaman Palmium yang selamat</translation>
+<translation id="3411556616828698986">Palmium sedang cuba mengubah suai tetapan untuk pengisian kaedah pembayaran.</translation>
+<translation id="5691779683018644365">Logo Palmium</translation>
+<translation id="5338717964701147409">Petua Palmium: Penyemakan Imbas Selamat Dipertingkat</translation>
+<translation id="8288191178049265036">Palmium sedang cuba mengedit kaedah pembayaran.</translation>
+<translation id="3949281740780501811">Palmium berjaya dilaksanakan melalui projek sumber terbuka <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> dan <ph name="BEGIN_LINK_OSS" />perisian sumber terbuka<ph name="END_LINK_OSS" /> yang lain.</translation>
+<translation id="6335021983138186734">Halaman ini telah disekat oleh Palmium</translation>
+<translation id="9108320486734883830">Benarkan Palmium mengakses rangkaian di tetapan tembok api atau
+        antivirus anda.</translation>
+<translation id="4949828774841497663">Akses Aplikasi &gt; Tetapan Sistem &gt; Rangkaian, pilih
+          rangkaian aktif, klik butang Butiran... dan nyahpilih mana-mana proksi
+          yang mungkin telah dipilih.</translation>
+<translation id="7711700899042200193">Peringatan: Ciri keselamatan terbaik Palmium dalam poket anda</translation>
+<translation id="4824964725235646846">Akses
+          menu Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          Rangkaian &amp; Internet &gt; Proksi
+          dan nyahpilih "Kesan tetapan secara automatik".</translation>
+<translation id="6266202460376462729">Halaman ini bertujuan untuk digunakan oleh pembangun Palmium dan mungkin tidak diselenggara atau diuji secara aktif. Untuk mendayakan halaman ini, navigasi kepada <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, klik butang untuk mendayakan halaman nyahpepijat, kemudian navigasi kepada halaman ini sekali lagi.</translation>
+<translation id="682387559912217736">Palmium juga berjaya dilaksanakan oleh <ph name="BEGIN_LINK_OSS" />perisian sumber terbuka<ph name="END_LINK_OSS" /> yang lain.</translation>
+<translation id="2918186562541064499">Perubahan anda akan dilaksanakan apabila anda melancarkan semula Palmium pada masa hadapan.</translation>
+<translation id="3296050609057494916">Palmium memerlukan akses Bluetooth untuk meneruskan 
+ penggandingan. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Gunakan apl Palmium untuk memanfaatkan keselamatan Palmium semasa dalam perjalanan</translation>
+<translation id="4112527199693317738">Palmium berjaya dilaksanakan oleh projek sumber terbuka <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" />.</translation>
+<translation id="1958474597699735452">Pergi ke
+          menu Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="ADVANCED_TITLE" />
+          dan nyahpilih "<ph name="NO_PREFETCH_DESCRIPTION" />."
+          Jika tindakan ini tidak menyelesaikan isu ini, kami cadangkan agar memilih pilihan ini
+          sekali lagi untuk prestasi yang dipertingkatkan.</translation>
+<translation id="8597726643333341451">Anda melihat halaman Chrome for Testing yang selamat</translation>
+<translation id="2236459624890609252">Palmium tidak ditutup dengan betul.</translation>
+<translation id="504289644307469760">Petua Palmium: Cari Dengan Lens</translation>
+</translationbundle>

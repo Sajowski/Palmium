@@ -1,0 +1,825 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="am">
+<translation id="1006344083777662909">ይህን ትር በፍለጋ እያጋሩ ነው</translation>
+<translation id="1026101648481255140">መጫኑን ከቆመበት ቀጥል</translation>
+<translation id="1029669172902658969">&amp;ChromiumOSን ለማዘመን ዳግም ያስነሱት</translation>
+<translation id="1212342684164393946">Palmium ይህን ቅጥያ እንዲገመግሙ ይመክርዎታል</translation>
+<translation id="30572319798677473">አንድ ጣቢያ በገጻቸው ላይ በግል አገናኞችን ቅድሚያ ለመጫን ሲጠይቅ Palmium የGoogle አገልጋዮችን ይጠቀማል። ይህ ማንነትዎን ቅድሚያ ከተጫነው ጣቢያ ይደብቃል ነገር ግን Google ምን ጣቢያዎች ቅድሚያ እንደሚጫኑ ያውቃል።</translation>
+<translation id="1065672644894730302">አማራጮችዎ ሊነበቡ አልቻሉም።
+
+አንዳንድ ባህሪያት ላይገኙ ይችላሉ፣ እና በአማራጮች ላይ የተደረጉ ለውጦች አይቀመጡም።</translation>
+<translation id="8862444232193894917">የእርስዎ ወላጅ ለChromium «የጣቢያዎች፣ መተግበሪያዎች እና ቅጥያዎች ፈቃዶች» የሚለውን አጥፍተዋል።</translation>
+<translation id="3335204906557594186">Palmium በአቅራቢያ ያሉ መሣሪያዎችን ለማግኘት እና ለመጠቀም የአካባቢያዊ አውታረ መረብዎ መዳረሻ ያስፈልገዋል</translation>
+<translation id="2244894202325270176">አንድን የተወሰነ የChromium ባህሪ ወይም ቅጥያ ለመፈለግ የእርስዎን የተመረጠ የቁልፍ ሰሌዳ ቁልፍ በማስከተል በአድራሻ አሞሌው ውስጥ አቋራጩን ይተይቡ</translation>
+<translation id="5861852787073550258">ፍለጋን በሥርዓት ትሪ ውስጥ በChromium አሳይ እና የቁልፍ ሰሌዳ አቋራጭን አብራ</translation>
+<translation id="3862332126513602992">Palmium የእርስዎን የይለፍ ቃላት ወደ ውጭ መላክ ይፈልጋል። ይህንን ለመፍቀድ የWindows የይለፍ ቃልዎን ይተይቡ።</translation>
+<translation id="112640046208448578">ነገሮችን ወይም ቦታዎች ይለዩ እና ጽሁፍን ይቅዱ ወይም ይተርጉሙ። የምስል ፍለጋ ሲጠቀሙ የገፁ ቅጽበታዊ ገፅ ዕይታ ወደ አገልጋዩ ይላካል። <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">የእርስዎ የይለፍ ቃላት ከውሂብ ጥሰቶች እና ሌሎች የደህንነት ችግሮች ነፃ መሆናቸውን ለማረጋገጥ <ph name="BEGIN_LINK" />በመለያ ወደ Palmium ይግቡ<ph name="END_LINK" />።</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{ይህን ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቀዎታል። የተከፈተ ማንነት የማያሳውቅ ወይም የተለየ መስኮት አለ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈትም።}one{ይህን ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቀዎታል። በመላው መገለጫዎች ላይ የተከፈተ # ማንነት የማያሳውቅ እና የተለየ መስኮት አለ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈትም።}other{ይህን ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቀዎታል። በመላው መገለጫዎች ላይ የተከፈተ # ማንነት የማያሳውቅ እና የተለዩ መስኮቶች አሉ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈቱም።}}</translation>
+<translation id="730909258670031082">Palmium ምናሌው ላይ ጠቅ ያድርጉ</translation>
+<translation id="1157985233335035034">የቅርብ ጊዜ ቋንቋዎች</translation>
+<translation id="1184145431117212167">የእርስዎ የመስኮቶች ሥሪት ስለማይደገፍ ጭነቱ ተሰናክሏል።</translation>
+<translation id="1049718968647108359">ስለChromium</translation>
+<translation id="798942346149724070">በስልክዎ ላይ በChromium የዋጋ ክትትል ማንቂያዎችን ያግኙ</translation>
+<translation id="1203500561924088507">ሰለተጫኑ እናመሰግናለን። <ph name="BUNDLE_NAME" />ን ከመጠቀምዎ በፊት አሳሽዎን እንደገና ማስጀመር አለብዎት።</translation>
+<translation id="1208896746806402915">አዲስ አዶ፣ ተመሳሳይ አቋራጭ፦ በጎን ፓነል ውስጥ በፍለጋ እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ ጠቅ ያድርጉ።</translation>
+<translation id="1232234696885483911">የምስል ፍለጋን ሲከፍቱ PDFዎችን ጨምሮ የገጹ ርዕስ፣ ዩአርኤል እና ይዘት በራስ-ሰር ወደ አገልጋዩ ይላካሉ። <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">በመለያ ገብተው ሳለ በChromium ውስጥ ከGoogle መለያዎ የይለፍ ቃላትዎን እና ሌሎችንም መጠቀም ይችላሉ። ይህን ለመለወጥ ወደ «Palmium ውስጥ የእርስዎ መለያ» ይሂዱ።</translation>
+<translation id="8666847504472159798">Gemini በChromium ውስጥ በMac የምናሌ አሞሌ ውስጥ አሳይ</translation>
+<translation id="7436873351472871881">Gemini ውስጥ Palmium ውስጥ የማያ ገጹን ክፍል ለመምረጥ የቁልፍ ሰሌዳ አቋራጭ ይጠቀሙ።</translation>
+<translation id="4750865994508677323">ይህ ትር ቦዝኖ ሳለ Chromiumን ፈጣን እንደሆነ ለማቆየት ማህደረ ትውስታ ነፃ ተደርጓል። ይህን ጣቢያ ሁልጊዜ ከመቦዘን ማግለል መምረጥ ይችላሉ።</translation>
+<translation id="7653218612663713903">ፋይሉ አደገኛ ስለሆነ Palmium ይህን ውርድ አግዷል</translation>
+<translation id="6962919913588330171">በ<ph name="USER_EMAIL" /> እንደ Gmail ወይም YouTube ወዳሉ የGoogle አገልግሎቶች ሲገቡ በተመሳሳይ መለያ ወደ Palmium መግባት ይችላሉ</translation>
+<translation id="1290883685122687410">የውቅረት ስህተት፦ <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">በመሣሪያ አሞሌው ላይ ያለው «በChrome ውስጥ ፍለጋ» አዝራር አዲስ አዶ አለው። Chrome ውስጥ በፍለጋ እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ ጠቅ ያድርጉት።</translation>
+<translation id="4146240425133989113">አዲሱን የChromium መገለጫዎ ያቀናብሩት</translation>
+<translation id="7984507288819656954">በGemini በChromium ውስጥ ይሞክሩ</translation>
+<translation id="3168013029572869169">Palmium የብሉቱዝ መሣሪያዎችን ለማሰስ የብሉቱዝ መዳረሻ 
+ያስፈልገዋል። <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">በስልክዎ ላይ ወደ Palmium ይግቡ</translation>
+<translation id="1330562121671411446">ቋንቋ አግኝ</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{የላቀ ጥበቃ ዝማኔ ለመተግበር Chromiumን ዳግም እንዲያስጀምሩ ይጠይቃል። የተከፈተ ማንነት የማያሳውቅ ወይም የተለየ መስኮት አለ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈትም።}one{የላቀ ጥበቃ ዝማኔ ለመተግበር Chromiumን ዳግም እንዲያስጀምሩ ይጠይቃል። በመላው መገለጫዎች ላይ የተከፈተ # ማንነት የማያሳውቅ እና የተለየ መስኮት አለ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈትም።}other{የላቀ ጥበቃ ዝማኔ ለመተግበር Chromiumን ዳግም እንዲያስጀምሩ ይጠይቃል። በመላው መገለጫዎች ላይ የተከፈተ # ማንነት የማያሳውቅ እና የተለዩ መስኮቶች አሉ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈቱም።}}</translation>
+<translation id="1345251407431278948">ፒን ተደርጓል! የምስል ፍለጋን እንደገና የመሣሪያ አሞሌው ላይ ካለው ከአዲሱ አዝራር መድረስ ይችላሉ</translation>
+<translation id="1383876407941801731">ፍለጋ </translation>
+<translation id="141901961143729572">ሀሳቦችዎን ያጋሩ</translation>
+<translation id="5839584811397946618">መስኮትዎን ለማጋራት በሥርዓት ቅንብሮች ውስጥ ለChromium የማያ ገፅ መቅረጽን ይፍቀዱ።</translation>
+<translation id="1478370723027452770">በChrome ለሙከራ ላይ እገዛ ያግኙ</translation>
+<translation id="3152048277597403385">የእርስዎን የተቀመጠ መረጃ እና ሌሎችንም ከ<ph name="DEVICE" /> ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="1497802159252041924">የጭነት ስህተት፦ <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">ይህ ገፅ የተጠበቀ ነው</translation>
+<translation id="8432550259098780043">የChromium ትር ያጋሩ</translation>
+<translation id="9156870081198575192">Palmium ውስጥ ይግቡ</translation>
+<translation id="1547469039832541117">የደመቀውን ተግባር ይጨርሳል።</translation>
+<translation id="5948154267086811356">Chromiumን ፒን አድርግ</translation>
+<translation id="1572572333538561328">የፍለጋ ሰው ሠራሽ አስተውሎት ሁነታን እንደገና ይክፈቱ</translation>
+<translation id="2731484147516183917">የChromium የደህንነት መሣሪያዎች</translation>
+<translation id="7163305647199462649">Palmium የእርስዎን የይለፍ ቃል አስተዳዳሪ ውሂብ መሰረዝ ይፈልጋል። ይህን ለመፍቀድ የWindows የይለፍ ቃልዎን ይተይቡ።</translation>
+<translation id="4772778110901011756">ሲጠፋ Palmium በመሣሪያ ላይ ያሉ የሰው ሠራሽ አስተውሎት ሞዴሎችን ያስወግዳል እና እንደገና አያወርዳቸውም። አንዳንድ ጣቢያዎች እና የChromium ባህሪያት ላይሠሩ ይችላሉ።</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{አንድ ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይፈልግብዎታል}=1{አንድ ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይፈልግብዎታል። የእርስዎ ማንነት የማያሳውቅ መስኮት ዳግም አይከፈትም}one{አንድ ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይፈልግብዎታል። የእርስዎ # ማንነት የማያሳውቁ መስኮቶች ዳግም አይከፈቱም}other{አንድ ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይፈልግብዎታል። የእርስዎ # ማንነት የማያሳውቁ መስኮቶች ዳግም አይከፈቱም}}</translation>
+<translation id="7688435517613930121">በChromium ውስጥ ቁልፍ የግላዊነት እና የደህንነት ቁጥጥሮችን ይገምግሙ</translation>
+<translation id="1640672724030957280">በማውረድ ላይ...</translation>
+<translation id="1648201623125974721">አዲስ አዶ፣ ተመሳሳይ አቋራጭ፦ በዓውዳዊ ተግባራት እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ ጠቅ ያድርጉ።</translation>
+<translation id="1665602916345474427">እንደ <ph name="USER_NAME" />፣ <ph name="USER_EMAIL" />፣ አባልነት በመለያ ገብተዋል። የመለያ ምናሌውን ይክፈቱ</translation>
+<translation id="5183984802863888534">በመልዕክቶች፣ ሰነዶች እና ሌሎች መተግበሪያዎች ውስጥ አገናኞች ላይ ጠቅ በምታደርግበት ማንኛውም ጊዜ Palmium መጠቀም ይችላሉ። እንዲሁም በተግባር አሞሌዎ ላይ ይሰካል።</translation>
+<translation id="1709772298389099340">ለ<ph name="BROWSER_NAME" /> የላቁ ልዩ መብቶች ያቀርባል።</translation>
+<translation id="1722488837206509557">ይህ ከሚገኙ መሣሪያዎች እንዲመርጡ እና ይዘቶችን እንዲያሳዩ ያስችልዎታል።</translation>
+<translation id="8266804678239545063">Palmium በቅርቡ የአሰሳ ውሂብን ይሰርዛል</translation>
+<translation id="4554501844800217359">Palmium አሰሳዎችን ወደ ኤችቲቲፒኤስ ለማሻሻል ይሞክራል</translation>
+<translation id="453292708136003964">የChromium ውሂብ ጸድቷል</translation>
+<translation id="4730990582465834381">Palmium በ<ph name="REMAINING_TIME" /> ውስጥ እንደገና ይጀምራል</translation>
+<translation id="3858385707619405215">ኤችቲቲፒኤስ በማይኖርበት ጊዜ Palmium እርስዎን ሳያስጠነቅቅ ደህንነቱ ያልተጠበቀ ግንኙነት ይጠቀማል</translation>
+<translation id="4989543864136317270">Palmium ጀርባ ላይ ይሂድ</translation>
+<translation id="553361173306834566">በማንኛውም ጊዜ ሊያስወግዷቸው ይችላሉ። Palmium አንድ ጣቢያ ወይም ባህሪ ሲያስፈልጋቸው በራስ-ሰር እንደገና ሊያወርዳቸው ይችላል።</translation>
+<translation id="7655694775332965131">ለፈጣን መዳረሻ Chromiumን በተግባር አሞሌዎ ላይ ለመሰካት በWindows ማሳወቂያ ውስጥ <ph name="BEGIN_BOLD" />አዎ<ph name="END_BOLD" /> ላይ ጠቅ ያድርጉ</translation>
+<translation id="1961403768954973674">Chromiumን ዳግም ጫን</translation>
+<translation id="3853505549439010128">በመሄድ ላይ ሳሉ በስልክዎ ላይ በChromium መተግበሪያ የChromiumን ምርጥ የደኅንነት ባህሪያት ያግኙ</translation>
+<translation id="5335819824434191622">Palmium <ph name="AUTHENTICATION_PURPOSE" /> በመሞከር ላይ ነው</translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> አስቀድመው ገብተዋል። አሰሳዎን ለያይተው ለማቆየት በራስዎ መገለጫ ውስጥ እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ይግቡ። እንዲሁም ከ<ph name="DEVICE" /> ቅጥያዎችዎን እና ሌሎችንም ያገኛሉ።</translation>
+<translation id="1128914849514450689">በሚቀጥለው ጊዜ Chromiumን በእርስዎ <ph name="DEVICE_TYPE" /> ላይ ሲከፍቱ Google የይለፍ ቃል አስተዳዳሪን ለመጠቀም ጥያቄ ያያሉ።</translation>
+<translation id="8357731539021632185">ዕልባት ወዳደረጉባቸው ጣቢያዎች ሁልጊዜ ለመመለስ ወደ Palmium ለመግባት QR ኮዱን በስልክዎ ካሜራ ይቃኙ።</translation>
+<translation id="1838374766361614909">ፍለጋን ያፅዱ</translation>
+<translation id="7597825297141495181">በGoogle መለያዎ ውስጥ እያስቀመጡት የአሰሳ ውሂብን ከዚህ መሣሪያ ብቻ ለመሰረዝ፣ <ph name="BEGIN_LINK" />ከChromium ዘግተው ይውጡ<ph name="END_LINK" />።</translation>
+<translation id="7608769236013312624">በመሄድ ላይ አዲስ የትር ቡድኖችን ለመክፈት ወይም ለመፍጠር Chromiumን በስልክዎ ላይ ያውርዱ።</translation>
+<translation id="1858576284142106424">የፍለጋ ሰው ሠራሽ አስተውሎት ሁነታን ዝጋ</translation>
+<translation id="1862852878885210965">በምስል ፍለጋ ፈልግ</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> አስቀድመው ገብተዋል። አሰሳዎን ለያይተው ለማቆየት በራስዎ መገለጫ ውስጥ እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ይግቡ። እንዲሁም ከ<ph name="DEVICE" /> የእርስዎን እልባቶች እና ሌሎችንም ያገኛሉ።</translation>
+<translation id="1871615898038944731">የእርስዎ <ph name="DEVICE_TYPE" /> የተዘመነ ነው</translation>
+<translation id="1880495786739455486">እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ ፍለጋን በጎን ፓነል ውስጥ እንደገና መክፈት ይችላሉ</translation>
+<translation id="1880677175115548835">ጽሁፍ ይምረጡ</translation>
+<translation id="188102464690227119">በመሣሪያ አሞሌው ላይ ያለው «በጎን ፓነል ውስጥ ፍለጋ» አዝራር አዲስ አዶ አለው። በጎን ፓነል ውስጥ በፍለጋ እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ ጠቅ ያድርጉት።</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - ይህን ትር በፍለጋ እያጋሩ ነው</translation>
+<translation id="45725385048793062">Palmium የዳራ እንቅስቃሴን እና እንደ ለስላሳ ሽብለላ እና የቪድዮ ፍሬም ፍጥነቶች ያሉ ምስላዊ ተጽዕኖዎችን በመገደብ የባትሪ ኃይልን ይቆጥባል። <ph name="BEGIN_LINK" />ስለ ኃይል ቆጣቢ የበለጠ ለመረዳት<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">የChromium ማዘመኛ አገልግሎት</translation>
+<translation id="8461448267830941433">Palmium መልስ አይሰጥም። አሁን ዳግም ይጀምር?</translation>
+<translation id="5238378406175795666">ድርጅትዎ፣ <ph name="MANAGER" /> ወደ Palmium እንዲገቡ ይጠይቃል</translation>
+<translation id="193439633299369377">ChromiumOS ዝማኔውን ለመተግበር ዳግም መጀመር አለበት።</translation>
+<translation id="4090789713002558959">የፋይል ዓይነቱ በተለምዶ ስላማይወርድ እና አደገኛ ሊሆን ስለሚችል Palmium ይህን ውርድ አግዷል</translation>
+<translation id="992271353824719123">Palmium ነባሪ አሳሹን ማወቅ ወይም ማቀናበር አልቻለም</translation>
+<translation id="197326043290947695">በምስል ፍለጋ ይበልጥ በብልህነት ያስሱ</translation>
+<translation id="616294648674050398">Palmium ለምን አንዳንድ ፋይሎችን እንደሚያግድ ይወቁ፣ በአዲስ ትር ውስጥ ይከፍታል</translation>
+<translation id="7438164279072543094">የእርስዎን Palmium ሶፍትዌር ወቅታዊ አድርጎ ያቆያል። ይህ አገልግሎት ከተሰናከለ ወይም ከቆመ የChromium ሶፍትዌርዎ እንደተዘመነ አይቆይም፣ ይህ ማለት ሊከሰቱ የሚችሉ የደህንነት ተጋላጭነቶች ሊስተካከሉ አይችሉም እና ባህሪያት ላይሠሩ ይችላሉ። ይህ አገልግሎት እሱን የሚጠቀም የChromium ሶፍትዌር በማይኖርበት ጊዜ ራሱን ያራግፋል።</translation>
+<translation id="2896659996514315043">ይሄ 1 ንጥል ከዚህ መሣሪያ ይሰርዛል። ውሂብዎን በኋላ ላይ ሰርስረው ለማውጣት እንደ <ph name="USER_EMAIL" /> ሆነው ወደ Palmium ይግቡ።</translation>
+<translation id="2018879682492276940">መጫን አልተሳካም። እባክዎ እንደገና ይሞክሩ።</translation>
+<translation id="2039417478970545937">ቅንብሮች።</translation>
+<translation id="6690587196086001987">በGoogle አገልግሎቶች ውስጥ ተጨማሪ ግላዊነት የተላበሱ ተሞክሮዎችን ለማግኘት የChromium ታሪክን ለማካተት እና ላለማካተት ይምረጡ</translation>
+<translation id="908844380438849716">እርስዎ ጠንካራ የይለፍ ቃላትን እንዲፈጥሩ፣ እንዲያስቀምጡ እና በራስ-ሰር እንዲሞሉ ለማገዝ Palmium ውስጥ የተገነባ። ለቀላል መዳረሻ አቋራጩን ያክሉ።</translation>
+<translation id="7185146601191758335">ለChromium አዲስ መልክ ለመስጠት በአዲስ ትር ገጽ ላይ ያለውን Palmium አብጅ የሚለውን አዝራር ጠቅ ያድርጉ</translation>
+<translation id="6299294193216325644">ፋይሉ አታላይ ስለሆነ እና በመሣሪያዎ ላይ ያልተጠበቁ ለውጦችን ሊያደርግ ስለሚችል Palmium ይህን ውርድ አግዷል</translation>
+<translation id="4675706238844233962">Palmium iOS በሚከፍቱበት ቀጣዩ ጊዜ <ph name="FEATURE_NAME" />ን ለመሞከር ጥያቄ ያያሉ።</translation>
+<translation id="568391022148719943">Google መለያ ውስጥ ያስቀመጧቸው የይለፍ ቃላትዎ እና ሌላ Palmium ውሂብ ከዚህ መሣሪያ ይወገዳሉ። እንደገና Palmium ውስጥ እነሱን ለመጠቀም መልሰው በመለያ ይግቡ።</translation>
+<translation id="2043426085014798530">በመጀመሪያ ከGoogle መለያዎ ጋር ወደተጎዳኘው እና በ<ph name="DOMAIN" /> ወደማይተዳደረው Gemini መቀየር ይችላሉ። መቀየር Chromiumን ዳግም ማስጀመር ይጠይቃል።</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{ድርጅትዎ Palmium ለ1 ደቂቃ ጥቅም ላይ ሳይውል ሲቀር በራስ-ሰር የአሰሳ ውሂብን ይሰርዛል። ይህ ታሪክን፣ ራስ-ሙላን እና ውርዶችን ሊያካትት ይችላል። የእርስዎ ትሮች ክፍት ሆነው ይቆያሉ።}one{ድርጅትዎ Palmium ለ# ደቂቃ ጥቅም ላይ ሳይውል ሲቀር በራስ-ሰር የአሰሳ ውሂብን ይሰርዛል። ይህ ታሪክን፣ ራስ-ሙላን እና ውርዶችን ሊያካትት ይችላል። የእርስዎ ትሮች ክፍት ሆነው ይቆያሉ።}other{ድርጅትዎ Palmium ለ# ደቂቃዎች ጥቅም ላይ ሳይውል ሲቀር በራስ-ሰር የአሰሳ ውሂብን ይሰርዛል። ይህ ታሪክን፣ ራስ-ሙላን እና ውርዶችን ሊያካትት ይችላል። የእርስዎ ትሮች ክፍት ሆነው ይቆያሉ።}}</translation>
+<translation id="2126108037660393668">የወረደው ፋይል ማረጋገጫን አላለፈም።</translation>
+<translation id="2135919691573380097">ይህን ጣቢያ ሪፖርት ያድርጉ</translation>
+<translation id="2137162749895930932">የመተርጎሚያ ማያ ገፅን ዝጋ</translation>
+<translation id="2147218225094845757">የጎን ፓነልን ደብቅ</translation>
+<translation id="7963575734250491182">ጣቢያው ደህንነቱ የተጠበቀ ግንኙነት እየተጠቀመ ስላልሆነ እና ፋይሉ ተነካክቶ ሊሆን ስለሚችል Palmium ይህን ውርድ አግዷል</translation>
+<translation id="2170098639895543546">በገጽ ላይ ማንኛውንም ነገር ይምረጡ</translation>
+<translation id="4624697697132223527">Chromiumን አብጅ</translation>
+<translation id="2174917724755363426">መጫኑ አልተጠናቀቀም። እርግጠኛ ነዎት መሰረዝ ይፈልጋሉ?</translation>
+<translation id="8107752888237638984">Palmium - በአውታረ መረብ ወደ መለያ መግባት - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">የዝማኔ ፍተሻ ስህተት፦ <ph name="UPDATE_CHECK_ERROR" />።</translation>
+<translation id="6349090818573058210">በሁሉም መሣሪያዎችዎ ላይ Palmium ውስጥ ተመሳሳይ መለያ ሲጠቀሙ ተጨማሪ ውሂብዎን ማግኘት እና ካቆሙበት መቀጠል ይችላሉ።</translation>
+<translation id="3465266614541325031">መለያን ከChromium አስወግድ</translation>
+<translation id="2199625713624030299">በChrome ውስጥ ፍለጋን ዝጋ</translation>
+<translation id="3783315973609502830">Chromiumን ከሌሎች መተግበሪያዎች ለይ</translation>
+<translation id="3872017341665317285">Palmium ለiOS ላይ በተሻሻለ የደህንነት አሰሳ በመሄድ ላይ ደህንነትዎ እንደተጠበቀ ይቆዩ</translation>
+<translation id="6653303899121853696">አደገኛ ጣቢያ Palmium ማሳወቂያዎችን አስወግዷል።</translation>
+<translation id="2236949375853147973">የእኔ እንቅስቃሴ</translation>
+<translation id="3612059984618432760">የእርስዎን አድራሻዎች እና ሌሎችንም በሁሉም መሣሪያዎችዎ ላይ ለማግኘት ወደ Palmium በመለያ ይግቡ። በመለያ ከገቡ በኋላ ይህ አድራሻ Google መለያዎ ውስጥ ይቀመጣል።</translation>
+<translation id="5473874153454040486">Palmium ውስጥ ያሉ ክህሎቶች</translation>
+<translation id="2283803047247799269">ይህን ትር በምስል ፍለጋ ይፈልጉ</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium አሳሽዎን እያዘገየ ያለውን ትር ባለበት እንዲያቆሙ ይመክራል}one{Palmium አሳሽዎን እያዘገየ ያለውን ትር ባለበት እንዲያቆሙ ይመክራል}other{Palmium አሳሽዎን እያዘገዩ ያሉትን ትሮች ባሉበት እንዲያቆሙ ይመክራል}}</translation>
+<translation id="2307973900865360088">መትከያ ውስጥ አቆይ</translation>
+<translation id="8108987106557374138">በChromium ላይ በተከማቹ ደህንነታቸው ያልተጠበቁ ጣቢያዎች ዝርዝር ጋር ዩአርኤሎችን ይፈትሻል። አንድ ጣቢያ የእርስዎን የይለፍ ቃል ለመስረቅ ከሞከረ ወይም ጎጂ ፋይል ሲያወርዱ Palmium እንዲሁም የገጽ ይዘት ቢትስንም ጨምሮ ዩአርኤሎችን ወደ የጥንቃቄ አሰሳ ሊልክ ይችላል።</translation>
+<translation id="2356070529366658676">ጠይቅ</translation>
+<translation id="2359808026110333948">ቀጥል</translation>
+<translation id="2026834574071173464">ቅጥያው «<ph name="EXTENSION_NAME" />» ወደ በመለያ Palmium እንዲገቡ ይፈልጋል</translation>
+<translation id="5773971577583472002">Palmium ለመተግበሪያዎች በዳራ ውስጥ እንዳያሄድ አሰናክል</translation>
+<translation id="5126136205991240824">እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ይህን ቅጥያ ለመጠቀም በመለያ ወደ Palmium ይግቡ።</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{1 የኤችአይዲ መሣሪያ በአንድ ወይም ከዚያ በላይ በሆኑ የChromium ቅጥያዎች እየተደረሰበት ነበር}=1{1 የኤችአይዲ መሣሪያ በአንድ ወይም ከዚያ በላይ በሆኑ የChromium ቅጥያዎች እየተደረሰበት ነው}one{# የኤችአይዲ መሣሪያ በአንድ ወይም ከዚያ በላይ በሆኑ የChromium ቅጥያዎች እየተደረሰበት ነው}other{# የኤችአይዲ መሣሪያዎች በአንድ ወይም ከዚያ በላይ በሆኑ የChromium ቅጥያዎች እየተደረሰባቸው ነው}}</translation>
+<translation id="8309019375005771575">Palmium ለዚህ ጣቢያ የካሜራ እና የማይክሮፎን ፈቃዶች ያስፈልጉታል</translation>
+<translation id="2403703063067034158">የማስነሻ ስህተት፦ ሌላ የማዋቀር አብነት አሁን እያሄደ ነው፣ እባክዎ በኋላ እንደገና ይሞክሩ።</translation>
+<translation id="2239179777400912011">በእርስዎ <ph name="DEVICE_TYPE" /> ላይ ባለው የChromium መተግበሪያ የChromiumን ደህንነት በመሄድ ላይ ይውሰዱ</translation>
+<translation id="4349028442332566577">ከማንኛውም መተግበሪያ ላይ አገናኞችን በChromium ውስጥ ይክፈቱ እና አሳሹን በተግባር አሞሌዎ ላይ ተደራሽ አድርገው ያቆዩት</translation>
+<translation id="5475772761858088798">ፈጣን አጠቃላይ ዕይታ ለማግኘት እና የክትትል ጥያቄዎችን ለመጠየቅ ይህን ሰነድ ለGemini በChromium ውስጥ ለማጋራት አጠቃላይ አድርግ የሚለውን አዝራር ጠቅ ያድርጉ</translation>
+<translation id="8091331066662672906"><ph name="BEGIN_LINK" />ከChromium በመጡ መሣሪያዎች <ph name="END_LINK" /> ደህንነቱ በተጠበቀ መንገድ ማሰስ እና በቁጥጥር ውስጥ ሆነው መቆየት ይችላሉ</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> አስቀድመው ገብተዋል። አሰሳዎን ለያይተው ለማቆየት በራስዎ መገለጫ ውስጥ እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ይግቡ። እንዲሁም በሁሉም መሣሪያዎችዎ ላይ የእርስዎን የይለፍ ቃላት እና ሌሎችንም ያገኛሉ።</translation>
+<translation id="7963719428526719510">የተቀመጡ የይለፍ ቃላትዎን በመላ መሣሪያዎች ላይ ለመጠቀም ወደ Palmium ለመግባት QR ኮዱን በስልክዎ ካሜራ ይቃኙ።</translation>
+<translation id="2451727308784734061">ወደ የይለፍ ቃል አስተዳዳሪ በፍጥነት ለመድረስ የእርስዎን አቋራጭ ይጠቀሙ። አቋራጭዎን ወደ ኮምፒውተርዎ መነሻ ማያ ገጽ ወይም የመተግበሪያ አስጀማሪ መውሰድ ይችላሉ።</translation>
+<translation id="2388018132715599552">Palmium በቅርቡ ይዘጋል</translation>
+<translation id="6461397821597508176">በChromium ውስጥ</translation>
+<translation id="2485422356828889247">አራግፍ</translation>
+<translation id="2513154137948333830">ዳግም ማስነሳት ያስፈልጋል፦ <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">የእርስዎ ድርጅት</translation>
+<translation id="2542968102051442371">በምስል ፍለጋ ጽሁፍ ይምረጡ</translation>
+<translation id="8157532219578165114">Palmium ነባር የይለፍ ቃላትን ለመተካት እየሞከረ ነው። ይህን ለመፍቀድ የWindows የይለፍ ቃልዎን ይተይቡ።</translation>
+<translation id="3420073500580827974">Palmium አጋዥ</translation>
+<translation id="2575822587468774919">በምስል ፍለጋ ለመፈለግ ማንኛውንም ነገር ይምረጡ</translation>
+<translation id="1575348754368353723">የይለፍ ቃላትዎን እና ሌሎችንም በሁሉም መሣሪያዎችዎ ላይ ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="5485505622354359202">Chromiumን ለማውረድ እና ወደ Google መለያዎ ለመግባት QR ኮዱን በስልክዎ ይቃኙ።</translation>
+<translation id="8957560572641711724">በChromium ለመፈለግ።</translation>
+<translation id="4972278293435418914">Chromiumን መጠቀምዎን ይቀጥሉ</translation>
+<translation id="259935314519650377">የወረደውን ጫኝ መሸጎጥ አልተሳካም። ስህተት፦ <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">ስርዓት</translation>
+<translation id="7658863740940627836">ድርጅትዎ እንደ የእርስዎ እልባቶች፣ ታሪክ እና የይለፍ ቃሎች ያለ የአሰሳ ውሂብን ማየት እና ማስተዳደር ይችላል። በሌሎች Palmium መገለጫዎች ውስጥ የአሰሳ ውሂብን ማየት አይችልም</translation>
+<translation id="85141688877370772">በእርስዎ መለያ <ph name="ACCOUNT_EMAIL" /> ውስጥ Palmium ውሂብን ለመጠቀም እና ለማስቀመጥ እርስዎ መሆንዎን ያረጋግጡ</translation>
+<translation id="922755717763690903">{COUNT,plural, =0{የላቀ ጥበቃ ዝማኔ ለመተግበር Chromiumን ዳግም እንዲያስጀምሩ ይጠይቃል}=1{የላቀ ጥበቃ ዝማኔ ለመተግበር Chromiumን ዳግም እንዲያስጀምሩ ይጠይቃል። የእርስዎ ማንነትን የማያሳውቅ መስኮት እንደገና አይከፈትም።}one{የላቀ ጥበቃ ዝማኔ ለመተግበር Chromiumን ዳግም እንዲያስጀምሩ ይጠይቃል። የእርስዎ # ማንነትን የማያሳውቅ መስኮት እንደገና አይከፈትም።}other{የላቀ ጥበቃ ዝማኔ ለመተግበር Chromiumን ዳግም እንዲያስጀምሩ ይጠይቃል። የእርስዎ # ማንነትን የማያሳውቁ መስኮቶች እንደገና አይከፈቱም።}}</translation>
+<translation id="4552382086660332825">Chromiumን ጀምር</translation>
+<translation id="5000122221104477668">በጭነት ጊዜ የስርዓተ ክወና ስህተት ተፈጥሯል። እባክዎ Chromiumን እንደገና ያውርዱት።</translation>
+<translation id="8114423324939697181">Palmium አንሶ ሳለ እንኳን በመላው መሣሪያዎ ላይ Gemini በChromium ውስጥ ለመጠቀም ቀላል መዳረሻ።</translation>
+<translation id="7411319795955704904">የChromium ትር</translation>
+<translation id="5537563141121264002">ለተጨማሪ ደህንነት ሲባል Palmium ውሂብዎን ያመሰጥረዋል።</translation>
+<translation id="1554844167207961418">የእርስዎን የይለፍ ቃላት፣ ዕልባቶች እና ሌሎችንም በሁሉም መሣሪያዎችዎ ላይ ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="2738871930057338499">ከበይነመረብ ጋር መገናኘት አልተቻለም። ኤችቲቲፒኤስ 403 ተከልክሏል። እባክዎ ተኪ ውቅረትዎን ይፈትሹ።</translation>
+<translation id="2753623023919742414">ለመፈለግ ጠቅ ያድርጉ</translation>
+<translation id="5938092773438774340">Chromiumን እንደ ነባሪ ፒዲኤፍ መመልከቻዎ ያቀናብሩ</translation>
+<translation id="2250543796943018473">ይህ ቅጥያ ተንኮል አዘል ዌርን ይዟል እና ደህንነቱ የተጠበቀ አይደለም። የግል መረጃዎን ጨምሮ ከእንግዲህ እርስዎ በሚጎበኟቸው ጣቢያዎች ላይ ያለዎን ውሂብ ማየት እና መለወጥ እንዳይችል ከChromium ያስወግዱት።</translation>
+<translation id="2799223571221894425">ዳግም አስጀምር</translation>
+<translation id="8048130832078713040">የእርስዎ Palmium</translation>
+<translation id="2816462166102338036">ይህን ቪድዮ በምስል ፍለጋ ይፈልጉ</translation>
+<translation id="2461825800316126802">ማስጠንቀቂያ፦ Palmium ቅጥያዎች የአሰሳ ታሪክዎን እንዳይመዘግቡ መከልከል አይችልም። ይህን ቅጥያ በተገለለ ሁነታ ላይ ለማሰናከል ይህን አማራጭ አይምረጡ።</translation>
+<translation id="2841525013647267359">ተርጉም ከ</translation>
+<translation id="2846251086934905009">የጭነት ስህተት፦ ጫኚው አልተጠናቀቀም። ጭነቱ ተቋርጧል።</translation>
+<translation id="5961794935730389610">በChromium ላይ ደህንነትዎን ይጠብቃል እና በመለያ በገቡባቸው ሌሎች የGoogle መተግበሪያዎች ላይ ደህንነትዎን ለማሻሻል ሥራ ላይ ሊውል ይችላል።</translation>
+<translation id="2885378588091291677">ተግባር መሪ</translation>
+<translation id="7563184616512765925">ስለ &amp;Palmium</translation>
+<translation id="2915996080311180594">በኋላ ዳግም አስነሳ</translation>
+<translation id="376476821935849894">የእርስዎ ውሂብ በእርስዎ የይለፍ ሐረግ የተመሰጠረ ነው። የChromium ውሂብን በGoogle መለያዎ ውስጥ ለመጠቀም እና ለማስቀመጥ እሱን ያስገቡ።</translation>
+<translation id="2945997411976714835">የጭነት ስህተት፦ የጫኙ ሂደት መጀመር አልተሳካም።</translation>
+<translation id="7437516810909560508">የተቀመጡ የይለፍ ቃላት ለChromium በiOS ላይ በመጠቀም ወደ ጣቢያዎች ይበልጥ በፍጥነት ይግቡ</translation>
+<translation id="2962881353230064314">የእርስዎ ድርጅቶች Chromiumን ያስተዳድራሉ</translation>
+<translation id="7830813792418009722">Palmium የተዘመነ ነው</translation>
+<translation id="7549285077705808153">አንድ ጣቢያ የእርስዎን የይለፍ ቃል ለመስረቅ ከሞከረ ወይም ጎጂ ፋይል ሲያወርዱ Palmium እንዲሁም የገጽ ይዘት ቢትስንም ጨምሮ ዩአርኤሎችን ወደ የጥንቃቄ አሰሳ ሊልክ ይችላል</translation>
+<translation id="2336245069466860431">በወላጆችዎ ምርጫዎች ደህንነትዎ የበለጠ ተጠብቆ ለመቆየት ወደ Palmium በመለያ ይግቡ</translation>
+<translation id="2550546239153425738">በኮምፒውተርዎ ላይ ካሉ ሌሎች መተግበሪያዎች የChromium ማህደረ ትውስታን ይጠብቃል።</translation>
+<translation id="3003694935412297923">ሁሉም ተግባሮች</translation>
+<translation id="5375047435208650017">{count,plural, =1{የተወሰነ ውሂብ በGoogle መለያዎ ውስጥ መቀመጥ እና በሁሉም መሣሪያዎችዎ ላይ ጥቅም ላይ መዋል ከመቻሉ በፊት Palmium እርስዎ መሆንዎን ማረጋገጥ አለበት። አሁን ዘግተው ከወጡ ይህ ውሂብ (1 ንጥል) ይሰረዛል።}one{የተወሰነ ውሂብ በGoogle መለያዎ ውስጥ መቀመጥ እና በሁሉም መሣሪያዎችዎ ላይ ጥቅም ላይ መዋል ከመቻሉ በፊት Palmium እርስዎ መሆንዎን ማረጋገጥ አለበት። አሁን ዘግተው ከወጡ ይህ ውሂብ ({count} ንጥል) ይሰረዛል።}other{የተወሰነ ውሂብ በGoogle መለያዎ ውስጥ መቀመጥ እና በሁሉም መሣሪያዎችዎ ላይ ጥቅም ላይ መዋል ከመቻሉ በፊት Palmium እርስዎ መሆንዎን ማረጋገጥ አለበት። አሁን ዘግተው ከወጡ ይህ ውሂብ ({count} ንጥሎች) ይሰረዛል።}}</translation>
+<translation id="4430432349883894505"><ph name="URL" />ን በChromium ውስጥ በአዲስ ትር ይክፈቱ።</translation>
+<translation id="4296053400819857447">በሁሉም መሣሪያዎችዎ ላይ የእርስዎን ቅጥያዎች እና ሌሎችንም ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="9069070985465476856">ወደ Palmium በማከል ላይ...</translation>
+<translation id="3038232873781883849">ለመጫን በመጠበቅ ላይ...</translation>
+<translation id="3045032126857188731">የተተረጎመው ቋንቋ፦ <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">የግብረመልስ መገናኛን ይዝጉ</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> አስቀድመው ገብተዋል። አሰሳዎን ለያይተው ለማቆየት በራስዎ መገለጫ ውስጥ እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ይግቡ። እንዲሁም ከ<ph name="DEVICE" /> የንባብ ዝርዝርዎን እና ሌሎችንም ያገኛሉ።</translation>
+<translation id="4304705075553041619">ሌሎች የChromium መገለጫዎች</translation>
+<translation id="1242480846405860334">ቅጥያዎች Chromiumን እንዲያበጁ የሚያስችሉዎት ተጨማሪዎች ናቸው። ተደራጅቶ ከመቆየት ጀምሮ የዕለት ተዕለት ተግባሮችን እስከማቃለል ድረስ ቅጥያዎች Chromiumን የራስዎ እንዲያደርጉ ያግዙዎታል።</translation>
+<translation id="7242944517223596276">የብልሽት ሪፖርቶችን እና <ph name="UMA_LINK" /> ወደ Google በመላክ Chromiumን የተሻለ ለማድረግ እገዛ ያድርጉ</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{1 የUSB መሣሪያ በአንድ ወይም ከዚያ በላይ በሆኑ የChromium ቅጥያዎች እየተደረሰባቸው ነበር}=1{1 የUSB መሣሪያ በአንድ ወይም ከዚያ በላይ በሆኑ የChromium ቅጥያዎች እየተደረሰባቸው ነው}one{# የUSB መሣሪያ በአንድ ወይም ከዚያ በላይ በሆኑ የChromium ቅጥያዎች እየተደረሰባቸው ነው}other{# የUSB መሣሪያ በአንድ ወይም ከዚያ በላይ በሆኑ የChromium ቅጥያዎች እየተደረሰባቸው ነው}}</translation>
+<translation id="5339430930115142959">የእርስዎን የንባብ ዝርዝር እና ሌሎችንም ከ<ph name="DEVICE" /> ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="6889775533171696129">Palmium ታሪክ</translation>
+<translation id="5187795071973219862">ጫኚው መዝገቡን መበተን አልቻለም። እባክዎ Chromiumን እንደገና ያውርዱት።</translation>
+<translation id="310459126943037700">ተግባር(ራት)ን ማብቃት አልተሳካም።</translation>
+<translation id="7399470163687276553">የይለፍ ቃልዎን፣ ዕልባቶችዎን እና ታሪክዎን በመላው መሣሪያዎችዎ ላይ በትክክል ሠምረው እንዲቆዩ ያድርጉ። ነባሪ አሳሽዎን ወደ Palmium በማዘመን በቀላሉ የሚያውቋቸውን እና የሚወዷቸውን ባህሪያት ይድረሱ።</translation>
+<translation id="4952429329034228513">Palmium ማይክሮፎንዎን እየተጠቀመ ነው።</translation>
+<translation id="3137969841538672700">ለመፈለግ ይጎትቱ</translation>
+<translation id="2652050825147322636">ይህ ትር ተጨማሪ ንብረቶችን እየተጠቀመ ነው። አፈጻጸምዎን ለማሻሻል Palmium እንዲያቦዝነው ይፍቀዱ።</translation>
+<translation id="1744320842253034005">ማያ ገፅዎን ለማጋራት በሥርዓት ቅንብሮች ውስጥ ለChromium የማያ ገፅ መቅረጽን ይፍቀዱ</translation>
+<translation id="906892221427279005">Chromiumን ዳግም አስጀምር</translation>
+<translation id="3161522574479303604">ሁሉም ቋንቋዎች</translation>
+<translation id="5684611147227632156">አገናኙን በChromium ማን&amp;ነትን በማያሳውቅ መስኮት ውስጥ ክፈት</translation>
+<translation id="3183555099201190073">ከማንኛውም ትር ፍለጋን ይድረሱ</translation>
+<translation id="8211783566608406002">አዲሱን የChromium መገለጫዎን ያብጁ</translation>
+<translation id="4833788557244961824">ትሮችን ሳይቀይሩ ከሰው ሠራሽ አስተውሎት ሁነታ ጋር መወያየት መቀጠል ይችላሉ። ለመጀመር ወደ Palmium ይግቡ። እንዲሁም የይለፍ ቃላትዎን እና ሌሎችንም በሁሉም መሣሪያዎችዎ ላይ ያገኛሉ።</translation>
+<translation id="9057708113965048623">በኋላ ላይ Palmium ለእርስዎ ቅጾችን በራስ-ለመሙላት የተቀመጠ መረጃ መጠቅም እንደሚፈልጉ ይጠይቃል</translation>
+<translation id="1458607819314630043">Palmium የውሂብ አቃፊው ላይ ማንበብ እና መጻፍ አይችልም፦
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">የእርስዎን ቅጥያዎች እና ሌሎችንም ከ<ph name="DEVICE" /> ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{አዲስ ዝማኔ ለChromium የሚገኝ ሲሆን ልክ ዳግም ሲያስጀምሩት ይተገበራል። የእርስዎ የተለየ መስኮት ዳግም አይከፈትም።}one{አዲስ ዝማኔ ለChromium የሚገኝ ሲሆን ልክ ዳግም ሲያስጀምሩት ይተገበራል። የእርስዎ # የተለየ መስኮት እንደገና አይከፈትም።}other{አዲስ ዝማኔ ለChromium የሚገኝ ሲሆን ልክ ዳግም ሲያስጀምሩት ይተገበራል። የእርስዎ # የተለዩ መስኮቶች እንደገና አይከፈቱም።}}</translation>
+<translation id="3286538390144397061">አሁን ዳግም አስጀምር</translation>
+<translation id="5689560907966713625">የGoogle ኤ ፒ አይ ቁልፎች ይጎድላሉ። አንዳንድ የChromium ተግባራት ይሰናከላሉ።</translation>
+<translation id="8045706734604709639">Palmium ሲዘጋ የጀርባ መተግበሪያዎች ማሂዱን ይቀጥሉ</translation>
+<translation id="5708482748810004241">Palmium ደህንነቱ ያልተጠበቀ ግንኙነት በመጠቀም ማንኛውንም ጣቢያ ከመጫንዎ በፊት ያስጠነቅቀዎታል</translation>
+<translation id="3352986031709923790">የፍለጋው አካባቢ ከላይ በስተቀኝ ጥግ፦ ቀኝ <ph name="RIGHT" />%፣ ከላይ <ph name="TOP" />%</translation>
+<translation id="8371249343834135171">በመለያዎ ውስጥ ያለው የChromium ውሂብ</translation>
+<translation id="4683147183249363260">በስልክዎ ላይ የይለፍ ቃላትዎን በChromium ይጠቀሙ</translation>
+<translation id="3387527074123400161">ChromiumOS</translation>
+<translation id="4844651274121304647">ወደ ነባር የChromium መገለጫ ይቀየር?</translation>
+<translation id="3412460710772753638">በዚህ መሣሪያ ላይ በይለፍ ቃል አስተዳዳሪ ውስጥ</translation>
+<translation id="1333095197731121321">የእርስዎን ዕልባቶች እና ሌሎችንም ከ<ph name="DEVICE" /> ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="3438772217992559640">ይህን ትር በምስል ፍለጋ ፈልግ</translation>
+<translation id="2918910015954873935">በስልክዎ ላይ በተሻሻለ የደህንነት አሰሳን በChromium ያራዝሙ</translation>
+<translation id="1022416759872968143">Chromiumን የእርስዎ በማድረግ ላይ...</translation>
+<translation id="6122835720162939453">ይሄ <ph name="ITEMS_COUNT" /> ንጥሎችን ከዚህ መሣሪያ ይሰርዛል። ውሂብዎን በኋላ ላይ ሰርስረው ለማውጣት እንደ <ph name="USER_EMAIL" /> ሆነው ወደ Palmium ይግቡ።</translation>
+<translation id="5756419452506986699"><ph name="SHORTCUT" /> በChromium መገለጫዎች መካከል መቀያየር ይችላል</translation>
+<translation id="2189224521941278934">እባክዎ ሁሉንም የChromium መስኮቶችን ይዝጉና እንደገና ይሞክሩ።</translation>
+<translation id="6366485004461902914">መስኮትዎን ለማጋራት በሥርዓት ቅንብሮች ውስጥ ለChromium የማያ ገፅ መቅረጽን ይፍቀዱ</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> አስቀድመው ገብተዋል።  አሰሳዎን ለያይተው ለመጠቀም በራስዎ መገለጫ ውስጥ እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ይግቡ።</translation>
+<translation id="213965623288951612">Palmium አሳሽን በተንቀሳቃሽ መሣሪያዎች ላይ ለማውረድ QR ኮድ</translation>
+<translation id="1475955140266922866">ማያ ገፅዎን ለማጋራት በሥርዓት ቅንብሮች ውስጥ ለChromium የማያ ገፅ መቅረጽን ይፍቀዱ።</translation>
+<translation id="3597003331831379823">በላቁ ልዩ መብቶች ማዋቀርን ማስሄድ አልተሳካም። <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Palmium ውስጥ ይግቡ</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />፣ <ph name="EMAIL" />። አባልነት።</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{አዲስ ዝማኔ ለChromium የሚገኝ ሲሆን ልክ ዳግም ሲያስጀምሩት ይተገበራል።}=1{አዲስ ዝማኔ ለChromium የሚገኝ ሲሆን ልክ ዳግም ሲያስጀምሩት ይተገበራል። የእርስዎ ማንነት የማያሳውቅ መስኮት ዳግም አይከፈትም}one{አዲስ ዝማኔ ለChromium የሚገኝ ሲሆን ልክ ዳግም ሲያስጀምሩት ይተገበራል። የእርስዎ # ማንነት የማያሳውቁ መስኮቶች ዳግም አይከፈቱም}other{አዲስ ዝማኔ ለChromium የሚገኝ ሲሆን ልክ ዳግም ሲያስጀምሩት ይተገበራል። የእርስዎ # ማንነት የማያሳውቁ መስኮቶች ዳግም አይከፈቱም}}</translation>
+<translation id="3667616615096815454">መጫን አልተቻለም፣ አገልጋዩ መተግበሪያውን አያውቀውም።</translation>
+<translation id="2592631185022220603">በGoogle መለያዎ ውስጥ ያሉትን ሁሉንም የChromium ውሂብ ለማመስጠር <ph name="BEGIN_LINK" />የራስዎን የይለፍ ሐረግ<ph name="END_LINK" /> ይጠቀሙ። የGoogle Pay የመክፈያ ዘዴዎች እና አድራሻዎች አይመሰጠሩም። የChromium የአሰሳ ታሪክ አይሰምርም።</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{ይህን ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቀዎታል}=1{ይህን ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቀዎታል የእርስዎ ማንነት የማያሳውቅ መስኮት ዳግም አይከፈትም}one{ይህን ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቀዎታል የእርስዎ # ማንነት የማያሳውቁ መስኮቶች ዳግም አይከፈቱም}other{ይህን ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቀዎታል የእርስዎ # ማንነት የማያሳውቁ መስኮቶች ዳግም አይከፈቱም}}</translation>
+<translation id="9105329835194926078">አገናኙን በChromium አዲስ &amp;ትር ውስጥ ክፈት</translation>
+<translation id="1069386781518580628">Chromiumን እና ሌሎች የGoogle አገልግሎቶችን ግላዊነት ለማላበስ እና ለሌሎች ዓላማዎች ያገናኟቸው</translation>
+<translation id="3729187154190517324">«ትር እና ሌሎችም አክል» የሚለውን አዝራር በመጠቀም ብዙ ትሮችን፣ ፋይሎችን እና መሣሪያዎችን በማከል ፍለጋዎን ያጥልቁ።</translation>
+<translation id="3751920144677881410">በመሣሪያ አሞሌው ላይ ካለው «የፍለጋ ጎን ፓነል» አዝራር ላይ እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ የፍለጋ ጎን ፓነልን እንደገና መክፈት ይችላሉ</translation>
+<translation id="7325647638910334224">የChromium መገለጫዎችን ያስተዳድሩ</translation>
+<translation id="7070318679549502902">ለምን Palmium የተወሰኑ ውርዶችን እንዳገደ ይወቁ</translation>
+<translation id="4243883931158755970">የመሣሪያ ማከማቻን ይጠቀማል። Palmium ጥቅም ላይ ያልዋሉ ሰው ሠራሽ አስተውሎት ሞዴሎችን ከ45 ቀናት በኋላ ወይም ማከማቻ ዝቅተኛ ሲሆን ያስወግዳል</translation>
+<translation id="6183691849931238734">ማንኛውም ነገር ግምገማ ካስፈለገው Palmium ያሳውቅዎታል</translation>
+<translation id="1007177658746978651">እርስዎ የመጎብኘት ዕድልዎ ከፍተኛ የሆኑባቸው ገፆች ሲጎበኟቸው ይበልጥ በፍጥነት እንዲጫኑ Palmium በቅድሚያ ይጭናቸዋል</translation>
+<translation id="3810973564298564668">አደራጅ</translation>
+<translation id="3350959600560316525">የተቀመጡ የይለፍ ቃላትዎን ለመጠቀም፣ QR ኮዱን ይከተሉ፣ Palmium ለiOS ያውርዱ እና ወደ Google መለያዎ ይግቡ</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">በሁሉም መሣሪያዎችዎ ላይ የእርስዎን ዕልባቶች እና ሌሎችንም ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{ይህን ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቅዎታል። የእርስዎ የተለየ መስኮት ዳግም አይከፈትም።}one{ይህን ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቀዎታል። የእርስዎ # የተለየ መስኮት እንደገና አይከፈትም።}other{ይህን ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቀዎታል። የእርስዎ # የተለዩ መስኮቶች እንደገና አይከፈቱም።}}</translation>
+<translation id="3885770153807205175">ቋንቋ መራጭ</translation>
+<translation id="5438641917123119957">Chromiumን ያብጁ እና ይቆጣጠሩ። የሆነ ነገር ትኩረትዎ ያስፈልገዋል - ለዝርዝሮች ጠቅ ያድርጉ።</translation>
+<translation id="3892148308691398805">ጽሁፍ ቅዳ</translation>
+<translation id="7597124231375932832">ይህ ቅጥያ የChrome የድር መደብር መመሪያን ይጥሳል እና ደህንነቱ ያልተጠበቀ ሊሆን ይችላል። የግል መረጃዎን ጨምሮ ከእንግዲህ እርስዎ በሚጎበኟቸው ጣቢያዎች ላይ ያለዎን ውሂብ ማየት እና መለወጥ እንዳይችል ከChromium ያስወግዱት።</translation>
+<translation id="3909954316701345612">አዲስ አዶ፣ ተመሳሳይ አቋራጭ፦ በፍለጋ ፓነል እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ ጠቅ ያድርጉ።</translation>
+<translation id="3941890832296813527">የጭነት ስህተት፦ የጫኙ የፋይል ስም ልክ ያልሆነ ወይም የማይደገፍ ነው።</translation>
+<translation id="6934998570581940167">Palmium የይለፍ ቃላትን ለመቅዳት እየሞከረ ነው። ይህንን ለመፍቀድ የWindows የይለፍ ቃልዎን ይተይቡ።</translation>
+<translation id="6841685446500667235">በሁሉም መሣሪያዎችዎ ላይ የእርስዎን የተቀመጠ መረጃ እና ሌሎችንም ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="4756732825496694392">ይህ የሚተዳደር አሳሽ በ<ph name="DOMAIN" /> ለሥራ የተዋቀረ Geminiን መጠቀም ይችላል። መረጃ ማግኘት እና በድርጅቱ ፋይሎች እና አገልግሎቶች ላይ የተመሠረቱ መልሶችን መስጠት ይችላል። መቀየር Chromiumን ዳግም ማስጀመር ይጠይቃል።</translation>
+<translation id="395904275706073188">የተጠብቁ ገፆች ሊነበቡ አይችሉም። የተለተ ገፅ ይሞክሩ።</translation>
+<translation id="50522737614405408">Palmium እንዴት ደህንነትዎን እንደሚጠብቅ ይወቁ</translation>
+<translation id="3967822245660637423">ማውረድ ተጠናቅቋል</translation>
+<translation id="4041943699064589987">የአድራሻ አሞሌው ወይም የፍለጋ ሳጥኑ ውስጥ ሲተይቡ ወይም መታ ሲያደርጉ Palmium ጥቆማዎችን ለማግኘት ወደ ድርጅትዎ ፍለጋ፣ ሰው ሠራሽ አስተውሎት እና ወኪል መሣሪያዎች ውስጥ የሚተይቡትን ነገር ይልካል።</translation>
+<translation id="3975724895399328945">ስለ Google Chrome ለሙከራ</translation>
+<translation id="399788104667917863">ወደ የመሣሪያ አሞሌ ፒን አድርግ</translation>
+<translation id="4016217212818346953">በሚስጥር ቁልፍ አስተዳዳሪ ደኅንነትዎን ይጠብቁ</translation>
+<translation id="4022972681110646219">ማያ ገፁን ተርጉም</translation>
+<translation id="4023601594785368013">የመጀመሪያው ቋንቋ፦ <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">ከማንኛውም መተግበሪያ ላይ አገናኞችን Palmium ውስጥ ይከፍታል። በተጨማሪም፣ ለቀላል መዳረሻ የተግባር አሞሌዎ ላይ ፒን ይደረጋል።</translation>
+<translation id="2199137660439493979"><ph name="BEGIN_LINK" />የአሁኖቹን ቅንብሮች<ph name="END_LINK" /> ሪፖርት በማድረግ Palmium የተሻለ እንዲሆን ያግዙ</translation>
+<translation id="4055805654398742145">የይለፍ ቃል አስተዳዳሪ</translation>
+<translation id="4062925381179797083">በመሣሪያ አሞሌው ላይ ያለው «የፍለጋ ፓነል» አዝራር አዲስ አዶ አለው። በፍለጋ ፓነል እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ ጠቅ ያድርጉት።</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{ድርጅትዎ Palmium ለ1 ደቂቃ ጥቅም ላይ ሳይውል ሲቀር በራስ ሰር ይዘጋዋል። የአሰሳ ውሂብ ተሰርዟል። ይህ ታሪክን፣ ራስ-ሙላን እና ውርዶችን ሊያካትት ይችላል።}one{ድርጅትዎ Palmium ለ# ደቂቃ ጥቅም ላይ ሳይውል ሲቀር በራስ ሰር ይዘጋዋል። የአሰሳ ውሂብ ተሰርዟል። ይህ ታሪክን፣ ራስ-ሙላን እና ውርዶችን ሊያካትት ይችላል።}other{ድርጅትዎ Palmium ለ# ደቂቃዎች ጥቅም ላይ ሳይውል ሲቀር በራስ ሰር ይዘጋዋል። የአሰሳ ውሂብ ተሰርዟል። ይህ ታሪክን፣ ራስ-ሙላን እና ውርዶችን ሊያካትት ይችላል።}}</translation>
+<translation id="2641961338888505895">Palmium ማንነት የማያሳውቅ</translation>
+<translation id="8716902718265206914">ወደ ስለChromium ገጽ ይሂዱ</translation>
+<translation id="3554572761023068435">ለአሳሸዎ አዲስ መልክ ለመስጠት Chromeን ያብጁ</translation>
+<translation id="6941190101307085482">የእርስዎን Palmium ያብጁ</translation>
+<translation id="4148957013307229264">በመጫን ላይ...</translation>
+<translation id="217893966900810684">ደኅንነትዎ እንደተጠበቀ ለመቆየት Chromiumን ያዘምኑ</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - በአውታረ መረብ ወደ መለያ መግባት - Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> አስቀድመው ገብተዋል። አሰሳዎን ለያይተው ለማቆየት በራስዎ መገለጫ ውስጥ እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ይግቡ። እንዲሁም በሁሉም መሣሪያዎችዎ ላይ የንባብ ዝርዝርዎን እና ሌሎችንም ያገኛሉ።</translation>
+<translation id="3059853877264695647">ለChromium ምርጥ መተግበሪያዎችን፣ ጨዋታዎችን፣ ቅጥያዎችን እና ገጽታዎችን ያግኙ።</translation>
+<translation id="8686751416993226147">በሁሉም ኮምፒውተርዎችዎ ላይ ይህን ቅጥያ እና ተጨማሪ ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="3665214559474788589">በወላጅዎ ምርጫ መስመር ላይ የበለጠ ደህንነቱ የተጠበቀ ሆኖ ለመቆየት፣ አስቀድመው እንደ <ph name="USER_EMAIL_ADDRESS" /> ወደ ገቡበት የChromium መገለጫ ይቀይሩ</translation>
+<translation id="4222932583846282852">በመሰረዝ ላይ...</translation>
+<translation id="4224210481850767180">ጭነቱ ተሰርዟል።</translation>
+<translation id="227632721731765680">ከመደበኛ ጥበቃ በላይ ተጨማሪ ውሂብ ከጣቢያዎች ትንታኔ በመስጠት Google እንኳን በፊት ስላላወቃቸው አደገኛ ጣቢያዎች ያስጠነቅቅዎታል። የChromium ማስጠንቀቂያዎችን ለመዝለል መምረጥ ይችላሉ።</translation>
+<translation id="3586460993310254111">ከChromium ዘግተህ ውጣ</translation>
+<translation id="7774309839910581890">Palmium ላይ እገዛ ያግኙ</translation>
+<translation id="4275788652681621337">የጎን ፓነልን ዝጋ</translation>
+<translation id="4281844954008187215">የአግልግሎት ውል</translation>
+<translation id="4943279465965632256">ተለይቶ ባልታወቀ ስህተት ምክንያት ጭነት ከሽፏል። Palmium አሁን እያሄደ ከሆነ እባክዎ ይዝጉትና እንደገና ይሞክሩ።</translation>
+<translation id="8931885680059909919">የይለፍ ቃላትን ከChromium ወደ ውጪ ይላኩ</translation>
+<translation id="4304713468139749426">የይለፍ ቃል አስተዳዳሪ</translation>
+<translation id="4334241893986177674">ይህን ቅጽበታዊ ገጽ እይታ ይፈልጉ</translation>
+<translation id="2051286056370035389">Windows ሲጀምር Chromiumን አስጀምር</translation>
+<translation id="4400772909124543403">ምንም ዝማኔ አይገኝም</translation>
+<translation id="4091009494289408250">የሆነው ሆኖ ከChromium ይወጣ?</translation>
+<translation id="4413205837991854510">የምስል ፍለጋ አቋራጭን ሁልጊዜ አሳይ</translation>
+<translation id="5300829196783627106">Palmium በበስተጀርባ ላይ ያሂድ</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium እንዲያስወግዱት ይመክራል። <ph name="BEGIN_LINK" />ስለሚደገፍ ቅጥያ የበለጠ ይወቁ<ph name="END_LINK" />}one{Palmium እንዲያስወግዱት ይመክራል። <ph name="BEGIN_LINK" />ስለሚደገፍ ቅጥያ የበለጠ ይወቁ<ph name="END_LINK" />}other{Palmium እንዲያስወግዷቸው ይመክራል። <ph name="BEGIN_LINK" />ስለሚደገፉ ቅጥያዎች የበለጠ ይወቁ<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Chromiumን ያብጁ እና ይቆጣጠሩ</translation>
+<translation id="4427306783828095590">የተሻሻለ ጥበቃ ማስገር እና ተንኮል-አዘል ዌር ለማገድ የበለጠ ይሠራል</translation>
+<translation id="4434353761996769206">የጫኚ ስህተት፦ <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> Chromiumን ያስተዳድራል</translation>
+<translation id="6032272551790004249">የChromium መገለጫ ያክሉ</translation>
+<translation id="4447409407328223819">ስለ Chrome ለሙከራ</translation>
+<translation id="7874088410016171551">በGoogle መለያዎ ውስጥ የChromium ውሂብን ለመጠቀም እና ለማስቀመጥ የእርስዎን የይለፍ ሐረግ ያስገቡ</translation>
+<translation id="4493028449971051158">የማስነሻ ስህተት፦ እባክዎ መጫኛውን እንደ አስተዳዳሪ ያሂዱ።</translation>
+<translation id="4501471624619070934">በዚህ አገር መዳረሻ የተገደበ ስለሆነ ጭነት አልተሳካም።</translation>
+<translation id="731053094999079895">ይህ ቅጥያ እንደ ውሂብን እንዴት እንደሚሰበስብ እና እንደሚጠቀም ያሉ የግላዊነት ተግባሮችን አላተመም። Palmium እንዲያስወግዱት ይመክራል።</translation>
+<translation id="8482300576768671898">እንኳን ወደ Palmium በደህና መጡ፤ አዲስ የአሳሽ መስኮት ተከፍቷል</translation>
+<translation id="657143840785194846">Palmium አካባቢዎን በካርታ ለመንደፍ እና የእጆችዎን እንቅስቃሴዎች ለመከታተል ፈቃድ ይፈልጋል</translation>
+<translation id="7180717229705289927">አስቀድመው በሌላ የChromium መገለጫ እንደ <ph name="USER_EMAIL_ADDRESS" /> ገብተዋል</translation>
+<translation id="3376043311072692508">Palmium ገፆችን ቅድሚያ ይጭናል፣ ይህም ማሰስ እና መፈለግን የበለጠ ፈጣን ያደርጋል። <ph name="BEGIN_LINK" />በቅድሚያ ስለሚጫኑ ገፆች የበለጠ ለመረዳት<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">እርስዎ ጎጂ ነው ብለው የሚያስቡትን ጣቢያ ሪፖርት ሲያደርጉ ለሁሉም ሰው የመስመር ላይ ደኅንነትን ያሻሽሉ።</translation>
+<translation id="4685167152901227508">እርስዎ ደህንነቱ የተጠበቀ አሰሳን ስላጠፉ እና ፋይሉ ሊረጋገጥ ስለማይችል Palmium ይህን ውርድ አግዷል</translation>
+<translation id="837046808146321306">በስልክዎ ላይ Google ሌንስን ከChromium ጋር ይሞክሩ</translation>
+<translation id="4594305310729380060">በዚህ መሣሪያ ላይ ወደ የይለፍ ቃል አስተዳዳሪ</translation>
+<translation id="8531609781506152707">የChromium መተግበሪያዎች</translation>
+<translation id="4598116752460667024">ከዝርዝሩ ማንኛውንም ሂደት ይፈልጉ።</translation>
+<translation id="4602691126289526388">በፍለጋ እያሰሱ ሳለ በቀላሉ ጥያቄዎችን ይጠይቁ</translation>
+<translation id="8883519958864278220">የተዘመነ ለመሆን ጥቂት ብቻ ቀርቷል! ማዘመን ለማጠናቀቅ Chromiumን ዳግም ያስጀምሩት።</translation>
+<translation id="2652654057922545981">በChromium V8 ሞተር ጣቢያዎችን ያፋጥናል ነገር ግን የChromiumን ጥቃቶችን የመቋቋም አቅም በመጠኑ ያነሰ ያደርገዋል</translation>
+<translation id="5071634228547930914">ፍለጋን በChromium ክፈት</translation>
+<translation id="3156921360899701787">እንደ ሌሎች መተግበሪያዎች ወይም ፋይሎች ያለ ከChromium ውጭ ያለ ይዘት ቅጽበታዊ ገጽ ዕይታ ያጋሩ</translation>
+<translation id="7265189865720829226">የChromium መገለጫ</translation>
+<translation id="1506934227031967323">ማስጠንቀቂያ፦ Palmium ቅጥያዎች የአሰሳ ታሪክዎን እንዳይመዘግቡ መከልከል አይችልም። ይህን ቅጥያ ማንነት በማያሳውቅ ሁነት ላይ ለማሰናከል ይህን አማራጭ አይምረጡ።</translation>
+<translation id="5339020387324163558">እንዲሁም የChromium አጠቃቀም ሪፖርቶችን ካጋሩ፣ እነዚያ ሪፖርቶች እርስዎ የሚጎበኟቸውን ዩአርኤሎች ያካትታሉ</translation>
+<translation id="4673710618874938871">እንደ <ph name="USER_NAME" />፣ አባልነት ገብተዋል። የመለያ ምናሌውን ይክፈቱ</translation>
+<translation id="7086592261613625686">መገለጫው በሌላ ኮምፒውተር (<ph name="HOST_NAME" />) ላይ በሌላ የChromium ሂደት (<ph name="PROCESS_ID" />) የተያዘ ይመስላል። Palmium መገለጫው እንዳይበላሽ ቆልፎታል። ሌሎች ሂደቶች ይህን መገለጫ እየተጠቀሙበት እንዳልሆኑ እርግጠኛ ከሆኑ መገለጫውን አስከፍተው Chromiumን ዳግም ማስጀመር ይችላሉ።</translation>
+<translation id="4680828127924988555">መጫኑን ሰርዝ</translation>
+<translation id="4897771579543566410">አንዳንድ የChromium ውሂብዎ በGoogle መለያዎ ውስጥ ገና አልተቀመጠም። ዘግተው ከመውጣትዎ በፊት ጥቂት ደቂቃዎች ለመጠበቅ ይሞክሩ። አሁን ዘግተው ከወጡ ይህ ውሂብ ይሰረዛል።</translation>
+<translation id="6248586637307962933">በመለያ ገብተው ሳለ በChromium ውስጥ ከGoogle መለያዎ የይለፍ ቃላትዎን እና ሌሎችንም መጠቀም ይችላሉ። <ph name="SHORTCUT" /> የGoogle አገልግሎቶች ቅንብሮችዎን መለወጥ ይችላል።</translation>
+<translation id="4997289944109770229">የሆነ ሰው ከዚህ ቀደም በዚህ ኮምፒውተር ላይ እንደ <ph name="ACCOUNT_EMAIL_LAST" /> ሆነው ገብተዋል። የእርስዎን መረጃ ለይተው ለማስቀመጥ እባክዎ አዲስ የChromium ተጠቃሚ ይፍጠሩ።</translation>
+<translation id="4724676981607797757">በማይደገፍ የፕሮቶኮል ስህተት ምክንያት መጫኑ አልተሳካም።</translation>
+<translation id="8938444507138936949">የሆነው ሆኖ Palmium ይቁም?</translation>
+<translation id="1895086907945363627">ለChromium ልዩ የደህንነት ዝማኔ ተፈጻሚ ተደርጓል። አሁን ዳግም ያስጀምሩ እና የእርስዎን ትሮች ወደ ነበሩበት እንመልሳለን።</translation>
+<translation id="5053385582857922150">በቅርብ ጊዜ አልጎበኙም። Palmium <ph name="PERMISSION_1" />፣ <ph name="PERMISSION_2" /> እና <ph name="COUNT" /> ሌሎችንም አስወግዷል።</translation>
+<translation id="5757212851943526685">የተቀመጠ Palmium መረጃዎን ተጨማሪ ያግኙ</translation>
+<translation id="4328015424016809483">Gemini በChromium ውስጥ ክፍት ከሆነ አዲስ ትሮች ሲፈጠሩ የጎን ፓነሉ ክፍት ሆኖ ይቆያል</translation>
+<translation id="479167709087336770">ይህ በ Google ፍለጋ ውስጥ ጥቅም ላይ ጋር ተመሳሳይ የፊደል አራሚ ይጠቀማል። በአሳሽ ውስጥ የሚተይቡት ጽሁፍ ወደ Google ይላካል። ይህን ባህሪ ሁልጊዜ በቅንብሮች ውስጥ መለወጥ ይችላሉ።</translation>
+<translation id="8298245384002091028">Chromiumን ያለመለያ ይጠቀሙ</translation>
+<translation id="8988254613395963981">Palmium ለmDNS ትራፊክ ለመፍቀድ የውስጥ ደንብ።</translation>
+<translation id="8437485778839007030">&amp;Chromiumን ለማዘመን ዳግም ያስነሱት</translation>
+<translation id="4918086044614829423">ይቀበሉ</translation>
+<translation id="4918844574251943176">ምስል ተቀድቷል</translation>
+<translation id="5833662412264369132">በሁሉም መሣሪያዎችዎ ላይ የእርስዎን የንባብ ዝርዝር እና ሌሎችንም ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="710124261407378233">Palmium በጀርባ ሁነታ ላይ ነው።</translation>
+<translation id="6934567985562009988">የChromium የመለያ መግቢያ መገናኛን ለመዝጋት ጠቅ ያድርጉ</translation>
+<translation id="4722808109278964469">በChromium መገለጫዎች ሁሉንም የChromium ነገሮችዎን መለየት ይችላሉ። ለጓደኞች እና ለቤተሰብ መገለጫዎችን ይፍጠሩ፣ ወይም በሥራ እና በመዝናኛ መካከል ይከፋፈሉ።</translation>
+<translation id="786305628139259996">Palmium ውስጥ ያለ መለያዎ</translation>
+<translation id="5088350632679445418">በፍለጋ አዲስ ተከታታይ ይጀምሩ</translation>
+<translation id="3969441003959538528">Palmium እጆችዎን ለመከታተል ፈቃድ ያስፈልገዋል</translation>
+<translation id="3875192529481659055">በቅርብ ጊዜ አልጎበኙም። Palmium <ph name="PERMISSION_1" />፣ <ph name="PERMISSION_2" />፣ <ph name="PERMISSION_3" />ን አስወግዷል።</translation>
+<translation id="958566272473231400">Palmium ውስጥ ይግቡ</translation>
+<translation id="5174969993834422967">አብዛኛውን ጊዜ ማሳወቂያዎችን ያግዳሉ። ይህ ጣቢያ እንዲያሳውቅዎ ለመፍቀድ በአካባቢ አሞሌዎ ቀኝ ጥግ ላይ ያለውን የማሳወቂያ አዶ ጠቅ ያድርጉ።</translation>
+<translation id="5174983315706567306">በቂ የዲስክ ቦታ የለም።</translation>
+<translation id="5184662919967270437">መሣሪያዎን በማዘመን ላይ</translation>
+<translation id="757144376348739809">የChromium መለያ ዳግም ማረጋገጥ ያስፈልገዋል</translation>
+<translation id="5281702434122122863">ከChromium ዘግተው ይውጡ</translation>
+<translation id="5234764350956374838">አሰናብት</translation>
+<translation id="5248765037108226189">በሚያስሱበት ጊዜ ጥያቄዎችን ለመጠየቅ በChrome ውስጥ ፍለጋን እንደገና መክፈት ይችላሉ</translation>
+<translation id="6587936506145169787">አገናኙን በChromium ማን&amp;ነትን በማያሳውቅ መስኮት ውስጥ ክፈት</translation>
+<translation id="5251599664870628153">በመሣሪያ አሞሌው ላይ ያለው «የፍለጋ የጎን ፓነል» አዝራር አዲስ አዶ አለው። በፍለጋ የጎን ፓነል እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ ጠቅ ያድርጉት።</translation>
+<translation id="5254294706894496832">እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ የፍለጋ ፓነልን መሰካት ይችላሉ</translation>
+<translation id="8697852987467208136">የእርስዎን ለውጦች ተፈጻሚ ለማድረግ፣ Chromiumን ዳግም ያስጀምሩ</translation>
+<translation id="5543923311628719254">የChromium መተግበሪያን አግኝ</translation>
+<translation id="2435044898079596687">ማንነትን በማያሳውቅ ሁነታ ሲያስሱ፣ Palmium ደህንነቱ ያልተጠበቀ ግንኙነት በመጠቀም ጣቢያ ከመጫንዎ በፊት ያስጠነቅቀዎታል</translation>
+<translation id="5151684973545053425">በChromium ይፈልጉ</translation>
+<translation id="6339850892211393282">የChromium ማዘመኛ ውስጣዊ አገልግሎት</translation>
+<translation id="174692767520998286">በChromium ውስጥ ከሌሎች የGemini ባህሪያት ጋር አብረው ይጠቀሙባቸው</translation>
+<translation id="5346389065299425353">ብዙ ትሮች፣ ፋይሎች እና መሣሪያዎችን በማከል ፍለጋዎን ያሳድጉ</translation>
+<translation id="7550917462094337362">Palmium ለግምገማዎ አንዳንድ የደህንነት ምክሮችን አግኝቷል</translation>
+<translation id="9212387038391158351">ሌሎች የChromium መገለጫዎች</translation>
+<translation id="5368118228313795342">ተጨማሪ ኮድ፦ <ph name="EXTRA_CODE" />።</translation>
+<translation id="8537800214822177153">ግላዊነት ለማላበስ Chromiumን በድር እና በመተግበሪያ እንቅስቃሴ ውስጥ ያካትቱ</translation>
+<translation id="6869286830892088401">ፍለጋን በChromium ክፈት</translation>
+<translation id="7450109793569277856">Palmium ለምን አንዳንድ ፋይሎችን እንደሚያግድ ይወቁ</translation>
+<translation id="4957507339522639359">Chromiumን በማዘመን ላይ (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> አስቀድመው ገብተዋል። አሰሳዎን ለያይተው ለማቆየት በራስዎ መገለጫ ውስጥ እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ይግቡ። እንዲሁም በሁሉም መሣሪያዎችዎ ላይ ቅጥያዎችዎን እና ሌሎችንም ያገኛሉ።</translation>
+<translation id="473075723386853953">የChromium በመለያ መግባትን ይፍቀዱ</translation>
+<translation id="1860940193181666878">ከChromium አስወግድ</translation>
+<translation id="997828403528461908">አፈጻጸምን ይቀንሳል ነገር ግን Palmium ጥቃቶችን ይበልጥ እንዲቋቋም ያደርገዋል</translation>
+<translation id="3935983898452616050">Palmium እንደ ነባሪ አሳሽዎ አድርገው ያዋቅሩት</translation>
+<translation id="7677409128428576240">ፍለጋን በWindows ተግባር አሞሌ ውስጥ በChromium አሳይ እና የቁልፍ ሰሌዳ አቋራጭን አብራ</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium ቅድመ-ይሁንታ</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium አሳሽዎን እያዘገየ ያለውን ትር ባለበት እንዲያቆሙ ይመክራል}one{Palmium አሳሽዎን እያዘገየ ያለውን ትር ባለበት እንዲያቆሙ ይመክራል}other{Palmium አሳሽዎን እያዘገዩ ያሉትን ትሮች ባሉበት እንዲያቆሙ ይመክራል}}</translation>
+<translation id="705624258461821366">በዚህ የLinux ስርጭት ላይ ከእንግዲህ ስለማይደገፍ Palmium በአግባቡ ላይሰራ ይችላል።</translation>
+<translation id="7399509196779622548">ፋይሉ የእርስዎን የግል እና የማህበራዊ አውታረ መረብ መለያዎች ሊጎዳ ስለሚችል Palmium ይህን ውርድ አግዶታል</translation>
+<translation id="2362159680446094728">Palmium የይለፍ ቃላትን ለማርትዕ እየሞከረ ነው። ይህንን ለመፍቀድ የWindows የይለፍ ቃልዎን ይተይቡ።</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{ትርን በፍለጋ አታጋራ}one{# ትርን በፍለጋ አታጋራ}other{# ትሮችን በፍለጋ አታጋራ}}</translation>
+<translation id="5524890928877629608">የፍለጋው አካባቢ ከላይ በስተግራ ጥግ፦ ግራ <ph name="LEFT" />%፣ ከላይ <ph name="TOP" />%</translation>
+<translation id="5933740370146969032">PDFዎችን በChromium ውስጥ ክፈት</translation>
+<translation id="5557035028197464376">በChrome ውስጥ ፍለጋ ወደ የመሣሪያ አሞሌ ተሰክቷል!</translation>
+<translation id="1045848378452297948">ለደኅንነት ሲባል፣ Palmium አንድን ጣቢያ ለመጀመሪያ ጊዜ ሲጎበኙ የጃቫስክሪፕት ማትባትን ያጠፋል።
+
+ይህ ገጽ እንደተጠበቀው እየሠራ ካልሆነ፣ ማትባትን ለመፍቀድ ይሞክሩ።</translation>
+<translation id="1252311418781409204">Gemini በChromium ውስጥ በMac የምናሌ አሞሌ ውስጥ ያሳዩ እና የቁልፍ ሰሌዳ አቋራጭን ያብሩ</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> አስቀድመው ገብተዋል። አሰሳዎን ለያይተው ለማቆየት በራስዎ መገለጫ ውስጥ እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ይግቡ። እንዲሁም ከ<ph name="DEVICE" /> የእርስዎን የተቀመጠ መረጃ እና ሌሎችንም ያገኛሉ።</translation>
+<translation id="5579324208890605088">የማስነሻ ስህተት፦ እባክዎ መጫኛውን እንደ አስተዳዳሪ ሳይሆን እንደ መደበኛ ተጠቃሚ ያሂዱ።</translation>
+<translation id="7392265148889706300">Chromiumን በነባሪ ይጠቀሙ እና ፒን ያድርጉት</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{ትርን በፍለጋ ያጋሩ}one{# ትርን በፍለጋ ያጋሩ}other{# ትሮችን በፍለጋ ያጋሩ}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{አንድ ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቅዎታል። የእርስዎ ማንነት የተለየ መስኮት ዳግም አይከፈትም።}one{አንድ ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቅዎታል። የእርስዎ # የተለየ መስኮት እንደገና አይከፈትም።}other{አንድ ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቅዎታል። የእርስዎ # የተለዩ መስኮቶች እንደገና አይከፈቱም።}}</translation>
+<translation id="5596627076506792578">ተጨማሪ አማራጮች</translation>
+<translation id="5264296171710514730">አዳዲስ ባህሪያት እና የደኅንነት ጥገናዎች እያመለጡዎት ነው። Chromiumን ለማዘመን የጥቅል አስተዳዳሪዎን ይጠቀሙ።</translation>
+<translation id="5608863008645990586">በ<ph name="DOMAIN" /> ወደሚተዳደረው Gemini Enterprise ይቀይሩ</translation>
+<translation id="3521656661035433866"><ph name="IMPORTANT_UPDATE" /> ዝግጁ ነው። አሁን ዳግም ማስጀመር ይችላሉ ወይም Palmium ማያ ገጽዎ በርቶ በሚቆይበት እና ለ<ph name="IDLE_DURATION" /> ያህል ጥቅም ላይ በማይውልበት ቀጣዩ ጊዜ እንዲያዘምን ማቀናበር ይችላሉ።</translation>
+<translation id="5901125437686870184">{0,plural, =0{የChromium ዝማኔ ይገኛል}=1{የChromium ዝማኔ ይገኛል}one{አንድ የChromium ዝማኔ ለ# ቀኖች ነበር}other{አንድ የChromium ዝማኔ ለ# ቀኖች ነበር}}</translation>
+<translation id="6275953940135035004">Palmium በሚዘጉበት ጊዜ የጣቢያ ውሂብን ሁልጊዜ ከመሣሪያዎ ላይ ይሰርዙ</translation>
+<translation id="4306508601727269448">እባክዎ Palmium ን አህን ዳግም ያስጀምሩ</translation>
+<translation id="7238541526204041837">የወደፊት የChromium ዝማኔዎችን ለማግኘት Windows 10 ሥሪት 1809 ወይም ከዚያ በላይ ያስፈልግዎታል። ይህ ኮምፒውተር የቆየ የWindows 10 ሥሪት እየተጠቀመ ነው።</translation>
+<translation id="5669863904928111203">ChromeOS ወቅታዊ አይደለም</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Chromiumን በዚህ ቋንቋ አሳይ</translation>
+<translation id="569897634095159764">ከበይነመረብ ጋር መገናኘት አልተቻለም። ተኪ አገልጋይ ማረጋገጥ ያስፈልገዋል።</translation>
+<translation id="2043740853217512299">ጣቢያዎች እና Palmium እንደ ማጠቃለያዎች፣ ማረም፣ መግለጫ ጽሑፎች እና ሌሎችም ላሉ ባህሪያት በቀጥታ በመሣሪያዎ ላይ የሚያሄድ ሰው ሠራሽ አስተውሎትን መጠቀም ይችላሉ። ይህ ከGemini በChromium ውስጥ የተለየ ነው። <ph name="BEGIN_LINK" />ስለ የመሣሪያ ላይ ሰው ሠራሽ አስተውሎት የበለጠ ይወቁ<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">በመሣሪያ አሞሌው ላይ ካለው «የፍለጋ ፓነል» አዝራር ላይ እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ የፍለጋ ፓነልን እንደገና መክፈት ይችላሉ</translation>
+<translation id="3856838563509735913">Palmium ገቢር ካልሆኑ ትሮች ላይ ማህደረ ትውስታ ነፃ ያደርጋል። ይህ ገቢር ለሆኑ ትሮች እና ለሌሎች መተግበሪያዎች ተጨማሪ የኮምፒውተር ግብዓቶችን ይሰጣል እና Palmium ፈጣን ሆኖ እንዲቆይ ያደርጋል። ገቢር ያልሆኑ ትሮችዎ እርስዎ ተመልሰው ሲሄዱባቸው በራስ-ሰር እንደገና ገቢር ይሆናሉ። <ph name="BEGIN_LINK" />ስለ የማህደረ ትውስታ ቆጣቢ የበለጠ ለመረዳት<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">የይለፍ ሐረግዎን ከረሱ ወይም ይህን ቅንብር መለወጥ ከፈለጉ በመለያዎ ውስጥ ያለውን የChromium ውሂብ <ph name="SETTINGS_LINK" /></translation>
+<translation id="8663488237959884890">Chromiumን እንደ ነባሪ አሳሽዎ በማቀናበር የይለፍ ቃላትዎን፣ ዕልባቶችዎን እና ታሪክዎን በመላው መሣሪያዎችዎ ላይ በትክክል ሠምረው እንዲቆዩ ያድርጉ።</translation>
+<translation id="5809516625706423866">ከበይነመረብ ጋር መገናኘት አልተቻለም። ኤችቲቲፒኤስ 401 አልተፈቀደም። እባክዎ ተኪ ውቅረትዎን ይፈትሹ።</translation>
+<translation id="7944597049356281904">በChromium V8 ሞተር ጣቢያዎችን ያፋጥናል ነገር ግን የChromiumን ጥቃቶችን የመቋቋም አቅም በመጠኑ ያነሰ ያደርገዋል። ይህ ቅንብር ጠፍቷል።</translation>
+<translation id="4019890053075867702">የChromium ውሂብን በGoogle መለያዎ ላይ ለመጠቀም እና ለማስቀመጥ Palmium ያዘምኑ</translation>
+<translation id="5824893331272123205">ይህን ፓነል መጫን አልተቻለም፣ እንደገና ይሞክሩ</translation>
+<translation id="5840880340010374616">የፍለጋ ፓነልን ዝጋ</translation>
+<translation id="3852711243735797625">ወደ Palmium እንኳን በደህና መጡ</translation>
+<translation id="5871205389137001634">ከምስል ፍለጋ ለመውጣት ጠቅ ያድርጉ</translation>
+<translation id="8643680963487546153">Palmium እነዚህ ንጥሎች ተንኮል አዘል ዌር እንደያዙ አግኝቷል፦</translation>
+<translation id="7098299033940389725">Palmium የእርስዎ አሳሽ ደህንነታቸው የተጠበቁ ቅንብሮች እንዳለው ለማረጋገጥ በመደበኛነት ይፈትሻል። ማንኛውም ነገር የእርስዎ ግምገማ ካስፈለገው እናሳውቅዎታለን።</translation>
+<translation id="5895138241574237353">እንደገና ጀምር</translation>
+<translation id="7691803537092338912">Gemini Enterprise በChromium ውስጥ</translation>
+<translation id="2323169954492044898">እንደ የማጭበርበር ማወቂያ ያሉ ባህሪያትን ለማጎልበት Palmium በቀጥታ በመሣሪያዎ ላይ የሚያሄዱ የሰው ሠራሽ አስተውሎት ሞዴሎችን መጠቀም ይችላል። ይህ ሲጠፋ እነዚህ ባህሪያት ላይሠሩ ይችላሉ። <ph name="BEGIN_LINK" />ስለ የመሣሪያ ላይ ሰው ሠራሽ አስተውሎት የበለጠ ይወቁ<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - በአውታረ መረብ ወደ መለያ መግባት</translation>
+<translation id="5906655207909574370">የተዘመነ ለመሆን ጥቂት ብቻ ቀርቷል! ዝማኔውን ለማጠናቀቅ መሣሪያዎን ዳግም ያስጀምሩት።</translation>
+<translation id="5924017743176219022">ከበይነመረቡ ጋር በመገናኘት ላይ...</translation>
+<translation id="5941711191222866238">አሳንስ</translation>
+<translation id="7651370407280893439">Chromiumን የእርስዎ ያድርጉ</translation>
+<translation id="6277931832968299466">በማንኛውም ጊዜ መለያዎን በChromium ውስጥ ከዚህ ምናሌ ማስተዳደር ይችላሉ።</translation>
+<translation id="5960071705175224773">ቅንብሮችዎ ባልታወቀ መተግበሪያ ተለውጠዋል</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{ድርጅትዎ Palmium ለ1 ደቂቃ ጥቅም ላይ ሳይውል ሲቀር በራስ ሰር ይዘጋዋል።}one{ድርጅትዎ Palmium ለ# ደቂቃ ጥቅም ላይ ሳይውል ሲቀር በራስ ሰር ይዘጋዋል።}other{ድርጅትዎ Palmium ለ# ደቂቃዎች ጥቅም ላይ ሳይውል ሲቀር በራስ ሰር ይዘጋዋል።}}</translation>
+<translation id="5990360079535151574">በመሣሪያ አሞሌው ላይ ካለው «ዓውዳዊ ተግባራት» አዝራር ላይ በሚያስሱበት ጊዜ ጥያቄዎችን ለመጠየቅ ዓውዳዊ ተግባራትን እንደገና መክፈት ይችላሉ</translation>
+<translation id="5996342273201332056">እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ የፍለጋ ጎን ፓነልን መሰካት ይችላሉ</translation>
+<translation id="6009821354356307391">ክትትል ይጠይቁ</translation>
+<translation id="6040143037577758943">ዝጋ</translation>
+<translation id="4172029727358238119">ውሂብዎን ለመጠበቅ እርስዎ በቅርቡ ካልጎበኟቸው ጣቢያዎች Palmium ፈቃዶችን እንዲያስወግድ ይፍቀዱ። ማሳወቂያዎችን አያቆምም።</translation>
+<translation id="4375273321505146083">በChromium ውስጥ &amp;ክፈት</translation>
+<translation id="6069027071882229820">እንደ ምስል ቅዳ</translation>
+<translation id="8693673068248119706"><ph name="EXTENSION_NAME" /> ወደ Palmium ታክሏል።</translation>
+<translation id="6076631285161795690">በመሣሪያ አሞሌው ላይ ካለው «በChrome ውስጥ ፍለጋ» አዝራር ላይ እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ በChrome ውስጥ ፍለጋን እንደገና መክፈት ይችላሉ</translation>
+<translation id="6090632163254655665">የፍለጋ የጎን ፓነልን እንደገና ክፈት</translation>
+<translation id="7545551634133705370">Chromiumን ያብጁትና ይቆጣጠሩት። ዝማኔ ይገኛል።</translation>
+<translation id="1164436487951295754">በርቷል • Palmium ይህ ቅጥያ ከየት እንደመጣ ማረጋገጥ አይችልም</translation>
+<translation id="3426052592268723901">Palmium ውስጥ ያለ መለያዎ</translation>
+<translation id="6114975763361458436">በጎን ፓነል ውስጥ ፍለጋን ዝጋ</translation>
+<translation id="2262449475839034873">ቅጥያ በChromium የመሣሪያ አሞሌ ውስጥ የመዳረሻ ጥያቄዎችን እንዲያሳይ ፍቀድ</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> አደገኛ ነው፣ ስለዚህ Palmium አግዶታል።</translation>
+<translation id="4796456269204917087">Palmium በቅርቡ ይዘጋል እና ውሂብ ይሰርዛል</translation>
+<translation id="4360021047686515788">እዚህ በChromium መገለጫዎች መካከል መቀያየር ይችላሉ</translation>
+<translation id="7357257660446028722">ኩኪዎችን ከፈቀዱ Palmium ቅድሚያ በመጫን ጊዜ ሊጠቀምባቸው ይችላል</translation>
+<translation id="6165508094623778733">የበለጠ ለመረዳት</translation>
+<translation id="4170442367982750000">በመለያዎ ውስጥ የChromium ውሂብን ያጽዱ</translation>
+<translation id="599392126206868214">ይህ ፋይል አደገኛ ሊሆን ይችላል<ph name="LINE_BREAK" />የይለፍ ቃሉን ካቀረቡ Palmium ይህንን ውርድ ሊፈትሽልዎ ይችላል። የፋይሉ መረጃ ወደ የGoogle ጥንቃቄ አሰሳ ይላካል፣ ነገር ግን የፋይሉ ይዘት እና የይለፍ ቃል በመሣሪያዎ ላይ ይቆያሉ።</translation>
+<translation id="6182736845697986886">በዝማኔ አገልጋይ የውስጥ ስህተት ምክንያት መጫኑ አልተሳካም።</translation>
+<translation id="5426985200647333671">በእርስዎ <ph name="TARGET_DEVICE_NAME" /> ላይ በመለያ ወደ Palmium መግባትዎን ያረጋግጡ እና እንደገና ለመላክ ይሞክሩ።</translation>
+<translation id="5021896125801501824">Palmium ቢቀንስ እንኳን ከየትኛውም ቦታ ሆነው ይፈልጉ እና ጥያቄዎችን ይጠይቁ። Palmium በዳራ ውስጥ እንዲሄድ ይፈቅዳል።</translation>
+<translation id="6210269448287455102">በጎን ፓነል ውስጥ ፍለጋን ዳግም ክፈት</translation>
+<translation id="5148842560021953932">ይህ ኮምፒውተር አስቀድሞ ይበልጥ አዲስ የሆነ የChromium ስሪት አለው። ሶፍትዌሩ የማይሰራ ከሆነ እባክዎ Chromiumን ያራግፉና እንደገና ይሞክሩ።</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium አሁን ዳግም ይጀመራል}=1{Palmium በ1 ሰከንድ ውስጥ ዳግም ይጀመራል}one{Palmium በ# ሰከንዶች ውስጥ ዳግም ይጀመራል}other{Palmium በ# ሰከንዶች ውስጥ ዳግም ይጀመራል}}</translation>
+<translation id="7128297303619644849">Palmium ማያ ገጽዎ ጥቅም ላይ በማይውልበት ጊዜ ይዘምናል</translation>
+<translation id="5964827785551827365">በChromium ላይ በተከማቹ ደህንነታቸው ያልተጠበቁ ጣቢያዎች ዝርዝር ጋር ዩአርኤሎችን ይፈትሻል</translation>
+<translation id="1856068737357069473">Palmium ነባሪውን አሳሽ ያድርጉ።</translation>
+<translation id="6248988683584659830">የፍለጋ ቅንብሮች</translation>
+<translation id="3189253672808684335">Palmium እነዚህን የሰው ሠራሽ አስተውሎት ሞዴሎች በራስ-ሰር ያወርዳል እና ያዘምናል</translation>
+<translation id="6869647767229086056">ከChromium ተዘግቶ ይውጣ?</translation>
+<translation id="4307506800840801355">እነዚህ ትሮች ተጨማሪ ንብረቶችን እየተጠቀሙ ነው። አፈፃፀምዎን ለማሻሻል Palmium እንዲያቦዝናቸው ይፍቀዱ።</translation>
+<translation id="5461251569339895355">የChromium መገለጫዎን ያብጁ</translation>
+<translation id="8433301445908135191">የChromium መገለጫዎን ይሰይሙ</translation>
+<translation id="2336777918528015984">አንድ ቅጥያ ወደ Palmium እንዲገቡ ይፈልጋል</translation>
+<translation id="6347784541005925125"><ph name="FILE_NAME" /> አደገኛ ሊሆን ስለሚችል Palmium አግዶታል።</translation>
+<translation id="1104191532580568101">Palmium ካሜራዎን እየተጠቀመ ነው።</translation>
+<translation id="3223158023596286565">ሌላ ሥርዓተ ክወና በChromium ላይ በሂደት ላይ ነው። እባክዎ ቆይተው እንደገና ይሞክሩ።</translation>
+<translation id="5255193928036766466">Chromiumን እንደ ነባሪ አሳሽዎ በማቀናበር የሚያውቋቸውን፣ የሚወዷቸውን እና የሚያምኗቸውን ባህሪያት ቀላል መዳረሻ ያግኙ።</translation>
+<translation id="4040111786670456030">የChromium አቋራጭ</translation>
+<translation id="3292861845055998933">ፋይሉ በተለምዶ ስላማይወርድ እና አደገኛ ሊሆን ስለሚችል Palmium ይህን ውርድ አግዷል</translation>
+<translation id="4501417169847314923">እርግጠኛ ነዎት Chromiumን ማራገፍ ይፈልጋሉ?</translation>
+<translation id="6375219077595103062">ለየሚስጥር ቁልፍ አስተዳዳሪ አቋራጭ ያክሉ</translation>
+<translation id="9107266137951955898">ለመቀጠል እንደ <ph name="EMAIL" /> ወደ Palmium ይግቡ። ይህ የድርጅትዎ መመሪያዎች እንዳሉዎት ያረጋግጣል።</translation>
+<translation id="2439884965056228673">በኮምፒውተር ማያ ገፅ ውስጥ የChromium ዓርማ።</translation>
+<translation id="4815198138119043408">Palmium ድረ-ገጾችን እና መተግበሪያዎችን እጅግ በጣም ፈጣን በሆነ ፍጥነት የሚያሄድ ድር አሳሽ ነው። ፈጣን፣ የረጋ እና ለመጠቀም ቀላል ነው። Palmium ውስጥ አብሮ በተሰራላቸው የተንኮል-አዘል ሶፍትዌር እና የማስገሪያ መከላከያዎች አማካኝነት ደህንነትዎ ይበልጥ በተጠበቀ ሁኔታ ድሩን ያስሱ።</translation>
+<translation id="8350094170552990309">Palmium ይበልጥ በፍጥነት ያሄዳል እና ጃቫስክሪፕት የሚጠቀሙ ባህሪያት እንደተነደፉት መስራት አለባቸው</translation>
+<translation id="6434631832954028336">የፍለጋ ፓነልን እንደገና ክፈት</translation>
+<translation id="6436260184216827876">የምስል ፍለጋ አይገኝም። ቆይተው እንደገና ይሞክሩ።</translation>
+<translation id="6436991218539695041">አዲስ አዶ፣ ተመሳሳይ አቋራጭ፦ በChrome ውስጥ በፍለጋ እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ ጠቅ ያድርጉ።</translation>
+<translation id="6442900851116057561">ChromiumOSን ዳግም አስጀምር</translation>
+<translation id="999136507359686556">እርስዎ የመጎብኘት ዕድልዎ ከፍተኛ የሆኑባቸው ተጨማሪ ገጾች ሲጎበኟቸው ይበልጥ በፍጥነት እንዲጫኑ Palmium በቅድሚያ ይጭናቸዋል</translation>
+<translation id="1096906674970488582">ዋጋዎችን ለመከታተል እና ዋጋው በማንኛውም ጣቢያ ላይ ሲቀንስ ማንቂያዎችን ለማግኘት Chromiumን በስልክዎ ላይ ያውርዱ</translation>
+<translation id="4884043838149206873">ጠፍቷል • Palmium ይህ ቅጥያ ከየት እንደመጣ ማረጋገጥ አይችልም</translation>
+<translation id="5804611920841974363">ወደ Palmium መገለጫዎች እንኳን በደህና መጡ</translation>
+<translation id="8311636502080627437">በሚቀጥለው ጊዜ Chromiumን በእርስዎ <ph name="DEVICE_TYPE" /> ላይ ሲከፍቱ፣ የትር ቡድኖችን ለመጠቀም ጥያቄ ያያሉ።</translation>
+<translation id="5283866842436025690">መለያን ከChromium አስወግድ</translation>
+<translation id="6475125381371849386">በፍለጋ አዲስ ተከታታይ ይጀምሩ</translation>
+<translation id="6685272175842769866">እንዲሁም Chromiumን ሲጀምሩት የሚታየውን ገፅ ይቆጣጠራል።</translation>
+<translation id="6738012355078948648">Chromiumን ያራግፉ</translation>
+<translation id="7046644336157404926">አቋራጮች በChromium ውስጥ ይከፍታሉ</translation>
+<translation id="6534946732446042463">እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ የፍለጋ ጎን ፓነልን እንደገና መክፈት ይችላሉ</translation>
+<translation id="2342325774552117926">ድርጅትዎ Palmium ለ<ph name="TIMEOUT_DURATION" /> ያህል ሥራ ላይ ሳይውል ይዘጋዋል። የአሰሳ ውሂብ ተሰርዟል። ይህ ታሪክን፣ ራስ-ሙላን እና ውርዶችን ሊያካትት ይችላል።</translation>
+<translation id="6556755379298048869">በቁልፍ ሰሌዳ አቋራጭ ይፈልጉ።</translation>
+<translation id="4246132858597079796"><ph name="BEGIN_LINK" />Palmium እንዴት የእርስዎን ውሂብ በግል እንደሚያስቀምጥ<ph name="END_LINK" /> የበለጠ ይወቁ</translation>
+<translation id="4395261842556218770">አንዴ Palmium እንደገና ከጀመረ በኋላ በዚህ ቅንብር ላይ ያሉ ለውጦች ይተገበራሉ።</translation>
+<translation id="3644830890733282605">በChromium ዋና ምናሌ ውስጥ ቅጥያዎች የሚለውን ጠቅ በማድረግ ቅጥያዎችዎን ያስተዳድሩ።</translation>
+<translation id="7072553514713704499">ከሌላ የChromium መገለጫ የይለፍ ቃላትን ለማየት መቀየር ይችላሉ</translation>
+<translation id="6152883885608030170">የሥርዓተ ፊደል አጻጻፍ ስህተቶችን ለማስተካከል፣ Palmium እርስዎ በጽሁፍ መስኮች ውስጥ የሚተይቡትን ጽሁፍ ወደ Google ይልካል</translation>
+<translation id="2970920454314043018">ወደ የChromium ማሳወቂያ ቅንብሮች ይሂዱ</translation>
+<translation id="6600016381025017075">በዚህ ገጽ ላይ ማንኛውንም ነገር ይፈልጉ</translation>
+<translation id="2918186562541064499">ለውጦችዎ Palmium በሚያስጀምሩበት ቀጣዩ ጊዜ ላይ ይተገበራሉ።</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{ትርን በፍለጋ ያጋሩ}one{# ትርን በፍለጋ ያጋሩ}other{# ትሮችን በፍለጋ ያጋሩ}}</translation>
+<translation id="564746517175975729">በሚቀጥለው ጊዜ Chromiumን በእርስዎ <ph name="DEVICE_TYPE" /> ላይ ሲከፍቱ፣ የChromiumን ምርጥ የደኅንነት ባህሪያት ለማግኘት ጥያቄ ያያሉ።</translation>
+<translation id="2136789135984234672">አሁን ላይ Windows ሲጀምር Palmium ይጀመራል ስለዚህ እርስዎ በቅጽበት ማሰስ መጀመር ይችላሉ። ይህን በቅንብሮች ውስጥ ማጥፋት ይችላሉ።</translation>
+<translation id="6644846457769259194">የእርስዎን መሣሪያ በማዘመን ላይ (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium የዙሪያዎን የ3ል ካርታ ለመፍጠር የካሜራ ፈቃድ ያስፈልገዋል</translation>
+<translation id="2675031341604170225">እንዲሁም ዕልባቶችዎን በእርስዎ Google መለያ ውስጥ ካስቀመጡ Palmium ውስጥ የምርት ዋጋዎችን መከታተል እና ዋጋው ሲቀንስ ማሳወቂያ ማግኘት ይችላሉ</translation>
+<translation id="6676384891291319759">በይነመረብን ተዳረስ</translation>
+<translation id="3264020891225803735">የዚህን መተግበሪያ ውሂብ ከChromium ላይ ያስወግዱ</translation>
+<translation id="5461911209461389707">Palmium ለዚህ ጣቢያ የማይክሮፎን ፈቃድ ያስፈልገዋል</translation>
+<translation id="6712881677154121168">የማውረድ ስህተት፦ <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">መገለጫዎ ከአዲስ የChromium ስሪት ስለሆነ የመጣው ሥራ ላይ ሊውል አይችልም።
+
+አንዳንድ ባህሪያት ላይገኙ ይችላሉ። እባክዎ የተለየ የመገለጫ አቃፊ ይግለጹ ወይም ይበልጥ አዲስ የሆነ የChromium ስሪት ይጠቀሙ።</translation>
+<translation id="5975433119549248358">ግላዊነት ማላበስን እና ሌሎች ባህሪያትን ለማግኘት Chromiumን በድር እና በመተግበሪያ እንቅስቃሴ እና በተገናኙ የGoogle አገልግሎቶች ውስጥ ያካትቱ</translation>
+<translation id="1180857353545743870">Palmium ለሁሉም በእርስዎ ኮምፒውተር ላይ ላሉ ተጠቃሚዎች አስቀድሞ ተጭኗል።</translation>
+<translation id="6737759643107005803">በ<ph name="DOMAIN" /> ወደማይተዳደረው Gemini መልሰው ይቀይሩ</translation>
+<translation id="1162114343902805181">የእርስዎን ዕልባቶች እና ሌሎችንም በሁሉም መሣሪያዎችዎ ላይ ለማግኘት ወደ Palmium ይግቡ በመለያ ከገቡ በኋላ ይህ ዕልባት Google መለያዎ ውስጥ ይቀመጣል።</translation>
+<translation id="674891594898436429">በዚህ ትር ውስጥ ገቢር ፍለጋን አሰናብት</translation>
+<translation id="8114651479569997652">በChromium V8 ሞተር ጣቢያዎችን ያፋጥናል ነገር ግን የChromiumን ጥቃቶችን የመቋቋም አቅም በመጠኑ ያነሰ ያደርገዋል። ይህ ቅንብር በርቷል።</translation>
+<translation id="7591495256109208897">{count,plural, =1{የተወሰነ የChromium ውሂብዎ በGoogle መለያዎ ውስጥ ገና አልተቀመጠም። ዘግተው ከመውጣትዎ በፊት ጥቂት ደቂቃዎች ለመጠበቅ ይሞክሩ። አሁን ዘግተው ከወጡ ይህ ውሂብ (1 ንጥል) ይሰረዛል።}one{የተወሰነ የChromium ውሂብዎ በGoogle መለያዎ ውስጥ ገና አልተቀመጠም። ዘግተው ከመውጣትዎ በፊት ጥቂት ደቂቃዎች ለመጠበቅ ይሞክሩ። አሁን ዘግተው ከወጡ ይህ ውሂብ ({count} ንጥል) ይሰረዛል።}other{የተወሰነ የChromium ውሂብዎ በGoogle መለያዎ ውስጥ ገና አልተቀመጠም። ዘግተው ከመውጣትዎ በፊት ጥቂት ደቂቃዎች ለመጠበቅ ይሞክሩ። አሁን ዘግተው ከወጡ ይህ ውሂብ ({count} ንጥሎች) ይሰረዛል።}}</translation>
+<translation id="6804256634866838775">ገቢር ፍለጋን አሰናብት</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />። አባልነት።</translation>
+<translation id="6831043979455480757">መተርጎም</translation>
+<translation id="684888714667046800">ከበይነመረቡ ጋር መገናኘት አልተቻለም። ኬላ የሚጠቀሙ ከሆነ እባክዎ <ph name="PRODUCT_EXE_NAME" /> በተፈቀደ ዝርዝር ውስጥ መሆኑን ያረጋግጡ።</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">ለመቀጠል ትር</translation>
+<translation id="6862030660799253820">ይህን ምስል በምስል ፍለጋ ይፈልጉ</translation>
+<translation id="6869568587896659271">ከአድራሻ አሞሌው በታች ላሉ ድር ጣቢያዎች ቀላል መዳረሻ</translation>
+<translation id="1946907811751136785">Palmium «<ph name="EXTENSION_NAME" />» ተንኮል አዘል ዌር እንደያዘ አግኝቷል</translation>
+<translation id="6877155553248388166">የፍለጋው አካባቢ ከታች በስተቀኝ ጥግ፦ ቀኝ <ph name="RIGHT" />%፣ ከታች <ph name="BOTTOM" />%</translation>
+<translation id="6896758677409633944">ቅዳ</translation>
+<translation id="6898028264630240901">በሚያስሱበት ጊዜ ጥያቄዎችን ለመጠየቅ ዓውዳዊ ተግባራትን ፒን ማድረግ ይችላሉ</translation>
+<translation id="9102322220158797274">Chromiumን እንደ ነባሪ አሳሽዎ ያቀናብሩ እና የተግባር አሞሌዎ ላይ ፒን ያድርጉት</translation>
+<translation id="5608135499596741793">እና የChromium መገለጫዎችን ያስተዳድሩ</translation>
+<translation id="1457881726409764318">ይህ እርምጃ የሚከተሉትን ያደርጋል፦
+          <ph name="LINE_BREAKS" />
+            • የእርስዎን የመነሻ ገጽ፣ አዲስ የትር ገጽ፣ የፍለጋ ፕሮግራም እና ፒን የተደረጉ ትሮችን ዳግም ያስጀምራል
+            <ph name="LINE_BREAK" />
+            • ቅጥያዎችን ያሰናክላል
+            <ph name="LINE_BREAK" />
+            • ኩኪዎችን እና ሌላ ጊዜያዊ የጣቢያ ውሂብን ይሰርዛል
+            <ph name="LINE_BREAK" />
+            • የChromium አቋራጮችን ዳግም ያስጀምራል
+            <ph name="LINE_BREAKS" />
+            ዕልባቶች፣ ታሪክ እና የተቀመጡ የይለፍ ቃላት አይነኩም።</translation>
+<translation id="6399091052567910179">የChromiumን የ<ph name="BOOKMARK_LIMIT" /> እልባቶች ገደብ ላይ ደርሰዋል፣ ስለዚህ አንዳንድ እልባቶችዎ እስካሁን በGoogle መለያዎ ውስጥ አልተቀመጡም።
+
+አንዳንድ እስኪሰርዙ ድረስ አዲስ እልባቶች በመለያዎ ውስጥ መቀመጥ አይችሉም። አሁን ዘግተው ከወጡ ያልተቀመጡ እልባቶች ይሰረዛሉ።</translation>
+<translation id="3936186492393401632">አገናኙን በChromium ማን&amp;ነትን በማያሳውቅ መስኮት ውስጥ ክፈት</translation>
+<translation id="6965382102122355670">እሺ</translation>
+<translation id="3038140799900171787">Palmium ውሂብን በእርስዎ መለያ <ph name="ACCOUNT_EMAIL" /> ውስጥ ለመጠቀም እና ለማስቀመጥ የይለፍ ሐረግዎን ያስገቡ</translation>
+<translation id="7011190694940573312">ይህ የስርዓተ ክወናው ስሪት ስለማይደገፍ መጫኑ አልተሳካም።</translation>
+<translation id="7024536598735240744">ተጠናቆ ያለማቅረብ ስህተት፦ <ph name="UNPACK_ERROR" />።</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{የላቀ ጥበቃ ዝማኔ ለመተግበር Chromiumን ዳግም እንዲያስጀምሩ ይጠይቃል። የእርስዎ የተለየ መስኮት እንደገና አይከፈትም።}one{የላቀ ጥበቃ ዝማኔ ለመተግበር Chromiumን ዳግም እንዲያስጀምሩ ይጠይቃል። የእርስዎ # የተለየ መስኮት እንደገና አይከፈትም።}other{የላቀ ጥበቃ ዝማኔ ለመተግበር Chromiumን ዳግም እንዲያስጀምሩ ይጠይቃል። የእርስዎ # የተለዩ መስኮቶች እንደገና አይከፈቱም።}}</translation>
+<translation id="286544598618473130">Chromiumን የራስዎ ያድርጉት</translation>
+<translation id="7047386856539490735">እነዚህ ውጤቶች ጠቃሚ ናቸው?</translation>
+<translation id="7056949952597412593">በመሣሪያ አሞሌው ላይ ካለው «በጎን ፓነል ውስጥ ፍለጋ» አዝራር ላይ እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ በጎን ፓነል ውስጥ ፍለጋን እንደገና መክፈት ይችላሉ</translation>
+<translation id="2406823738168803522">Chromiumን አዘምን</translation>
+<translation id="9215841637163999238">አንድ ምስል ጠቃሚ መግለጫ ከሌለው Palmium ለእርስዎ አንድ ለማቅረብ ይሞክራል። ዝርዝር መግለጫዎችን ለመፍጠር፣ ምስሎች ወደ Google ይላካሉ።</translation>
+<translation id="7141270731789036260">Chromeን ለሙከራ አብጅ</translation>
+<translation id="5986153100782225340">በመልዕክቶች፣ ሰነዶች እና ሌሎች መተግበሪያዎች ውስጥ አገናኞች ላይ ጠቅ በሚያደርጉበት ማንኛውም ጊዜ Palmium መጠቀም ይችላሉ</translation>
+<translation id="7230944915342005178"><ph name="EXTENSION_NAME" /> ከChromium አስወግድ</translation>
+<translation id="3495782167951821428">ድርጅትዎ የChromium ውሂብን ለ<ph name="TIMEOUT_DURATION" /> ያህል ሥራ ላይ ሳይውል ይሰርዘዋል። ይህ ታሪክን፣ ራስ-ሙላን እና ውርዶችን ሊያካትት ይችላል።</translation>
+<translation id="2527605795710606511">Palmium ለዚህ ጣቢያ የካሜራ ፈቃድ ያስፈልገዋል</translation>
+<translation id="734193633904114621">Chromiumን ማስጀመር አልተቻለም። እንደገና ይሞክሩ።</translation>
+<translation id="6147147319904114789">በGemini በChromium ውስጥ፣ ባሉበት ሆነው ማንኛውንም ነገር ይጠይቁ</translation>
+<translation id="8942857356951103327">በማንኛውም ጊዜ Chromiumን በቀላሉ ማግኘት እንዲችሉ በእርስዎ መትከያ ውስጥ ያቆዩት</translation>
+<translation id="6605188800836262628">በመልዕክቶች፣ ሰነዶች እና ሌሎች መተግበሪያዎች ውስጥ አገናኞች ላይ ጠቅ በሚያደርጉበት ማንኛውም ጊዜ Palmium ይጠቀሙ</translation>
+<translation id="7216228761061470870">በዴስክቶፕ ላይ የምስል ፍለጋን ሲጠቀሙ የገጹ ርዕስ፣ ዩአርኤል እና PDFዎችን ጨምሮ ይዘት ወደ አገልጋዩ ይላካሉ</translation>
+<translation id="3417088917117379270">ተግባር መሪ - Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> አስቀድመው ገብተዋል። አሰሳዎን ለያይተው ለማቆየት በራስዎ መገለጫ ውስጥ እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ይግቡ። እንዲሁም በሁሉም መሣሪያዎችዎ ላይ የተቀመጠ የእርስዎን መረጃ እና ሌሎችንም ያገኛሉ።</translation>
+<translation id="2190205855137977443">በቅጽበት ማሰስ ይጀምሩ፦ አሁን Windows ሲጀምር Palmium መጀመር ይችላል።</translation>
+<translation id="7274695763216404502">ፒን ተደርጓል! ከመሣሪያ አሞሌው እንደገና የምስል ፍለጋ ይጠቀሙ</translation>
+<translation id="7288567540154601580">ትሮች እና ቅጥያዎች</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium እንዲያስወግዱት ይመክራል}one{Palmium እንዲያስወግዱት ይመክራል}other{Palmium እንዲያስወግዷቸው ይመክራል}}</translation>
+<translation id="1655492945336029856">የሥርዓት ኦዲዮን ለማጋራት የሥርዓት ቅንብሮችን ይክፈቱ እና ለChromium «የሥርዓት የኦዲዮ ቀረጻ ብቻ» ይፍቀዱ። ከዚያ Chromiumን እንደገና ማስጀመር ይኖርብዎታል።</translation>
+<translation id="7299899569525778554">ከዴስክቶፕ ይፈልጉ</translation>
+<translation id="7747338438560604638">Chromiumን በማዘመን ላይ...</translation>
+<translation id="6506095677350297935">የምርጫዎች ፋይልዎ የተበላሸ ወይም ልክ ያልሆነ ነው።
+
+Palmium ቅንብሮችዎን ማስመለስ አልቻለም።</translation>
+<translation id="7324051657739063017">በሚያስሱበት ጊዜ ጥያቄዎችን ለመጠየቅ ዓውዳዊ ተግባራትን እንደገና መክፈት ይችላሉ</translation>
+<translation id="8869199280922037906">የእርስዎን የተመሰጠረ ውሂብ ማንበብ የሚችለው የይለፍ ሐረግዎ ያለው ሰው ብቻ ነው። የይለፍ ሐረጉ ወደ Google አይላክም ወይም በGoogle አይከማችም። የእርስዎን የይለፍ ሐረግ ከረሱ ወይም ይህን ቅንብር መለወጥ ከፈለጉ <ph name="BEGIN_LINK" />በመለያዎ ውስጥ ያለውን Palmium ውሂብ መሰረዝ<ph name="END_LINK" /> ይኖርብዎታል።</translation>
+<translation id="8570724900551272676">የእርስዎ ስርዓት አስተዳዳሪ Palmium <ph name="TARGET_URL_HOSTNAME" />ን ለመድረስ <ph name="ALTERNATIVE_BROWSER_NAME" />ን እንዲከፍት አዋቅሮታል።</translation>
+<translation id="7352651011704765696">የሆነ ችግር ተፈጥሯል</translation>
+<translation id="9036028031492470677">የወደፊት የChromium ዝማኔዎችን ለማግኘት macOS 13 ወይም ከዚያ በላይ ያስፈልግዎታል። ይህ ኮምፒውተር macOS 12 እየተጠቀመ ነው።</translation>
+<translation id="7845859396844826566">በቅርብ ጊዜ አልጎበኙም። Palmium <ph name="PERMISSION_1" />፣ <ph name="PERMISSION_2" />ን አስወግዷል።</translation>
+<translation id="73786666777299047">Chrome የድር መደብርን ይክፈቱ</translation>
+<translation id="6885886824944526229">Geminiን በሥርዓት ትሪ ውስጥ በChromium ውስጥ አሳይ</translation>
+<translation id="7401687852903179959">ይህን ቪድዮ በምስል ፍለጋ ፈልግ</translation>
+<translation id="11844896663604401">Palmium አሁን የእርስዎ ነባሪ አሳሽ ነው</translation>
+<translation id="4462051100596722389">ካቆሙበት ይቀጥሉ፦ Palmium እንደገና በጀመሩ ቁጥር የእርስዎን ትሮች ወደነበሩበት ይመልሳል። ይህን ለማጥፋት ወደሚከተለው ይሂዱ</translation>
+<translation id="5001708458823944412">የይለፍ ቃላትን ወደ Palmium ያምጡ</translation>
+<translation id="1656708950845133734">1. ከታች <ph name="BUTTON_LABEL" /> ላይ ጠቅ ያድርጉ
+2. በWindows ቅንብሮችዎ ውስጥ <ph name="BUTTON_2" /> ላይ ጠቅ ያድርጉ
+3. ለፈጣን መዳረሻ Chromiumን በተግባር አሞሌዎ ላይ ለመሰካት በWindows ማሳወቂያ ውስጥ <ph name="BUTTON_3" /> ላይ ጠቅ ያድርጉ</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium ግንባታ</translation>
+<translation id="7450541714075000668">ጽሁፍ ገልብጧል</translation>
+<translation id="1147541248444547710">ማይክሮፎንዎን ለመጠቀም <ph name="BEGIN_LINK" />የሥርዓት ቅንብሮች<ph name="END_LINK" /> ውስጥ ለChromium መዳረሻ ይስጡ</translation>
+<translation id="8921438205957254993">የወደፊት የChromium ዝማኔዎችን ለማግኘት Windows 10 ወይም ከዚያ በላይ ያስፈልግዎታል። ይህ ኮምፒውተር Windows 7ን እየተጠቀመ ነው።</translation>
+<translation id="9047554974848937088">Palmium ዳግም ይጀመር?</translation>
+<translation id="8031652644903219045">እየሄደ ያለውን ተመሳሳዩን የChromium ስሪት መጫን አይቻልም። እባክዎ Chromiumን ይዝጉና እንደገና ይሞክሩ።</translation>
+<translation id="941953408202738693">ጣቢያዎች እንደተጠበቀው መስራታቸው አይቀርም። ከGoogle መለያዎ በስተቀር በ Palmium ውስጥ ገብተው ከሆነ፣ ሁሉንም የChromium መስኮቶች ሲዘጉ ከአብዛኞቹ ጣቢያዎች ይወጣሉ።</translation>
+<translation id="7527373353833064142">እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ የፍለጋ ፓነልን እንደገና መክፈት ይችላሉ</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium በ1 ደቂቃ ውስጥ ዳግም ይጀመራል}one{Palmium በ# ደቂቃዎች ውስጥ ዳግም ይጀመራል}other{Palmium በ# ደቂቃዎች ውስጥ ዳግም ይጀመራል}}</translation>
+<translation id="8150098122755216466">ውሂብዎን ለመጠበቅ Palmium እርስዎ በቅርቡ ካልጎበኟቸው ጣቢያዎች ላይ ፈቃዶችን እንዲያስወግድ ይፍቀዱ።</translation>
+<translation id="7582826101081069259">በChrome ውስጥ ፍለጋን እንደገና ክፈት</translation>
+<translation id="6882688304003395967">በቅጽበት ማሰስ ለመጀመር Chromiumን በራስ-ሰር አስጀምር።</translation>
+<translation id="7583399374488819119"><ph name="COMPANY_NAME" /> ጫኝ</translation>
+<translation id="7583487342282700781">አዲስ አዶ፣ ተመሳሳይ አቋራጭ፦ የጎን ፓነል ውስጥ በፍለጋ እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ ጠቅ ያድርጉ።</translation>
+<translation id="7603292664535326725">ተሳክቷል! አሁን በፍለጋ የጎን ፓነል እያሰሱ ሳለ ጥያቄዎችን በቀላሉ መጠየቅ ይችላሉ</translation>
+<translation id="6124704637939804381">Palmium ካሜራዎን እና ማይክሮፎንዎን እየተጠቀመ ነው።</translation>
+<translation id="4321504047429774438">አሁን Palmium ውስጥ የሚገኙ ተጨማሪ ባህሪያት አሉዎት</translation>
+<translation id="7624307931717240213">ይህን አገልግሎት ለማሻሻል መረጃ እንጠቀማለን። የግላዊነት መመሪያን እና የአገልግሎት ውልን ይመልከቱ።</translation>
+<translation id="7649070708921625228">እገዛ</translation>
+<translation id="6395761762418797020">የChromium መተግበሪያን ያግኙ</translation>
+<translation id="7658239707568436148">ይቅር</translation>
+<translation id="325855049525176834">Palmium ነባሪ አሳሽዎ አይደለም</translation>
+<translation id="7092883459014437785">በመላ መሣሪያዎችዎ ላይ Chromiumን ያሳምሩ እና ግላዊነት ያላብሱ</translation>
+<translation id="6450215060345577738">Palmium ዝማኔ</translation>
+<translation id="4530258745022841229">ሥራዎ Palmium ላይ ደኅንነቱ ተጠብቋል</translation>
+<translation id="7716950018788545737">ተግባር(ራት) አልቋል(አልቀዋል)።</translation>
+<translation id="77283119132245232">ለ<ph name="BROWSER_NAME" /> የሥርዓት ክትትል አገልግሎቶች ያቀርባል። ይህ አገልግሎት ከተሰናከለ በአሳሹ የተፈጠሩ የአፈጻጸም መከታተያዎች እንደ የዓውድ መቀያየሪያ እና ዝግጁ ተከታታይ ክስተቶች ያሉ ሥርዓት አቀፍ ክስተቶችን አያካትቱም።</translation>
+<translation id="6710277899425955001">ይሄ የአሰሳ ውሂብዎን ከዚህ መሣሪያ ይሰርዘዋል። ውሂብዎን በኋላ ላይ ሰርስረው ለማውጣት እንደ <ph name="USER_EMAIL" /> ሆነው ወደ Palmium ይግቡ።</translation>
+<translation id="7747138024166251722">ጫኝው ጊዜያዊ ማውጫ መፍጠር አልቻለም። እባክዎ ነፃ የዲስክ ቦታ እና ሶፍትዌር የመጫን ፍቃድ እንዳለ ይፈትሹ።</translation>
+<translation id="6006818591831122987">ወደ ነባሪ Palmium ዳግም አስጀምር</translation>
+<translation id="5100326468841712286">በChromium ላይ ሥራዎን ደኅንነት ለመጠበቅ፣ ወደ Palmium ሲገቡ ድርጅትዎ የተወሰነ መረጃን ማየት ወይም ማስተዳደር ይችላል።</translation>
+<translation id="2508707910604173603">Chromiumን እንደ ነባሪ ያቀናብሩ እና የተግባር አሞሌው ላይ ይሰኩት</translation>
+<translation id="5388421040624610363">Chromiumን የበለጠ ፈጣን ያድርጉት</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">የበይነመረብ ትራፊክዎ መዳረሻ ላላቸው ሰዎች እርስዎ የትኞቹን ጣቢያዎች እንደሚጎበኙ ማየት ያክብዱባቸው። Palmium የጣቢያውን አይ ፒ አድራሻ በዲኤንኤስ (የጎራ ስም ሥርዓት) ውስጥ ለመፈለግ የተመሰጠረ ግንኙነትን ይጠቀማል።</translation>
+<translation id="7810005234485217901">በቀላሉ ለመድረስ የምስል ፍለጋን ፒን ማድረግ ይችላሉ</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{አዲስ ዝማኔ ለChromium የሚገኝ ሲሆን ልክ ዳግም ሲያስጀምሩት ይተገበራል። የተከፈተ ማንነት የማያሳውቅ ወይም የተለየ መስኮት አለ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈትም።}one{አዲስ ዝማኔ ለChromium የሚገኝ ሲሆን ልክ ዳግም ሲያስጀምሩት ይተገበራል። በመላው መገለጫዎች ላይ የተከፈተ # ማንነት የማያሳውቅ እና የተለየ መስኮት አለ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈትም።}other{አዲስ ዝማኔ ለChromium የሚገኝ ሲሆን ልክ ዳግም ሲያስጀምሩት ይተገበራል። በመላው መገለጫዎች ላይ የተከፈተ # ማንነት የማያሳውቅ እና የተለዩ መስኮቶች አሉ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈቱም።}}</translation>
+<translation id="306615031947363982">ከChromium ጋር ምን እንደሚያጋሩ ይምረጡ</translation>
+<translation id="6763536503146961867">ይህን መለያ ያለው አንድ የChromium መገለጫ አስቀድሞ በዚህ መሣሪያ ላይ አለ</translation>
+<translation id="7845233973568007926">ሰለተጫኑ እናመሰግናለን። <ph name="BUNDLE_NAME" />ን ከመጠቀምዎ በፊት ኮምፒውተርዎን እንደገና ማስጀመር አለብዎት።</translation>
+<translation id="5177003232695934371">የፍለጋ ፕሮግራምዎ ከChromium ውጭ ተለውጧል። እርስዎን ለመጠበቅ Palmium ወደ መጀመሪያው ነባሪ ዳግም አስጀምሮታል። <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Chromiumን አዲስ መልክ ለመስጠት ያብጁት</translation>
+<translation id="4485096745123412951">የአድራሻ አሞሌ ወይም የፍለጋ ሳጥን ውስጥ ሲተይቡ የተሻሉ ጥቆማዎችን ለማግኘት Palmium የሚተይቡትን ለእርስዎ ነባሪ የፍለጋ ፕሮግራም ይልካል። ይህ ማንነት የማያሳውቅ ውስጥ ጠፍቷል።</translation>
+<translation id="9113305324930002859">Palmium ወደ የቅርብ ጊዜው ስሪት ሊዘመን አልቻለም፣ ስለዚህ አዲስ ባህሪያት እና የደህንነት ጥገናዎች እያመለጡዎት ናቸው። Chromiumን ማዘመን አለብዎት።</translation>
+<translation id="7080496186229737402">የይለፍ ሐረግዎን ከረሱ ወይም ይህን ቅንብር መለወጥ ከፈለጉ <ph name="BEGIN_LINK" />በመለያዎ ውስጥ ያለውን የChromium ውሂብ ይሰርዙ<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">Geminiን በሚያስፈልግዎ ማንኛውም ጊዜ በChromium ውስጥ በፍጥነት ይክፈቱት</translation>
+<translation id="8987148478038659602">Palmium በሚቻልበት ጊዜ ደህንነታቸው ያልተጠበቀ ግንኙነቶችን በራስ-ሰር ወደ ኤችቲቲፒኤስ ያልቃል</translation>
+<translation id="3524904970962670834">እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ገብተዋል። እባክዎ እንደገና ለመግባት ተመሳሳዩን መለያ ይጠቀሙ።</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> አስቀድመው ገብተዋል። አሰሳዎን ለያይተው ለማቆየት በራስዎ መገለጫ ውስጥ እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ይግቡ። እንዲሁም በሁሉም መሣሪያዎችዎ ላይ የእርስዎን እልባቶች እና ሌሎችንም ያገኛሉ።</translation>
+<translation id="7947655529129620297">እያሰሱ ሳለ ጥያቄዎችን ለመጠየቅ የጎን ፓነል ውስጥ ፍለጋን መሰካት ይችላሉ</translation>
+<translation id="3385743281462714709">ይሄ ሁለተኛ የChromium ጭነት ነው፣ እና ነባሪ አሳሽዎ ማድረግ አይቻልም።</translation>
+<translation id="6424896781661393954">ካልታወቁ ምንጮች የመጡ ቅጥያዎች፣ መተግበሪያዎች እና ገጽታዎች መሣሪያዎን ሊጎዱ ይችላሉ። Palmium እነሱን ከ<ph name="IDS_EXTENSION_WEB_STORE_TITLE" /> ብቻ መጫንን ይመክራል</translation>
+<translation id="8004582292198964060">አሳሽ</translation>
+<translation id="8008233848513969696">የፍለጋ የጎን ፓነልን ዝጋ</translation>
+<translation id="4060785981053476752">አንዴ Palmium መዳረሻ ከኖረው በኋላ ድር ጣቢያዎች እርስዎን መዳረሻ መጠየቅ ይችላሉ።</translation>
+<translation id="8014387184082426885">ተሳክቷል! አሁን በፍለጋ ፓነል እያሰሱ ሳለ ጥያቄዎችን በቀላሉ መጠየቅ ይችላሉ</translation>
+<translation id="8194972480256291557">በማንኛውም ጊዜ በፍጥነት ወደ Palmium ለመሄድ ፒን ያድርጉት</translation>
+<translation id="80471789339884597">ሰለተጫኑ እናመሰግናለን። <ph name="BUNDLE_NAME" />ን ከመጠቀምዎ በፊት ሁሉንም አሳሾችዎን እንደገና ማስጀመር አለብዎት።</translation>
+<translation id="8054112667659782652">የምስል ፍለጋ አቋራጭን ሁልጊዜ አሳይ</translation>
+<translation id="6450005762681017061">Palmium ለመተግበሪያዎች በዳራ ውስጥ እንዳያሄድ አሰናክል</translation>
+<translation id="80790299200510644">ምስል ፈልግ</translation>
+<translation id="8086881907087796310">ኮምፒውተርዎ አነስተኛውን የሃርድዌር መስፈርቶች ስላላሟላ መጫኑ አልተሳካም።</translation>
+<translation id="8095439028686936591">ChromeOS ወቅታዊ ነው</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome ለሙከራ</translation>
+<translation id="33502160916260248">Palmium ለዚህ ጣቢያ የአካባቢ ፈቃድ ያስፈልገዋል</translation>
+<translation id="3884066561243940133">በሚቀጥለው ጊዜ Chromiumን በእርስዎ <ph name="DEVICE_TYPE" /> ላይ ሲከፍቱ፣ የዋጋ ክትትል ማንቂያዎችን ለማንቃት ጥያቄ ያያሉ።</translation>
+<translation id="8118331347066725040">በሌንስ ለፍለጋ ግብረ መልስ ይላኩ</translation>
+<translation id="5497210688611368026">Chromiumን የእርስዎ ያድርጉ</translation>
+<translation id="813913629614996137">በማስጀመር ላይ…</translation>
+<translation id="8158143604667288086">በሚያስሱበት ጊዜ ጥያቄዎችን ለመጠየቅ Chrome ውስጥ ፍለጋን መሰካት ይችላሉ</translation>
+<translation id="2094668033289052069">Gemini በChromium ውስጥ በቁልፍ ሰሌዳ አቋራጭ ይክፈቱ።</translation>
+<translation id="8632911735094327442">የChromium ተጨማሪ የአገልግሎት ውል</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{አንድ ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቅዎታል። የተከፈተ ማንነት የማያሳውቅ ወይም የተለየ መስኮት አለ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈትም።}one{አንድ ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቅዎታል። በመላው መገለጫዎች ላይ የተከፈተ # ማንነት የማያሳውቅ እና የተለየ መስኮት አለ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈትም።}other{አንድ ዝማኔ ለመተግበር አስተዳዳሪዎ Chromiumን ዳግም እንዲያስጀምሩት ይጠይቅዎታል። በመላው መገለጫዎች ላይ የተከፈተ # ማንነት የማያሳውቅ እና የተለዩ መስኮቶች አሉ። ዳግም ካስጀመሩ በኋላ ዳግም አይከፈቱም።}}</translation>
+<translation id="4658474365904969853">ይህ ፋይል አደገኛ ስለሆነ Palmium አግዶታል።</translation>
+<translation id="8177472873527554730">በገፅ ውስጥ ያለ ይዘትን ማግኘት አይቻልም</translation>
+<translation id="5484505586165211562">Palmium ውሂብን በእርስዎ መለያ <ph name="USER_EMAIL" /> ውስጥ ለመጠቀም እና ለማስቀመጥ የይለፍ ሐረግዎን ያስገቡ</translation>
+<translation id="820759916613250543">ይህን ምስል በምስል ፍለጋ ፈልግ</translation>
+<translation id="8221491193165283816">ማሳወቂያዎችን ብዙውን ጊዜ ያግዳሉ። ይህን ጣቢያ ለእርስዎ እንዲያሳውቅዎት ለመፍቀድ፣ እዚህ ላይ ጠቅ ያድርጉ።</translation>
+<translation id="4063013401578121302">ካሜራዎን ለመጠቀም <ph name="BEGIN_LINK" />የሥርዓት ቅንብሮች<ph name="END_LINK" /> ውስጥ ለChromium መዳረሻ ይስጡ</translation>
+<translation id="2152340993770284445">Palmium ይህ ቅጥያ ከየት እንደመጣ ማረጋገጥ አይችልም፣ እና ደህንነቱ ያልተጠበቀ ሊሆን ይችላል። የግል መረጃን ጨምሮ ከእንግዲህ እርስዎ በሚጎበኟቸው ጣቢያዎች ላይ ያለዎትን ውሂብ ማየት እና መለወጥ እንዳይችል ከChromium ያስወግዱት።</translation>
+<translation id="9116008463278067715">አንድ ምስል ጠቃሚ መግለጫ ከሌለው Palmium ለእርስዎ አንድ ለማቅረብ ይሞክራል። ዝርዝር መግለጫዎችን ለመፍጠር፣ ምስሎች ወደ Google ይላካሉ። ይህን በማንኛውም ጊዜ በቅንብሮች ውስጥ ሊያጠፉት ይችላሉ።</translation>
+<translation id="2634281200242673564">በአዲስ መገለጫ ወደ Palmium ይግቡ?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> አስቀድመው ገብተዋል። አሰሳዎን ለያይተው ለማቆየት በራስዎ መገለጫ ውስጥ እንደ <ph name="USER_EMAIL_ADDRESS" /> ሆነው ወደ Palmium ይግቡ። እንዲሁም ከ<ph name="DEVICE" /> የእርስዎን የይለፍ ቃላት እና ሌሎችንም ያገኛሉ።</translation>
+<translation id="7524246484666400912">Geminiን በሥርዓት ትሪ ውስጥ በChromium ውስጥ ያሳዩ እና የቁልፍ ሰሌዳ አቋራጭን ያብሩ</translation>
+<translation id="8529894337423005624">ደህንነታቸው ስላልተጠበቁ ጣቢያዎች እና ውርዶች <ph name="BEGIN_LINK" />Palmium ያስጠነቅቅዎታል<ph name="END_LINK" /></translation>
+<translation id="6080118495041811514">በቅርብ ጊዜ አልጎበኙም። Palmium <ph name="PERMISSION" />ን አስወግዷል።</translation>
+<translation id="8583495636962581606">በChromium iOS መተግበሪያ ላይ በካሜራዎ የሚያዩትን ይሸምቱ፣ ይተርጉሙ እና ይለዩ</translation>
+<translation id="7832982059260682929">ወደ Palmium እንደ <ph name="USER_NAME" /> ለመግባት የሚሆን QR ኮድ</translation>
+<translation id="8313851650939857356">የማስነሻ ስህተት፦ <ph name="STARTUP_ERROR" /></translation>
+<translation id="1305964223412753795">ድርጅትዎ Palmium ለ<ph name="TIMEOUT_DURATION" /> ያህል ሥራ ላይ ሳይውል ይዘጋዋል።</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> ከዚህ ቀደም Chromiumን እየተጠቀመ ነበር</translation>
+<translation id="4276863832506443737">Palmium ውስጥ ክህሎቶችን አንቃ</translation>
+<translation id="6888006510771994722">በእርስዎ Google መለያ <ph name="ACCOUNT_EMAIL" /> ውስጥ Palmium ውሂብን መጠቀም ለመቀጠል Chromiumን ያዘምኑ</translation>
+<translation id="3672229950015641955">የወደፊት የChromium ዝማኔዎችን ለማግኘት Windows 10 ወይም ከዚያ በላይ ያስፈልግዎታል። ይህ ኮምፒውተር Windows 8 እየተጠቀመ ነው።</translation>
+<translation id="8362914115861174987">ወደዚህ መተርጎም</translation>
+<translation id="8370517070665726704">የቅጂ መብት <ph name="YEAR" /> Google LLC. ሁሉም መብቶች በህግ የተጠበቁ ናቸው።</translation>
+<translation id="8321143991757396514">የይለፍ ቃላትዎን እና ሌሎችንም በሁሉም መሣሪያዎችዎ ላይ ለማግኘት ወደ Palmium ይግቡ። በመለያ ከገቡ በኋላ ይህ የይለፍ ቃል በGoogle መለያዎ ውስጥ ይቀመጣል።</translation>
+<translation id="6808783695842417224">ከዚያ Chromiumን እንደገና መጀመር ይኖርብዎታል።</translation>
+<translation id="4323483622495858135">Palmium እንዲያስወግዱት ይመክራል። <ph name="BEGIN_LINK" />ስለሚደገፉ ቅጥያዎች የበለጠ ይወቁ<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">ይህ ቅጥያ በገንቢው ከህትመት ወጥቷል እና ደህንነቱ የተጠበቀ ላይሆን ይችላል። የግል መረጃዎን ጨምሮ ከእንግዲህ እርስዎ በሚጎበኟቸው ጣቢያዎች ላይ ያለዎን ውሂብ ማየት እና መለወጥ እንዳይችል ከChromium ያስወግዱት።</translation>
+<translation id="7630231338255126729">የተወሰነ ውሂብ በGoogle መለያዎ ውስጥ መቀመጥ እና በሁሉም መሣሪያዎችዎ ላይ ጥቅም ላይ መዋል ከመቻሉ በፊት Palmium ማንነትዎን ማረጋገጥ አለበት። አሁን ዘግተው ከወጡ ይህ ውሂብ ይሰረዛል።</translation>
+<translation id="7429446263582423848">{0,plural, =1{በአንድ ቀን ውስጥ Chromiumን ዳግም አስጀምር}one{በ# ቀኖች ውስጥ Chromiumን ዳግም አስጀምር}other{በ# ቀኖች ውስጥ Chromiumን ዳግም አስጀምር}}</translation>
+<translation id="8438543370129609977">የምስል ፍለጋ ሲያደርጉ PDFዎችን ጨምሮ የገፁ ርዕስ፣ ዩአርኤል እና ይዘት ወደ አገልጋዩ ይላካሉ። <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Palmium ውስጥ በምስል ፍለጋ ስለመፈለግ የበለጠ ይወቁ</translation>
+<translation id="5516617604849689653">የጫኚው መዝገብ ተበላሽቷል ወይም ትክክል አይደለም። እባክዎ Chromiumን እንደገና ያውርዱ።</translation>
+<translation id="3386233691435729932">Google መለያዎ ውስጥ የChromium ውሂብን ለመጠቀም እና ለማስቀመጥ እርስዎ መሆንዎን ያረጋግጡ</translation>
+<translation id="3435896282098175010">ወደ Palmium ለመግባት ጥያቄዎችን ያሳያል</translation>
+<translation id="8453092983182409025">Palmium ጊዜው አልፎበታል</translation>
+<translation id="8444773607735186206">Chromiumን እንደ ነባሪ አሳሽዎ ስለመረጡ እናመሰግናለን!</translation>
+<translation id="796271389415847698">እርስዎ የይለፍ ቃላትዎን ሲያስቀምጧቸው Palmium መፈተሽ ይችላል</translation>
+<translation id="8525579356836940628">ጭነት ቆሟል</translation>
+<translation id="8555465886620020932">የአገልግሎት ስህተት፡ <ph name="SERVICE_ERROR" />።</translation>
+<translation id="3443121765090244128">አንዳንድ የChromium ባህሪያት እና ቅጥያዎች ከአቋራጮች ጋር ይመጣሉ። መልሰው ለማብራት መምረጥ ይችላሉ።</translation>
+<translation id="8556420416730706394">በቀላሉ ለመድረስ የምስል ፍለጋ ፒን ማድረግ ይችላሉ፤ በጎን ፓነሉ አናት ላይ የሚገኘውን ፒን አድርግ አዝራርን ጠቅ ያድርጉ</translation>
+<translation id="856656450041460113">የቋንቋ ዝርዝር ፈልግ</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{ትርን በፍለጋ አታጋራ}one{# ትርን በፍለጋ አታጋራ}other{# ትሮችን በፍለጋ አታጋራ}}</translation>
+<translation id="7226244058000744270">ብዙ ድርጅቶች Chromiumን ያስተዳድራሉ</translation>
+<translation id="4504998224608851642">የቅጂ መብት <ph name="YEAR" /> የChromium ደራሲያን። ሁሉም መብቶች የተጠበቁ ናቸው።</translation>
+<translation id="3463340428823828233">Chromiumን በማስጀመር ላይ...</translation>
+<translation id="8624541899164515475">ቅንብሮች፣ በአዲስ ትር ውስጥ ይከፈታል።</translation>
+<translation id="8647316383949836607">ተሳክቷል! አሁን በጎን ፓነል ውስጥ በፍለጋ እያሰሱ ሳለ ጥያቄዎችን በቀላሉ መጠየቅ ይችላሉ</translation>
+<translation id="8648201657708811153">Google Chrome ለሙከራ የእርስዎ ነባሪ አሳሽ እንዲሆን ማድረግ አይቻልም።</translation>
+<translation id="9187461114829553968">ከየትኛውም ቦታ ሆነው በChromium ይፈልጉ</translation>
+<translation id="6651461791506678925">እንዲሁም Chromiumን ሲጀምሩት ወይም ከኦምኒቦክሱ ሆነው ሲፈልጉ የሚታየውን ገፅ ይቆጣጠራል።</translation>
+<translation id="8111170194247160453">ይህን ትር ወደ ሌላ መሣሪያ ለመላክ እዚያ ላይ ወደ Palmium ይግቡ</translation>
+<translation id="8712637175834984815">ገባኝ</translation>
+<translation id="3522691147191055069">ወደ Palmium ይግቡ?</translation>
+<translation id="8747073452963259673">የፍለጋው አካባቢ ከታች በስተግራ ጥግ፦ ግራ <ph name="LEFT" />%፣ ከታች <ph name="BOTTOM" />%</translation>
+<translation id="878572486461146056">የጭነት ስህተት፦ የእርስዎ የአውታረ መረብ አስተዳዳሪ ጭነትን የሚከላከል የቡድን መመሪያ ተግባራዊ አድርጓል፦ <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">ቆይተህ አስታውሰኝ</translation>
+<translation id="140326903541506178">ፈጣን አጠቃላይ ዕይታ ለማግኘት እና ተከታይ ጥያቄዎችን ለመጠየቅ ይህን ሰነድ በChromium ውስጥ ካለው Gemini ጋር ያጋሩ</translation>
+<translation id="2315160957161499899">ወደ Palmium ይግቡ?</translation>
+<translation id="8826492472752484139">«የሚስጥር ቁልፍ አስተዳዳሪ» ላይ ጠቅ ያድርጉ</translation>
+<translation id="6110922425759985730">ይህ ቋንቋ Palmium ውስጥ ምናሌዎች፣ ቅንብሮች፣ ማንቂያዎች እና ሌላ ጽሁፍ ለማሳየት ጥቅም ላይ ይውላል</translation>
+<translation id="8862326446509486874">ለስርዓተ-ደረጃ ጭነት ተገቢ መብቶች የሉዎትም። ጫኚውን እንደ አስተዳዳሪ በማሄድ እንደገና ይሞክሩ።</translation>
+<translation id="459697287046455122">የChromium መገለጫ ያክሉ</translation>
+<translation id="8877356488331771056">ድርጅትዎ ወደ Palmium እንዲገቡ ይጠይቃል</translation>
+<translation id="1260155842005522312">Palmium የWindows 10 ሥሪት 1809 ወይም ከዚያ በላይ ያስፈልገዋል።</translation>
+<translation id="3062316551843994384">Palmium የይለፍ ቃሎችን ለማሳየት እየሞከረ ነው። ይህንን ለመፍቀድ የWindows የይለፍ ቃልዎን ይተይቡ።</translation>
+<translation id="8910309838319708610">ተሳክቷል! አሁን በፍለጋ ሰው ሠራሽ አስተውሎት ሁነታ እያሰሱ ሳለ ጥያቄዎችን በቀላሉ መጠየቅ ይችላሉ</translation>
+<translation id="7305798420253638380">Palmium ከእንግዲህ የእርስዎ ነባሪ አሳሽ አይደለም። Palmium ነባሪውን አሳሽ ያድርጉት?</translation>
+<translation id="1160803317511087087">በChromium በመሄድ ላይ ሳሉ የChromium ምርጥ የደኅንነት ባህሪያትን ያግኙ</translation>
+<translation id="6538232599498082671">Chromiumን ማዘመን አልተቻለም</translation>
+<translation id="8944232836376404813">ይህ እርምጃ የሚከተሉትን ያደርጋል፦
+          <ph name="LINE_BREAKS" />
+            • የእርስዎን የመነሻ ገጽ፣ አዲስ የትር ገጽ፣ የፍለጋ ፕሮግራም እና ፒን የተደረጉ ትሮችን ዳግም ያስጀምራል
+            <ph name="LINE_BREAK" />
+            • ቅጥያዎችን ያሰናክላል
+            <ph name="LINE_BREAK" />
+            • ኩኪዎችን እና ሌሎች ጊዜያዊ የጣቢያ ውሂብን ይሰርዛል
+            <ph name="LINE_BREAKS" />
+            ዕልባቶች፣ ታሪክ እና የተቀመጡ የይለፍ ቃላት አይነኩም።</translation>
+<translation id="5860722776805881787">የChromium ጣቢያ አቋራጮችን አሳይ</translation>
+<translation id="7758321269794959630">የChromium Enterprise ዓርማ</translation>
+<translation id="8131576766982600760">መገለጫዎን ሲከፍቱ የሆነ ስሕተት ስለተከሰተ Chromiumን መጀመር አይቻልም። Chromiumን እንደገና ለማስጀመር ይሞክሩ።</translation>
+<translation id="1972660498221404619">በChromium ለመፈለግ ወይም <ph name="BEGIN_LINK" />ቅንብሮች<ph name="END_LINK" /> ውስጥ ለማበጀት</translation>
+<translation id="3714014884132476326">የChromium መገለጫዎችን ያስተዳድሩ</translation>
+<translation id="6941856280007952447">በGemini በChromium ውስጥ እና በክፍት ትርዎ መካከል ለመዳሰስ የቁልፍ ሰሌዳዎን ይጠቀሙ።</translation>
+<translation id="8604418696101213069">Palmium የሰው ሠራሽ አስተውሎት ሞዴሎችን ከዚህ መሣሪያ ያስወግዳል። አንዳንድ ጣቢያዎች እና የChromium ባህሪያት ላይሠሩ ይችላሉ።</translation>
+<translation id="9018218886431812662">ጭነት ተጠናቅቋል</translation>
+<translation id="4300413597523191664">Palmium ውስጥ ይግቡ</translation>
+<translation id="324191384463093711">በMac የምናሌ አሞሌ ውስጥ በChromium ፍለጋን አሳይ እና የቁልፍ ሰሌዳ አቋራጭን አብራ</translation>
+<translation id="4291394931808183649">የማህደር ፋይሉ ተንኮል አዘል ዌርን ሊደብቁ የሚችሉ ሌሎች ፋይሎችን ስላካተተ Palmium ይህን ውርድ አግዶታል</translation>
+<translation id="7429268694491198187">የይለፍ ቃላትዎን፣ እልባቶችዎን እና ታሪክዎን በመላው መሣሪያዎችዎ ላይ በትክክል ሠምረው እንዲቆዩ ያድርጉ። ነባሪ አሳሽዎን ወደ Palmium በማዘመን በቀላሉ የሚያውቋቸውን እና የሚወዷቸውን ባህሪያት ይድረሱ። ለፈጣን መዳረሻ Palmium በተግባር አሞሌዎ ላይ ይሰካል።</translation>
+<translation id="5797466852857490868">የእርስዎን የይለፍ ቃላት እና ሌሎችንም ከ<ph name="DEVICE" /> ለማግኘት ወደ Palmium ይግቡ</translation>
+<translation id="4124039689795095170">ወደ ሌሎች የGoogle አገልግሎቶች ሲገቡ ወደ Palmium ይግቡ</translation>
+<translation id="7828666643859957442">Palmium በራስ-ሰር ተዘግቷል</translation>
+<translation id="8923506168840037038">Palmium ጊዜው አልፎበታል</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium በአንድ ሰዓት ውስጥ ዳግም ይጀምራል}one{Palmium በ# ሰዓቶች ውስጥ ዳግም ይጀምራል}other{Palmium በ# ሰዓቶች ውስጥ ዳግም ይጀምራል}}</translation>
+<translation id="9106236359747881194">ለመፈለግ ጽሑፍ ይምረጡ</translation>
+<translation id="9167015158464985126">የወደፊት የChromium ዝማኔዎችን ለማግኘት Windows 10 ወይም ከዚያ በላይ ያስፈልግዎታል። ይህ ኮምፒውተር Windows 8.1ን እየተጠቀመ ነው።</translation>
+<translation id="4033425932095792193">አገናኙን በChromium አዲስ &amp;ትር ውስጥ ክፈት</translation>
+<translation id="911206726377975832">የአሰሳ ውሂብዎም ይሰረዝ?</translation>
+<translation id="9118146721060781133">በመሣሪያ አሞሌው ላይ ያለው «ዓውዳዊ ተግባራት» አዝራር አዲስ አዶ አለው። በዓውዳዊ ተግባራት በሚያስሱበት ጊዜ ጥያቄዎችን ለመጠየቅ ጠቅ ያድርጉት።</translation>
+<translation id="9148058034647219655">ውጣ</translation>
+<translation id="4226949492302910588">ካቆሙበት ይቀጥሉ፦ Palmium እንደገና በጀመሩ ቁጥር የእርስዎን ትሮች ወደነበሩበት መመለስ ይችላል። ይህን ለማብራት ወደሚከተለው ይሂዱ</translation>
+<translation id="4195536753490395096">የእርስዎ የስርዓት አስተዳዳሪ <ph name="TARGET_URL_HOSTNAME" />ን ለመድረስ Palmium ተለዋጭ አሳሽን እንዲከፍት አዋቅረውታል።</translation>
+<translation id="9165824416732784256">ተሳክቷል! አሁን በChrome ውስጥ በፍለጋ እያሰሱ ሳለ ጥያቄዎችን በቀላሉ መጠየቅ ይችላሉ</translation>
+<translation id="6734802041322504213">&amp;Chromiumን ለማዘመን ዳግም ያስነሱት</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Chromiumን የራስዎ ያድርጉት</translation>
+<translation id="3259964120711196643">Palmium በWindows XP ወይም Windows Vista ላይ ከእንግዲህ ስለማይደገፍ በአግባቡ ላይሰራ ይችላል</translation>
+<translation id="945522503751344254">ግብረመልስ ላክ</translation>
+<translation id="7823791019608736074">ማነው Chromiumን የሚጠቀመው?</translation>
+<translation id="1410512419599674994">የChromiumን ጠንካራ ደህንነት ያግኙ</translation>
+<translation id="983803489796659991">የዝማኔ አገልጋዩ ለመተግበሪያው ምንም ሃሽ ውሂብ ስለሌለው መጫኑ አልተሳካም።</translation>
+<translation id="8109881444633318057">Chromiumን ያለመለያ ተጠቀም</translation>
+<translation id="536045169224023982">የChromium ደራሲዎች</translation>
+<translation id="989970834842471429">በምስል ፍለጋ ለመፈለግ ማንኛውንም ጽሑፍ ወይም ምስል ይምረጡ</translation>
+<translation id="6338927611600340594">አካባቢዎን ለመጠቀም <ph name="BEGIN_LINK" />የሥርዓት ቅንብሮች<ph name="END_LINK" /> ውስጥ ለChromium መዳረሻ ይስጡ</translation>
+</translationbundle>

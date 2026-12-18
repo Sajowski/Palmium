@@ -1,0 +1,51 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="az">
+<translation id="130631256467250065">Dəyişiklikləriniz cihazınızı işə salandan sonra qüvvəyə minəcək.</translation>
+<translation id="5866853865299794537">Palmium ipucusu: Parolları yadda saxlayın</translation>
+<translation id="8728644861134493146">Palmium menyusuna &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          keçin və konfiqurasiyanızın "proksi yoxdur" və ya "birbaşa" olaraq ayarlandığına əmin olun.</translation>
+<translation id="5090471771983986661">Xəta hesabatı Palmium'da əlçatan deyil.</translation>
+<translation id="6433641439080871078">Təhlükəsiz Palmium səhifəsinə baxırsınız</translation>
+<translation id="3411556616828698986">Palmium ödəniş metodlarını doldurmaq üçün ayarlara dəyişiklik etməyə çalışır.</translation>
+<translation id="5691779683018644365">Palmium loqo</translation>
+<translation id="5338717964701147409">Palmium ipucusu: Qabaqcıl Güvənli Baxış</translation>
+<translation id="8288191178049265036">Palmium ödəniş metodlarını redaktə etməyə çalışır.</translation>
+<translation id="3949281740780501811">Palmium <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> açıq mənbə layihəsi və digər <ph name="BEGIN_LINK_OSS" />açıq mənbə proqram təminatları tərəfindən<ph name="END_LINK_OSS" /> əlçatan edilib.</translation>
+<translation id="6335021983138186734">Bu səhifə Palmium tərəfindən bloklanıb</translation>
+<translation id="9108320486734883830">Palmium'a qoruyucu divar və ya antivirus ayarlarınızda şəbəkəyə daxil olmağa imkan verin.</translation>
+<translation id="4949828774841497663">Tətbiqlər &gt; Sistem Ayarları &gt; Şəbəkə bölməsinə keçin,
+          aktiv şəbəkə keçin, Detallar... düyməsinə klikləyin və seçilmiş ola biləcək bütün proksilərin
+          seçimini silin.</translation>
+<translation id="7711700899042200193">Xatırlatma: Palmium-un ən yaxşı təhlükəsizlik funksiyaları cibinizdədir</translation>
+<translation id="4824964725235646846">Palmium menyusu &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          Şəbəkə və internet &gt; Proksi
+          bölməsinə keçin və "Ayarları avtomatik aşkarlayın" seçimini silin.</translation>
+<translation id="6266202460376462729">Bu səhifələr Palmium developerləri tərəfindən istifadə üçün nəzərdə tutulub və aktiv şəkildə saxlanıla və ya sınaqdan keçirilə bilməz. Aktivləşdirmək üçün <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" /> ünvanına keçin, sazlama səhifələrini aktivləşdirmək üçün düyməni basın və sonra yenidən bu səhifəyə keçin.</translation>
+<translation id="682387559912217736">Palmium, həmçinin <ph name="BEGIN_LINK_OSS" />digər açıq mənbə proqram təminatı<ph name="END_LINK_OSS" /> olmadan mümkün olmazdı.</translation>
+<translation id="2918186562541064499">Dəyişiklikləriniz gələn dəfə Palmium'u başlatdıqda qüvvəyə minəcək.</translation>
+<translation id="3296050609057494916">Palmium birləşməyə davam etmək üçün Bluetooth'a giriş tələb edir. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">İstənilən vaxt, istənilən yerdə Palmium-un təhlükəsizlik imkanlarından yararlanmaq üçün Palmium tətbiqindən istifadə edin</translation>
+<translation id="4112527199693317738">Palmium <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> açıq mənbə layihəsi olmadan mümkün olmazdı.</translation>
+<translation id="1958474597699735452">Buraya keçin:
+          Palmium menyusu &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="ADVANCED_TITLE" />
+          və "<ph name="NO_PREFETCH_DESCRIPTION" />" üzərindən seçimi qaldırın.
+Əgər problem bununla həll olmursa, bu variantı qabaqcıl performans üçün seçməyi tövsiyə edirik.</translation>
+<translation id="8597726643333341451">Təhlükəsiz Sınaq üçün Chrome səhifəsinə baxırsınız</translation>
+<translation id="2236459624890609252">Palmium düzgün qapadılmadı.</translation>
+<translation id="504289644307469760">Palmium ipucusu: Linza ilə axtarın</translation>
+</translationbundle>

@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="fil">
+<translation id="130631256467250065">Magkakabisa ang iyong mga pagbabago sa susunod na i-restart ang iyong device.</translation>
+<translation id="5866853865299794537">Tip sa Palmium: Mag-save ng Mga Password</translation>
+<translation id="8728644861134493146">Pumunta sa
+          menu ng Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          at tiyaking nakatakda sa "walang proxy" o "direkta" ang iyong configuration.</translation>
+<translation id="5090471771983986661">Hindi available ang pag-uulat ng crash sa Palmium.</translation>
+<translation id="6433641439080871078">Isang ligtas na page ng Palmium ang tinitingnan mo</translation>
+<translation id="3411556616828698986">Sinusubukan ng Palmium na baguhin ang mga setting para sa paglalagay ng mga paraan ng pagbabayad.</translation>
+<translation id="5691779683018644365">Logo ng Palmium</translation>
+<translation id="5338717964701147409">Tip sa Palmium: Pinahusay na Ligtas na Pag-browse</translation>
+<translation id="8288191178049265036">Sinusubukan ng Palmium na i-edit ang mga paraan ng pagbabayad.</translation>
+<translation id="3949281740780501811">Nagiging posible ang Palmium sa pamamagitan ng proyekto sa open source ng <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> at iba pang <ph name="BEGIN_LINK_OSS" />open source na software<ph name="END_LINK_OSS" />.</translation>
+<translation id="6335021983138186734">Na-block ng Palmium ang page na ito</translation>
+<translation id="9108320486734883830">Pahintulutan ang Palmium na i-access ang network sa
+          mga setting ng iyong firewall o antivirus.</translation>
+<translation id="4949828774841497663">Pumunta sa Applications &gt; System Settings &gt; Network, piliin ang
+          aktibong network, i-click ang button na Details... at i-deselect ang anumang proxy
+          na posibleng napili.</translation>
+<translation id="7711700899042200193">Paalala: Pinakamahuhusay na pangkaligtasang feature ng Palmium na madadala mo kahit saan</translation>
+<translation id="4824964725235646846">Pumunta sa
+          menu ng Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          Network at internet &gt; Proxy
+          at i-deselect ang "Awtomatikong mag-detect ng mga setting."</translation>
+<translation id="6266202460376462729">Nakalaan ang mga page na ito para sa paggamit ng mga developer ng Palmium, at posibleng hindi ito aktibong pinapanatili o sinusubukan. Para i-enable ang mga ito, mag-navigate papunta sa <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, i-click ang button para i-enable ang mga page sa pag-debug, at pagkatapos ay mag-navigate ulit papunta sa page na ito.</translation>
+<translation id="682387559912217736">Nagiging posible rin ang Palmium sa pamamagitan ng iba pang <ph name="BEGIN_LINK_OSS" />open source na software<ph name="END_LINK_OSS" />.</translation>
+<translation id="2918186562541064499">Magkakabisa ang iyong mga pagbabago sa susunod na ilunsad mong muli ang Palmium.</translation>
+<translation id="3296050609057494916">Nangangailangan ang Palmium ng access sa Bluetooth para magpatuloy sa 
+ pagpapares. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Gamitin ang Palmium app para dalhin ang kaligtasan ng Palmium on the go</translation>
+<translation id="4112527199693317738">Nagiging posible ang Palmium sa pamamagitan ng <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> open source project.</translation>
+<translation id="1958474597699735452">Pumunta
+          sa menu ng Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="ADVANCED_TITLE" />
+          at alisin sa pagkakapili ang "<ph name="NO_PREFETCH_DESCRIPTION" />."
+          Kung hindi nito malulutas ang isyu, inirerekomenda naming piliing muli ang opsyong ito
+          para sa pinahusay na pagganap.</translation>
+<translation id="8597726643333341451">Isang secure na page ng Chrome na Pang-test ang tinitingnan mo</translation>
+<translation id="2236459624890609252">Hindi nag-shut down nang tama ang Palmium.</translation>
+<translation id="504289644307469760">Tip sa Palmium: Maghanap Gamit ang Lens</translation>
+</translationbundle>

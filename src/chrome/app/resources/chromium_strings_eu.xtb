@@ -1,0 +1,824 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="eu">
+<translation id="1006344083777662909">Fitxa hau Bilaketa zerbitzuarekin partekatzen ari zara</translation>
+<translation id="1026101648481255140">Berrekin instalazioari</translation>
+<translation id="1029669172902658969">&amp;Chromium OS eguneratzeko, exekuta ezazu berriro</translation>
+<translation id="1212342684164393946">Luzapen hau berrikustea gomendatzen dizu Palmium-ek</translation>
+<translation id="30572319798677473">Webgune batek orriko estekak modu pribatuan aurrez kargatzeko eskatzen duenean, Palmium-ek Google-ren zerbitzariak erabiltzen ditu. Horrela, zure identitatea ezkutatzen zaio aurrez kargatutako webguneari, baina Google-k aurrez kargatu diren webguneak hautematen ditu.</translation>
+<translation id="1065672644894730302">Ezin dira zure hobespenak irakurri.
+
+Eginbide batzuk agian dira erabilgarri egongo eta hobespenei egindako aldaketak ez dira aldatuko.</translation>
+<translation id="8862444232193894917">Zure gurasoak "Webguneen, aplikazioen eta luzapenen baimenak" desaktibatu du Palmium-en</translation>
+<translation id="3335204906557594186">Palmium-ek sare lokalerako sarbidea behar du inguruko gailuak aurkitu eta erabiltzeko</translation>
+<translation id="2244894202325270176">Palmium-en eginbide edo luzapen zehatz bat bilatzeko, idatzi haren lasterbidea helbide-barran eta, ondoren, sakatu hautatutako tekla</translation>
+<translation id="5861852787073550258">Erakutsi Palmium-ekin bilatzeko aukera sistema-erretiluan eta aktibatu lasterbidea</translation>
+<translation id="3862332126513602992">Palmium-ek pasahitzak esportatu nahi ditu. Hori baimentzeko, idatzi Windows pasahitza.</translation>
+<translation id="112640046208448578">Identifikatu gauzak edo tokiak eta kopiatu edo itzuli testua. Irudi-bilaketa erabiltzen duzunean, orriaren pantaila-argazki bat bidaltzen da zerbitzarira. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Pasahitzak datuen isilpekotasunaren urratzeen eta beste segurtasun-arazoen aurka babestuta dauden egiaztatzeko, <ph name="BEGIN_LINK" />hasi saioa Palmium-en<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Palmium berriro exekutatzeko eskatu dizu administratzaileak, eguneratzea aplikatzeko. Ezkutuko moduko edo modu isolatuko leiho bat dago irekita. Ez da berriro irekiko berriro exekutatu ondoren.}other{Palmium berriro exekutatzeko eskatu dizu administratzaileak, eguneratzea aplikatzeko. Ezkutuko moduko eta modu isolatuko # leiho daude irekita profiletan. Ez dira berriro irekiko berriro exekutatu ondoren.}}</translation>
+<translation id="730909258670031082">Sakatu Palmium-eko menua</translation>
+<translation id="1157985233335035034">Azkenaldian erabilitako hizkuntzak</translation>
+<translation id="1184145431117212167">Ezin izan da instalatu, Windows-en bertsio hau ez delako bateragarria.</translation>
+<translation id="1049718968647108359">Palmium arakatzaileari buruz</translation>
+<translation id="798942346149724070">Jaso prezioen jarraipenari buruzko alertak telefonoan Palmium bidez</translation>
+<translation id="1203500561924088507">Eskerrik asko instalatzeagatik. <ph name="BUNDLE_NAME" /> erabiltzeko, arakatzailea berrabiarazi behar duzu.</translation>
+<translation id="1208896746806402915">Ikono berria, lasterbide bera: saka ezazu arakatu bitartean alboko paneleko Bilaketa zerbitzuarekin galderak egiteko.</translation>
+<translation id="1232234696885483911">Irudi-bilaketa irekitzen duzunean, orriaren izena, URLa eta edukia (PDFak barne) zerbitzariari bidaliko zaizkio automatikoki. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Saioa hasita daukazunean, Google-ko kontuko pasahitzak eta beste erabil ditzakezu Palmium-en. Hori aldatzeko, joan "Zure kontua Palmium-en" atalera.</translation>
+<translation id="8666847504472159798">Erakutsi Palmium-eko Gemini Mac-eko menu-barran</translation>
+<translation id="7436873351472871881">Palmium-eko Gemini-n pantailaren zati bat hautatzeko, erabili lasterbidea.</translation>
+<translation id="4750865994508677323">Fitxa inaktibo zegoen bitartean, memorian tokia egin da Palmium-ek bizkor funtzionatzen jarrai dezan. Webgune hau inoiz ez inaktibo ezartzea aukera dezakezu.</translation>
+<translation id="7653218612663713903">Palmium-ek deskarga hau blokeatu du, fitxategia arriskutsua delako</translation>
+<translation id="6962919913588330171"><ph name="USER_EMAIL" /> kontuarekin Google-ren zerbitzuetan saioa hastean (adibidez, Gmail-en edo YouTube-n), Palmium-en ere automatikoki has dezakezu saioa kontu berarekin</translation>
+<translation id="1290883685122687410">Konfigurazio-errorea: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Tresna-barrako "Chrome-ko Bilaketa" botoiak ikono berri bat du. Saka ezazu arakatu bitartean Chrome-ko Bilaketa zerbitzuarekin galderak egiteko.</translation>
+<translation id="4146240425133989113">Konfiguratu Palmium-eko profil berria</translation>
+<translation id="7984507288819656954">Probatu Palmium-eko Gemini-rekin</translation>
+<translation id="3168013029572869169">Bluetooth bidezko gailuak arakatzeko, Bluetootha erabiltzeko baimena behar du Palmium-ek. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Hasi Palmium saioa telefonoan</translation>
+<translation id="1330562121671411446">Hauteman hizkuntza</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Eguneratzea aplikatzeko, Palmium berriro exekuta dezazun behar du Babes aurreratua ezarpenak. Ezkutuko moduko edo modu isolatuko leiho bat dago irekita. Ez da berriro irekiko berriro exekutatu ondoren.}other{Eguneratzea aplikatzeko, Palmium berriro exekuta dezazun behar du Babes aurreratua ezarpenak. Ezkutuko moduko eta modu isolatuko # leiho daude irekita profiletan. Ez dira berriro irekiko berriro exekutatu ondoren.}}</translation>
+<translation id="1345251407431278948">Ainguratu da! Tresna-barrako botoi berriaren bidez erabil dezakezu berriro irudi-bilaketa.</translation>
+<translation id="1383876407941801731">Bilaketa</translation>
+<translation id="141901961143729572">Partekatu burutazioak</translation>
+<translation id="5839584811397946618">Leihoa partekatzeko, eman pantaila grabatzeko baimena Palmium-i sistemaren ezarpenetan.</translation>
+<translation id="1478370723027452770">Lortu Chrome for Testing-en inguruko laguntza</translation>
+<translation id="3152048277597403385"><ph name="DEVICE" /> gailuan gordetako informazioa eta bestelako datuak eskuratzeko, hasi saioa Palmium-en</translation>
+<translation id="1497802159252041924">Instalazio-errorea: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Orri hau babestuta dago</translation>
+<translation id="8432550259098780043">Partekatu Palmium-eko fitxa bat</translation>
+<translation id="9156870081198575192">Hasi saioa Palmium-en</translation>
+<translation id="1547469039832541117">Nabarmendutako zeregina amaitzen du.</translation>
+<translation id="5948154267086811356">Ainguratu Palmium</translation>
+<translation id="1572572333538561328">Ireki berriro Bilaketa zerbitzuaren AA modua</translation>
+<translation id="2731484147516183917">Palmium-en segurtasun-tresnak</translation>
+<translation id="7163305647199462649">Palmium-ek Pasahitz-kudeatzailea zerbitzuan dauzkazun datuak ezabatu behar ditu. Horretarako baimena emateko, idatzi Windows-eko pasahitza.</translation>
+<translation id="4772778110901011756">Desaktibatuta dagoenean, Palmium-ek gailuko AAko ereduak kentzen ditu, eta ez ditu berriro deskargatuko. Baliteke webgune eta Palmium-en eginbide batzuek ez funtzionatzea.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Palmium berriro exekutatzea behar du administratzaileak, eguneratzea aplikatzeko}=1{Palmium berriro exekutatzea behar du administratzaileak, eguneratzea aplikatzeko. Ezkutuko moduko leihoa ez da berriro irekiko.}other{Palmium berriro exekutatzea behar du administratzaileak, eguneratzea aplikatzeko. Ezkutuko moduko # leihoak ez dira berriro irekiko.}}</translation>
+<translation id="7688435517613930121">Berrikusi pribatutasuna eta segurtasuna kontrolatzeko aukera garrantzitsuenak Palmium-en</translation>
+<translation id="1640672724030957280">Deskargatzen…</translation>
+<translation id="1648201623125974721">Ikono berria, lasterbide bera: sakatu ezazu arakatu bitartean testuinguruaren araberako zereginak erabilita galderak egiteko.</translation>
+<translation id="1665602916345474427"><ph name="USER_NAME" /> (<ph name="USER_EMAIL" />) gisa hasi duzu saioa. Kidetza bat duzu. Ireki kontuaren menua</translation>
+<translation id="5183984802863888534">Palmium erabili ahalko duzu mezu, dokumentu eta aplikazioetako estekak sakatzen dituzunean. Zereginen barran ere ainguratuko da.</translation>
+<translation id="1709772298389099340"><ph name="BROWSER_NAME" /> arakatzailerako gehiegizko baimenak ematen ditu.</translation>
+<translation id="1722488837206509557">Erabilgarri dauden gailuen artean hautatu ahal izango duzu, eta haietan edukia bistaratu.</translation>
+<translation id="8266804678239545063">Palmium-ek arakatze-datuak ezabatuko ditu laster</translation>
+<translation id="4554501844800217359">Palmium nabigazioetan HTTPS protokoloa ezartzen saiatuko da</translation>
+<translation id="453292708136003964">Garbitu dira Palmium datuak</translation>
+<translation id="4730990582465834381"><ph name="REMAINING_TIME" /> barru berrabiaraziko da Palmium</translation>
+<translation id="3858385707619405215">HTTPS erabilgarri ez dagoenean, Palmium-ek konexio ez-seguru bat erabiliko du abisatu gabe</translation>
+<translation id="4989543864136317270">Onartu Palmium atzeko planoan abiaraztea</translation>
+<translation id="553361173306834566">Edonoiz ken ditzakezu. Baliteke Palmium-ek haiek berriro deskargatzea automatikoki webgune edo eginbide batek behar dituenean.</translation>
+<translation id="7655694775332965131">Palmium zereginen barran ainguratzeko eta bizkor atzitzeko, sakatu <ph name="BEGIN_BOLD" />Bai<ph name="END_BOLD" /> Windows-en jakinarazpenean.</translation>
+<translation id="1961403768954973674">Instalatu berriro Palmium</translation>
+<translation id="3853505549439010128">Lortu Palmium-en segurtasun-eginbide onenak edonoiz eta edonon, telefonoan Palmium aplikazioa erabiliz</translation>
+<translation id="5335819824434191622">Palmium-ek <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> erabiltzaileak hasita dauka saioa jada. Arakatze-jarduerak bereizita edukitzeko, hasi saioa Palmium-en zeure profilarekin (<ph name="USER_EMAIL_ADDRESS" />). <ph name="DEVICE" /> gailuko luzapenak eta bestelako datuak ere eskuratuko dituzu.</translation>
+<translation id="1128914849514450689"><ph name="DEVICE_TYPE" /> gailuan Palmium irekitzen duzun hurrengo aldian, Google-ren Pasahitz-kudeatzailea erabiltzeko eskatuko zaizu.</translation>
+<translation id="8357731539021632185">Laster-marketan gordeta dauzkazun webguneetara beti itzuli ahal izateko, eskaneatu QR kodea telefonoaren kamerarekin Palmium-en saioa hasteko.</translation>
+<translation id="1838374766361614909">Garbitu bilaketa</translation>
+<translation id="7597825297141495181">Zure arakatze-datuak gailu honetatik soilik ezabatzeko, baina haiek Google-ko kontuan mantentzeko, <ph name="BEGIN_LINK" />amaitu saioa Palmium-en<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Deskargatu Palmium telefonoan, fitxa taldeak edonoiz eta edonon ireki edo sortu ahal izateko.</translation>
+<translation id="1858576284142106424">Itxi Bilaketa zerbitzuaren AA modua</translation>
+<translation id="1862852878885210965">Bilatu irudi-bilaketaren bidez</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> erabiltzaileak hasita dauka saioa jada. Arakatze-jarduerak bereizita edukitzeko, hasi saioa Palmium-en zeure profilarekin (<ph name="USER_EMAIL_ADDRESS" />). Gainera, <ph name="DEVICE" /> gailuko laster-markak eta bestelako elementuak lortuko dituzu.</translation>
+<translation id="1871615898038944731">Eguneratuta dago <ph name="DEVICE_TYPE" /> gailua</translation>
+<translation id="1880495786739455486">Alboko paneleko Bilaketa berriro ireki dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="1880677175115548835">Hautatu testua</translation>
+<translation id="188102464690227119">Tresna-barrako "alboko paneleko Bilaketa" botoiak ikono berri bat du. Saka ezazu arakatu bitartean alboko paneleko Bilaketa zerbitzuarekin galderak egiteko.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" />: fitxa hau Bilaketa zerbitzuarekin partekatzen ari zara</translation>
+<translation id="45725385048793062">Palmium-ek bateria aurrezten du atzeko planoko jarduerak eta ikusizko efektuak mugatuta (esaterako, gora eta behera modu leunean egiteko aukera eta bideoen irudi-abiadurak). <ph name="BEGIN_LINK" />Lortu energia-aurreztaileari buruzko informazio gehiago<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Palmium eguneratzeko zerbitzua</translation>
+<translation id="8461448267830941433">Palmium-ek ez du eranzuten. Berrabiarazi nahi duzu?</translation>
+<translation id="5238378406175795666">Palmium-en saioa hasteko eskatzen dizu zure erakundeak (<ph name="MANAGER" />)</translation>
+<translation id="193439633299369377">Eguneratzea aplikatzeko, berrabiarazi egin behar da Chromium OS.</translation>
+<translation id="4090789713002558959">Palmium-ek deskarga hau blokeatu du, fitxategi mota normalean deskargatzen ez delako eta agian arriskutsua delako</translation>
+<translation id="992271353824719123">Palmium-ek ezin du ezarri edo zehaztu arakatzaile lehenetsia</translation>
+<translation id="197326043290947695">Irudi-bilaketarekin era adimenduan arakatu</translation>
+<translation id="616294648674050398">Ikusi zergatik blokeatzen dituen Palmium-ek fitxategi batzuk, beste fitxa batean irekiko da</translation>
+<translation id="7438164279072543094">Palmium-en softwarea eguneratuta mantentzen du. Zerbitzu hau desgaitzen edo gelditzen bada, Palmium-en softwarea ez da eguneratuta mantenduko; beraz, agertzen diren segurtasun-ahultasunak ezin izango dira konpondu eta eginbideek agian ez dute funtzionatuko. Zerbitzu hau erabiltzen duen Palmium-en softwarerik ez badago, automatikoki desinstalatuko da.</translation>
+<translation id="2896659996514315043">Gailuko elementu bat ezabatuko da. Geroago datuak eskuratu nahi izanez gero, hasi saioa Palmium-en <ph name="USER_EMAIL" /> gisa.</translation>
+<translation id="2018879682492276940">Ezin izan da instalatu. Saiatu berriro.</translation>
+<translation id="2039417478970545937">Ezarpenak.</translation>
+<translation id="6690587196086001987">Aukeratu ea Palmium-eko historia kontuan hartu nahi duzun ala ez Google-ren zerbitzuak modu pertsonalizatuago batean erabiltzeko</translation>
+<translation id="908844380438849716">Palmium-en integratuta dago, pasahitz konplexuak sortzen, gordetzen eta automatikoki betetzen laguntzeko. Gehitu lasterbidea erraz atzitzeko.</translation>
+<translation id="7185146601191758335">Palmium-i itxura berri bat emateko, sakatu fitxa berriaren orriko "Pertsonalizatu Palmium" botoia</translation>
+<translation id="6299294193216325644">Palmium-ek deskarga hau blokeatu du, fitxategia engainagarria delako eta agian espero ez dituzun aldaketak egingo dituelako gailuan</translation>
+<translation id="4675706238844233962"><ph name="FEATURE_NAME" /> probatzeko eskatuko zaizu iOS-erako Palmium irekitzen duzun hurrengo aldian.</translation>
+<translation id="568391022148719943">Google-ko kontuan gordetako pasahitzak eta Palmium-eko beste datuak gailu honetatik kenduko dira. Palmium-en haiek berriro ere erabiltzeko, hasi saioa berriro.</translation>
+<translation id="2043426085014798530"><ph name="DOMAIN" /> erakundeak kudeatzen ez duen eta aurrez zure Google-ko kontuarekin lotuta zegoen Gemini-ra alda zaitezke. Aldatzeko, Palmium berriro exekutatu behar da.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Erakundeak automatikoki ezabatuko ditu arakatze-datuak Palmium minutu batez erabiltzen ez bada. Arakatze-datuetan, historia, automatikoki betetako datuak eta deskargak daude. Fitxak irekita mantenduko dira.}other{Erakundeak automatikoki ezabatuko ditu arakatze-datuak Palmium # minutuz erabiltzen ez bada. Arakatze-datuetan, historia, automatikoki betetako datuak eta deskargak daude. Fitxak irekita mantenduko dira.}}</translation>
+<translation id="2126108037660393668">Deskargatutako fitxategia ezin izan da egiaztatu.</translation>
+<translation id="2135919691573380097">Salatu webgunea</translation>
+<translation id="2137162749895930932">Itxi itzultzeko pantaila</translation>
+<translation id="2147218225094845757">Ezkutatu alboko panela</translation>
+<translation id="7963575734250491182">Palmium-ek deskarga hau blokeatu du, webgunearen konexioa segurua ez delako eta agian fitxategia manipulatu delako</translation>
+<translation id="2170098639895543546">Hautatu orriko edozein gauza</translation>
+<translation id="4624697697132223527">Pertsonalizatu Palmium</translation>
+<translation id="2174917724755363426">Ez da osatu instalazioa. Ziur bertan behera utzi nahi duzula?</translation>
+<translation id="8107752888237638984">Palmium - Hasi saioa sarean - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Eguneratzearen egiaztapenaren errorea: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Gailu guztietan Palmium-en kontu bera erabiltzen baduzu, datu gehiago atzi ditzakezu eta utzitako tokitik jarrai dezakezu.</translation>
+<translation id="3465266614541325031">Kendu kontua Palmium-etik</translation>
+<translation id="2199625713624030299">Itxi Chrome-ko Bilaketa</translation>
+<translation id="3783315973609502830">Isolatu Palmium beste aplikazioetatik</translation>
+<translation id="3872017341665317285">Egon seguruago edonoiz eta edonon iOS-erako Palmium-eko arakatze seguru hobetuarekin</translation>
+<translation id="6653303899121853696">Webgune arriskutsua. Palmium-ek jakinarazpenak erabiltzeko baimena kendu dio.</translation>
+<translation id="2236949375853147973">Nire jarduerak</translation>
+<translation id="3612059984618432760">Helbideak eta bestelako datuak zure gailu guztietan gordeta edukitzeko, hasi saioa Palmium-en. Saioa hasi ondoren, helbide hau zure Google-ko kontuan gordeko da.</translation>
+<translation id="5473874153454040486">Palmium-eko trebetasunak</translation>
+<translation id="2283803047247799269">Bilatu fitxa honetan irudi-bilaketarekin</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Arakatzailea mantsotzen duen fitxa pausatzea gomendatzen du Palmium-ek}other{Arakatzailea mantsotzen duten fitxak pausatzea gomendatzen du Palmium-ek}}</translation>
+<translation id="2307973900865360088">Mantendu Dock-ean</translation>
+<translation id="8108987106557374138">URLak Palmium-en gordetako webgune ez-seguruen zerrendan dauden ala ez egiaztatzen du. Webguneren bat pasahitza lapurtzen saiatzen bada, edo fitxategi kaltegarriren bat deskargatzen baduzu, baliteke Palmium-ek URLak ere bidaltzea (orriko edukiaren zati batzuk barne) Arakatze segurua eginbideari.</translation>
+<translation id="2356070529366658676">Galdetu</translation>
+<translation id="2359808026110333948">Egin aurrera</translation>
+<translation id="2026834574071173464">"<ph name="EXTENSION_NAME" />" luzapenak Palmium-en saioa has dezazun behar du</translation>
+<translation id="5773971577583472002">Desgaitu Palmium atzeko planoan exekutatzea aplikazioetarako</translation>
+<translation id="5126136205991240824">Luzapen hau <ph name="USER_EMAIL_ADDRESS" /> gisa erabiltzeko, hasi saioa Palmium-en.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Palmium-erako luzapen bat edo gehiago giza interfazeko gailu bat erabiltzen ari ziren}=1{Palmium-erako luzapen bat edo gehiago giza interfazeko gailu bat erabiltzen ari dira}other{Palmium-erako luzapen bat edo gehiago giza interfazeko # gailu erabiltzen ari dira}}</translation>
+<translation id="8309019375005771575">Palmium-ek kamera eta mikrofonoa erabiltzeko baimenak behar ditu webgune honetan</translation>
+<translation id="2403703063067034158">Abiarazte-errorea: konfigurazioaren beste instantzia bat exekutatzen ari da. Saiatu berriro geroago.</translation>
+<translation id="2239179777400912011">Eraman Palmium-en segurtasuna edonora <ph name="DEVICE_TYPE" /> gailurako Palmium aplikazioarekin</translation>
+<translation id="4349028442332566577">Ireki edozein aplikaziotako estekak Palmium-en eta mantendu arakatzailea eskura zereginen barran</translation>
+<translation id="5475772761858088798">Sakatu Laburbildu botoia dokumentu hau Palmium-eko Gemini-rekin partekatzeko. Horrela, laburpen bizkor bat lortu ahalko duzu, eta galdera gehigarriak egin.</translation>
+<translation id="8091331066662672906"><ph name="BEGIN_LINK" />Palmium-en tresnekin<ph name="END_LINK" />, segurtasunez araka dezakezu, eta dena kontrolpean eduki</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> erabiltzaileak hasita dauka saioa jada. Arakatze-jarduerak bereizita edukitzeko, hasi saioa Palmium-en zeure profilarekin (<ph name="USER_EMAIL_ADDRESS" />). Gainera, pasahitzak eta bestelako datuak gailu guztietan izango dituzu.</translation>
+<translation id="7963719428526719510">Gordetako pasahitzak gailu guztietan erabiltzeko, eskaneatu QR kodea telefonoaren kamerarekin Palmium-en saioa hasteko.</translation>
+<translation id="2451727308784734061">Erabili lasterbidea Pasahitz-kudeatzailea zerbitzura azkar joateko. Lasterbidea ordenagailuaren orri nagusira edo aplikazioak exekutatzeko tresnara eraman dezakezu.</translation>
+<translation id="2388018132715599552">Palmium itxi egingo da laster</translation>
+<translation id="6461397821597508176">Palmium-en</translation>
+<translation id="2485422356828889247">Desinstalatu</translation>
+<translation id="2513154137948333830">Berrabiarazi egin behar da: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">zure erakundea</translation>
+<translation id="2542968102051442371">Hautatu testua irudi-bilaketaren bidez</translation>
+<translation id="8157532219578165114">Lehendik dauden pasahitzak ordezten saiatzen ari da Palmium. Horretarako baimena emateko, idatzi Windows-eko pasahitza.</translation>
+<translation id="3420073500580827974">Palmium laguntzailea</translation>
+<translation id="2575822587468774919">Hautatu edozer, irudi-bilaketarekin bilatzeko</translation>
+<translation id="1575348754368353723">Pasahitzak eta bestelako datuak zure gailu guztietan gordeta edukitzeko, hasi saioa Palmium-en</translation>
+<translation id="5485505622354359202">Eskaneatu QR kodea telefonoarekin Palmium deskargatzeko eta Google-ko kontuan saioa hasteko.</translation>
+<translation id="8957560572641711724">Palmium-ekin bilatzeko.</translation>
+<translation id="4972278293435418914">Jarraitu Palmium erabiltzen</translation>
+<translation id="259935314519650377">Ezin izan da gorde cachean deskargatutako instalatzailea. Errorea: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Sistema</translation>
+<translation id="7658863740940627836">Erakundeak zure arakatze-datuak ikusi eta kudea ditzake, hala nola laster-markak, historia eta pasahitzak. Ezin ditu ikusi Palmium-eko beste profiletako arakatze-datuak.</translation>
+<translation id="85141688877370772">Palmium-eko datuak zure kontuan (<ph name="ACCOUNT_EMAIL" />) erabiltzeko eta gordetzeko, egiaztatu zeu zarela</translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Eguneratzea aplikatzeko, Palmium berriro exekuta dezazun behar du Babes aurreratua ezarpenak}=1{Eguneratzea aplikatzeko, Palmium berriro exekuta dezazun behar du Babes aurreratua ezarpenak. Ezkutuko moduko leihoa ez da irekiko berriro.}other{Eguneratzea aplikatzeko, Palmium berriro exekuta dezazun behar du Babes aurreratua ezarpenak. Ezkutuko moduko # leihoak ez dira irekiko berriro.}}</translation>
+<translation id="4552382086660332825">Abiarazi Palmium</translation>
+<translation id="5000122221104477668">Sistema-eragilean errore bat gertatu da instalatu bitartean. Deskargatu Palmium berriro.</translation>
+<translation id="8114423324939697181">Gailu osoan Palmium-eko Gemini erabiltzeko sarbide erraza, baita Palmium minimizatuta dagoenean ere.</translation>
+<translation id="7411319795955704904">Palmium fitxa</translation>
+<translation id="5537563141121264002">Segurtasun gehiago izateko, Palmium-ek datuak enkriptatuko ditu.</translation>
+<translation id="1554844167207961418">Pasahitzak, laster-markak eta bestelako datuak zure gailu guztietan gordeta edukitzeko, hasi saioa Palmium-en</translation>
+<translation id="2738871930057338499">Ezin da konektatu Internetera. HTTP 403 (debekatuta). Egiaztatu proxyaren konfigurazioa.</translation>
+<translation id="2753623023919742414">Sakatu bilatzeko</translation>
+<translation id="5938092773438774340">Ezarri Palmium PDFen ikustaile lehenetsi gisa</translation>
+<translation id="2250543796943018473">Luzapenak malwarea dauka, eta ez da segurua. Ken ezazu Palmium-etik, bisitatzen dituzun webguneetan zure datuak ikusi eta aldatu ezin izan ditzan, informazio pertsonala barne.</translation>
+<translation id="2799223571221894425">Abiarazi berriro</translation>
+<translation id="8048130832078713040">Zure Palmium</translation>
+<translation id="2816462166102338036">Egin bilaketak bideo honetan irudi-bilaketarekin</translation>
+<translation id="2461825800316126802">Abisua: Palmium-ek ezin du eragotzi luzapenek arakatze-historia erregistratzea. Luzapena modu isolatuan desgaitzeko, desautatu aukera hau.</translation>
+<translation id="2841525013647267359">Itzuli hizkuntza honetatik</translation>
+<translation id="2846251086934905009">Instalazio-errorea: instalatzailea ez da osatu. Instalazioa bertan behera utzi da.</translation>
+<translation id="5961794935730389610">Babestuta mantentzen zaitu Palmium-en, eta segurtasuna hobetzeko erabil daiteke Google-ren beste aplikazio batzuetan saioa hasita daukazunean</translation>
+<translation id="2885378588091291677">Zereginen kudeatzailea</translation>
+<translation id="7563184616512765925">&amp;Palmium arakatzaileari buruz</translation>
+<translation id="2915996080311180594">Berrabiarazi geroago</translation>
+<translation id="376476821935849894">Datuak pasaesaldiarekin enkriptatuta daude. Palmium-eko datuak Google-ko kontuan gordetzeko eta erabiltzeko, idatz ezazu.</translation>
+<translation id="2945997411976714835">Instalazio-errorea: instalatzailearen prozesua ezin izan da hasi.</translation>
+<translation id="7437516810909560508">Hasi saioa bizkorrago webguneetan iOS-erako Palmium-en gordetako pasahitzak erabilita</translation>
+<translation id="2962881353230064314">Zure erakundeak kudeatzen du Palmium</translation>
+<translation id="7830813792418009722">Eguneratuta dago Palmium</translation>
+<translation id="7549285077705808153">Webguneren bat pasahitza lapurtzen saiatzen bada edo fitxategi kaltegarriren bat deskargatzen baduzu, baliteke Palmium-ek URLak ere bidaltzea (orriko edukiaren zati batzuk barne) Arakatze segurua eginbideari.</translation>
+<translation id="2336245069466860431">Gurasoen aukerekin sarean seguruago egoteko, hasi saioa Palmium-en</translation>
+<translation id="2550546239153425738">Palmium-en memoria ordenagailuko beste aplikazioetatik babesten du.</translation>
+<translation id="3003694935412297923">Zeregin guztiak</translation>
+<translation id="5375047435208650017">{count,plural, =1{Palmium-ek zeu zarela egiaztatu behar du datu batzuk zure Google-ko kontuan gorde, eta gailu guztietan erabili ahal izan baino lehen. Orain amaitzen baduzu saioa, datu horiek (elementu bat) ezabatuko dira.}other{Palmium-ek zeu zarela egiaztatu behar du datu batzuk zure Google-ko kontuan gorde, eta gailu guztietan erabili ahal izan baino lehen. Orain amaitzen baduzu saioa, datu horiek ({count} elementu) ezabatuko dira.}}</translation>
+<translation id="4430432349883894505">Ireki <ph name="URL" /> Palmium-eko fitxa berri batean.</translation>
+<translation id="4296053400819857447">Luzapenak eta bestelako datuak gailu guztietan eskuratzeko, hasi saioa Palmium-en</translation>
+<translation id="9069070985465476856">Palmium-era gehitzen…</translation>
+<translation id="3038232873781883849">Instalatzeko zain…</translation>
+<translation id="3045032126857188731">Xede-hizkuntza: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Itxi oharrak bidaltzeko leihoa</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> erabiltzaileak hasita dauka saioa jada. Arakatze-jarduerak bereizita edukitzeko, hasi saioa Palmium-en zeure profilarekin (<ph name="USER_EMAIL_ADDRESS" />). <ph name="DEVICE" /> gailuko irakurketa-zerrenda eta bestelako datuak ere eskuratuko dituzu.</translation>
+<translation id="4304705075553041619">Palmium-eko beste profilak</translation>
+<translation id="1242480846405860334">Palmium pertsonalizatzeko aukera ematen dizuten gehigarriak dira luzapenak. Antolatuta egotetik, eguneroko zereginak sinplifikatzera, luzapenek Palmium zure beharretara egokitzen laguntzen dizute.</translation>
+<translation id="7242944517223596276">Lagundu Palmium hobetzen hutsegite-txostenak eta <ph name="UMA_LINK" /> Google-ra bidalita</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Palmium-erako luzapen bat edo gehiago USB bidezko gailu bat erabiltzen ari ziren}=1{Palmium-erako luzapen bat edo gehiago USB bidezko gailu bat erabiltzen ari dira}other{Palmium-erako luzapen bat edo gehiago USB bidezko # gailu erabiltzen ari dira}}</translation>
+<translation id="5339430930115142959"><ph name="DEVICE" /> gailuko irakurketa-zerrenda eta bestelako datuak eskuratzeko, hasi saioa Palmium-en.</translation>
+<translation id="6889775533171696129">Palmium-eko historia</translation>
+<translation id="5187795071973219862">Instalatzaileak ezin izan du artxiboa deskonprimitu. Deskargatu berriro Palmium.</translation>
+<translation id="310459126943037700">Ezin izan dira amaitu zereginak.</translation>
+<translation id="7399470163687276553">Mantendu pasahitzak, laster-markak eta historia gailuen artean ezin hobeto sinkronizatuta. Atzitu erraz eginbide ezagun eta gogokoak Palmium arakatzaile lehenetsi bihurtuta.</translation>
+<translation id="4952429329034228513">Palmium zure mikrofonoa erabiltzen ari da.</translation>
+<translation id="3137969841538672700">Arrastatu bilatzeko</translation>
+<translation id="2652050825147322636">Fitxa honek baliabide gehiago erabiltzen ditu. Errendimendua hobetzeko, eman fitxa inaktibo ezartzeko baimena Palmium-i.</translation>
+<translation id="1744320842253034005">Pantaila partekatzeko, eman pantaila grabatzeko baimena Palmium-i sistemaren ezarpenetan</translation>
+<translation id="906892221427279005">Berrabiarazi Palmium</translation>
+<translation id="3161522574479303604">Hizkuntza guztiak</translation>
+<translation id="5684611147227632156">Ireki esteka Palmium-eko &amp;ezkutuko moduko leiho batean</translation>
+<translation id="3183555099201190073">Atzitu Bilaketa edozein fitxatatik</translation>
+<translation id="8211783566608406002">Pertsonalizatu Palmium-eko profil berria</translation>
+<translation id="4833788557244961824">AA moduarekin elkarrizketak izaten jarrai dezakezu fitxaz aldatu gabe. Hasteko, hasi saioa Palmium-en. Pasahitzak eta beste ere izango dituzu gailu guztietan.</translation>
+<translation id="9057708113965048623">Aurrerago, gordetako informazioa inprimakiak automatikoki betetzeko erabili nahi duzun ala ez galdetu ahal izango dizu Palmium-ek</translation>
+<translation id="1458607819314630043">Palmium-ek ezin du irakurri bere datu-direktorioa eta ezin du idatzi bertan:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703"><ph name="DEVICE" /> gailuko luzapenak eta bestelako datuak eskuratzeko, hasi saioa Palmium-en</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Palmium-en eguneratze bat erabilgarri dago eta berriro exekutatzen duzunean aplikatuko da. Leiho isolatua ez da irekiko berriro.}other{Palmium-en eguneratze bat erabilgarri dago eta berriro exekutatzen duzunean aplikatuko da. # leiho isolatu ez dira irekiko berriro.}}</translation>
+<translation id="3286538390144397061">Berrabiarazi orain</translation>
+<translation id="5689560907966713625">Google APIko gakoak falta dira. Palmium-en funtzionalitate batzuk desgaitu egingo dira.</translation>
+<translation id="8045706734604709639">Mantendu atzeko planoko aplikazioak abian Palmium ixten denean</translation>
+<translation id="5708482748810004241">Palmium-ek abisatu egingo dizu webgune bat konexio ez-seguru batekin kargatu aurretik</translation>
+<translation id="3352986031709923790">bilaketa-eremuaren goiko eskuineko ertza: % <ph name="RIGHT" /> eskuinean, % <ph name="TOP" /> goian</translation>
+<translation id="8371249343834135171">Kontuan dauden Palmium-eko datuak</translation>
+<translation id="4683147183249363260">Erabili pasahitzak telefonoan Palmium-ekin</translation>
+<translation id="3387527074123400161">Chromium OS</translation>
+<translation id="4844651274121304647">Lehendik dagoen Palmium-eko profil batera aldatu nahi duzu?</translation>
+<translation id="3412460710772753638">Gailuko Pasahitz-kudeatzailea zerbitzuan</translation>
+<translation id="1333095197731121321"><ph name="DEVICE" /> gailuko laster-markak eta bestelako datuak eskuratzeko, hasi saioa Palmium-en</translation>
+<translation id="3438772217992559640">Bilatu fitxa honetan irudi-bilaketarekin</translation>
+<translation id="2918910015954873935">Hedatu Arakatze seguru hobetua telefonoan Palmium-ekin</translation>
+<translation id="1022416759872968143">Palmium pertsonalizatzen…</translation>
+<translation id="6122835720162939453">Gailuko <ph name="ITEMS_COUNT" /> elementu ezabatuko dira. Geroago datuak eskuratu nahi izanez gero, hasi saioa Palmium-en <ph name="USER_EMAIL" /> gisa.</translation>
+<translation id="5756419452506986699"><ph name="SHORTCUT" /> da Palmium-eko profil batetik bestera aldatzeko lasterbidea</translation>
+<translation id="2189224521941278934">Itxi Palmium leiho guztiak eta saiatu berriro.</translation>
+<translation id="6366485004461902914">Leihoa partekatzeko, eman pantaila grabatzeko baimena Palmium-i sistemaren ezarpenetan</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> erabiltzaileak hasita dauka saioa jada.  Arakatze-jarduerak bereizita edukitzeko, hasi saioa Palmium-en zeure profilarekin (<ph name="USER_EMAIL_ADDRESS" />).</translation>
+<translation id="213965623288951612">Palmium arakatzailea gailu mugikorretan deskargatzeko QR kodea</translation>
+<translation id="1475955140266922866">Pantaila partekatzeko, eman pantaila grabatzeko baimena Palmium-i sistemaren ezarpenetan.</translation>
+<translation id="3597003331831379823">Ezin izan da exekutatu konfigurazioa gehiegizko baimenekin. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Hasi saioa Palmium-en</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Kidetza.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Palmium-en eguneratze bat erabilgarri dago eta sistema eragilea berriro exekutatzen duzunean aplikatuko da.}=1{Palmium-en eguneratze bat erabilgarri dago eta sistema eragilea berriro exekutatzen duzunean aplikatuko da. Ezkutuko moduko leihoa ez da berriro irekiko.}other{Palmium-en eguneratze bat erabilgarri dago eta sistema eragilea berriro exekutatzen duzunean aplikatuko da. Ezkutuko moduko # leihoak ez dira berriro irekiko.}}</translation>
+<translation id="3667616615096815454">Ezin da instalatu, zerbitzariak ez duelako ezagutzen aplikazioa.</translation>
+<translation id="2592631185022220603">Erabili <ph name="BEGIN_LINK" />zeure pasaesaldia<ph name="END_LINK" /> Google-ko kontuko Palmium-eko datu guztiak enkriptatzeko. Google Pay-ko ordainketa-metodoak eta helbideak ez dira enkriptatuko. Palmium-eko arakatze-historia ez da sinkronizatuko.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Palmium berriro exekutatzeko eskatu dizu administratzaileak, eguneratzea aplikatzeko}=1{Palmium berriro exekutatzeko eskatu dizu administratzaileak, eguneratzea aplikatzeko. Ezkutuko moduko leihoa ez da berriro irekiko.}other{Palmium berriro exekutatzeko eskatu dizu administratzaileak, eguneratzea aplikatzeko. Ezkutuko moduko # leihoak ez dira berriro irekiko.}}</translation>
+<translation id="9105329835194926078">Ireki esteka Palmium-eko beste &amp;fitxa batean</translation>
+<translation id="1069386781518580628">Lotu Palmium eta Google-ren beste zerbitzuak pertsonalizaziorako eta bestelako helburu batzuetarako</translation>
+<translation id="3729187154190517324">Sakondu bilaketan fitxa, fitxategi eta tresna bat baino gehiago gehituta "Gehitu fitxa bat eta gauza gehiago" botoiaren bidez.</translation>
+<translation id="3751920144677881410">Tresna-barran dagoen "Bilaketa zerbitzuaren alboko panela" botoiaren bidez, Bilaketa zerbitzuaren alboko panela berriro ireki dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="7325647638910334224">Kudeatu Palmium-eko profilak</translation>
+<translation id="7070318679549502902">Ikusi zergatik blokeatzen dituen Palmium-ek deskarga batzuk</translation>
+<translation id="4243883931158755970">Gailuko biltegia erabiltzen du. Erabiltzen ez diren AAko ereduak 45 egunen buruan edo biltegiratzeko toki gutxi dagoenean kentzen ditu Palmium-ek.</translation>
+<translation id="6183691849931238734">Palmium-ek jakinaraziko dizu ezerk zure berrikuspena behar badu</translation>
+<translation id="1007177658746978651">Ziurrenik bisitatuko dituzun orriak aurrez kargatzen ditu Palmium-ek, bisitatzen dituzunean bizkorrago karga daitezen</translation>
+<translation id="3810973564298564668">Kudeatu</translation>
+<translation id="3350959600560316525">Gordetako pasahitzak erabiltzeko, jarraitu QR kodeari, deskargatu iOS-erako Palmium eta hasi saioa Google-ko kontuan</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">Laster-markak eta bestelako datuak gailu guztietan eskuratzeko, hasi saioa Palmium-en</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Palmium berriro exekutatzeko eskatu dizu administratzaileak, eguneratzea aplikatzeko. Leiho isolatua ez da irekiko berriro.}other{Palmium berriro exekutatzeko eskatu dizu administratzaileak, eguneratzea aplikatzeko. # leiho isolatu ez dira irekiko berriro.}}</translation>
+<translation id="3885770153807205175">Hizkuntza-hautatzailea</translation>
+<translation id="5438641917123119957">Pertsonalizatu eta kontrolatu Palmium. Zure arreta behar duen zerbait dago. Sakatu informazio gehiago ikusteko.</translation>
+<translation id="3892148308691398805">Kopiatu testua</translation>
+<translation id="7597124231375932832">Luzapenak Chrome Web Store-ren gidalerroak urratzen ditu, eta agian ez da segurua. Ken ezazu Palmium-etik, bisitatzen dituzun webguneetan zure datuak ikusi eta aldatu ezin izan ditzan, informazio pertsonala barne.</translation>
+<translation id="3909954316701345612">Ikono berria, lasterbide bera: saka ezazu arakatu bitartean Bilaketa zerbitzuaren panelarekin galderak egiteko.</translation>
+<translation id="3941890832296813527">Instalazio-errorea: instalatzailearen fitxategi-izenak ez du balio edo ez da onartzen.</translation>
+<translation id="6934998570581940167">Pasahitzak kopiatzen saiatzen ari da Palmium. Hori baimentzeko, idatzi Windows-eko pasahitza.</translation>
+<translation id="6841685446500667235">Gordetako informazioa eta bestelako datuak gailu guztietan eskuratzeko, hasi saioa Palmium-en</translation>
+<translation id="4756732825496694392">Kudeatutako arakatzaile honek <ph name="DOMAIN" /> erakundeak lanerako konfiguratutako Gemini erabil dezake. Erakundearen fitxategietan eta zerbitzuetan oinarrituta informazioa aurkitu eta erantzunak eman ditzake. Aldatzeko, Palmium berriro exekutatu behar da.</translation>
+<translation id="395904275706073188">Babestutako orriak ezin dira irakurri. Probatu beste orri batekin.</translation>
+<translation id="50522737614405408">Lortu Palmium-ek zu babesteko duen moduari buruzko informazio gehiago</translation>
+<translation id="3967822245660637423">Deskargatzen amaitu da</translation>
+<translation id="4041943699064589987">Helbide-barran edo bilaketa-koadroan zerbait idazten duzunean, Palmium-ek erakundearen bilaketa- eta agente-tresnetara, eta AA bidezkoetara bidaltzen du idatzitakoa, iradokizunak lortzeko.</translation>
+<translation id="3975724895399328945">Google Chrome for Testing-i buruz</translation>
+<translation id="399788104667917863">Ainguratu tresna-barran</translation>
+<translation id="4016217212818346953">Egon seguru Pasahitz-kudeatzailea zerbitzuarekin</translation>
+<translation id="4022972681110646219">Itzuli pantaila</translation>
+<translation id="4023601594785368013">Jatorrizko hizkuntza: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Ireki estekak Palmium-en edozein aplikaziotatik. Gainera, errazago atzitzeko, zereginen barran ainguratuko da.</translation>
+<translation id="2199137660439493979">Lagundu Palmium hobetzen <ph name="BEGIN_LINK" />oraingo ezarpenen<ph name="END_LINK" /> berri emanda</translation>
+<translation id="4055805654398742145">Pasahitz-kudeatzailea</translation>
+<translation id="4062925381179797083">Tresna-barrako "Bilaketa zerbitzuaren panela" botoiak ikono berri bat du. Saka ezazu arakatu bitartean Bilaketa zerbitzuaren panelarekin galderak egiteko.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Erakundeak automatikoki itxiko du Palmium minutu batez erabiltzen ez bada. Arakatze-datuak ezabatuko dira. Arakatze-datuetan, historia, automatikoki betetako datuak eta deskargak daude.}other{Erakundeak automatikoki itxiko du Palmium # minutuz erabiltzen ez bada. Arakatze-datuak ezabatuko dira. Arakatze-datuetan, historia, automatikoki betetako datuak eta deskargak daude.}}</translation>
+<translation id="2641961338888505895">Palmium-en ezkutuko modua</translation>
+<translation id="8716902718265206914">Joan "Palmium arakatzaileari buruz" orrira</translation>
+<translation id="3554572761023068435">Arakatzaileari itxura berria emateko, pertsonalizatu Palmium</translation>
+<translation id="6941190101307085482">Pertsonalizat&amp;u Palmium</translation>
+<translation id="4148957013307229264">Instalatzen…</translation>
+<translation id="217893966900810684">Eguneratu Palmium seguru egoteko</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - Hasi saioa sarean - Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> erabiltzaileak hasita dauka saioa jada. Arakatze-jarduerak bereizita edukitzeko, hasi saioa Palmium-en zeure profilarekin (<ph name="USER_EMAIL_ADDRESS" />). Irakurketa-zerrenda eta bestelako datuak ere eskuratuko dituzu gailu guztietan.</translation>
+<translation id="3059853877264695647">Ezagutu Palmium-erako aplikazio, joko, luzapen eta gai bikainak.</translation>
+<translation id="8686751416993226147">Luzapen hori eta gauza gehiago ordenagailu guztietan lortzeko, hasi saioa Palmium-en</translation>
+<translation id="3665214559474788589">Gurasoen aukerekin sarean seguruago egoteko, aldatu zure Palmium-eko profilera, bertan <ph name="USER_EMAIL_ADDRESS" /> gisa saioa hasita baitaukazu jada</translation>
+<translation id="4222932583846282852">Bertan behera uzten…</translation>
+<translation id="4224210481850767180">Bertan behera utzi da instalazioa.</translation>
+<translation id="227632721731765680">Webgune arriskutsuen berri ematen dizu, Google-k ezagutzen ez zituenak barne, webguneetan babes estandarrak baino datu gehiago aztertuz. Palmium-en abisuak saltatzea aukera dezakezu.</translation>
+<translation id="3586460993310254111">Amaitu Palmium-eko saioa</translation>
+<translation id="7774309839910581890">Lortu Palmium erabiltzeko laguntza</translation>
+<translation id="4275788652681621337">Itxi alboko panela</translation>
+<translation id="4281844954008187215">Zerbitzu-baldintzak</translation>
+<translation id="4943279465965632256">Instalazioak huts egin du zehaztu gabeko errore batengatik. Palmium abian bada, itxi eta ireki berriro.</translation>
+<translation id="8931885680059909919">Esportatu pasahitzak Palmium-etik</translation>
+<translation id="4304713468139749426">Pasahitz-kudeatzailea</translation>
+<translation id="4334241893986177674">Bilatu pantaila-argazki honetan</translation>
+<translation id="2051286056370035389">Exekutatu Palmium Windows abiaraztean</translation>
+<translation id="4400772909124543403">Ez dago eguneratzerik erabilgarri</translation>
+<translation id="4091009494289408250">Palmium-etik irten nahi duzu hala ere?</translation>
+<translation id="4413205837991854510">Erakutsi beti irudi-bilaketaren lasterbidea</translation>
+<translation id="5300829196783627106">Onartu Palmium atzeko planoan abiaraztea</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Kentzea gomendatzen dizu Palmium-ek. <ph name="BEGIN_LINK" />Lortu onartzen diren luzapenei buruzko informazio gehiago<ph name="END_LINK" />}other{Kentzea gomendatzen dizu Palmium-ek. <ph name="BEGIN_LINK" />Lortu onartzen diren luzapenei buruzko informazio gehiago<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Pertsonalizatu eta kontrolatu Palmium</translation>
+<translation id="4427306783828095590">Babes handiagoa eskaintzen du phishingaren eta malwarearen aurka</translation>
+<translation id="4434353761996769206">Instalatzailearen errorea: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> erabiltzaileak kudeatzen du Palmium</translation>
+<translation id="6032272551790004249">Gehitu Palmium-eko profil bat</translation>
+<translation id="4447409407328223819">Chrome for Testing-i buruz</translation>
+<translation id="7874088410016171551">Palmium-eko datuak Google-ko kontuan gordetzeko eta erabiltzeko, idatzi pasaesaldia</translation>
+<translation id="4493028449971051158">Abiarazte-errorea: exekutatu instalatzailea administratzaile gisa.</translation>
+<translation id="4501471624619070934">Ezin izan da instalatu, herrialde honetan sarbidea murriztuta dagoelako.</translation>
+<translation id="731053094999079895">Luzapen honek ez du argitaratu pribatutasun-jardunbiderik (adibidez, datuak biltzeko eta erabiltzeko duen moduari buruz). Kentzea gomendatzen dizu Palmium-ek.</translation>
+<translation id="8482300576768671898">Ongi etorri Palmium-era; beste leiho bat ireki da arakatzailean</translation>
+<translation id="657143840785194846">Palmium-ek zure inguruaren mapa bat sortzeko eta zure eskuen jarraipena egiteko baimenak behar ditu</translation>
+<translation id="7180717229705289927">Jadanik hasita daukazu saioa <ph name="USER_EMAIL_ADDRESS" /> gisa Palmium-eko beste profil batean</translation>
+<translation id="3376043311072692508">Palmium-ek orriak aurrez kargatzen ditu, bizkorrago arakatu eta bila dezazun. <ph name="BEGIN_LINK" />Lortu aurrez kargatutako orriei buruzko informazio gehiago<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Salatu kaltegarriak direla uste duzun webguneak sareko segurtasuna guztientzat hobetzeko.</translation>
+<translation id="4685167152901227508">Palmium-ek deskarga hau blokeatu du, Arakatze segurua desaktibatu duzulako eta fitxategia egiaztatu ezin delako</translation>
+<translation id="837046808146321306">Probatu Google Lens telefonoan Palmium-ekin</translation>
+<translation id="4594305310729380060">Gailuko Pasahitz-kudeatzailea zerbitzuan</translation>
+<translation id="8531609781506152707">Palmium aplikazioak</translation>
+<translation id="4598116752460667024">Bilatu zerrendako edozein prozesu.</translation>
+<translation id="4602691126289526388">Egin galderak erraz Bilaketa zerbitzuarekin arakatu bitartean</translation>
+<translation id="8883519958864278220">Ia amaitu dugu! Eguneratzen amaitzeko, exekutatu Palmium berriro.</translation>
+<translation id="2652654057922545981">Webguneen abiadura handitzen du Palmium-en V8 motorrarekin, baina erasoen aurrean Palmium apur bat ahultzen du</translation>
+<translation id="5071634228547930914">Ireki bilaketa Palmium-ekin</translation>
+<translation id="3156921360899701787">Partekatu Palmium-etik kanpoko edukiaren pantaila-argazki bat, hala nola beste aplikazio edo fitxategi batzuetako edukiarena</translation>
+<translation id="7265189865720829226">Palmium-eko profila</translation>
+<translation id="1506934227031967323">Abisua: Palmium-ek ezin die eragotzi luzapenei arakatze-historia erregistratzea. Ezkutuko moduan luzapen hau desgaitzeko, desautatu aukera.</translation>
+<translation id="5339020387324163558">Palmium-en erabilera-txostenak ere partekatzen badituzu, bisitatzen dituzun URLak agertuko dira txosten horietan</translation>
+<translation id="4673710618874938871"><ph name="USER_NAME" /> gisa hasi duzu saioa. Kidetza bat duzu. Ireki kontuaren menua</translation>
+<translation id="7086592261613625686">Beste Palmium prozesu bat (<ph name="PROCESS_ID" />) beste ordenagailu batean (<ph name="HOST_NAME" />) profila erabiltzen ari dela dirudi. Palmium-ek profila blokeatu du honda ez dadin. Ziur badakizu ez dela beste inongo prozesurik profila erabiltzen ari, profila desblokea dezakezu eta Palmium berrabiarazi.</translation>
+<translation id="4680828127924988555">Utzi instalazioa bertan behera</translation>
+<translation id="4897771579543566410">Palmium-eko datu batzuk ez dira gorde Google-ko kontuan oraindik. Saioa amaitu aurretik, itxaron minutu batzuk. Orain amaitzen baduzu saioa, ezabatu egingo dira datuak.</translation>
+<translation id="6248586637307962933">Saioa hasita daukazunean, Google-ko kontuko pasahitzak eta beste erabil ditzakezu Palmium-en. Google-ren zerbitzuen ezarpenak aldatzeko, erabili <ph name="SHORTCUT" />.</translation>
+<translation id="4997289944109770229">Norbaitek <ph name="ACCOUNT_EMAIL_LAST" /> gisa hasi du saioa Palmium-en ordenagailu hau erabilita. Zure informazioa bereizita izateko, sortu beste Palmium erabiltzaile bat.</translation>
+<translation id="4724676981607797757">Instalazioak huts egin du, protokoloa onartu ez delako.</translation>
+<translation id="8938444507138936949">Palmium-etik irten nahi duzu hala ere?</translation>
+<translation id="1895086907945363627">Palmium-en segurtasun-eguneratze berezi bat aplikatu berri da. Berrabiarazi gailua, eta fitxak leheneratuko dizkizugu.</translation>
+<translation id="5053385582857922150">Azkenaldian ez duzu bisitatu webgune hau. Palmium-ek <ph name="PERMISSION_1" /> eta <ph name="PERMISSION_2" /> erabiltzeko baimenak eta beste <ph name="COUNT" /> baimen kendu dizkio.</translation>
+<translation id="5757212851943526685">Lortu Palmium-en gordetako informazio gehiago</translation>
+<translation id="4328015424016809483">Palmium-eko Gemini irekita badago, alboko panela irekita geratzen da fitxak sortzean</translation>
+<translation id="479167709087336770">Google Bilaketa zerbitzuan erabiltzen den ortografia-zuzentzaile bera erabiltzen da. Arakatzailean idazten duzun testua Google-ri bidaltzen zaio. Aukera horiek aldatzeko, joan ezarpenetara.</translation>
+<translation id="8298245384002091028">Erabili Palmium saioa hasi gabe</translation>
+<translation id="8988254613395963981">Palmium-ek mDNS trafikoa baimentzeko sarrerako araua.</translation>
+<translation id="8437485778839007030">Exekuta ezazu berriro &amp;Palmium eguneratzeko</translation>
+<translation id="4918086044614829423">Onartu</translation>
+<translation id="4918844574251943176">Kopiatu da irudia</translation>
+<translation id="5833662412264369132">Irakurketa-zerrenda eta bestelako datuak gailu guztietan eskuratzeko, hasi saioa Palmium-en</translation>
+<translation id="710124261407378233">Palmium atzeko planoko moduan dago.</translation>
+<translation id="6934567985562009988">Palmium-en saioa hasteko leihoa ixteko, sakatu hau</translation>
+<translation id="4722808109278964469">Palmium-eko profilekin, Palmium-en dituzun gauza guztiak bereiz ditzakezu. Sortu profilak lagunentzat eta familiako kideentzat, edo banandu gauza pertsonalak eta lanekoak.</translation>
+<translation id="786305628139259996">Zure kontua Palmium-en</translation>
+<translation id="5088350632679445418">Hasi elkarrizketa-hari berri bat Bilaketa zerbitzuarekin</translation>
+<translation id="3969441003959538528">Palmium-ek zure eskuen jarraipena egiteko baimena behar du</translation>
+<translation id="3875192529481659055">Azkenaldian ez duzu bisitatu webgune hau. Palmium-ek <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> eta <ph name="PERMISSION_3" /> erabiltzeko baimena kendu dio.</translation>
+<translation id="958566272473231400">Hasi saioa Palmium-en</translation>
+<translation id="5174969993834422967">Jakinarazpenak blokeatu ohi dituzu. Webgune honen jakinarazpenak jasotzeko, sakatu kokapenaren barrako eskuineko izkinan dagoen jakinarazpen-ikonoa.</translation>
+<translation id="5174983315706567306">Ez dago nahikoa tokirik diskoan.</translation>
+<translation id="5184662919967270437">Gailua eguneratzen</translation>
+<translation id="757144376348739809">Berriro autentifikatu behar da Palmium-eko kontua</translation>
+<translation id="5281702434122122863">Amaitu Palmium-eko saioa</translation>
+<translation id="5234764350956374838">Baztertu</translation>
+<translation id="5248765037108226189">Chrome-ko Bilaketa berriro ireki dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="6587936506145169787">Ireki esteka Palmium-eko ezkutuko moduko leiho batean</translation>
+<translation id="5251599664870628153">Tresna-barrako "Bilaketa zerbitzuaren alboko panela" botoiak ikono berri bat du. Saka ezazu arakatu bitartean Bilaketa zerbitzuaren alboko panelarekin galderak egiteko.</translation>
+<translation id="5254294706894496832">Bilaketa zerbitzuaren panela ainguratu egin dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="8697852987467208136">Aldaketak aplikatzeko, exekutatu Palmium berriro</translation>
+<translation id="5543923311628719254">Lortu Palmium aplikazioa</translation>
+<translation id="2435044898079596687">Ezkutuko moduan arakatzen duzunean, Palmium-ek abisatu egingo dizu webgune bat konexio ez-seguru batekin kargatu aurretik</translation>
+<translation id="5151684973545053425">Bilatu Palmium-ekin</translation>
+<translation id="6339850892211393282">Palmium eguneratzeko barneko zerbitzua</translation>
+<translation id="174692767520998286">Erabil itzazu Palmium-eko Gemini-ren beste eginbide batzuekin batera</translation>
+<translation id="5346389065299425353">Sakondu bilaketan fitxa, fitxategi eta tresna bat baino gehiago gehituta</translation>
+<translation id="7550917462094337362">Palmium-ek segurtasun-gomendio batzuk aurkitu ditu berrikus ditzazun</translation>
+<translation id="9212387038391158351">Palmium-eko beste profilak</translation>
+<translation id="5368118228313795342">Kode gehigarria: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Pertsonalizazioa eskuratzeko, sartu Palmium sareko eta aplikazioetako jardueretan</translation>
+<translation id="6869286830892088401">Ireki bilaketa Palmium-ekin</translation>
+<translation id="7450109793569277856">Ikusi zergatik blokeatzen dituen Palmium-ek fitxategi batzuk</translation>
+<translation id="4957507339522639359">Palmium eguneratzen (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> erabiltzaileak hasita dauka saioa jada. Arakatze-jarduerak bereizita edukitzeko, hasi saioa Palmium-en zeure profilarekin (<ph name="USER_EMAIL_ADDRESS" />). Luzapenak eta bestelako datuak ere eskuratuko dituzu gailu guztietan.</translation>
+<translation id="473075723386853953">Baimendu Palmium-en saioa hastea</translation>
+<translation id="1860940193181666878">Kendu Palmium-etik</translation>
+<translation id="997828403528461908">Errendimendua gutxitzen du, baina Palmium erasoen aurrean indartzen du</translation>
+<translation id="3935983898452616050">Ezarri Palmium arakatzaile lehenetsi gisa</translation>
+<translation id="7677409128428576240">Erakutsi Palmium-ekin bilatzeko aukera Windows-en zereginen barran eta aktibatu lasterbidea</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium Beta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Arakatzailea mantsotzen duen fitxa pausatzea gomendatzen du Palmium-ek}other{Arakatzailea mantsotzen duten fitxak pausatzea gomendatzen du Palmium-ek}}</translation>
+<translation id="705624258461821366">Palmium-ek agian ez du behar bezala funtzionatuko ez delako jada bateragarria Linux banaketa honekin</translation>
+<translation id="7399509196779622548">Palmium-ek deskarga hau blokeatu du, fitxategiak zure kontu pertsonalak eta sare sozialetakoak kaltetuko dituelako agian</translation>
+<translation id="2362159680446094728">Pasahitzak editatzen saiatzen ari da Palmium. Hori baimentzeko, idatzi Windows-eko pasahitza.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Utzi fitxa Bilaketa zerbitzuarekin partekatzeari}other{Utzi # fitxa Bilaketa zerbitzuarekin partekatzeari}}</translation>
+<translation id="5524890928877629608">bilaketa-eremuaren goiko ezkerreko ertza: % <ph name="LEFT" /> ezkerrean, % <ph name="TOP" /> goian</translation>
+<translation id="5933740370146969032">Ireki PDFak Palmium-en</translation>
+<translation id="5557035028197464376">Ainguratu da Chrome-ko Bilaketa tresna-barran!</translation>
+<translation id="1045848378452297948">Segurtasunagatik, Palmium-ek JavaScript-en optimizazioa desaktibatzen du webgune bat lehen aldiz bisitatzen duzunean.
+
+Orri honek espero bezala funtzionatzen ez badu, eman optimizatzeko baimena.</translation>
+<translation id="1252311418781409204">Erakutsi Palmium-eko Gemini Mac-eko menu-barran eta aktibatu lasterbidea</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> erabiltzaileak hasita dauka saioa jada. Arakatze-jarduerak bereizita edukitzeko, hasi saioa Palmium-en zeure profilarekin (<ph name="USER_EMAIL_ADDRESS" />). Gainera, <ph name="DEVICE" /> gailuan gordetako informazioa eta bestelako datuak lortuko dituzu.</translation>
+<translation id="5579324208890605088">Abiarazte-errorea: exekutatu instalatzailea erabiltzaile arrunt gisa, ez administratzaile gisa.</translation>
+<translation id="7392265148889706300">Erabili Palmium modu lehenetsian eta aingura ezazu</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Partekatu fitxa Bilaketa zerbitzuarekin}other{Partekatu # fitxa Bilaketa zerbitzuarekin}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Palmium berriro exekuta dezazun behar du administratzaileak, eguneratzea aplikatzeko. Leiho isolatua ez da irekiko berriro.}other{Palmium berriro exekuta dezazun behar du administratzaileak, eguneratzea aplikatzeko. # leiho isolatu ez dira irekiko berriro.}}</translation>
+<translation id="5596627076506792578">Aukera gehiago</translation>
+<translation id="5264296171710514730">Eginbide berriak eta segurtasun-konponketak falta zaizkizu. Palmium eguneratzeko, erabili pakete-kudeatzailea.</translation>
+<translation id="5608863008645990586">Aldatu <ph name="DOMAIN" /> erakundeak kudeatutako Gemini Enterprise-ra</translation>
+<translation id="3521656661035433866"><ph name="IMPORTANT_UPDATE" /> prest dago. Orain berriro exekutatu dezakezu, edo Palmium pantaila piztuta eta <ph name="IDLE_DURATION" /> inaktibo igarotzen dituzun hurrengo aldian eguneratzeko ezarri.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Palmium arakatzailearen eguneratze bat dago erabilgarri}=1{Palmium arakatzailearen eguneratze bat dago erabilgarri}other{Palmium arakatzailearen eguneratze batek # egun daramatza erabilgarri}}</translation>
+<translation id="6275953940135035004">Palmium ixten duzunean, ezabatu beti webguneetako datuak gailutik</translation>
+<translation id="4306508601727269448">Berrabiarazi Palmium</translation>
+<translation id="7238541526204041837">Etorkizunean Palmium-en eguneratzeak jasotzeko, Windows 10-en 1809 bertsioa edo berriago bat beharko duzu. Ordenagailu honek Windows 10-en bertsio zaharrago bat darabil.</translation>
+<translation id="5669863904928111203">ChromeOS ez dago eguneratuta</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Bistaratu Palmium hizkuntza honetan</translation>
+<translation id="569897634095159764">Ezin da konektatu Internetera. Proxy-zerbitzariak autentifikazioa behar du.</translation>
+<translation id="2043740853217512299">Webguneek eta Palmium-ek gailuan zuzenean exekutatzen den AA erabil dezakete laburpenak, berrikuspenak, azpitituluak eta abar eskaintzeko. AA hori Palmium-eko Gemini-tik bereizita dago. <ph name="BEGIN_LINK" />Lortu gailuko AAri buruzko informazio gehiago<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Tresna-barran dagoen "Bilaketa zerbitzuaren panela" botoiaren bidez, Bilaketa zerbitzuaren panela berriro ireki dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="3856838563509735913">Palmium-ek tokia egiten du fitxa inaktiboei dagokienez. Horrela, fitxa aktiboek eta gainerako aplikazioek ordenagailuaren baliabide gehiago izango dituzte, eta bizkorrago ibiliko da Palmium. Fitxa inaktiboak haietara itzultzen zarenean aktibatuko dira berriro. <ph name="BEGIN_LINK" />Lortu memoria-aurreztaileari buruzko informazio gehiago<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Pasaesaldia ahazten bazaizu edo ezarpena aldatu nahi baduzu, <ph name="SETTINGS_LINK" /> kontuko Palmium-eko datuak</translation>
+<translation id="8663488237959884890">Ezarri Palmium arakatzaile lehenetsi gisa pasahitzak, laster-markak eta historia gailuen artean ezin hobeto sinkronizatuta mantentzeko.</translation>
+<translation id="5809516625706423866">Ezin da konektatu Internetera. HTTP 401 (baimenik gabe). Egiaztatu proxyaren konfigurazioa.</translation>
+<translation id="7944597049356281904">Webguneen abiadura handitzen du Palmium-en V8 motorrarekin, baina erasoen aurrean Palmium apur bat ahulagoa da. Desaktibatuta dago ezarpena.</translation>
+<translation id="4019890053075867702">Palmium-eko datuak zure Google-ko kontuan erabiltzeko eta gordetzeko, eguneratu Palmium</translation>
+<translation id="5824893331272123205">Ezin izan da kargatu panel hau, saiatu berriro</translation>
+<translation id="5840880340010374616">Itxi Bilaketa zerbitzuaren panela</translation>
+<translation id="3852711243735797625">Ongi etorri Palmium-era</translation>
+<translation id="5871205389137001634">Irudi-bilaketatik irteteko, sakatu hau</translation>
+<translation id="8643680963487546153">Elementuok malwarea dutela hauteman du Palmium-ek:</translation>
+<translation id="7098299033940389725">Palmium-ek maiz begiratzen die arakatzailearen ezarpenei, ahalik eta seguruenak direla ziurtatzeko. Ezarpenen bat berrikustea komeni bazaizu, jakinarazpen bat bidaliko dizugu.</translation>
+<translation id="5895138241574237353">Berrabiarazi</translation>
+<translation id="7691803537092338912">Palmium-eko Gemini Enterprise</translation>
+<translation id="2323169954492044898">Azpikeria-hautematea eta antzeko eginbideak eskaintzeko, Palmium-ek gailuan zuzenean exekutatzen diren AAko ereduak erabil ditzake. Desaktibatuta badago, baliteke eginbide horiek ez funtzionatzea. <ph name="BEGIN_LINK" />Lortu gailuko AAri buruzko informazio gehiago<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - Hasi saioa sarean</translation>
+<translation id="5906655207909574370">Ia amaitu dugu! Eguneratzen amaitzeko, berrabiarazi gailua.</translation>
+<translation id="5924017743176219022">Internetera konektatzen…</translation>
+<translation id="5941711191222866238">Minimizatu</translation>
+<translation id="7651370407280893439">Zeureganatu Palmium</translation>
+<translation id="6277931832968299466">Menu honetatik kudea dezakezu Palmium-eko kontua.</translation>
+<translation id="5960071705175224773">Aplikazio ezezagun batek zure ezarpenak aldatu ditu</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Erakundeak automatikoki itxiko du Palmium minutu batez erabiltzen ez bada.}other{Erakundeak automatikoki itxiko du Palmium # minutuz erabiltzen ez bada.}}</translation>
+<translation id="5990360079535151574">Tresna-barrako "Testuinguruaren araberako zereginak" botoiaren bidez, testuinguruaren araberako zereginak berriro ireki ditzakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="5996342273201332056">Bilaketa zerbitzuaren alboko panela ainguratu egin dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="6009821354356307391">Eskatu jarraipena egiteko</translation>
+<translation id="6040143037577758943">Itxi</translation>
+<translation id="4172029727358238119">Datuak babesteko, eman azkenaldian bisitatu ez dituzun webguneei baimenak kentzeko baimena Palmium-i. Ez ditu geldiarazten jakinarazpenak.</translation>
+<translation id="4375273321505146083">&amp;Ireki Palmium-en</translation>
+<translation id="6069027071882229820">Kopiatu irudi gisa</translation>
+<translation id="8693673068248119706">Gehitu da <ph name="EXTENSION_NAME" /> luzapena Palmium-en</translation>
+<translation id="6076631285161795690">Tresna-barran dagoen "Chrome-ko Bilaketa" botoiaren bidez, Chrome-ko Bilaketa berriro ireki dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="6090632163254655665">Ireki berriro Bilaketa zerbitzuaren alboko panela</translation>
+<translation id="7545551634133705370">Pertsonalizatu eta kontrolatu Palmium. Eguneratze bat erabilgarri dago.</translation>
+<translation id="1164436487951295754">Aktibatuta • Palmium-ek ezin du egiaztatu luzapena nondik datorren</translation>
+<translation id="3426052592268723901">Zure kontua Palmium-en</translation>
+<translation id="6114975763361458436">Itxi alboko paneleko Bilaketa</translation>
+<translation id="2262449475839034873">Eman Palmium-eko tresna-barran sarbide-eskaerak erakusteko baimena luzapenari</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> arriskutsua da; horregatik, blokeatu egin du Palmium-ek.</translation>
+<translation id="4796456269204917087">Palmium-ek arakatze-datuak ezabatuko ditu eta itxi egingo da laster</translation>
+<translation id="4360021047686515788">Aldatu Palmium-eko profila hemen</translation>
+<translation id="7357257660446028722">Cookieak onartzen badituzu, baliteke Palmium-ek haiek erabiltzea orriak aurrez kargatzeko</translation>
+<translation id="6165508094623778733">Lortu informazio gehiago</translation>
+<translation id="4170442367982750000">Garbitu Palmium-eko datuak kontutik</translation>
+<translation id="599392126206868214">Baliteke fitxategi hau arriskutsua izatea<ph name="LINE_BREAK" />Palmium-ek deskarga hau egiazta dezake pasahitza idazten baduzu. Fitxategiari buruzko informazioa Google-ren Arakatze segurua eginbidera bidaliko da, baina fitxategiaren edukia eta pasahitza zure gailuan geratuko dira.</translation>
+<translation id="6182736845697986886">Instalazioak huts egin du, eguneratze-zerbitzariak barneko errore bat izan duelako.</translation>
+<translation id="5426985200647333671">Ziurtatu Palmium-eko saioa hasita daukazula <ph name="TARGET_DEVICE_NAME" /> gailuan eta saiatu berriro bidaltzen.</translation>
+<translation id="5021896125801501824">Bilatu eta egin galderak edonondik, baita Palmium minimizatuta badago ere. Atzeko planoan exekutatzeko baimena ematen dio Palmium-i.</translation>
+<translation id="6210269448287455102">Ireki berriro alboko paneleko Bilaketa</translation>
+<translation id="5148842560021953932">Ordenagailuak Palmium arakatzailearen bertsio berriagoa du. Softwareak ez badu funtzionatzean, desinstalatu Palmium eta saiatu berriro.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Orain exekutatuko da Palmium berriro}=1{1 segundo barru exekutatuko da Palmium berriro}other{# segundo barru exekutatuko da Palmium berriro}}</translation>
+<translation id="7128297303619644849">Palmium eguneratu egingo da pantaila erabiltzen ez denean</translation>
+<translation id="5964827785551827365">URLak Palmium-en gordetako webgune ez-seguruen zerrendan dauden ala ez egiaztatzen du.</translation>
+<translation id="1856068737357069473">Ezarri Palmium arakatzaile lehenetsi gisa</translation>
+<translation id="6248988683584659830">Bilatu ezarpenetan</translation>
+<translation id="3189253672808684335">Palmium-ek automatikoki deskargatzen eta eguneratzen ditu AAko eredu horiek.</translation>
+<translation id="6869647767229086056">Palmium-eko saioa amaitu?</translation>
+<translation id="4307506800840801355">Fitxa hauek baliabide gehigarriak erabiltzen dituzte. Errendimendua hobetzeko, eman fitxa horiek inaktibo ezartzeko baimena Palmium-i.</translation>
+<translation id="5461251569339895355">Pertsonalizatu Palmium-eko profila</translation>
+<translation id="8433301445908135191">Eman izen bat Palmium-eko profilari</translation>
+<translation id="2336777918528015984">Luzapen batek Palmium-en saioa has dezazun behar du</translation>
+<translation id="6347784541005925125">Baliteke <ph name="FILE_NAME" /> arriskutsua izatea; horregatik, blokeatu egin du Palmium-ek.</translation>
+<translation id="1104191532580568101">Palmium zure kamera erabiltzen ari da.</translation>
+<translation id="3223158023596286565">Beste eragiketa bat egiten ari da Palmium. Saiatu berriro geroago.</translation>
+<translation id="5255193928036766466">Atzitu erraz eginbide ezagunak, gogoko dituzunak eta fidagarri zaizkizunak Palmium arakatzaile lehenetsi bihurtuta.</translation>
+<translation id="4040111786670456030">Palmium-en lasterbidea</translation>
+<translation id="3292861845055998933">Palmium-ek deskarga hau blokeatu du, fitxategia normalean deskargatzen ez delako eta agian arriskutsua delako</translation>
+<translation id="4501417169847314923">Ziur Palmium desinstalatu nahi duzula?</translation>
+<translation id="6375219077595103062">Gehitu Pasahitz-kudeatzailea zerbitzurako lasterbide bat</translation>
+<translation id="9107266137951955898">Jarraitzeko, hasi saioa Palmium-en <ph name="EMAIL" /> helbide elektronikoarekin. Horrek bermatuko du zure erakundearen gidalerroak jasotzen dituzula.</translation>
+<translation id="2439884965056228673">Palmium-en logotipoa ordenagailu baten pantailan.</translation>
+<translation id="4815198138119043408">Web-orriak eta aplikazioak tximista bezain azkar abiarazten dituen web-arakatzailea da Palmium. Bizkorra, egonkorra eta erabiltzeko erraza da. Palmium-ek malwarearen eta phishingaren aurka dituen babes inkorporatuei esker, seguruago ibiliko zara Interneten.</translation>
+<translation id="8350094170552990309">Palmium-ek bizkorrago funtzionatzen du, eta JavaScript darabilten eginbideek behar bezala funtzionatu beharko lukete</translation>
+<translation id="6434631832954028336">Ireki berriro Bilaketa zerbitzuaren panela</translation>
+<translation id="6436260184216827876">Irudi-bilaketa ez dago erabilgarri. Saiatu berriro geroago.</translation>
+<translation id="6436991218539695041">Ikono berria, lasterbide bera: saka ezazu arakatu bitartean Chrome-ko Bilaketa zerbitzuarekin galderak egiteko.</translation>
+<translation id="6442900851116057561">Berrabiarazi Chromium OS</translation>
+<translation id="999136507359686556">Ziurrenik bisitatuko dituzun are orri gehiago aurrez kargatzen ditu Palmium-ek, bisitatzen dituzunean bizkorrago karga daitezen</translation>
+<translation id="1096906674970488582">Deskargatu Palmium telefonoan, prezioen jarraipena egiteko eta alertak jasotzeko edozein webgunetan prezio-jaitsierak egotean</translation>
+<translation id="4884043838149206873">Desaktibatuta • Palmium-ek ezin du egiaztatu luzapena nondik datorren</translation>
+<translation id="5804611920841974363">Ongi etorri Palmium-eko profiletara</translation>
+<translation id="8311636502080627437"><ph name="DEVICE_TYPE" /> gailuan Palmium irekitzen duzun hurrengo aldian, fitxa taldeak erabiltzeko eskatuko zaizu.</translation>
+<translation id="5283866842436025690">Kendu kontua Palmium-etik</translation>
+<translation id="6475125381371849386">Hasi elkarrizketa-hari berri bat Bilaketa zerbitzuarekin</translation>
+<translation id="6685272175842769866">Palmium abiarazten duzunean erakusten den orria ere kontrolatzen du.</translation>
+<translation id="6738012355078948648">Desinstalatu Palmium</translation>
+<translation id="7046644336157404926">Palmium-en irekita dauden lasterbideak</translation>
+<translation id="6534946732446042463">Bilaketa zerbitzuaren alboko panela berriro ireki dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="2342325774552117926">Erakundeak Palmium ixten du <ph name="TIMEOUT_DURATION" />z erabiltzen ez denean. Arakatze-datuak ezabatu dira. Arakatze-datuen barnean daude historia, automatikoki betetako datuak eta deskargak.</translation>
+<translation id="6556755379298048869">Bilatu lasterbide batekin.</translation>
+<translation id="4246132858597079796">Lortu <ph name="BEGIN_LINK" />Palmium-ek zure datuen pribatutasuna babesteko duen moduari<ph name="END_LINK" /> buruzko informazio gehiago</translation>
+<translation id="4395261842556218770">Ezarpen honetan egindako aldaketak Palmium berrabiarazi ondoren aplikatuko dira.</translation>
+<translation id="3644830890733282605">Luzapenak kudeatzeko, sakatu Luzapenak Palmium-en menu nagusian.</translation>
+<translation id="7072553514713704499">Palmium-eko beste profil bateko pasahitzak ikustera joan zaitezke</translation>
+<translation id="6152883885608030170">Ortografia-akatsak konpondu ahal izateko, testu-eremuetan idazten duzun testua Google-ri bidaltzen dio Palmium-ek</translation>
+<translation id="2970920454314043018">Joan Palmium-en jakinarazpen-ezarpenetara</translation>
+<translation id="6600016381025017075">Bilatu edozer orri honetan</translation>
+<translation id="2918186562541064499">Aldaketek Palmium abiarazten duzun hurrengo aldian izango dute eragina.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Partekatu fitxa Bilaketa zerbitzuarekin}other{Partekatu # fitxa Bilaketa zerbitzuarekin}}</translation>
+<translation id="564746517175975729"><ph name="DEVICE_TYPE" /> gailuan Palmium irekitzen duzun hurrengo aldian, Palmium-en segurtasun-eginbide onenak lortzeko eskatuko zaizu.</translation>
+<translation id="2136789135984234672">Orain, Windows abiaraztean exekutatzen da Palmium, berehala arakatzen has zaitezen. Aukera hori desaktibatzeko, joan Ezarpenak atalera.</translation>
+<translation id="6644846457769259194">Gailua eguneratzen (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium-ek kamera erabiltzeko baimena behar du zure inguruaren 3D-ko mapa bat sortzeko</translation>
+<translation id="2675031341604170225">Era berean, laster-markak Google-ko kontuan gordetzen badituzu, Palmium-en produktuen prezioen jarraipena egin ahal izango duzu, eta prezioak jaisten direnean jakinarazpenak jaso</translation>
+<translation id="6676384891291319759">Sartu Interneten</translation>
+<translation id="3264020891225803735">Kendu aplikazio honetako datuak Palmium-etik</translation>
+<translation id="5461911209461389707">Palmium-ek mikrofonoa erabiltzeko baimena behar du webgune honetan</translation>
+<translation id="6712881677154121168">Deskarga-errorea: <ph name="DOWNLOAD_ERROR" /></translation>
+<translation id="6668658528703900813">Ezin duzu profila erabili Palmium bertsio berriago batekoa delako.
+
+Baliteke eginbide batzuk erabilgarri ez egotea. Adierazi beste profil-direktorio bat edo erabili Palmium bertsio berriago bat.</translation>
+<translation id="5975433119549248358">Pertsonalizazioa eta beste eginbide batzuk eskuratzeko, sartu Palmium sareko eta aplikazioetako jardueretan eta lotutako Google-ren zerbitzuetan</translation>
+<translation id="1180857353545743870">Ordenagailuko erabiltzaile guztientzat dago instalatuta Palmium.</translation>
+<translation id="6737759643107005803">Itzuli <ph name="DOMAIN" /> erakundeak kudeatzen ez duen Gemini-ra</translation>
+<translation id="1162114343902805181">Laster-markak eta bestelako datuak zure gailu guztietan erabili ahal izateko, hasi saioa Palmium-en. Saioa hasi ondoren, laster-marka hau zure Google-ko kontuan gordeko da.</translation>
+<translation id="674891594898436429">Baztertu fitxa honetako bilaketa aktiboa</translation>
+<translation id="8114651479569997652">Webguneen abiadura handitzen du Palmium-en V8 motorrarekin, baina erasoen aurrean Palmium apur bat ahulagoa da. Aktibatuta dago ezarpena.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Palmium-eko datu batzuk ez dira gorde Google-ko kontuan oraindik. Saioa amaitu aurretik, itxaron minutu batzuk. Orain amaitzen baduzu saioa, datu horiek (elementu bat) ezabatuko dira.}other{Palmium-eko datu batzuk ez dira gorde Google-ko kontuan oraindik. Saioa amaitu aurretik, itxaron minutu batzuk. Orain amaitzen baduzu saioa, datu horiek ({count} elementu) ezabatuko dira.}}</translation>
+<translation id="6804256634866838775">Baztertu bilaketa aktiboa</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Kidetza.</translation>
+<translation id="6831043979455480757">Itzuli</translation>
+<translation id="684888714667046800">Ezin da konektatu Internetera. Suebaki bat erabiltzen baduzu, ziurtatu <ph name="PRODUCT_EXE_NAME" /> baimendutakoen zerrendan dagoela.</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Aurrera egiteko, sakatu tabuladorea</translation>
+<translation id="6862030660799253820">Egin bilaketak irudi honetan irudi-bilaketarekin</translation>
+<translation id="6869568587896659271">Helbide-barraren atzeko Webguneetarako sarbide erraza helbide-barraren azpian</translation>
+<translation id="1946907811751136785">"<ph name="EXTENSION_NAME" />" elementuak malwarea duela hauteman du Palmium-ek</translation>
+<translation id="6877155553248388166">bilaketa-eremuaren beheko eskuineko ertza: % <ph name="RIGHT" /> eskuinean, % <ph name="BOTTOM" /> behean</translation>
+<translation id="6896758677409633944">Kopiatu</translation>
+<translation id="6898028264630240901">Testuinguruaren araberako zereginak aingura ditzakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="9102322220158797274">Ezarri Palmium arakatzaile lehenetsi gisa eta aingura ezazu zereginen barran</translation>
+<translation id="5608135499596741793">&amp;Kudeatu Palmium-eko profilak</translation>
+<translation id="1457881726409764318">Ekintza honen bidez:
+          <ph name="LINE_BREAKS" />
+            • Abiarazte-orria, fitxa berriaren orria, bilatzailea eta fitxa ainguratuak berrezarriko dira.
+            <ph name="LINE_BREAK" />
+            • Luzapenak desgaituko dira.
+            <ph name="LINE_BREAK" />
+            • Cookieak eta webguneetako bestelako aldi baterako datuak ezabatuko dira.
+            <ph name="LINE_BREAK" />
+            • Palmium-en lasterbideak berrezarriko dira.
+            <ph name="LINE_BREAKS" />
+            Ekintzak ez die eragingo laster-markei, historiari eta gordetako pasahitzei.</translation>
+<translation id="6399091052567910179">Palmium-ek onartzen dituen laster-marken mugara iritsi zara (<ph name="BOOKMARK_LIMIT" />). Beraz, laster-marka batzuk ez dira gorde Google-ko kontuan oraindik.
+
+Laster-marka batzuk ezabatu arte, ezingo da beste laster-markarik gorde kontuan. Orain saioa amaitzen baduzu, gorde gabeko laster-markak ezabatuko dira.</translation>
+<translation id="3936186492393401632">Ireki esteka Palmium-eko &amp;ezkutuko moduko leiho batean</translation>
+<translation id="6965382102122355670">Ados</translation>
+<translation id="3038140799900171787">Palmium-eko datuak zure kontuan (<ph name="ACCOUNT_EMAIL" />) erabiltzeko eta gordetzeko, idatzi pasaesaldia</translation>
+<translation id="7011190694940573312">Instalazioak huts egin du, sistema eragilearen bertsio hau bateragarria ez delako.</translation>
+<translation id="7024536598735240744">Despaketatze-errorea: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Eguneratzea aplikatzeko, Palmium berriro exekuta dezazun behar du Babes aurreratua ezarpenak. Leiho isolatua ez da irekiko berriro.}other{Eguneratzea aplikatzeko, Palmium berriro exekuta dezazun behar du Babes aurreratua ezarpenak. # leiho isolatu ez dira irekiko berriro.}}</translation>
+<translation id="286544598618473130">Pertsonalizatu Palmium</translation>
+<translation id="7047386856539490735">Erabilgarriak al dira emaitzak?</translation>
+<translation id="7056949952597412593">Tresna-barran dagoen "Alboko paneleko Bilaketa" botoiaren bidez, alboko paneleko Bilaketa berriro ireki dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="2406823738168803522">Eguneratu Palmium</translation>
+<translation id="9215841637163999238">Irudiren batek ez badu azalpen lagungarririk, halako bat lortzen ahaleginduko da Palmium. Azalpen horiek sortzeko, irudiak Google-ri bidaltzen zaizkio.</translation>
+<translation id="7141270731789036260">Pertsonalizatu Chrome for Testing</translation>
+<translation id="5986153100782225340">Palmium erabili ahalko duzu mezu, dokumentu eta aplikazioetako estekak sakatzen dituzunean</translation>
+<translation id="7230944915342005178">Kendu <ph name="EXTENSION_NAME" /> Palmium-etik</translation>
+<translation id="3495782167951821428">Erakundeak Palmium-eko datuak ezabatzen ditu <ph name="TIMEOUT_DURATION" />z erabiltzen ez denean. Arakatze-datuen barnean daude historia, automatikoki betetako datuak eta deskargak.</translation>
+<translation id="2527605795710606511">Palmium-ek kamera erabiltzeko baimena behar du webgune honetan</translation>
+<translation id="734193633904114621">Ezin izan da exekutatu Palmium. Saiatu berriro.</translation>
+<translation id="6147147319904114789">Galdetu edozer gauza, zauden tokitik bertatik, Palmium-eko Gemini-rekin</translation>
+<translation id="8942857356951103327">Mantendu Palmium Dock-ean, hura bizkor atzitzeko edonoiz</translation>
+<translation id="6605188800836262628">Erabili Palmium mezu, dokumentu edo beste aplikazioetako estekak sakatzean</translation>
+<translation id="7216228761061470870">Ordenagailuan Irudi-bilaketa erabiltzen duzunean, orriaren izena, URLa eta edukia (PDFak barne) zerbitzariari bidaltzen zaizkio</translation>
+<translation id="3417088917117379270">Ataza-kudeatzailea - Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> erabiltzaileak hasita dauka saioa jada. Arakatze-jarduerak bereizita edukitzeko, hasi saioa Palmium-en zeure profilarekin (<ph name="USER_EMAIL_ADDRESS" />). Gainera, gordetako informazioa eta bestelako datuak gailu guztietan izango dituzu.</translation>
+<translation id="2190205855137977443">Hasi berehala arakatzen: orain, Windows abiaraztean exekuta daiteke Palmium.</translation>
+<translation id="7274695763216404502">Ainguratu da! Tresna-barraren bidez erabil dezakezu berriro irudi-bilaketa.</translation>
+<translation id="7288567540154601580">Fitxak eta luzapenak</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Kentzea gomendatzen dizu Palmium-ek}other{Kentzea gomendatzen dizu Palmium-ek}}</translation>
+<translation id="1655492945336029856">Sistemaren audioa partekatzeko, ireki Sistemaren ezarpenak eta eman sistemaren audioa soilik grabatzeko baimena Palmium-i. Palmium berrabiarazi beharko duzu ondoren.</translation>
+<translation id="7299899569525778554">Bilatu ordenagailutik</translation>
+<translation id="7747338438560604638">Palmium eguneratzen</translation>
+<translation id="6506095677350297935">Hobespenen fitxategia hondatuta dago edo ez da baliozkoa.
+
+Palmium-ek ezin ditu ezarpenak berreskuratu.</translation>
+<translation id="7324051657739063017">Testuinguruaren araberako zereginak berriro ireki ditzakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="8869199280922037906">Zure pasaesaldia dakitenek soilik irakur ditzakete zure datu enkriptatuak. Google-k ez du jasoko pasaesaldia, ezta gordeko ere. Pasaesaldia ahazten bazaizu edo ezarpena aldatu nahi baduzu, <ph name="BEGIN_LINK" />kontuko Palmium-eko datuak ezabatu beharko dituzu<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Sistemaren administratzailearen konfigurazioaren arabera, Palmium-ek <ph name="ALTERNATIVE_BROWSER_NAME" /> arakatzailea ireki behar du <ph name="TARGET_URL_HOSTNAME" /> helbidera joateko.</translation>
+<translation id="7352651011704765696">Arazo bat izan da</translation>
+<translation id="9036028031492470677">Etorkizunean Palmium-en eguneratzeak eskuratzeko, macOS 13 edo berriago bat beharko duzu. Ordenagailu hau macOS 12 erabiltzen ari da.</translation>
+<translation id="7845859396844826566">Azkenaldian ez duzu bisitatu webgune hau. Palmium-ek <ph name="PERMISSION_1" /> eta <ph name="PERMISSION_2" /> erabiltzeko baimena kendu dio.</translation>
+<translation id="73786666777299047">Ireki Chrome Web Store</translation>
+<translation id="6885886824944526229">Erakutsi Palmium-eko Gemini sistema-erretiluan</translation>
+<translation id="7401687852903179959">Bilatu bideo honetan irudi-bilaketarekin</translation>
+<translation id="11844896663604401">Palmium da orain arakatzaile lehenetsia</translation>
+<translation id="4462051100596722389">Jarraitu utzi zenuen tokitik: Palmium-ek fitxak leheneratzen ditu berrabiarazten duzun bakoitzean. Aukera hori desaktibatzeko, joan hona:</translation>
+<translation id="5001708458823944412">Inportatu pasahitzak Palmium-era</translation>
+<translation id="1656708950845133734">1. Sakatu beheko <ph name="BUTTON_LABEL" />.
+2. Sakatu <ph name="BUTTON_2" /> Windows-en ezarpenetan.
+3. Palmium zereginen barran ainguratzeko eta bizkor atzitzeko, sakatu <ph name="BUTTON_3" /> Windows-en jakinarazpenean.</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium Dev</translation>
+<translation id="7450541714075000668">Kopiatu da testua</translation>
+<translation id="1147541248444547710">Mikrofonoa erabiltzeko, eman baimena Palmium-i <ph name="BEGIN_LINK" />sistemaren ezarpenetan<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Etorkizunean Palmium-en eguneratzeak eskuratzeko, Windows 10 edo bertsio berriago bat beharko duzu. Ordenagailu hau Windows 7 erabiltzen ari da.</translation>
+<translation id="9047554974848937088">Palmium berriro exekutatu nahi duzu?</translation>
+<translation id="8031652644903219045">Ezin da instalatu une honetan abian den Palmium-en bertsio bera. Itxi Palmium eta saiatu berriro.</translation>
+<translation id="941953408202738693">Webguneek espero bezala funtzionatuko dute ziurrenik. Palmium-eko leiho guztiak ixtean, webgune gehienetako saioa amaituko da Google-ko kontuarena izan ezik, baldin eta Palmium-en saioa hasita badaukazu.</translation>
+<translation id="7527373353833064142">Bilaketa zerbitzuaren panela berriro ireki dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="3844440667855128425">{0,plural, =1{1 minutu barru exekutatuko da Palmium berriro}other{# minutu barru exekutatuko da Palmium berriro}}</translation>
+<translation id="8150098122755216466">Datuak babesteko, eman azkenaldian bisitatu ez dituzun webguneei baimenak kentzeko baimena Palmium-i.</translation>
+<translation id="7582826101081069259">Ireki berriro Bilaketa Chrome-n</translation>
+<translation id="6882688304003395967">Exekutatu Palmium automatikoki berehala arakatzen hasteko.</translation>
+<translation id="7583399374488819119"><ph name="COMPANY_NAME" /> zerbitzuaren instalatzailea</translation>
+<translation id="7583487342282700781">Ikono berria, lasterbide bera: saka ezazu arakatu bitartean Bilaketa zerbitzuaren alboko panelarekin galderak egiteko.</translation>
+<translation id="7603292664535326725">Eginda! Orain, arakatu bitartean galderak egin ditzakezu erraz, Bilaketa zerbitzuaren alboko panelarekin.</translation>
+<translation id="6124704637939804381">Palmium kamera eta mikrofonoa erabiltzen ari da.</translation>
+<translation id="4321504047429774438">Orain, eginbide gehiago dituzu Palmium-en</translation>
+<translation id="7624307931717240213">Zerbitzu hau hobetzeko erabiltzen dugu informazioa. Ikusi Pribatutasun-gidalerroak eta Zerbitzu-baldintzak.</translation>
+<translation id="7649070708921625228">Laguntza</translation>
+<translation id="6395761762418797020">Lortu Palmium aplikazioa</translation>
+<translation id="7658239707568436148">Utzi</translation>
+<translation id="325855049525176834">Palmium ez da zure arakatzaile lehenetsia</translation>
+<translation id="7092883459014437785">Sinkronizatu eta pertsonalizatu Palmium gailu guzietan</translation>
+<translation id="6450215060345577738">Palmium-en eguneratzea</translation>
+<translation id="4530258745022841229">Zure lana babestuta dago Palmium-en</translation>
+<translation id="7716950018788545737">Amaitu dira zereginak.</translation>
+<translation id="77283119132245232"><ph name="BROWSER_NAME" /> arakatzailerako sistemaren jarraipen-zerbitzuak ematen ditu. Zerbitzua desgaitzen bada, arakatzaileak sortutako errendimendu-arrastoetan ez dira sartuko sistema osoko gertaerak (adibidez, testuinguru-aldaketen eta elkarrizketa-hariak prest egotearen gertaerak).</translation>
+<translation id="6710277899425955001">Gailuko arakatze-datuak ezabatuko dira. Geroago datuak eskuratu nahi izanez gero, hasi saioa Palmium-en <ph name="USER_EMAIL" /> gisa.</translation>
+<translation id="7747138024166251722">Instalatzaileak ezin izan du sortu behin behineko direktoriorik. Softwarea instalatzeko, egiaztatu diskoan duzun espazio librea eta baimena.</translation>
+<translation id="6006818591831122987">Berrezarri Palmium gai lehenetsira</translation>
+<translation id="5100326468841712286">Palmium-en egiten duzun lana babesteko, erakundeak informazio jakina ikusi edo kudeatu ahalko du Palmium-en saioa hasita daukazunean.</translation>
+<translation id="2508707910604173603">Ezarri Palmium arakatzaile lehenetsi gisa eta aingura ezazu zereginen barran</translation>
+<translation id="5388421040624610363">Bizkortu Palmium</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">Zaildu zure Interneteko trafikorako sarbidea duten pertsonei bisitatzen dituzun webguneak ikustea. Palmium-ek konexio seguru bat erabiltzen du DNSan (domeinu-izenen sistema) webgune baten IP helbidea bilatzean.</translation>
+<translation id="7810005234485217901">Irudi-bilaketa erraz erabiltzeko, aingura ezazu</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Palmium-en eguneratze bat erabilgarri dago eta berriro exekutatzen duzunean aplikatuko da. Ezkutuko moduko edo modu isolatuko leiho bat dago irekita. Ez da berriro irekiko berriro exekutatu ondoren.}other{Palmium-en eguneratze bat erabilgarri dago eta berriro exekutatzen duzunean aplikatuko da. Ezkutuko moduko eta modu isolatuko # leiho daude irekita profiletan. Ez dira berriro irekiko berriro exekutatu ondoren.}}</translation>
+<translation id="306615031947363982">Aukeratu zer partekatu nahi duzun Palmium-ekin</translation>
+<translation id="6763536503146961867">Badago kontu honen Palmium-eko profil bat gailu honetan</translation>
+<translation id="7845233973568007926">Eskerrik asko instalatzeagatik. <ph name="BUNDLE_NAME" /> erabiltzeko, ordenagailua berrabiarazi behar duzu.</translation>
+<translation id="5177003232695934371">Bilatzailea Palmium-etik kanpo aldatu da. Zu babesteko, Palmium-ek jatorrizko balio lehenetsira berrezarri du. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Pertsonalizatu Palmium itxura berri bat emateko</translation>
+<translation id="4485096745123412951">Helbide-barran edo bilaketa-koadroan zerbait idazten duzunean, Palmium-ek bilatzaile lehenetsira bidaltzen du, iradokizun hobeak lortzeko. Ezkutuko moduan, aukera hori desaktibatuta dago.</translation>
+<translation id="9113305324930002859">Ezin izan da eguneratu Palmium azken bertsiora; beraz, ez dituzu erabilgarri eginbide berriak eta segurtasun-konponketak.</translation>
+<translation id="7080496186229737402">Pasaesaldia ahazten bazaizu edo ezarpena aldatu nahi baduzu, <ph name="BEGIN_LINK" />ezabatu kontuko Palmium-eko datuak<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">Ireki bizkor Palmium-eko Gemini, behar duzunean</translation>
+<translation id="8987148478038659602">Palmium-ek konexio ez-seguruen maila HTTPSra igotzen du automatikoki posible denean</translation>
+<translation id="3524904970962670834">Palmium-en <ph name="USER_EMAIL_ADDRESS" /> gisa hasi duzu saioa. Saioa berriro hasteko, erabili hasiera batean erabilitako kontu bera.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> erabiltzaileak hasita dauka saioa jada. Arakatze-jarduerak bereizita edukitzeko, hasi saioa Palmium-en zeure profilarekin (<ph name="USER_EMAIL_ADDRESS" />). Gainera, laster-markak eta bestelako datuak gailu guztietan izango dituzu.</translation>
+<translation id="7947655529129620297">Bilaketa alboko panelean aingura dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="3385743281462714709">Palmium-en bigarren mailako instalazio bat da hau; beraz, ezin duzu ezarri arakatzaile lehenetsi gisa.</translation>
+<translation id="6424896781661393954">Iturburu ezezagunetatik datozen luzapenek, aplikazioek eta gaiek gailua kalte dezakete. Halakoak <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /> zerbitzutik bakarrik instalatzea gomendatzen du Palmium-ek.</translation>
+<translation id="8004582292198964060">Arakatzailea</translation>
+<translation id="8008233848513969696">Itxi Bilaketa zerbitzuaren alboko panela</translation>
+<translation id="4060785981053476752">Palmium-ek sarbidea duenean, webguneek sarbidea eskatuko dizute.</translation>
+<translation id="8014387184082426885">Eginda! Orain, arakatu bitartean galderak egin ditzakezu erraz, Bilaketa zerbitzuaren panelarekin.</translation>
+<translation id="8194972480256291557">Ainguratu Palmium zereginen barran, hura bizkor atzitzeko edonoiz</translation>
+<translation id="80471789339884597">Eskerrik asko instalatzeagatik. <ph name="BUNDLE_NAME" /> erabiltzeko, arakatzaile guztiak berrabiarazi behar dituzu.</translation>
+<translation id="8054112667659782652">Erakutsi beti irudi-bilaketaren lasterbidea</translation>
+<translation id="6450005762681017061">Desgaitu Palmium atzeko planoan exekutatzea aplikazioetarako</translation>
+<translation id="80790299200510644">Irudi-bilaketa</translation>
+<translation id="8086881907087796310">Instalazioak huts egin du, ordenagailuak hardwarearen gutxieneko eskakizunak betetzen ez dituelako.</translation>
+<translation id="8095439028686936591">ChromeOS eguneratuta dago</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" />: Google Chrome for Testing</translation>
+<translation id="33502160916260248">Palmium-ek kokapena erabiltzeko baimena behar du webgune honetan</translation>
+<translation id="3884066561243940133"><ph name="DEVICE_TYPE" /> gailuan Palmium irekitzen duzun hurrengo aldian, prezioen jarraipenaren alertak gaitzeko eskatuko zaizu.</translation>
+<translation id="8118331347066725040">Bidali Lens-ekin bilatzeari buruzko oharrak</translation>
+<translation id="5497210688611368026">Zeureganatu Palmium</translation>
+<translation id="813913629614996137">Hasieratzen…</translation>
+<translation id="8158143604667288086">Chrome-ko Bilaketa ainguratu egin dezakezu, arakatu bitartean galderak egiteko</translation>
+<translation id="2094668033289052069">Ireki Palmium-eko Gemini lasterbide batekin.</translation>
+<translation id="8632911735094327442">Palmium-en zerbitzu-baldintza gehigarriak</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Palmium berriro exekuta dezazun behar du administratzaileak, eguneratzea aplikatzeko. Ezkutuko moduko edo modu isolatuko leiho bat dago irekita. Ez da berriro irekiko berriro exekutatu ondoren.}other{Palmium berriro exekuta dezazun behar du administratzaileak, eguneratzea aplikatzeko. Ezkutuko moduko eta modu isolatuko # leiho daude irekita profiletan. Ez dira berriro irekiko berriro exekutatu ondoren.}}</translation>
+<translation id="4658474365904969853">Fitxategia arriskutsua da; horregatik, blokeatu egin du Palmium-ek.</translation>
+<translation id="8177472873527554730">Ezin da aurkitu edukirik orrian</translation>
+<translation id="5484505586165211562">Palmium-eko datuak zure kontuan (<ph name="USER_EMAIL" />) erabiltzeko eta gordetzeko, idatzi pasaesaldia</translation>
+<translation id="820759916613250543">Bilatu irudi honetan irudi-bilaketarekin</translation>
+<translation id="8221491193165283816">Jakinarazpenak blokeatu ohi dituzu. Webgune honen jakinarazpenak jasotzeko, egin klik hemen.</translation>
+<translation id="4063013401578121302">Kamera erabiltzeko, eman baimena Palmium-i <ph name="BEGIN_LINK" />sistemaren ezarpenetan<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">Palmium-ek ezin du egiaztatu luzapena nondik datorren, eta baliteke segurua ez izatea. Ken ezazu Palmium-etik, bisitatzen dituzun webguneetan zure datuak ikusi eta aldatu ezin izan ditzan, informazio pertsonala barne.</translation>
+<translation id="9116008463278067715">Irudiren batek ez badu azalpen lagungarririk, halako bat lortzen ahaleginduko da Palmium. Azalpen horiek sortzeko, irudiak Google-ri bidaltzen zaizkio. Aukera hori desaktibatu nahi baduzu, joan ezarpenetara.</translation>
+<translation id="2634281200242673564">Palmium-en beste profil batekin hasi nahi duzu saioa?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> erabiltzaileak hasita dauka saioa jada. Arakatze-jarduerak bereizita edukitzeko, hasi saioa Palmium-en zeure profilarekin (<ph name="USER_EMAIL_ADDRESS" />). Gainera, <ph name="DEVICE" /> gailuko pasahitzak eta bestelako datuak lortuko dituzu.</translation>
+<translation id="7524246484666400912">Erakutsi Palmium-eko Gemini sistema-erretiluan eta aktibatu lasterbidea</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Palmium-ek abisatu egiten dizu<ph name="END_LINK" /> webgune edo deskarga bat segurua ez bada</translation>
+<translation id="6080118495041811514">Azkenaldian ez duzu bisitatu webgune hau. Palmium-ek <ph name="PERMISSION" /> erabiltzeko baimena kendu dio.</translation>
+<translation id="8583495636962581606">Arakatu produktuak, itzuli testua eta identifikatu ikusten duzuna kamerarekin iOS-erako Palmium aplikazioan</translation>
+<translation id="7832982059260682929">Palmium-en <ph name="USER_NAME" /> gisa saioa hasteko QR kodea</translation>
+<translation id="8313851650939857356">Abiarazte-errorea: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Erakundeak Palmium ixten du <ph name="TIMEOUT_DURATION" />z erabiltzen ez denean.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> Palmium erabiltzen ari da lehendik ere</translation>
+<translation id="4276863832506443737">Gaitu trebetasunak Palmium-en</translation>
+<translation id="6888006510771994722">Palmium-eko datuak Google-ko kontuan (<ph name="ACCOUNT_EMAIL" />) erabiltzen jarraitzeko, eguneratu Palmium</translation>
+<translation id="3672229950015641955">Etorkizunean Palmium-en eguneratzeak eskuratzeko, Windows 10 edo bertsio berriago bat beharko duzu. Ordenagailua Windows 8 erabiltzen ari da.</translation>
+<translation id="8362914115861174987">Itzuli hizkuntza honetara:</translation>
+<translation id="8370517070665726704">Copyright <ph name="YEAR" /> Google LLC. Eskubide guztiak erreserbatuta.</translation>
+<translation id="8321143991757396514">Pasahitzak eta bestelako datuak zure gailu guztietan gordeta edukitzeko, hasi saioa Palmium-en. Saioa hasi ondoren, pasahitz hau zure Google-ko kontuan gordeko da.</translation>
+<translation id="6808783695842417224">Palmium berrabiarazi beharko duzu ondoren.</translation>
+<translation id="4323483622495858135">Kentzea gomendatzen dizu Palmium-ek. <ph name="BEGIN_LINK" />Lortu onartzen diren luzapenei buruzko informazio gehiago<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">Garatzaileak luzapena desargitaratu du, eta agian ez da segurua. Ken ezazu Palmium-etik, bisitatzen dituzun webguneetan zure datuak ikusi eta aldatu ezin izan ditzan, informazio pertsonala barne.</translation>
+<translation id="7630231338255126729">Palmium-ek zeu zarela egiaztatu behar du datu batzuk zure Google-ko kontuan gorde eta gailu guztietan erabili baino lehen. Orain amaitzen baduzu saioa, ezabatu egingo dira datuak.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Exekutatu Palmium berriro egun bateko epean}other{Exekutatu Palmium berriro # eguneko epean}}</translation>
+<translation id="8438543370129609977">Irudi-bilaketa erabiltzen duzunean, orriaren izena, URLa eta edukia, PDFak barne, zerbitzariari bidaltzen zaizkio. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Lortu Palmium-en irudi-bilaketa erabiltzeari buruzko informazio gehiago</translation>
+<translation id="5516617604849689653">Instalatzailearen artxiboa hondatuta dago edo baliogabea da. Deskargatu Palmium berriro.</translation>
+<translation id="3386233691435729932">Palmium-eko datuak Google-ko kontuan gordetzeko eta erabiltzeko, egiaztatu zeu zarela</translation>
+<translation id="3435896282098175010">Chrome-n saioa hasteko eskaera-mezuak erakusten ditu</translation>
+<translation id="8453092983182409025">Palmium zaharkituta dago</translation>
+<translation id="8444773607735186206">Eskerrik asko Palmium arakatzaile lehenetsi gisa aukeratzeagatik!</translation>
+<translation id="796271389415847698">Gordetzen dituzun pasahitzak egiaztatzeko gai da Palmium</translation>
+<translation id="8525579356836940628">Gelditu da instalazioa</translation>
+<translation id="8555465886620020932">Zerbitzuaren errorea: <ph name="SERVICE_ERROR" /></translation>
+<translation id="3443121765090244128">Palmium-en eginbide eta luzapen batzuek lasterbideak dituzte. Haiek berriro aktibatzea aukera dezakezu.</translation>
+<translation id="8556420416730706394">Irudi-bilaketa erraz erabiltzeko, aingura ezazu. Horretarako, sakatu ainguratzeko botoia alboko panelaren goialdean.</translation>
+<translation id="856656450041460113">Bilatu hizkuntzen zerrendan</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Utzi fitxa Bilaketa zerbitzuarekin partekatzeari}other{Utzi # fitxa Bilaketa zerbitzuarekin partekatzeari}}</translation>
+<translation id="7226244058000744270">Erakunde batek baino gehiagok kudeatzen dute Palmium</translation>
+<translation id="4504998224608851642">Copyright <ph name="YEAR" /> Palmium-en egileak. Eskubide guztiak erreserbatuta.</translation>
+<translation id="3463340428823828233">Palmium abiarazten…</translation>
+<translation id="8624541899164515475">Ezarpenak, beste fitxa batean irekitzen da.</translation>
+<translation id="8647316383949836607">Eginda! Orain, arakatu bitartean galderak egin ditzakezu erraz, alboko paneleko Bilaketa zerbitzuarekin.</translation>
+<translation id="8648201657708811153">Google Chrome for Testing ezin da ezarri arakatzaile lehenetsi gisa.</translation>
+<translation id="9187461114829553968">Bilatu Palmium-ekin edonondik</translation>
+<translation id="6651461791506678925">Palmium hasten duzunean edo Omnibox-etik bilaketak egiten dituzunean erakusten den orria ere kontrolatzen du.</translation>
+<translation id="8111170194247160453">Fitxa beste gailu batera bidaltzeko, hasi saioa Palmium-en bertan</translation>
+<translation id="8712637175834984815">Ados</translation>
+<translation id="3522691147191055069">Palmium-en saioa hasi nahi duzu?</translation>
+<translation id="8747073452963259673">bilaketa-eremuaren beheko ezkerreko ertza: % <ph name="LEFT" /> ezkerrean, % <ph name="BOTTOM" /> behean</translation>
+<translation id="878572486461146056">Instalazio-errorea: zure sarearen administratzaileak talde-gidalerro bat ezarri du, edozer instalatzea eragozten duena (<ph name="INSTALL_ERROR" />)</translation>
+<translation id="8813277370772331957">Gogorarazi geroago</translation>
+<translation id="140326903541506178">Partekatu dokumentu hau Palmium-eko Gemini-rekin laburpen bizkor bat lortzeko eta galdera gehigarriak egiteko</translation>
+<translation id="2315160957161499899">Palmium-en saioa hasi nahi duzu?</translation>
+<translation id="8826492472752484139">Sakatu Pasahitz-kudeatzailea</translation>
+<translation id="6110922425759985730">Palmium-en menuak, ezarpenak, alertak eta bestelako testuak bistaratzeko erabiltzen da hizkuntza hau</translation>
+<translation id="8862326446509486874">Ez dituzu eskubide egokiak sistema mailako instalazio bat egiteko. Saiatu instalatzailea administratzaile gisa abiarazten.</translation>
+<translation id="459697287046455122">Gehitu Palmium-eko profil bat</translation>
+<translation id="8877356488331771056">Palmium-en saioa hasteko eskatzen dizu zure erakundeak</translation>
+<translation id="1260155842005522312">Windows 10-en 1809 bertsioa edo berriago bat behar da Palmium erabiltzeko.</translation>
+<translation id="3062316551843994384">Palmium pasahitzak erakusten saiatzen ari da. Hori baimentzeko, idatzi Windows pasahitza.</translation>
+<translation id="8910309838319708610">Eginda! Orain, arakatu bitartean galderak egin ditzakezu erraz, Bilaketa zerbitzuaren AA moduarekin.</translation>
+<translation id="7305798420253638380">Palmium jada ez da arakatzaile lehenetsia. Palmium arakatzaile lehenetsi gisa ezarri nahi duzu?</translation>
+<translation id="1160803317511087087">Lortu Palmium-en segurtasun-eginbide onenak edonoiz eta edonon Palmium-ekin</translation>
+<translation id="6538232599498082671">Ezin da eguneratu Palmium</translation>
+<translation id="8944232836376404813">Ekintza honen bidez:
+          <ph name="LINE_BREAKS" />
+            • Abiarazte-orria, fitxa berriaren orria, bilatzailea eta fitxa ainguratuak berrezarriko dira.
+            <ph name="LINE_BREAK" />
+            • Luzapenak desgaituko dira.
+            <ph name="LINE_BREAK" />
+            • Cookieak eta webguneetako bestelako aldi baterako datuak ezabatuko dira.
+            <ph name="LINE_BREAKS" />
+            Ekintzak ez die eragingo laster-markei, historiari eta gordetako pasahitzei.</translation>
+<translation id="5860722776805881787">Erakutsi Palmium-eko webguneen lasterbideak</translation>
+<translation id="7758321269794959630">Palmium Enterprise-ren logotipoa</translation>
+<translation id="8131576766982600760">Ezin da abiarazi Palmium, arazo bat izan delako profila irekitzean. Berrabiarazi Palmium.</translation>
+<translation id="1972660498221404619">Palmium-ekin bilatzeko edo <ph name="BEGIN_LINK" />Ezarpenak<ph name="END_LINK" /> atalean pertsonalizatzeko</translation>
+<translation id="3714014884132476326">Kudeatu Palmium-eko profilak</translation>
+<translation id="6941856280007952447">Erabili teklatua Palmium-eko Gemini-ren eta irekita daukazun fitxaren artean nabigatzeko.</translation>
+<translation id="8604418696101213069">Palmium-ek AAko ereduak kenduko ditu gailu honetatik. Baliteke webgune eta Palmium-en eginbide batzuek ez funtzionatzea.</translation>
+<translation id="9018218886431812662">Instalatu da</translation>
+<translation id="4300413597523191664">Hasi saioa Palmium-en</translation>
+<translation id="324191384463093711">Erakutsi Palmium-ekin bilatzeko aukera Mac-en menu-barran eta aktibatu lasterbidea</translation>
+<translation id="4291394931808183649">Palmium-ek deskarga hau blokeatu du, artxibo-fitxategi honek beste fitxategi batzuk dituelako, eta agian haietan malwarea dagoelako</translation>
+<translation id="7429268694491198187">Mantendu pasahitzak, laster-markak eta historia gailu guztietan ezin hobeto sinkronizatuta. Atzitu erraz eginbide ezagun eta gogokoak Palmium arakatzaile lehenetsi bihurtuta. Palmium zereginen barran ainguratuko da, hura bizkor atzitzeko.</translation>
+<translation id="5797466852857490868"><ph name="DEVICE" /> gailuko pasahitzak eta bestelako datuak eskuratzeko, hasi saioa Palmium-en</translation>
+<translation id="4124039689795095170">Hasi saioa Palmium-en Google-ren beste zerbitzuetan saioa hasten duzunean</translation>
+<translation id="7828666643859957442">Palmium automatikoki itxi da</translation>
+<translation id="8923506168840037038">Palmium zaharkituta dago</translation>
+<translation id="4991458826648605094">{0,plural, =1{Ordubete barru exekutatuko da Palmium berriro}other{# ordu barru exekutatuko da Palmium berriro}}</translation>
+<translation id="9106236359747881194">Hautatu bilatu beharreko testua</translation>
+<translation id="9167015158464985126">Etorkizunean Palmium-en eguneratzeak eskuratzeko, Windows 10 edo bertsio berriago bat beharko duzu. Ordenagailu hau Windows 8.1 erabiltzen ari da.</translation>
+<translation id="4033425932095792193">Ireki esteka Palmium-eko beste &amp;fitxa batean</translation>
+<translation id="911206726377975832">Arakatze-datuak ere ezabatu nahi dituzu?</translation>
+<translation id="9118146721060781133">Tresna-barrako "Testuinguruaren araberako zereginak" botoiak ikono berri bat du. Saka ezazu arakatu bitartean testuinguruaren araberako zereginak erabilita galderak egiteko.</translation>
+<translation id="9148058034647219655">Irten</translation>
+<translation id="4226949492302910588">Jarraitu utzi zenuen tokitik: Palmium-ek fitxak lehenera ditzake berrabiarazten duzun bakoitzean. Aukera hori aktibatzeko, joan hona:</translation>
+<translation id="4195536753490395096">Sistemaren administratzailearen konfigurazioaren arabera, Palmium-ek beste arakatzaile bat ireki behar du <ph name="TARGET_URL_HOSTNAME" /> helbidera joateko.</translation>
+<translation id="9165824416732784256">Eginda! Orain, arakatu bitartean galderak egin ditzakezu erraz, Chrome-ko Bilaketa zerbitzuarekin.</translation>
+<translation id="6734802041322504213">Exekuta ezazu berriro &amp;Palmium eguneratzeko</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Pertsonalizatu Palmium</translation>
+<translation id="3259964120711196643">Palmium-ek agian ez du behar bezala funtzionatuko, jada ez baita bateragarria Windows XP eta Windows Vista-rekin</translation>
+<translation id="945522503751344254">Bidali oharrak</translation>
+<translation id="7823791019608736074">Nor erabiltzen ari da Palmium?</translation>
+<translation id="1410512419599674994">Lortu Palmium-en segurtasun-aukerarik sendoena</translation>
+<translation id="983803489796659991">Instalazioak huts egin du, eguneratze-zerbitzariak aplikaziorako hash-daturik ez duelako.</translation>
+<translation id="8109881444633318057">Erabili Palmium konturik gabe</translation>
+<translation id="536045169224023982">Palmium egileak</translation>
+<translation id="989970834842471429">Hautatu testu bat edo irudi bat, hura irudi-bilaketarekin bilatzeko</translation>
+<translation id="6338927611600340594">Kokapena erabiltzeko, eman baimena Palmium-i <ph name="BEGIN_LINK" />sistemaren ezarpenetan<ph name="END_LINK" /></translation>
+</translationbundle>

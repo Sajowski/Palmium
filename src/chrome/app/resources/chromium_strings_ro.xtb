@@ -1,0 +1,823 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="ro">
+<translation id="1006344083777662909">Permiți accesul la această filă pentru Căutare</translation>
+<translation id="1026101648481255140">Reia instalarea</translation>
+<translation id="1029669172902658969">Relansează pentru a actualiza sistemul de operare &amp;Palmium</translation>
+<translation id="1212342684164393946">Palmium îți recomandă să examinezi această extensie</translation>
+<translation id="30572319798677473">Când un site îți solicită să preîncarci în mod privat linkurile pe pagină, Palmium folosește serverele Google. Astfel, identitatea ta este ascunsă pentru site-ul preîncărcat, dar Google află ce site-uri se preîncarcă.</translation>
+<translation id="1065672644894730302">Preferințele dvs. nu pot fi citite. Este posibil ca unele funcții să nu fie disponibile, iar modificările aduse preferințelor nu vor fi salvate.</translation>
+<translation id="8862444232193894917">Părintele tău a dezactivat opțiunea Permisiuni pentru site-uri, aplicații și extensii în Palmium</translation>
+<translation id="3335204906557594186">Palmium are nevoie de acces la rețeaua locală pentru a descoperi și a folosi dispozitivele din apropiere</translation>
+<translation id="2244894202325270176">Pentru a căuta o anumită funcție sau extensie Palmium, introdu comanda rapidă respectivă în bara de adrese, urmată de tasta de pe tastatură selectată</translation>
+<translation id="5861852787073550258">Afișează căutarea cu Palmium în bara de sistem și activează comanda rapidă de la tastatură</translation>
+<translation id="3862332126513602992">Palmium vrea să îți exporte parolele. Pentru a permite asta, introdu parola pentru Windows.</translation>
+<translation id="112640046208448578">Identifică lucruri sau locuri și copiază sau tradu text. Când folosești Căutarea de imagini, se trimite la server o captură de ecran a paginii. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Ca să verifici dacă parolele sunt protejate împotriva încălcării securității datelor și a altor probleme de securitate, <ph name="BEGIN_LINK" />conectează-te la Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Administratorul solicită să relansezi Palmium pentru a aplica această actualizare. Există o fereastră incognito sau izolată deschisă. Nu se va redeschide după relansare.}few{Administratorul solicită să relansezi Palmium pentru a aplica această actualizare. Există # ferestre incognito și izolate deschise în toate profilurile. Nu se vor redeschide după relansare.}other{Administratorul solicită să relansezi Palmium pentru a aplica această actualizare. Există # de ferestre incognito și izolate deschise în toate profilurile. Nu se vor redeschide după relansare.}}</translation>
+<translation id="730909258670031082">Dă clic pe meniul Palmium</translation>
+<translation id="1157985233335035034">Limbi recente</translation>
+<translation id="1184145431117212167">Instalarea nu a reușit, deoarece versiunea ta de Windows nu este acceptată.</translation>
+<translation id="1049718968647108359">Despre Palmium</translation>
+<translation id="798942346149724070">Primește alerte de urmărire a prețurilor cu Palmium pe telefon</translation>
+<translation id="1203500561924088507">Mulțumim pentru instalare. Înainte să folosești <ph name="BUNDLE_NAME" /> trebuie să repornești browserul.</translation>
+<translation id="1208896746806402915">Pictogramă nouă, aceeași comandă rapidă: dă clic pentru a pune întrebări în timp ce navighezi cu Căutarea în panoul lateral.</translation>
+<translation id="1232234696885483911">Când deschizi Căutarea de imagini, titlul paginii, adresa URL și conținutul, inclusiv PDF-urile, vor fi trimise automat la server. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">După ce te conectezi, poți folosi parolele și alte date din Contul Google în Palmium. Pentru a modifica această setare, accesează Contul tău în Palmium.</translation>
+<translation id="8666847504472159798">Afișează Gemini în Palmium în bara de meniu Mac</translation>
+<translation id="7436873351472871881">Pentru a selecta o parte a ecranului în Gemini în Palmium, folosește comanda rapidă de la tastatură.</translation>
+<translation id="4750865994508677323">Cât timp fila a fost inactivă, memoria a fost eliberată pentru a menține viteza ridicată a browserului Palmium. Poți alege ca acest site să nu fie mereu inactiv.</translation>
+<translation id="7653218612663713903">Palmium a blocat descărcarea, deoarece fișierul este periculos</translation>
+<translation id="6962919913588330171">Când te conectezi la Servicii Google, cum ar fi Gmail sau YouTube, cu <ph name="USER_EMAIL" />, te poți conecta automat la Palmium cu același cont</translation>
+<translation id="1290883685122687410">Eroare de configurare: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Butonul Caută în Chrome din bara de instrumente are o pictogramă nouă. Dă clic pe acesta pentru a pune întrebări în timp ce navighezi cu Căutarea în Chrome.</translation>
+<translation id="4146240425133989113">Configurează noul profil Palmium</translation>
+<translation id="7984507288819656954">Încearcă cu Gemini în Palmium</translation>
+<translation id="3168013029572869169">Palmium are nevoie de acces la Bluetooth pentru a explora 
+ Dispozitive Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Conectează-te la Palmium pe telefon</translation>
+<translation id="1330562121671411446">Identifică limba</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Protecția avansată necesită relansarea Palmium pentru a aplica o actualizare. Există o fereastră incognito sau izolată deschisă. Nu se va redeschide după relansare.}few{Protecția avansată necesită relansarea Palmium pentru a aplica o actualizare. Există # ferestre incognito și izolate deschise în toate profilurile. Nu se vor redeschide după relansare.}other{Protecția avansată necesită relansarea Palmium pentru a aplica o actualizare. Există # de ferestre incognito și izolate deschise în toate profilurile. Nu se vor redeschide după relansare.}}</translation>
+<translation id="1345251407431278948">S-a fixat! Poți să accesezi din nou Căutarea de imagini folosind noul buton din bara de instrumente</translation>
+<translation id="1383876407941801731">Caută</translation>
+<translation id="141901961143729572">Spune-ți părerea</translation>
+<translation id="5839584811397946618">Pentru a permite accesul la fereastră, permite înregistrarea ecranului pentru Palmium din Setări de sistem.</translation>
+<translation id="1478370723027452770">Primește ajutor pentru Chrome for Testing</translation>
+<translation id="3152048277597403385">Pentru a accesa informațiile salvate și alte date de pe <ph name="DEVICE" />, conectează-te la Palmium</translation>
+<translation id="1497802159252041924">Eroare la instalare: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Această pagină este protejată</translation>
+<translation id="8432550259098780043">Distribuie o filă Palmium</translation>
+<translation id="9156870081198575192">Conectează-te la Palmium</translation>
+<translation id="1547469039832541117">Încheie activitatea evidențiată.</translation>
+<translation id="5948154267086811356">Fixează Palmium</translation>
+<translation id="1572572333538561328">Redeschide Modul AI în Căutare</translation>
+<translation id="2731484147516183917">Instrumentele de siguranță din Palmium</translation>
+<translation id="7163305647199462649">Palmium dorește să șteargă datele din Managerul de parole. Introdu parola Windows pentru a permite acest lucru.</translation>
+<translation id="4772778110901011756">Când este dezactivată, Palmium elimină modelele AI de pe dispozitiv și nu le va descărca din nou. Este posibil ca unele site-uri și funcții Palmium să nu funcționeze.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Administratorul solicită să relansezi Palmium pentru a aplica o actualizare}=1{Administratorul solicită să relansezi Palmium pentru a aplica o actualizare. Fereastra incognito nu se va mai deschide.}few{Administratorul solicită să relansezi Palmium pentru a aplica o actualizare. Cele # ferestre incognito nu se vor mai deschide.}other{Administratorul solicită să relansezi Palmium pentru a aplica o actualizare. Cele # de ferestre incognito nu se vor mai deschide.}}</translation>
+<translation id="7688435517613930121">Examinează cele mai importante opțiuni de confidențialitate și de securitate din Palmium</translation>
+<translation id="1640672724030957280">Se descarcă…</translation>
+<translation id="1648201623125974721">Pictogramă nouă, aceeași comandă rapidă: dă clic pentru a pune întrebări în timp ce navighezi cu Activități contextuale.</translation>
+<translation id="1665602916345474427">Te-ai conectat ca <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, utilizatoare / utilizator cu abonament. Deschide meniul contului.</translation>
+<translation id="5183984802863888534">Poți folosi Palmium oricând dai clic pe linkuri în mesaje, documente și alte aplicații. Va fi fixat și în bara de activități.</translation>
+<translation id="1709772298389099340">Oferă privilegii de nivel superior pentru <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">Astfel, vei putea să selectezi dintre dispozitivele disponibile și să afișezi conținut pe acestea.</translation>
+<translation id="8266804678239545063">În curând, Palmium va șterge datele de navigare</translation>
+<translation id="4554501844800217359">Palmium va încerca să facă upgrade navigărilor la HTTPS</translation>
+<translation id="453292708136003964">Datele Palmium au fost șterse</translation>
+<translation id="4730990582465834381">Palmium va reporni în <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Când protocolul HTTPS nu este disponibil, Palmium va folosi o conexiune nesecurizată fără să te avertizeze</translation>
+<translation id="4989543864136317270">Permiteți Palmium să ruleze în fundal</translation>
+<translation id="553361173306834566">Le poți elimina oricând. Palmium le poate descărca din nou automat când un site sau o funcție are nevoie de ele.</translation>
+<translation id="7655694775332965131">Dă clic pe <ph name="BEGIN_BOLD" />Da<ph name="END_BOLD" /> în notificarea Windows ca să fixezi Palmium în bara de activități pentru acces rapid.</translation>
+<translation id="1961403768954973674">Reinstalați Palmium</translation>
+<translation id="3853505549439010128">Beneficiază de cele mai bune funcții de siguranță de la Palmium din mers, cu aplicația Palmium pe telefon</translation>
+<translation id="5335819824434191622">Palmium încearcă să <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> s-a conectat deja. Pentru a separa navigarea, conectează-te la Palmium în propriul profil ca <ph name="USER_EMAIL_ADDRESS" />. În plus, vei putea accesa extensiile și alte date de pe <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">Data viitoare când deschizi Palmium pe <ph name="DEVICE_TYPE" />, vei vedea o solicitare de a folosi Managerul de parole Google.</translation>
+<translation id="8357731539021632185">Pentru a reveni oricând la site-urile pe care le-ai marcat, scanează codul QR folosind camera telefonului ca să te conectezi la Palmium.</translation>
+<translation id="1838374766361614909">Șterge căutarea</translation>
+<translation id="7597825297141495181">Pentru a șterge datele de navigare doar de pe acest dispozitiv, dar nu și din Contul Google, <ph name="BEGIN_LINK" />deconectează-te de la Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Descarcă Palmium pe telefon pentru a deschide sau a crea grupuri de file noi din mers.</translation>
+<translation id="1858576284142106424">Închide Modul AI în Căutare</translation>
+<translation id="1862852878885210965">Caută folosind Căutarea de imagini</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> s-a conectat deja. Pentru a separa navigarea, conectează-te la Palmium în propriul profil ca <ph name="USER_EMAIL_ADDRESS" />. În plus, vei putea accesa marcajele și alte date de pe <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731">Dispozitivul <ph name="DEVICE_TYPE" /> este actualizat</translation>
+<translation id="1880495786739455486">Poți să redeschizi Căutarea în panoul lateral pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="1880677175115548835">Selectează text</translation>
+<translation id="188102464690227119">Butonul Caută în panoul lateral din bara de instrumente are o pictogramă nouă. Dă clic pe acesta pentru a pune întrebări în timp ce navighezi cu Căutarea în panoul lateral.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> – permiți accesul la această filă pentru Căutare</translation>
+<translation id="45725385048793062">Palmium economisește energia bateriei limitând activitatea de fundal și efectele vizuale, cum ar fi derularea lină și ratele de cadre video. <ph name="BEGIN_LINK" />Află mai multe despre Economisirea energiei<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Palmium Updater Service</translation>
+<translation id="8461448267830941433">Palmium nu mai răspunde. Îl reporniți acum?</translation>
+<translation id="5238378406175795666">Organizația ta, <ph name="MANAGER" />, îți solicită să te conectezi la Palmium</translation>
+<translation id="193439633299369377">Pentru a se aplica actualizarea, sistemul de operare Palmium trebuie să fie repornit.</translation>
+<translation id="4090789713002558959">Palmium a blocat descărcarea, deoarece tipul de fișier nu este descărcat frecvent și ar putea fi periculos</translation>
+<translation id="992271353824719123">Palmium nu poate determina sau seta browserul prestabilit</translation>
+<translation id="197326043290947695">Navigare inteligentă cu Căutarea de imagini</translation>
+<translation id="616294648674050398">Află de ce Palmium blochează unele fișiere și se deschide într-o filă nouă</translation>
+<translation id="7438164279072543094">Menține software-ul Palmium actualizat. Dacă serviciul este dezactivat sau oprit, software-ul Palmium nu va fi actualizat, ceea ce înseamnă că vulnerabilitățile de securitate care pot apărea nu pot fi remediate și este posibil ca unele funcții să nu fie disponibile. Serviciul se dezinstalează singur când nu este folosit de software-ul Palmium.</translation>
+<translation id="2896659996514315043">Astfel, se va șterge un element de pe acest dispozitiv. Pentru a recupera datele mai târziu, conectează-te la Palmium ca <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Nu s-a instalat. Încearcă din nou.</translation>
+<translation id="2039417478970545937">Setări.</translation>
+<translation id="6690587196086001987">Alege dacă se include istoricul Palmium pentru experiențe mai personalizate în serviciile Google</translation>
+<translation id="908844380438849716">Încorporat în Palmium pentru a te ajuta să creezi, să salvezi și să completezi automat parole puternice. Adaugă comanda rapidă pentru acces ușor.</translation>
+<translation id="7185146601191758335">Dă clic pe butonul Personalizează Palmium din pagina Filă nouă pentru a-i oferi browserului Palmium un nou aspect</translation>
+<translation id="6299294193216325644">Palmium a blocat descărcarea, deoarece fișierul este înșelător și poate face modificări neașteptate pe dispozitiv</translation>
+<translation id="4675706238844233962">Vei vedea o solicitare de a încerca <ph name="FEATURE_NAME" /> data viitoare când deschizi Palmium iOS.</translation>
+<translation id="568391022148719943">Parolele și alte date Palmium pe care le-ai salvat în Contul Google se vor elimina de pe acest dispozitiv. Pentru a le folosi din nou în Palmium, conectează-te din nou.</translation>
+<translation id="2043426085014798530">Poți să comuți la serviciul Gemini asociat inițial Contului tău Google și care nu este gestionat de <ph name="DOMAIN" />. Pentru a comuta, trebuie să relansezi Palmium.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Organizația ta șterge automat datele de navigare când Palmium nu este folosit timp de un minut. Aici pot fi incluse istoricul, completările automate și descărcările. Filele vor rămâne deschise.}few{Organizația ta șterge automat datele de navigare când Palmium nu este folosit timp de # minute. Aici pot fi incluse istoricul, completările automate și descărcările. Filele vor rămâne deschise.}other{Organizația ta șterge automat datele de navigare când Palmium nu este folosit timp de # de minute. Aici pot fi incluse istoricul, completările automate și descărcările. Filele vor rămâne deschise.}}</translation>
+<translation id="2126108037660393668">Fișierul descărcat nu a putut fi verificat.</translation>
+<translation id="2135919691573380097">Raportează acest site</translation>
+<translation id="2137162749895930932">Închide ecranul de traducere</translation>
+<translation id="2147218225094845757">Ascunde panoul lateral</translation>
+<translation id="7963575734250491182">Palmium a blocat descărcarea, deoarece site-ul nu folosește o conexiune securizată și este posibil ca fișierul să fi fost modificat</translation>
+<translation id="2170098639895543546">Selectează orice din pagină</translation>
+<translation id="4624697697132223527">Personalizează Palmium</translation>
+<translation id="2174917724755363426">Instalarea nu este finalizată. Sigur anulezi?</translation>
+<translation id="8107752888237638984">Palmium – conectare la rețea – <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Eroare de verificare a actualizării: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Când folosești același cont în Palmium pe toate dispozitivele, poți să accesezi mai multe date și să reiei activitatea de unde ai rămas.</translation>
+<translation id="3465266614541325031">Elimină contul din Palmium</translation>
+<translation id="2199625713624030299">Închide Căutarea în Chrome</translation>
+<translation id="3783315973609502830">Izolează Palmium de alte aplicații</translation>
+<translation id="3872017341665317285">Protejează-te mai bine în mișcare cu Navigarea sigură îmbunătățită în Palmium pentru iOS</translation>
+<translation id="6653303899121853696">Site periculos. Palmium a eliminat notificările.</translation>
+<translation id="2236949375853147973">Activitatea mea</translation>
+<translation id="3612059984618432760">Pentru a accesa adresele și alte date pe toate dispozitivele, conectează-te la Palmium. Adresa se va salva în Contul Google după ce te conectezi.</translation>
+<translation id="5473874153454040486">Abilități în Palmium</translation>
+<translation id="2283803047247799269">Caută această filă cu Căutarea de imagini</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium recomandă să întrerupi fila care încetinește browserul}few{Palmium recomandă să întrerupi filele care încetinesc browserul}other{Palmium recomandă să întrerupi filele care încetinesc browserul}}</translation>
+<translation id="2307973900865360088">Păstrează în bara de andocare</translation>
+<translation id="8108987106557374138">Verifică adresele URL folosind o listă de site-uri nesigure, stocată în Palmium. Dacă un site încearcă să îți fure parola sau descarci un fișier dăunător, Palmium poate să trimită adresele URL, inclusiv fragmente din conținutul paginilor, către funcția Navigare sigură.</translation>
+<translation id="2356070529366658676">Întreabă-mă</translation>
+<translation id="2359808026110333948">Continuă</translation>
+<translation id="2026834574071173464">Extensia <ph name="EXTENSION_NAME" /> solicită să te conectezi la Palmium</translation>
+<translation id="5773971577583472002">Dezactivează rularea Palmium în fundal pentru aplicații</translation>
+<translation id="5126136205991240824">Pentru a folosi această extensie ca <ph name="USER_EMAIL_ADDRESS" />, conectează-te la Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Un dispozitiv HID a fost accesat de una sau mai multe extensii Palmium}=1{Un dispozitiv HID este accesat de una sau mai multe extensii Palmium}few{# dispozitive HID sunt accesate de una sau mai multe extensii Palmium}other{# de dispozitive HID sunt accesate de una sau mai multe extensii Palmium}}</translation>
+<translation id="8309019375005771575">Palmium are nevoie de acces la cameră și microfon pentru acest site</translation>
+<translation id="2403703063067034158">Eroare la pornire: se execută o altă instanță de configurare. Încearcă din nou mai târziu.</translation>
+<translation id="2239179777400912011">Profită de siguranța oferită de Palmium din mers, cu aplicația Palmium pe <ph name="DEVICE_TYPE" /></translation>
+<translation id="4349028442332566577">Deschide linkuri în Palmium din orice aplicație și menține browserul accesibil în bara de activități</translation>
+<translation id="5475772761858088798">Dă clic pe butonul Rezumă pentru a trimite acest document la Gemini în Palmium pentru a obține o prezentare generală rapidă și a pune întrebări suplimentare</translation>
+<translation id="8091331066662672906">Cu <ph name="BEGIN_LINK" />instrumentele din Palmium<ph name="END_LINK" />, navighezi în siguranță și deții controlul</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> s-a conectat deja. Pentru a separa navigarea, conectează-te la Palmium în propriul profil ca <ph name="USER_EMAIL_ADDRESS" />. În plus, vei putea accesa parolele și alte date pe toate dispozitivele.</translation>
+<translation id="7963719428526719510">Pentru a folosi parolele salvate pe toate dispozitivele, scanează codul QR folosind camera telefonului ca să te conectezi la Palmium.</translation>
+<translation id="2451727308784734061">Folosește comanda rapidă pentru a accesa rapid Managerul de parole. Poți muta comanda rapidă pe ecranul de pornire sau în lansatorul de aplicații al computerului.</translation>
+<translation id="2388018132715599552">Palmium se va închide în curând</translation>
+<translation id="6461397821597508176">În Palmium</translation>
+<translation id="2485422356828889247">Dezinstalează</translation>
+<translation id="2513154137948333830">Este necesară repornirea: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">organizația ta</translation>
+<translation id="2542968102051442371">Selectează text cu Căutarea de imagini</translation>
+<translation id="8157532219578165114">Palmium încearcă să înlocuiască parolele existente. Introdu parola Windows pentru a permite acest lucru.</translation>
+<translation id="3420073500580827974">Palmium Helper</translation>
+<translation id="2575822587468774919">Selectează orice vrei să cauți cu Căutarea de imagini</translation>
+<translation id="1575348754368353723">Pentru a accesa parolele și alte date pe toate dispozitivele, conectează-te la Palmium</translation>
+<translation id="5485505622354359202">Scanează codul QR cu telefonul pentru a descărca Palmium și a te conecta la Contul Google.</translation>
+<translation id="8957560572641711724">pentru a căuta cu Palmium.</translation>
+<translation id="4972278293435418914">Continuă să folosești Palmium</translation>
+<translation id="259935314519650377">Programul de instalare descărcat nu a putut fi stocat în memoria cache. Eroare: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Sistem</translation>
+<translation id="7658863740940627836">Organizația ta poate să vadă și să gestioneze datele de navigare, cum ar fi marcajele, istoricul și parolele. Nu poate să vadă datele de navigare din alte profiluri Palmium</translation>
+<translation id="85141688877370772">Confirmă-ți identitatea pentru a folosi și a salva datele Palmium în contul <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Protecția avansată necesită relansarea Palmium pentru a aplica o actualizare}=1{Protecția avansată necesită relansarea Palmium pentru a aplica o actualizare. Fereastra incognito nu se va mai deschide.}few{Protecția avansată necesită relansarea Palmium pentru a aplica o actualizare. Cele # ferestre incognito nu se vor mai deschide.}other{Protecția avansată necesită relansarea Palmium pentru a aplica o actualizare. Cele # de ferestre incognito nu se vor mai deschide.}}</translation>
+<translation id="4552382086660332825">Porniți Palmium</translation>
+<translation id="5000122221104477668">S-a produs o eroare de sistem de operare în timpul instalării. Descărcați din nou Palmium.</translation>
+<translation id="8114423324939697181">Acces ușor pentru a folosi Gemini în Palmium pe dispozitiv, chiar dacă Palmium este minimizat.</translation>
+<translation id="7411319795955704904">Fila Palmium</translation>
+<translation id="5537563141121264002">Pentru un plus de securitate, Palmium îți va cripta datele.</translation>
+<translation id="1554844167207961418">Pentru a accesa parolele, marcajele și alte date pe toate dispozitivele, conectează-te la Palmium</translation>
+<translation id="2738871930057338499">Nu se poate realiza conexiunea la internet. HTTP Eroare 403 – Acces interzis. Verifică-ți configurația de proxy.</translation>
+<translation id="2753623023919742414">Dă clic pentru a căuta</translation>
+<translation id="5938092773438774340">Setează Palmium ca vizualizator PDF prestabilit</translation>
+<translation id="2250543796943018473">Această extensie conține programe malware și este nesigură. Elimin-o din Palmium ca să nu mai poată vedea și modifica datele tale de pe site-urile pe care le accesezi, inclusiv informațiile cu caracter personal.</translation>
+<translation id="2799223571221894425">Repornește</translation>
+<translation id="8048130832078713040">Palmium</translation>
+<translation id="2816462166102338036">Caută acest videoclip cu Căutarea de imagini</translation>
+<translation id="2461825800316126802">Avertisment: Palmium nu poate împiedica extensiile să înregistreze istoricul de navigare. Pentru a dezactiva această extensie în modul izolat, debifează această opțiune.</translation>
+<translation id="2841525013647267359">Tradu din</translation>
+<translation id="2846251086934905009">Eroare la instalare: programul de instalare nu a finalizat procesul. Instalarea a fost anulată.</translation>
+<translation id="5961794935730389610">Te protejează în Palmium și poate fi folosită pentru a spori securitatea în alte aplicații Google dacă te-ai conectat.</translation>
+<translation id="2885378588091291677">Manager de activități</translation>
+<translation id="7563184616512765925">Despre &amp;Palmium</translation>
+<translation id="2915996080311180594">Repornește mai târziu</translation>
+<translation id="376476821935849894">Datele tale sunt criptate cu expresia de acces. Introdu-o pentru a folosi și a salva datele Palmium în Contul Google.</translation>
+<translation id="2945997411976714835">Eroare la instalare: procesul programului de instalare nu a început.</translation>
+<translation id="7437516810909560508">Conectează-te mai rapid la site-uri folosind parolele salvate pentru Palmium pe iOS</translation>
+<translation id="2962881353230064314">Organizația ta gestionează Palmium</translation>
+<translation id="7830813792418009722">Palmium este actualizat</translation>
+<translation id="7549285077705808153">Dacă un site încearcă să îți fure parola sau descarci un fișier dăunător, Palmium poate să trimită adresele URL, inclusiv fragmente din conținutul paginilor, către funcția Navigare sigură</translation>
+<translation id="2336245069466860431">Pentru a fi mai în siguranță online cu alegerile părintelui, conectează-te la Palmium</translation>
+<translation id="2550546239153425738">Protejează memoria Palmium de alte aplicații de pe computer.</translation>
+<translation id="3003694935412297923">Toate activitățile</translation>
+<translation id="5375047435208650017">{count,plural, =1{Palmium trebuie să-ți verifice identitatea pentru ca unele date să poată fi salvate în Contul Google și folosite pe toate dispozitivele. Dacă te deconectezi acum, aceste date (un articol) vor fi șterse.}few{Palmium trebuie să-ți verifice identitatea pentru ca unele date să poată fi salvate în Contul Google și folosite pe toate dispozitivele. Dacă te deconectezi acum, aceste date ({count} articole) vor fi șterse.}other{Palmium trebuie să-ți verifice identitatea pentru ca unele date să poată fi salvate în Contul Google și folosite pe toate dispozitivele. Dacă te deconectezi acum, aceste date ({count} de articole) vor fi șterse.}}</translation>
+<translation id="4430432349883894505">Deschide <ph name="URL" /> într-o filă nouă în Palmium.</translation>
+<translation id="4296053400819857447">Pentru a accesa extensiile și alte date pe toate dispozitivele, conectează-te la Palmium</translation>
+<translation id="9069070985465476856">Se adaugă la Palmium...</translation>
+<translation id="3038232873781883849">Se așteaptă instalarea…</translation>
+<translation id="3045032126857188731">Limba traducerii: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Închide dialogul de feedback</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> s-a conectat deja. Pentru a separa navigarea, conectează-te la Palmium în propriul profil ca <ph name="USER_EMAIL_ADDRESS" />. În plus, vei putea accesa lista de lecturi și alte date de pe <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Alte profiluri Palmium</translation>
+<translation id="1242480846405860334">Extensiile sunt suplimente cu care poți personaliza Palmium. De la organizare la simplificarea activităților de zi cu zi, extensiile te ajută să adaptezi browserul Palmium.</translation>
+<translation id="7242944517223596276">Contribuie la îmbunătățirea proiectului Palmium trimițând la Google rapoarte de blocare și <ph name="UMA_LINK" /></translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Un dispozitiv USB a fost accesat de una sau mai multe extensii Palmium}=1{Un dispozitiv USB este accesat de una sau mai multe extensii Palmium}few{# dispozitive USB sunt accesate de una sau mai multe extensii Palmium}other{# de dispozitive USB sunt accesate de una sau mai multe extensii Palmium}}</translation>
+<translation id="5339430930115142959">Pentru a accesa lista de lecturi și alte date de pe <ph name="DEVICE" />, conectează-te la Palmium</translation>
+<translation id="6889775533171696129">Istoricul Palmium</translation>
+<translation id="5187795071973219862">Programul de instalare nu a putut decomprima arhiva. Descărcați din nou Palmium.</translation>
+<translation id="310459126943037700">Nu s-au putut încheia sarcinile.</translation>
+<translation id="7399470163687276553">Păstrează parolele, marcajele și istoricul perfect sincronizate pe toate dispozitivele. Accesează cu ușurință funcțiile pe care le cunoști și apreciezi actualizând browserul prestabilit la Palmium.</translation>
+<translation id="4952429329034228513">Palmium utilizează microfonul.</translation>
+<translation id="3137969841538672700">Trage pentru a căuta</translation>
+<translation id="2652050825147322636">Această filă folosește resurse suplimentare. Pentru a îmbunătăți performanța, permite-i browserului Palmium să le dezactiveze.</translation>
+<translation id="1744320842253034005">Pentru a permite accesul la ecran, permite înregistrarea ecranului pentru Palmium din Setări de sistem</translation>
+<translation id="906892221427279005">Reporniți Palmium</translation>
+<translation id="3161522574479303604">Toate limbile</translation>
+<translation id="5684611147227632156">Deschide linkul într-o fereastră Palmium inco&amp;gnito</translation>
+<translation id="3183555099201190073">Accesează Căutarea din orice filă</translation>
+<translation id="8211783566608406002">Personalizează noul profil Palmium</translation>
+<translation id="4833788557244961824">Poți să conversezi în continuare prin chat cu Modul AI fără să schimbi filele. Pentru a începe, conectează-te la Palmium. În plus, vei putea accesa parolele și multe altele pe toate dispozitivele.</translation>
+<translation id="9057708113965048623">Ulterior, Palmium te poate întreba dacă vrei să folosești informațiile salvate pentru a completa automat formulare</translation>
+<translation id="1458607819314630043">Palmium nu poate citi și scrie în directorul propriu de date:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Pentru a accesa extensiile și alte date de pe <ph name="DEVICE" />, conectează-te la Palmium</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Este disponibilă o nouă actualizare pentru Palmium, iar aceasta va fi aplicată după ce îl relansezi. Fereastra izolată nu se va mai deschide.}few{Este disponibilă o nouă actualizare pentru Palmium, iar aceasta va fi aplicată după ce îl relansezi. Cele # ferestre izolate nu se vor mai deschide.}other{Este disponibilă o nouă actualizare pentru Palmium, iar aceasta va fi aplicată după ce îl relansezi. Cele # de ferestre izolate nu se vor mai deschide.}}</translation>
+<translation id="3286538390144397061">Repornește acum</translation>
+<translation id="5689560907966713625">Lipsesc chei pentru API-ul Google. Unele funcționalități Palmium vor fi dezactivate.</translation>
+<translation id="8045706734604709639">Rulați în continuare aplicații de fundal când Palmium este închis</translation>
+<translation id="5708482748810004241">Palmium te va avertiza înainte de a încărca un site folosind o conexiune nesecurizată</translation>
+<translation id="3352986031709923790">colțul din dreapta sus al zonei de căutare: dreapta <ph name="RIGHT" /> %, sus <ph name="TOP" /> %</translation>
+<translation id="8371249343834135171">Datele Palmium din cont</translation>
+<translation id="4683147183249363260">Folosește-ți parolele cu Palmium pe telefon</translation>
+<translation id="3387527074123400161">Sistemul de operare Palmium</translation>
+<translation id="4844651274121304647">Schimbi la profilul Palmium existent?</translation>
+<translation id="3412460710772753638">În Managerul de parole, pe acest dispozitiv</translation>
+<translation id="1333095197731121321">Pentru a accesa marcajele și alte date de pe <ph name="DEVICE" />, conectează-te la Palmium</translation>
+<translation id="3438772217992559640">Caută în această filă cu Căutarea de imagini</translation>
+<translation id="2918910015954873935">Extinde Navigarea sigură îmbunătățită cu Palmium pe telefon</translation>
+<translation id="1022416759872968143">Se personalizează Palmium...</translation>
+<translation id="6122835720162939453">Astfel, se vor șterge <ph name="ITEMS_COUNT" /> elemente de pe acest dispozitiv. Pentru a recupera datele mai târziu, conectează-te la Palmium ca <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699"><ph name="SHORTCUT" /> poate comuta între profilurile Palmium</translation>
+<translation id="2189224521941278934">Închideți toate ferestrele Palmium și încercați din nou.</translation>
+<translation id="6366485004461902914">Pentru a permite accesul la fereastră, permite înregistrarea ecranului pentru Palmium din Setări de sistem</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> s-a conectat deja.  Pentru a separa navigarea, conectează-te la Palmium în propriul profil ca <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">Cod QR pentru descărcarea browserului Palmium pe dispozitive mobile</translation>
+<translation id="1475955140266922866">Pentru a permite accesul la ecran, permite înregistrarea ecranului pentru Palmium din Setări de sistem.</translation>
+<translation id="3597003331831379823">Nu s-a putut rula configurarea cu privilegii de nivel superior. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Conectează-te la Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Abonament.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Este disponibilă o nouă actualizare pentru Palmium, iar aceasta va fi aplicată după ce îl relansezi.}=1{Este disponibilă o nouă actualizare pentru Palmium, iar aceasta va fi aplicată după ce îl relansezi. Fereastra incognito nu se va mai deschide.}few{Este disponibilă o nouă actualizare pentru Palmium, iar aceasta va fi aplicată după ce îl relansezi. Cele # ferestre incognito nu se vor mai deschide.}other{Este disponibilă o nouă actualizare pentru Palmium, iar aceasta va fi aplicată după ce îl relansezi. Cele # de ferestre incognito nu se vor mai deschide.}}</translation>
+<translation id="3667616615096815454">Nu se poate instala. Aplicația nu este cunoscută de server.</translation>
+<translation id="2592631185022220603">Folosește <ph name="BEGIN_LINK" />propria expresie de acces<ph name="END_LINK" /> pentru a cripta toate datele Palmium din Contul Google. Metodele de plată și adresele din Google Pay nu vor fi criptate. Istoricul de navigare din Palmium nu se va sincroniza.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Administratorul solicită să relansezi Palmium pentru a aplica această actualizare}=1{Administratorul solicită să relansezi Palmium pentru a aplica această actualizare. Fereastra incognito nu se va mai deschide.}few{Administratorul solicită să relansezi Palmium pentru a aplica această actualizare. Cele # ferestre incognito nu se vor mai deschide.}other{Administratorul solicită să relansezi Palmium pentru a aplica această actualizare. Cele # de ferestre incognito nu se vor mai deschide.}}</translation>
+<translation id="9105329835194926078">Deschide linkul într-o &amp;filă Palmium nouă</translation>
+<translation id="1069386781518580628">Conectează Palmium și alte servicii Google pentru personalizare și alte scopuri</translation>
+<translation id="3729187154190517324">Aprofundează căutarea adăugând mai multe file, fișiere și instrumente folosind butonul Adaugă o filă și altele.</translation>
+<translation id="3751920144677881410">Folosind butonul Panoul lateral de căutare din bara de instrumente, poți să redeschizi panoul lateral de căutare pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="7325647638910334224">Gestionează profilurile Palmium</translation>
+<translation id="7070318679549502902">Află de ce Palmium blochează unele descărcări</translation>
+<translation id="4243883931158755970">Folosește spațiul de stocare al dispozitivului. Palmium elimină modelele AI nefolosite după 45 de zile sau când spațiul de stocare este redus</translation>
+<translation id="6183691849931238734">Palmium te va anunța dacă trebuie să examinezi ceva</translation>
+<translation id="1007177658746978651">Palmium preîncarcă paginile pe care este posibil să le accesezi, astfel încât să se încarce mai rapid când le accesezi</translation>
+<translation id="3810973564298564668">Gestionează</translation>
+<translation id="3350959600560316525">Ca să folosești parolele salvate, urmează codul QR, descarcă browserul Palmium pentru iOS și conectează-te la Contul Google.</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">Pentru a accesa marcajele și alte date pe toate dispozitivele, conectează-te la Palmium</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Administratorul solicită să relansezi Palmium pentru a aplica această actualizare. Fereastra izolată nu se va mai deschide.}few{Administratorul solicită să relansezi Palmium pentru a aplica această actualizare. Cele # ferestre izolate nu se vor mai deschide.}other{Administratorul solicită să relansezi Palmium pentru a aplica această actualizare. Cele # de ferestre izolate nu se vor mai deschide.}}</translation>
+<translation id="3885770153807205175">Selector de limbă</translation>
+<translation id="5438641917123119957">Personalizează și controlează Palmium. Ceva are nevoie de atenția ta – dă clic pentru detalii.</translation>
+<translation id="3892148308691398805">Copiază textul</translation>
+<translation id="7597124231375932832">Această extensie încalcă politica Magazinului web Chrome și ar putea fi nesigură. Elimin-o din Palmium ca să nu mai poată vedea și modifica datele tale de pe site-urile pe care le accesezi, inclusiv informațiile cu caracter personal.</translation>
+<translation id="3909954316701345612">Pictogramă nouă, aceeași comandă rapidă: dă clic pentru a pune întrebări în timp ce navighezi cu panoul Căutare.</translation>
+<translation id="3941890832296813527">Eroare la instalare: numele de fișier al programului de instalare nu este valid sau acceptat.</translation>
+<translation id="6934998570581940167">Palmium încearcă să copieze parolele. Pentru a permite acest lucru, introdu parola pentru Windows.</translation>
+<translation id="6841685446500667235">Pentru a accesa informațiile salvate și altele pe toate dispozitivele, conectează-te la Palmium</translation>
+<translation id="4756732825496694392">Acest browser gestionat poate folosi serviciul Gemini configurat pentru lucru de <ph name="DOMAIN" />. Poate să găsească informații și să ofere răspunsuri bazate pe fișierele și serviciile organizației. Pentru a comuta, trebuie să relansezi Palmium.</translation>
+<translation id="395904275706073188">Paginile protejate nu pot fi citite. Încearcă altă pagină.</translation>
+<translation id="50522737614405408">Află cum te protejează Palmium</translation>
+<translation id="3967822245660637423">Descărcare finalizată</translation>
+<translation id="4041943699064589987">Când introduci text în bara de adrese sau în caseta de căutare, Palmium trimite ceea ce introduci către instrumentele de căutare, AI și de agent ale organizației tale pentru a primi sugestii.</translation>
+<translation id="3975724895399328945">Despre Google Chrome for Testing</translation>
+<translation id="399788104667917863">Fixează în bara de instrumente</translation>
+<translation id="4016217212818346953">Rămâi în siguranță cu Managerul de parole</translation>
+<translation id="4022972681110646219">Tradu ecranul</translation>
+<translation id="4023601594785368013">Limba originală: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Deschide linkuri în Palmium din orice aplicație. În plus, pentru acces ușor, browserul se fixează în bara de activități.</translation>
+<translation id="2199137660439493979">Contribuie la îmbunătățirea browserului Palmium raportând <ph name="BEGIN_LINK" />setările actuale<ph name="END_LINK" /></translation>
+<translation id="4055805654398742145">M&amp;anager de parole</translation>
+<translation id="4062925381179797083">Butonul Panoul de căutare din bara de instrumente are o pictogramă nouă. Dă clic pe acesta pentru a pune întrebări în timp ce navighezi cu panoul Căutare.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Organizația ta închide automat Palmium dacă nu este folosit timp de un minut. Datele de navigare sunt șterse. Aici pot fi incluse istoricul, completările automate și descărcările.}few{Organizația ta închide automat Palmium dacă nu este folosit timp de # minute. Datele de navigare sunt șterse. Aici pot fi incluse istoricul, completările automate și descărcările.}other{Organizația ta închide automat Palmium dacă nu este folosit timp de # de minute. Datele de navigare sunt șterse. Aici pot fi incluse istoricul, completările automate și descărcările.}}</translation>
+<translation id="2641961338888505895">Modul incognito din Palmium</translation>
+<translation id="8716902718265206914">Accesează pagina Despre Palmium</translation>
+<translation id="3554572761023068435">Personalizează Palmium pentru a-i oferi browserului un aspect nou.</translation>
+<translation id="6941190101307085482">P&amp;ersonalizează Palmium</translation>
+<translation id="4148957013307229264">Se instalează...</translation>
+<translation id="217893966900810684">Actualizează Palmium ca să rămâi în siguranță</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> – conectare la rețea – Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> s-a conectat deja. Pentru a separa navigarea, conectează-te la Palmium în propriul profil ca <ph name="USER_EMAIL_ADDRESS" />. În plus, vei putea accesa lista de lecturi și alte date de pe toate dispozitivele.</translation>
+<translation id="3059853877264695647">Descoperă aplicații, jocuri, extensii și teme extraordinare pentru Palmium.</translation>
+<translation id="8686751416993226147">Pentru a accesa această extensie și altele pe toate computerele, conectează-te la Palmium</translation>
+<translation id="3665214559474788589">Pentru a fi mai în siguranță online cu alegerile părintelui tău, treci la profilul Palmium în care te-ai conectat deja ca <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Se anulează…</translation>
+<translation id="4224210481850767180">Instalarea a fost anulată.</translation>
+<translation id="227632721731765680">Te avertizează cu privire la site-uri periculoase, chiar și cele pe care Google nu le cunoștea înainte, analizând mai multe date din site-uri decât Protecția standard. Poți alege să omiți avertismentele din Palmium.</translation>
+<translation id="3586460993310254111">Deconectează-te de la Palmium</translation>
+<translation id="7774309839910581890">Obține ajutor privind Palmium</translation>
+<translation id="4275788652681621337">Închide panoul lateral</translation>
+<translation id="4281844954008187215">Condiții de furnizare a serviciilor</translation>
+<translation id="4943279465965632256">Instalarea a eșuat din cauza unei erori necunoscute. Dacă Palmium rulează în acest moment, închideți-l și încercați din nou.</translation>
+<translation id="8931885680059909919">Exportă parolele din Palmium</translation>
+<translation id="4304713468139749426">Manager de parole</translation>
+<translation id="4334241893986177674">Caută în această captură de ecran</translation>
+<translation id="2051286056370035389">Lansează Palmium când pornește Windows</translation>
+<translation id="4400772909124543403">Nu este disponibilă nicio actualizare</translation>
+<translation id="4091009494289408250">Ieși din Palmium oricum?</translation>
+<translation id="4413205837991854510">Afișează întotdeauna comanda rapidă pentru Căutarea de imagini</translation>
+<translation id="5300829196783627106">Permite Palmium să ruleze în fundal</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium recomandă să o elimini. <ph name="BEGIN_LINK" />Află mai multe despre extensiile acceptate<ph name="END_LINK" />}few{Palmium recomandă să le elimini. <ph name="BEGIN_LINK" />Află mai multe despre extensiile acceptate<ph name="END_LINK" />}other{Palmium recomandă să le elimini. <ph name="BEGIN_LINK" />Află mai multe despre extensiile acceptate<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Personalizați și controlați Palmium</translation>
+<translation id="4427306783828095590">Protecția îmbunătățită face mai multe pentru blocarea phishingului și a programelor malware</translation>
+<translation id="4434353761996769206">Eroare în programul de instalare: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> gestionează Palmium</translation>
+<translation id="6032272551790004249">Adaugă un profil Palmium</translation>
+<translation id="4447409407328223819">Despre Chrome for Testing</translation>
+<translation id="7874088410016171551">Pentru a folosi și a salva datele Palmium în Contul Google, introdu expresia de acces</translation>
+<translation id="4493028449971051158">Eroare la pornire: rulează programul de instalare ca administrator.</translation>
+<translation id="4501471624619070934">Instalarea nu a reușit deoarece accesul este restricționat în această țară.</translation>
+<translation id="731053094999079895">Extensia nu a publicat practici de confidențialitate, cum ar fi modul în care colectează și folosește date. Palmium recomandă să o elimini.</translation>
+<translation id="8482300576768671898">Bun venit la Palmium; fereastră de browser nouă deschisă</translation>
+<translation id="657143840785194846">Palmium are nevoie de permisiune pentru a mapa împrejurimile și a-ți urmări mâinile</translation>
+<translation id="7180717229705289927">Te-ai conectat deja ca <ph name="USER_EMAIL_ADDRESS" /> în alt profil Palmium</translation>
+<translation id="3376043311072692508">Palmium preîncarcă paginile, astfel încât navigarea și căutarea să fie mai rapide. <ph name="BEGIN_LINK" />Află mai multe despre preîncărcarea paginilor<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Îmbunătățește siguranța online pentru toată lumea raportând un site pe care îl consideri dăunător.</translation>
+<translation id="4685167152901227508">Palmium a blocat descărcarea, deoarece ai dezactivat Navigarea sigură, iar fișierul nu poate fi confirmat</translation>
+<translation id="837046808146321306">Încearcă Google Lens cu Palmium pe telefon</translation>
+<translation id="4594305310729380060">Către Managerul de parole, pe acest dispozitiv</translation>
+<translation id="8531609781506152707">Aplicații Palmium</translation>
+<translation id="4598116752460667024">Caută orice proces din listă.</translation>
+<translation id="4602691126289526388">Pune cu ușurință întrebări în timp ce navighezi cu Căutarea</translation>
+<translation id="8883519958864278220">Aproape actualizat! Repornește Palmium pentru a finaliza actualizarea.</translation>
+<translation id="2652654057922545981">Accelerează site-urile cu motorul V8 din Palmium, dar reduce ușor rezistența Palmium la atacuri</translation>
+<translation id="5071634228547930914">Deschide Căutarea cu Palmium</translation>
+<translation id="3156921360899701787">Trimite o captură de ecran cu conținut din afara Palmium, cum ar fi alte aplicații sau fișiere</translation>
+<translation id="7265189865720829226">Profil Palmium</translation>
+<translation id="1506934227031967323">Avertisment: Palmium nu poate împiedica extensiile să înregistreze istoricul de navigare. Pentru a dezactiva această extensie în modul incognito, debifează această opțiune.</translation>
+<translation id="5339020387324163558">Dacă trimiți rapoarte privind folosirea Palmium, acestea includ adresele URL pe care le accesezi</translation>
+<translation id="4673710618874938871">Te-ai conectat ca <ph name="USER_NAME" />, utilizatoare / utilizator cu abonament. Deschide meniul contului.</translation>
+<translation id="7086592261613625686">Profilul pare să fie utilizat de alt proces Palmium (<ph name="PROCESS_ID" />), pe alt computer (<ph name="HOST_NAME" />). Palmium a blocat profilul pentru a nu se deteriora. Dacă știi sigur că profilul nu este utilizat de alte procese, poți să îl deblochezi și să relansezi Palmium.</translation>
+<translation id="4680828127924988555">Anulează instalarea</translation>
+<translation id="4897771579543566410">Unele date Palmium nu au fost salvate încă în Contul Google. Așteaptă câteva minute înainte să te deconectezi. Dacă te deconectezi acum, aceste date vor fi șterse.</translation>
+<translation id="6248586637307962933">După ce te conectezi, poți folosi parolele și alte date din Contul Google în Palmium. <ph name="SHORTCUT" /> îți poate modifica setările pentru serviciile Google.</translation>
+<translation id="4997289944109770229">Un alt utilizator s-a conectat anterior la Palmium pe acest computer ca <ph name="ACCOUNT_EMAIL_LAST" />. Creează un nou utilizator Palmium pentru a-ți păstra separat datele.</translation>
+<translation id="4724676981607797757">Nu s-a instalat, din cauza unei erori de protocol neacceptat.</translation>
+<translation id="8938444507138936949">Ieși din Palmium oricum?</translation>
+<translation id="1895086907945363627">Tocmai a fost aplicată o actualizare de securitate specială pentru Palmium. Repornește acum, iar filele vor fi restabilite.</translation>
+<translation id="5053385582857922150">Nu ai accesat recent site-ul. Palmium a eliminat <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> și încă <ph name="COUNT" />.</translation>
+<translation id="5757212851943526685">Accesează mai multe informații Palmium salvate</translation>
+<translation id="4328015424016809483">Dacă Gemini în Palmium este deschis, panoul lateral rămâne deschis când creezi file noi</translation>
+<translation id="479167709087336770">Folosește același verificator ortografic folosit în Căutarea Google. Textul pe care îl introduci în browser este trimis la Google. Poți schimba acest comportament în setări.</translation>
+<translation id="8298245384002091028">Folosește Palmium fără un cont</translation>
+<translation id="8988254613395963981">Regula de intrare pentru Palmium pentru a permite traficul mDNS.</translation>
+<translation id="8437485778839007030">Relansează pentru a actualiza &amp;Palmium</translation>
+<translation id="4918086044614829423">Acceptă</translation>
+<translation id="4918844574251943176">Imaginea a fost copiată</translation>
+<translation id="5833662412264369132">Pentru a accesa lista de lecturi și alte date pe toate dispozitivele, conectează-te la Palmium</translation>
+<translation id="710124261407378233">Palmium este în modul fundal.</translation>
+<translation id="6934567985562009988">Dă clic pentru a închide dialogul de conectare la Palmium</translation>
+<translation id="4722808109278964469">Cu ajutorul profilurilor Palmium, poți separa toate informațiile din Palmium. Creează profiluri pentru prieteni și familie sau pentru muncă și timp liber.</translation>
+<translation id="786305628139259996">Contul tău în Palmium</translation>
+<translation id="5088350632679445418">Începe un fir nou cu Căutare</translation>
+<translation id="3969441003959538528">Palmium are nevoie de permisiune pentru a-ți urmări mâinile</translation>
+<translation id="3875192529481659055">Nu ai accesat recent site-ul. Palmium a eliminat <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Conectează-te la Palmium</translation>
+<translation id="5174969993834422967">De obicei blochezi notificările. Ca să-i permiți acestui site să-ți trimită notificări, dă clic pe pictograma de notificare din colțul din dreapta al barei de locație.</translation>
+<translation id="5174983315706567306">Nu există suficient spațiu pe disc.</translation>
+<translation id="5184662919967270437">Se actualizează dispozitivul</translation>
+<translation id="757144376348739809">Este necesară reautentificarea în contul Palmium</translation>
+<translation id="5281702434122122863">Deconectează-te de la Palmium</translation>
+<translation id="5234764350956374838">Închide</translation>
+<translation id="5248765037108226189">Poți să redeschizi Căutarea în Chrome pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="6587936506145169787">Deschide linkul într-o fereastră Palmium inco&amp;gnito</translation>
+<translation id="5251599664870628153">Butonul Panoul lateral de căutare din bara de instrumente are o pictogramă nouă. Dă clic pe el pentru a pune întrebări în timp ce navighezi cu panoul lateral Căutare.</translation>
+<translation id="5254294706894496832">Poți să fixezi panoul Căutare pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="8697852987467208136">Pentru a aplica modificările, relansează Palmium</translation>
+<translation id="5543923311628719254">Descarcă browserul Palmium.</translation>
+<translation id="2435044898079596687">Atunci când navighezi în modul incognito, Palmium te va avertiza înainte de a încărca un site folosind o conexiune nesecurizată</translation>
+<translation id="5151684973545053425">Caută cu Palmium</translation>
+<translation id="6339850892211393282">Palmium Updater Internal Service</translation>
+<translation id="174692767520998286">Folosește-le împreună cu alte funcții Gemini în Palmium</translation>
+<translation id="5346389065299425353">Aprofundează căutarea adăugând mai multe file, fișiere și instrumente</translation>
+<translation id="7550917462094337362">Palmium a găsit câteva recomandări privind siguranța pe care să le examinezi</translation>
+<translation id="9212387038391158351">Alte profiluri Palmium</translation>
+<translation id="5368118228313795342">Cod suplimentar: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Pentru a beneficia de personalizare, include Palmium în Activitatea de pe web și din aplicații</translation>
+<translation id="6869286830892088401">Deschide căutarea cu Palmium</translation>
+<translation id="7450109793569277856">Află de ce Palmium blochează unele fișiere</translation>
+<translation id="4957507339522639359">Palmium se actualizează (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> s-a conectat deja. Pentru a separa navigarea, conectează-te la Palmium în propriul profil ca <ph name="USER_EMAIL_ADDRESS" />. În plus, vei putea accesa extensiile și alte date de pe toate dispozitivele.</translation>
+<translation id="473075723386853953">Permite conectarea la Palmium</translation>
+<translation id="1860940193181666878">Eliminați din Palmium</translation>
+<translation id="997828403528461908">Reduce performanța, dar face Palmium mai rezistent la atacuri</translation>
+<translation id="3935983898452616050">Setați Palmium ca browser prestabilit</translation>
+<translation id="7677409128428576240">Afișează căutarea cu Palmium în bara de activități Windows și activează comanda rapidă de la tastatură</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> – Palmium Beta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium recomandă să întrerupi fila care încetinește browserul}few{Palmium recomandă să întrerupi filele care încetinesc browserul}other{Palmium recomandă să întrerupi filele care încetinesc browserul}}</translation>
+<translation id="705624258461821366">Este posibil ca Palmium să nu funcționeze corespunzător, deoarece nu mai este acceptat pe această versiune Linux</translation>
+<translation id="7399509196779622548">Palmium a blocat descărcarea deoarece fișierul poate dăuna conturilor tale personale și din rețelele sociale</translation>
+<translation id="2362159680446094728">Palmium încearcă să modifice parolele. Pentru a permite acest lucru, introdu parola pentru Windows.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Nu mai permite accesul la filă pentru Căutare}few{Nu mai permite accesul la # file pentru Căutare}other{Nu mai permite accesul la # de file pentru Căutare}}</translation>
+<translation id="5524890928877629608">colțul din stânga sus al zonei de căutare: stânga <ph name="LEFT" /> %, sus <ph name="TOP" /> %</translation>
+<translation id="5933740370146969032">Deschide fișierele PDF în Palmium</translation>
+<translation id="5557035028197464376">Funcția Căutare în Chrome a fost fixată în bara de instrumente!</translation>
+<translation id="1045848378452297948">Din motive de securitate, Palmium dezactivează optimizarea JavaScript când accesezi un site pentru prima dată.
+
+Dacă această pagină nu funcționează conform așteptărilor, încearcă să permiți optimizarea.</translation>
+<translation id="1252311418781409204">Afișează Gemini în Palmium în bara de meniu Mac și activează comanda rapidă de la tastatură</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> s-a conectat deja. Pentru a separa navigarea, conectează-te la Palmium în propriul profil ca <ph name="USER_EMAIL_ADDRESS" />. În plus, vei putea accesa informațiile salvate și alte date de pe <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Eroare la pornire: rulează programul de instalare ca utilizator obișnuit, nu ca administrator.</translation>
+<translation id="7392265148889706300">Folosește Palmium în mod prestabilit și fixează-l</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Permite accesul la filă pentru Căutare}few{Permite accesul la # file pentru Căutare}other{Permite accesul la # de file pentru Căutare}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Administratorul solicită să relansezi Palmium pentru a aplica o actualizare. Fereastra izolată nu se va mai deschide.}few{Administratorul solicită să relansezi Palmium pentru a aplica o actualizare. Cele # ferestre izolate nu se vor mai deschide.}other{Administratorul solicită să relansezi Palmium pentru a aplica o actualizare. Cele # de ferestre izolate nu se vor mai deschide.}}</translation>
+<translation id="5596627076506792578">Mai multe opțiuni</translation>
+<translation id="5264296171710514730">Ratezi funcții noi și remedieri de securitate. Pentru a actualiza Palmium, folosește managerul de pachete.</translation>
+<translation id="5608863008645990586">Comută la Gemini Enterprise gestionat de <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866">O actualizare <ph name="IMPORTANT_UPDATE" /> este gata. Poți să relansezi acum sau să setezi Palmium să se actualizeze data viitoare când ecranul rămâne aprins și nefolosit timp de <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Este disponibilă o actualizare Palmium}=1{Este disponibilă o actualizare Palmium}few{O actualizare Palmium este disponibilă de # zile}other{O actualizare Palmium este disponibilă de # de zile}}</translation>
+<translation id="6275953940135035004">Șterge întotdeauna datele privind site-urile de pe dispozitiv când închizi Palmium</translation>
+<translation id="4306508601727269448">Repornește Palmium acum</translation>
+<translation id="7238541526204041837">Pentru a primi actualizările Palmium viitoare, vei avea nevoie de Windows 10 versiunea 1809 sau o versiune ulterioară. Acest computer folosește o versiune mai veche de Windows 10.</translation>
+<translation id="5669863904928111203">ChromeOS este învechit</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Afișează Palmium în această limbă</translation>
+<translation id="569897634095159764">Nu se poate realiza conexiunea la internet. Pentru serverul proxy este necesară autentificarea.</translation>
+<translation id="2043740853217512299">Site-urile și Palmium pot folosi AI care rulează direct pe dispozitivul tău pentru funcții precum rezumate, verificare, subtitrări și altele. Aceasta este o funcție separată de Gemini în Palmium. <ph name="BEGIN_LINK" />Află mai multe despre AI pe dispozitiv<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Folosind butonul Panoul de căutare din bara de instrumente, poți să redeschizi panoul de căutare pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="3856838563509735913">Palmium eliberează memoria din filele inactive. Astfel, filele active și alte aplicații beneficiază de mai multe resurse ale computerului și Palmium funcționează rapid. Filele inactive se reactivează automat când revii la ele. <ph name="BEGIN_LINK" />Află mai multe despre Economisirea memoriei<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Dacă uiți expresia de acces sau dorești să modifici această setare, <ph name="SETTINGS_LINK" /> datele Palmium din cont</translation>
+<translation id="8663488237959884890">Păstrează parolele, marcajele și istoricul perfect sincronizate pe toate dispozitivele setând Palmium ca browser prestabilit.</translation>
+<translation id="5809516625706423866">Nu se poate realiza conexiunea la internet. HTTP Eroare 401 – Acces neautorizat. Verifică-ți configurația de proxy.</translation>
+<translation id="7944597049356281904">Accelerează site-urile cu motorul V8 din Palmium, dar reduce ușor rezistența Palmium la atacuri. Setarea este dezactivată.</translation>
+<translation id="4019890053075867702">Pentru a folosi și a salva datele Palmium în Contul Google, actualizează Palmium</translation>
+<translation id="5824893331272123205">Nu s-a putut încărca panoul. Încearcă din nou.</translation>
+<translation id="5840880340010374616">Închide panoul de căutare</translation>
+<translation id="3852711243735797625">Bun venit la Palmium</translation>
+<translation id="5871205389137001634">Dă clic pentru a ieși din Căutarea de imagini</translation>
+<translation id="8643680963487546153">Palmium a descoperit că următoarele elemente conțin programe malware:</translation>
+<translation id="7098299033940389725">Palmium verifică periodic dacă browserul are cele mai sigure setări. Te vom anunța dacă trebuie să examinezi ceva.</translation>
+<translation id="5895138241574237353">Reîncepe</translation>
+<translation id="7691803537092338912">Gemini Enterprise în Palmium</translation>
+<translation id="2323169954492044898">Ca să ofere funcții precum detectarea escrocheriilor, Palmium poate să folosească modele AI care rulează direct pe dispozitivul tău. Când opțiunea este dezactivată, este posibil ca aceste funcții să nu fie disponibile. <ph name="BEGIN_LINK" />Află mai multe despre AI pe dispozitiv<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> – conectare la rețea</translation>
+<translation id="5906655207909574370">Aproape actualizat! Repornește dispozitivul pentru a finaliza actualizarea.</translation>
+<translation id="5924017743176219022">Se conectează la internet…</translation>
+<translation id="5941711191222866238">Minimizează</translation>
+<translation id="7651370407280893439">Personalizează Palmium</translation>
+<translation id="6277931832968299466">Poți gestiona oricând contul în Palmium din acest meniu.</translation>
+<translation id="5960071705175224773">Setările au fost modificate de o aplicație necunoscută</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Organizația ta închide automat Palmium dacă nu este folosit timp de un minut.}few{Organizația ta închide automat Palmium dacă nu este folosit timp de # minute.}other{Organizația ta închide automat Palmium dacă nu este folosit timp de # de minute.}}</translation>
+<translation id="5990360079535151574">Folosind butonul Activități contextuale din bara de instrumente, poți să redeschizi Activitățile contextuale pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="5996342273201332056">Poți să fixezi panoul lateral Căutare pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="6009821354356307391">Pune altă întrebare</translation>
+<translation id="6040143037577758943">Închide</translation>
+<translation id="4172029727358238119">Pentru a-ți proteja datele, permite browserului Palmium să elimine permisiunile de pe site-urile pe care nu le-ai accesat recent. Nu oprește notificările.</translation>
+<translation id="4375273321505146083">&amp;Deschide în Palmium</translation>
+<translation id="6069027071882229820">Copiază ca imagine</translation>
+<translation id="8693673068248119706">Extensia <ph name="EXTENSION_NAME" /> a fost adăugată la Palmium</translation>
+<translation id="6076631285161795690">Folosind butonul Căutare în Chrome din bara de instrumente, poți să redeschizi Căutarea în Chrome pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="6090632163254655665">Redeschide panoul lateral de căutare</translation>
+<translation id="7545551634133705370">Personalizează și controlează Palmium. Este disponibilă o actualizare.</translation>
+<translation id="1164436487951295754">Activată • Palmium nu poate verifica de unde provine această extensie</translation>
+<translation id="3426052592268723901">Contul tău în Palmium</translation>
+<translation id="6114975763361458436">Închide căutarea în panoul lateral</translation>
+<translation id="2262449475839034873">Permite extensiei să afișeze solicitări de acces în bara de instrumente Palmium</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> este periculos, așadar Palmium l-a blocat.</translation>
+<translation id="4796456269204917087">În curând, Palmium se va închide și va șterge datele</translation>
+<translation id="4360021047686515788">Aici poți comuta între profilurile Palmium</translation>
+<translation id="7357257660446028722">Dacă permiți cookie-uri, Palmium le poate folosi pentru preîncărcare</translation>
+<translation id="6165508094623778733">Află mai multe</translation>
+<translation id="4170442367982750000">Șterge datele Palmium din cont</translation>
+<translation id="599392126206868214">Fișierul poate fi periculos<ph name="LINE_BREAK" />Palmium poate verifica descărcarea dacă introduci parola. Informațiile despre fișier sunt trimise la Navigarea sigură Google, dar conținutul și parola fișierului rămân pe dispozitiv.</translation>
+<translation id="6182736845697986886">Nu s-a instalat, din cauza unei erori interne a serverului de actualizare.</translation>
+<translation id="5426985200647333671">Asigură-te că te-ai conectat la Palmium pe <ph name="TARGET_DEVICE_NAME" /> și încearcă din nou să trimiți.</translation>
+<translation id="5021896125801501824">Caută și pune întrebări de oriunde, chiar dacă Palmium este minimizat. Permite ca Palmium să ruleze în fundal.</translation>
+<translation id="6210269448287455102">Redeschide Căutarea în panoul lateral</translation>
+<translation id="5148842560021953932">Acest computer are deja o versiune mai recentă de Palmium. Dacă software-ul nu funcționează, dezinstalați Palmium și încercați din nou.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium se va relansa acum}=1{Palmium se va relansa într-o secundă}few{Palmium se va relansa în # secunde}other{Palmium se va relansa în # de secunde}}</translation>
+<translation id="7128297303619644849">Palmium se va actualiza când ecranul nu este folosit</translation>
+<translation id="5964827785551827365">Verifică adresele URL folosind o listă de site-uri nesigure, stocată în Palmium</translation>
+<translation id="1856068737357069473">Setați Palmium ca browser prestabilit</translation>
+<translation id="6248988683584659830">Setări de căutare</translation>
+<translation id="3189253672808684335">Palmium descarcă și actualizează automat aceste modele AI</translation>
+<translation id="6869647767229086056">Te deconectezi de la Palmium?</translation>
+<translation id="4307506800840801355">Aceste file folosesc resurse suplimentare. Pentru a îmbunătăți performanța, permite-i browserului Palmium să le dezactiveze.</translation>
+<translation id="5461251569339895355">Personalizează-ți profilul Palmium</translation>
+<translation id="8433301445908135191">Denumește profilul Palmium</translation>
+<translation id="2336777918528015984">O extensie solicită să te conectezi la Palmium</translation>
+<translation id="6347784541005925125">Este posibil ca <ph name="FILE_NAME" /> să fie periculos, așadar Palmium l-a blocat.</translation>
+<translation id="1104191532580568101">Palmium utilizează camera foto.</translation>
+<translation id="3223158023596286565">O altă operație din Palmium este în curs de desfășurare. Încearcă din nou mai târziu.</translation>
+<translation id="5255193928036766466">Accesează cu ușurință funcțiile pe care le cunoști, le apreciezi și în care ai încredere setând Palmium ca browser prestabilit.</translation>
+<translation id="4040111786670456030">Comandă rapidă pentru Palmium</translation>
+<translation id="3292861845055998933">Palmium a blocat descărcarea, deoarece fișierul nu este descărcat frecvent și ar putea fi periculos</translation>
+<translation id="4501417169847314923">Sigur doriți să dezinstalați Palmium?</translation>
+<translation id="6375219077595103062">Adaugă o comandă rapidă către Managerul de parole</translation>
+<translation id="9107266137951955898">Pentru a continua, conectează-te la Palmium ca <ph name="EMAIL" />. Astfel, te asiguri că ai politicile organizației.</translation>
+<translation id="2439884965056228673">Sigla Palmium pe un ecran de computer.</translation>
+<translation id="4815198138119043408">Palmium este un browser web care rulează pagini web și aplicații cu viteza fulgerului. Este rapid, stabil și ușor de utilizat. Navigați pe web în condiții de mai multă siguranță, beneficiind de o protecție sporită, încorporată în Palmium, împotriva programelor malware și a tentativelor de phishing.</translation>
+<translation id="8350094170552990309">Palmium rulează mai rapid și funcțiile care folosesc JavaScript ar trebui să ruleze corespunzător</translation>
+<translation id="6434631832954028336">Redeschide panoul de căutare</translation>
+<translation id="6436260184216827876">Căutarea de imagini nu este disponibilă. Încearcă din nou mai târziu.</translation>
+<translation id="6436991218539695041">Pictogramă nouă, aceeași comandă rapidă: dă clic pentru a pune întrebări în timp ce navighezi cu Căutarea în Chrome.</translation>
+<translation id="6442900851116057561">Repornește sistemul de operare Palmium</translation>
+<translation id="999136507359686556">Palmium preîncarcă și mai multe pagini pe care este posibil să le accesezi, astfel încât să se încarce mai rapid când le accesezi.</translation>
+<translation id="1096906674970488582">Descarcă Palmium pe telefon pentru a urmări prețurile și a primi alerte atunci când scade prețul pe orice site</translation>
+<translation id="4884043838149206873">Dezactivată • Palmium nu poate verifica de unde provine această extensie</translation>
+<translation id="5804611920841974363">Bun venit la profilurile Palmium</translation>
+<translation id="8311636502080627437">Când vei deschide din nou Palmium pe <ph name="DEVICE_TYPE" />, vei vedea o solicitare de a folosi grupuri de file.</translation>
+<translation id="5283866842436025690">Elimină contul din Palmium</translation>
+<translation id="6475125381371849386">Începe un fir nou cu Căutare</translation>
+<translation id="6685272175842769866">Stabilește și ce pagină se afișează când porniți Palmium.</translation>
+<translation id="6738012355078948648">Dezinstalați Palmium</translation>
+<translation id="7046644336157404926">Comenzile rapide se deschid în Palmium</translation>
+<translation id="6534946732446042463">Poți să redeschizi panoul lateral Căutare pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="2342325774552117926">Organizația ta închide Palmium dacă nu este folosit timp de <ph name="TIMEOUT_DURATION" />. Datele de navigare au fost șterse. Aici pot fi incluse istoricul, completările automate și descărcările.</translation>
+<translation id="6556755379298048869">Caută folosind o comandă rapidă de la tastatură.</translation>
+<translation id="4246132858597079796">Află mai multe despre <ph name="BEGIN_LINK" />cum îți păstrează Palmium datele private<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Modificările acestei setări se vor aplica după ce Palmium repornește.</translation>
+<translation id="3644830890733282605">Gestionează extensiile dând clic pe Extensii în meniul principal Palmium.</translation>
+<translation id="7072553514713704499">Poți schimba pentru a vedea parolele din alt profil Palmium</translation>
+<translation id="6152883885608030170">Pentru a corecta erorile de scriere, Palmium trimite la Google textul pe care îl introduci în câmpurile de text</translation>
+<translation id="2970920454314043018">Accesează setările pentru notificări Palmium</translation>
+<translation id="6600016381025017075">Caută orice în această pagină</translation>
+<translation id="2918186562541064499">Modificările dvs. vor intra în vigoare următoarea dată când reporniți Palmium.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Permite accesul la filă pentru Căutare}few{Permite accesul la # file pentru Căutare}other{Permite accesul la # de file pentru Căutare}}</translation>
+<translation id="564746517175975729">Când vei deschide din nou Palmium pe <ph name="DEVICE_TYPE" />, vei vedea o solicitare de a obține cele mai bune funcții de siguranță din Palmium.</translation>
+<translation id="2136789135984234672">Palmium se lansează acum când pornește Windows, astfel că poți începe să navighezi instantaneu. Poți dezactiva această opțiune din setări.</translation>
+<translation id="6644846457769259194">Se actualizează dispozitivul (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium are nevoie de acces la cameră pentru a crea o hartă 3D a lucrurilor din jurul tău</translation>
+<translation id="2675031341604170225">Dacă salvezi marcajele și în Contul Google, poți să urmărești prețurile produselor în Palmium și să primești notificări când scad</translation>
+<translation id="6676384891291319759">Accesează internetul</translation>
+<translation id="3264020891225803735">Elimină datele aplicației din Palmium</translation>
+<translation id="5461911209461389707">Palmium are nevoie de acces la microfon pentru acest site</translation>
+<translation id="6712881677154121168">Eroare la descărcare: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Profilul dvs. nu poate fi utilizat, deoarece provine de la o versiune mai nouă a sistemului de operare Palmium.
+
+Este posibil ca unele funcții să nu fie disponibile. Specificați un director de profil diferit sau utilizați o versiune mai nouă de Palmium.</translation>
+<translation id="5975433119549248358">Pentru a beneficia de personalizare și alte funcții, include Palmium în Activitatea de pe web și din aplicații și în serviciile Google conectate</translation>
+<translation id="1180857353545743870">Palmium este instalat deja pentru toți utilizatorii de pe computerul tău.</translation>
+<translation id="6737759643107005803">Revino la serviciul Gemini care nu este gestionat de <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">Pentru a accesa marcajele și alte date pe toate dispozitivele, conectează-te la Palmium. Marcajul se va salva în Contul Google după ce te conectezi.</translation>
+<translation id="674891594898436429">Închide căutarea activă în această filă</translation>
+<translation id="8114651479569997652">Accelerează site-urile cu motorul V8 din Palmium, dar reduce ușor rezistența Palmium la atacuri. Setarea este activată.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Unele date Palmium nu au fost salvate încă în Contul Google. Așteaptă câteva minute înainte să te deconectezi. Dacă te deconectezi acum, aceste date (un articol) vor fi șterse.}few{Unele date Palmium nu au fost salvate încă în Contul Google. Așteaptă câteva minute înainte să te deconectezi. Dacă te deconectezi acum, aceste date ({count} articole) vor fi șterse.}other{Unele date Palmium nu au fost salvate încă în Contul Google. Așteaptă câteva minute înainte să te deconectezi. Dacă te deconectezi acum, aceste date ({count} de articole) vor fi șterse.}}</translation>
+<translation id="6804256634866838775">Închide căutarea activă</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Abonament.</translation>
+<translation id="6831043979455480757">Tradu</translation>
+<translation id="684888714667046800">Nu se poate realiza conexiunea la internet. Dacă folosești un firewall, verifică dacă <ph name="PRODUCT_EXE_NAME" /> se află în lista cu acces permis.</translation>
+<translation id="3907197399650119456">Palmium – <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Atinge pentru a continua</translation>
+<translation id="6862030660799253820">Caută această imagine cu Căutarea de imagini</translation>
+<translation id="6869568587896659271">Acces ușor la site-uri sub bara de adrese</translation>
+<translation id="1946907811751136785">Palmium a descoperit că <ph name="EXTENSION_NAME" /> conține programe malware</translation>
+<translation id="6877155553248388166">colțul din dreapta jos al zonei de căutare: dreapta <ph name="RIGHT" /> %, jos <ph name="BOTTOM" /> %</translation>
+<translation id="6896758677409633944">Copiază</translation>
+<translation id="6898028264630240901">Poți să fixezi Activități contextuale pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="9102322220158797274">Setează Palmium ca browser prestabilit și fixează-l în bara de activități</translation>
+<translation id="5608135499596741793">&amp;Gestionează profilurile Palmium</translation>
+<translation id="1457881726409764318">Această acțiune:
+          <ph name="LINE_BREAKS" />
+            • va reinițializa pagina de pornire, pagina Filă nouă, motorul de căutare și filele fixate;
+            <ph name="LINE_BREAK" />
+            • va dezactiva extensiile;
+            <ph name="LINE_BREAK" />
+            • va șterge cookie-urile și alte date temporare privind site-urile;
+            <ph name="LINE_BREAK" />
+            • va reinițializa comenzile rapide Palmium.
+            <ph name="LINE_BREAKS" />
+            Marcajele, istoricul și parolele salvate nu vor fi afectate.</translation>
+<translation id="6399091052567910179">Ai atins limita de <ph name="BOOKMARK_LIMIT" /> marcaje pentru Palmium, așadar unele dintre marcaje nu au fost salvate încă în Contul Google.
+
+Nu poți salva marcaje noi în cont până când nu ștergi câteva. Dacă te deconectezi acum, marcajele nesalvate vor fi șterse.</translation>
+<translation id="3936186492393401632">Deschide linkul într-o fereastră Palmium inco&amp;gnito</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3038140799900171787">Introdu expresia de acces pentru a folosi și a salva datele Palmium în contul <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="7011190694940573312">Nu s-a instalat deoarece această versiune a sistemului de operare nu este acceptată.</translation>
+<translation id="7024536598735240744">Eroare la despachetare: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Protecția avansată necesită relansarea Palmium pentru a aplica o actualizare. Fereastra izolată nu se va mai deschide.}few{Protecția avansată necesită relansarea Palmium pentru a aplica o actualizare. Cele # ferestre izolate nu se vor mai deschide.}other{Protecția avansată necesită relansarea Palmium pentru a aplica o actualizare. Cele # de ferestre izolate nu se vor mai deschide.}}</translation>
+<translation id="286544598618473130">Personalizează Palmium</translation>
+<translation id="7047386856539490735">Sunt utile aceste rezultate?</translation>
+<translation id="7056949952597412593">Folosind butonul Caută în panoul lateral din bara de instrumente, poți să redeschizi funcția Caută în panoul lateral pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="2406823738168803522">Actualizează Palmium</translation>
+<translation id="9215841637163999238">Dacă o imagine nu are o descriere utilă, Palmium va încerca să o completeze. Pentru a crea descrieri, imaginile sunt trimise la Google.</translation>
+<translation id="7141270731789036260">Personalizează Chrome for Testing</translation>
+<translation id="5986153100782225340">Poți folosi Palmium oricând dai clic pe linkuri în mesaje, documente și alte aplicații</translation>
+<translation id="7230944915342005178">Elimină <ph name="EXTENSION_NAME" /> din Palmium</translation>
+<translation id="3495782167951821428">Organizația ta șterge datele Palmium dacă nu sunt folosite timp de <ph name="TIMEOUT_DURATION" />. Aici pot fi incluse istoricul, completările automate și descărcările.</translation>
+<translation id="2527605795710606511">Palmium are nevoie de acces la cameră pentru acest site</translation>
+<translation id="734193633904114621">Palmium nu a putut fi lansat. Încearcă din nou.</translation>
+<translation id="6147147319904114789">Întreabă orice în locul în care te afli, cu Gemini în Palmium</translation>
+<translation id="8942857356951103327">Păstrează Palmium în bara de andocare pentru a-l accesa rapid oricând</translation>
+<translation id="6605188800836262628">Folosește Palmium când dai clic pe linkuri în mesaje, documente și alte aplicații</translation>
+<translation id="7216228761061470870">Când folosești Căutarea de imagini pe computer, titlul paginii, adresa URL și conținutul, inclusiv PDF-urile, sunt trimise la server</translation>
+<translation id="3417088917117379270">Manager de activități - Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> s-a conectat deja. Pentru a separa navigarea, conectează-te la Palmium în propriul profil ca <ph name="USER_EMAIL_ADDRESS" />. În plus, vei putea accesa informațiile salvate și alte date pe toate dispozitivele.</translation>
+<translation id="2190205855137977443">Începe să navighezi instantaneu: Palmium se poate lansa acum când pornește Windows.</translation>
+<translation id="7274695763216404502">S-a fixat! Folosește din nou Căutarea de imagini din bara de instrumente</translation>
+<translation id="7288567540154601580">File și extensii</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium recomandă să o elimini}few{Palmium recomandă să le elimini.}other{Palmium recomandă să le elimini.}}</translation>
+<translation id="1655492945336029856">Pentru a permite accesul la conținutul audio de pe sistem, deschide Setările de sistem și permite Înregistrarea audio numai de pe sistem pentru Palmium. Apoi va trebui să repornești Palmium.</translation>
+<translation id="7299899569525778554">Caută de pe computer</translation>
+<translation id="7747338438560604638">Palmium se actualizează</translation>
+<translation id="6506095677350297935">Fișierul de preferințe este fie deteriorat, fie nevalid.
+
+Palmium nu poate recupera setările.</translation>
+<translation id="7324051657739063017">Poți să redeschizi Activitățile contextuale pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="8869199280922037906">Numai un utilizator care știe expresia ta de acces îți poate citi datele criptate. Expresia de acces nu este trimisă la sau stocată de Google. Dacă uiți expresia de acces sau dorești să modifici această setare, va trebui să <ph name="BEGIN_LINK" />ștergi datele Palmium din cont<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Administratorul sistemului a configurat Palmium să deschidă <ph name="ALTERNATIVE_BROWSER_NAME" /> pentru a accesa <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">A apărut o eroare</translation>
+<translation id="9036028031492470677">Pentru a primi actualizările Palmium viitoare, vei avea nevoie de macOS 13 sau o versiune ulterioară. Acest computer folosește macOS 12.</translation>
+<translation id="7845859396844826566">Nu ai accesat recent site-ul. Palmium a eliminat <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Deschide Magazinul web Chrome</translation>
+<translation id="6885886824944526229">Afișează Gemini în Palmium în bara de sistem</translation>
+<translation id="7401687852903179959">Caută în acest videoclip cu Căutarea de imagini</translation>
+<translation id="11844896663604401">Palmium este acum browserul tău prestabilit</translation>
+<translation id="4462051100596722389">Continuă de unde ai rămas: Palmium restabilește filele de fiecare dată când repornești. Pentru a dezactiva opțiunea, accesează</translation>
+<translation id="5001708458823944412">Importă parolele în Palmium</translation>
+<translation id="1656708950845133734">1. Dă clic pe <ph name="BUTTON_LABEL" /> mai jos.
+2. Dă clic pe <ph name="BUTTON_2" /> în setările Windows.
+3. Dă clic pe <ph name="BUTTON_3" /> în notificarea Windows ca să fixezi Palmium în bara de activități pentru acces rapid.</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> – Palmium pentru dezvoltatori</translation>
+<translation id="7450541714075000668">Text copiat</translation>
+<translation id="1147541248444547710">Pentru a folosi microfonul, permite accesul Palmium în <ph name="BEGIN_LINK" />setările de sistem<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Pentru a primi actualizările Palmium viitoare, vei avea nevoie de Windows 10 sau o versiune ulterioară. Acest computer folosește Windows 7.</translation>
+<translation id="9047554974848937088">Repornești Palmium?</translation>
+<translation id="8031652644903219045">Nu se poate instala aceeași versiune de Palmium care rulează în prezent. Închideți Palmium și încercați din nou.</translation>
+<translation id="941953408202738693">Probabil că site-urile vor funcționa conform așteptărilor. Dacă te-ai conectat la Palmium, când închizi toate ferestrele Palmium fără să te deconectezi de la Contul Google, te vei deconecta de pe majoritatea site-urilor.</translation>
+<translation id="7527373353833064142">Poți să redeschizi panoul Căutare pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium se va relansa într-un minut}few{Palmium se va relansa în # minute}other{Palmium se va relansa în # de minute}}</translation>
+<translation id="8150098122755216466">Pentru a-ți proteja datele, permite browserului Palmium să elimine permisiunile de pe site-urile pe care nu le-ai accesat recent.</translation>
+<translation id="7582826101081069259">Redeschide Căutarea în Chrome</translation>
+<translation id="6882688304003395967">Lansează automat Palmium pentru a începe să navighezi instantaneu.</translation>
+<translation id="7583399374488819119">Program de instalare <ph name="COMPANY_NAME" /></translation>
+<translation id="7583487342282700781">Pictogramă nouă, aceeași comandă rapidă: dă clic pentru a pune întrebări în timp ce navighezi cu panoul lateral Căutare.</translation>
+<translation id="7603292664535326725">Succes! Acum poți să pui cu ușurință întrebări în timp ce navighezi cu panoul lateral Căutare</translation>
+<translation id="6124704637939804381">Palmium utilizează camera foto și microfonul.</translation>
+<translation id="4321504047429774438">Acum ai mai multe funcții disponibile în Palmium</translation>
+<translation id="7624307931717240213">Folosim informații ca să îmbunătățim acest serviciu. Consultă Politica de confidențialitate și Termenii și condițiile.</translation>
+<translation id="7649070708921625228">Ajutor</translation>
+<translation id="6395761762418797020">Descarcă aplicația Palmium</translation>
+<translation id="7658239707568436148">Anulează</translation>
+<translation id="325855049525176834">Palmium nu este browserul prestabilit</translation>
+<translation id="7092883459014437785">Sincronizează și personalizează Palmium pe toate dispozitivele</translation>
+<translation id="6450215060345577738">Actualizare Palmium</translation>
+<translation id="4530258745022841229">Lucrul tău este în siguranță în Palmium</translation>
+<translation id="7716950018788545737">Sarcinile s-au încheiat.</translation>
+<translation id="77283119132245232">Oferă servicii de urmărire a sistemului pentru <ph name="BROWSER_NAME" />. Dacă acest serviciu este dezactivat, monitorizările performanței create de browser nu vor include evenimente la nivel de sistem, cum ar fi evenimentele de schimbare a contextului și de fire pregătite.</translation>
+<translation id="6710277899425955001">Astfel, se vor șterge datele de navigare de pe acest dispozitiv. Pentru a recupera datele mai târziu, conectează-te la Palmium ca <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Programul de instalare nu a putut crea un director temporar. Verifică dacă există suficient spațiu liber și dacă ai drepturile necesare pentru a instala software-ul.</translation>
+<translation id="6006818591831122987">Revino la tema Palmium prestabilită</translation>
+<translation id="5100326468841712286">Pentru a-ți proteja activitatea în Palmium, organizația ta va putea să vadă sau să gestioneze anumite informații când te conectezi la Palmium.</translation>
+<translation id="2508707910604173603">Setează Palmium ca browser prestabilit și fixează-l în bara de activități</translation>
+<translation id="5388421040624610363">Crește eficiența în Palmium</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> – Palmium Canary</translation>
+<translation id="2575186814117627039">Împiedică persoanele care au acces la traficul tău de internet să vadă ce site-uri accesezi. Palmium folosește o conexiune securizată pentru a căuta adresa IP a unui site în DNS (Sistemul denumirilor de domenii).</translation>
+<translation id="7810005234485217901">Poți să fixezi Căutarea de imagini pentru acces ușor</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Este disponibilă o nouă actualizare pentru Palmium, iar aceasta va fi aplicată după ce îl relansezi. Există o fereastră incognito sau izolată deschisă. Nu se va redeschide după relansare.}few{Este disponibilă o nouă actualizare pentru Palmium, iar aceasta va fi aplicată după ce îl relansezi. Există # ferestre incognito și izolate deschise în toate profilurile. Nu se vor redeschide după relansare.}other{Este disponibilă o nouă actualizare pentru Palmium, iar aceasta va fi aplicată după ce îl relansezi. Există # de ferestre incognito și izolate deschise în toate profilurile. Nu se vor redeschide după relansare.}}</translation>
+<translation id="306615031947363982">Alege la ce date permiți accesul serviciului Palmium</translation>
+<translation id="6763536503146961867">Există deja un profil Palmium asociat acestui cont pe dispozitiv</translation>
+<translation id="7845233973568007926">Mulțumim pentru instalare. Înainte să folosești <ph name="BUNDLE_NAME" /> trebuie să repornești computerul.</translation>
+<translation id="5177003232695934371">Motorul de căutare a fost schimbat din afara browserului Palmium. Pentru a te proteja, Palmium l-a resetat la opțiunea prestabilită inițială. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Personalizează Palmium pentru a-i oferi un nou aspect</translation>
+<translation id="4485096745123412951">Când introduci text în bara de adrese sau în caseta de căutare, Palmium trimite ceea ce introduci la motorul de căutare prestabilit, pentru a primi sugestii mai bune. Această opțiune este dezactivată în modul incognito.</translation>
+<translation id="9113305324930002859">Palmium nu s-a putut actualiza la cea mai recentă versiune. Astfel, pierzi noi funcții și remedieri de securitate.</translation>
+<translation id="7080496186229737402">Dacă uiți expresia de acces sau dorești să modifici această setare, <ph name="BEGIN_LINK" />șterge datele Palmium din cont<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">Deschide rapid Gemini în Palmium oricând ai nevoie</translation>
+<translation id="8987148478038659602">Palmium face automat upgrade conexiunilor nesecurizate la HTTPS, dacă este posibil</translation>
+<translation id="3524904970962670834">Ai fost conectat(ă) la Palmium ca <ph name="USER_EMAIL_ADDRESS" />. Folosește același cont pentru a te conecta din nou.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> s-a conectat deja. Pentru a separa navigarea, conectează-te la Palmium în propriul profil ca <ph name="USER_EMAIL_ADDRESS" />. În plus, vei putea accesa marcajele și alte date pe toate dispozitivele.</translation>
+<translation id="7947655529129620297">Poți să fixezi Căutarea în panoul lateral pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="3385743281462714709">Aceasta este o instalare secundară a browserului Palmium și nu poate fi setat ca browser prestabilit.</translation>
+<translation id="6424896781661393954">Extensiile, aplicațiile și temele din surse necunoscute pot să dăuneze dispozitivului. Palmium recomandă să le instalezi numai din <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /></translation>
+<translation id="8004582292198964060">Browser</translation>
+<translation id="8008233848513969696">Închide panoul lateral de căutare</translation>
+<translation id="4060785981053476752">Odată ce Palmium are acces, site-urile web îți vor putea solicita accesul.</translation>
+<translation id="8014387184082426885">Succes! Acum poți să pui cu ușurință întrebări în timp ce navighezi cu panoul Căutare</translation>
+<translation id="8194972480256291557">Fixează Palmium în bara de activități pentru a-l accesa rapid oricând</translation>
+<translation id="80471789339884597">Mulțumim pentru instalare. Înainte să folosești <ph name="BUNDLE_NAME" /> trebuie să repornești toate browserele.</translation>
+<translation id="8054112667659782652">Afișează întotdeauna comanda rapidă pentru Căutarea de imagini</translation>
+<translation id="6450005762681017061">Dezactivează rularea Palmium în fundal pentru aplicații</translation>
+<translation id="80790299200510644">Căutare de imagini</translation>
+<translation id="8086881907087796310">Nu s-a instalat deoarece computerul nu îndeplinește cerințele minime de hardware.</translation>
+<translation id="8095439028686936591">ChromeOS este actualizat</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> – Google Chrome for Testing</translation>
+<translation id="33502160916260248">Palmium necesită permisiuni pentru locație pentru acest site</translation>
+<translation id="3884066561243940133">Când vei deschide din nou Palmium pe <ph name="DEVICE_TYPE" />, vei vedea o solicitare de a activa alertele de urmărire a prețurilor.</translation>
+<translation id="8118331347066725040">Trimite feedback pentru căutare cu Lens</translation>
+<translation id="5497210688611368026">Personalizează Palmium</translation>
+<translation id="813913629614996137">Se inițializează...</translation>
+<translation id="8158143604667288086">Poți să fixezi Căutarea în Chrome pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="2094668033289052069">Deschide Gemini în Palmium cu o comandă rapidă de la tastatură.</translation>
+<translation id="8632911735094327442">Termenii și condițiile suplimentare pentru Palmium</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Administratorul solicită să relansezi Palmium pentru a aplica o actualizare. Există o fereastră incognito sau izolată deschisă. Nu se va redeschide după relansare.}few{Administratorul solicită să relansezi Palmium pentru a aplica o actualizare. Există # ferestre incognito și izolate deschise în toate profilurile. Nu se vor redeschide după relansare.}other{Administratorul solicită să relansezi Palmium pentru a aplica o actualizare. Există # de ferestre incognito și izolate deschise în toate profilurile. Nu se vor redeschide după relansare.}}</translation>
+<translation id="4658474365904969853">Fișierul este periculos, așadar Palmium l-a blocat.</translation>
+<translation id="8177472873527554730">Nu se găsește conținut în pagină</translation>
+<translation id="5484505586165211562">Introdu expresia de acces pentru a folosi și a salva datele Palmium în contul <ph name="USER_EMAIL" /></translation>
+<translation id="820759916613250543">Caută în această imagine cu Căutarea de imagini</translation>
+<translation id="8221491193165283816">De obicei blochezi notificările. Ca să-i permiți acestui site să îți trimită notificări, dă clic aici.</translation>
+<translation id="4063013401578121302">Pentru a folosi camera foto, permite accesul Palmium în <ph name="BEGIN_LINK" />setările de sistem<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">Palmium nu poate verifica de unde provine această extensie. Ar putea fi nesigură. Elimin-o din Palmium ca să nu mai poată vedea și modifica datele tale de pe site-urile pe care le accesezi, inclusiv informațiile cu caracter personal.</translation>
+<translation id="9116008463278067715">Dacă o imagine nu are o descriere utilă, Palmium va încerca să o completeze. Pentru a crea descrieri, imaginile sunt trimise la Google. Poți dezactiva această opțiune oricând din setări.</translation>
+<translation id="2634281200242673564">Te conectezi la Palmium cu un profil nou?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> s-a conectat deja. Pentru a separa navigarea, conectează-te la Palmium în propriul profil ca <ph name="USER_EMAIL_ADDRESS" />. În plus, vei putea accesa parolele și alte date de pe <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Afișează Gemini în Palmium în bara de sistem și activează comanda rapidă de la tastatură</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Palmium te avertizează<ph name="END_LINK" /> cu privire la site-urile și descărcările nesigure</translation>
+<translation id="6080118495041811514">Nu ai accesat recent site-ul. Palmium a eliminat <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Cumpără, tradu și identifică ceea ce vezi cu camera foto în Palmium pentru iOS</translation>
+<translation id="7832982059260682929">Cod QR pentru conectarea la Palmium ca <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Eroare la pornire: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Organizația ta închide Palmium dacă nu este folosit timp de <ph name="TIMEOUT_DURATION" />.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> a folosit Palmium anterior</translation>
+<translation id="4276863832506443737">Activează funcția Abilități în Palmium</translation>
+<translation id="6888006510771994722">Actualizează Palmium pentru a folosi în continuare datele Palmium din Contul Google <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="3672229950015641955">Pentru a primi actualizările Palmium viitoare, vei avea nevoie de Windows 10 sau o versiune ulterioară. Acest computer folosește Windows 8.</translation>
+<translation id="8362914115861174987">Tradu în</translation>
+<translation id="8370517070665726704">Drept de autor <ph name="YEAR" /> Google LLC. Toate drepturile rezervate.</translation>
+<translation id="8321143991757396514">Pentru a accesa parolele și multe altele pe toate dispozitivele, conectează-te la Palmium. Parola se va salva în Contul Google după ce te conectezi.</translation>
+<translation id="6808783695842417224">Apoi va trebui să repornești Palmium.</translation>
+<translation id="4323483622495858135">Palmium recomandă să o elimini. <ph name="BEGIN_LINK" />Află mai multe despre extensiile acceptate<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">Dezvoltatorul a anulat publicarea acestei extensii și ar putea fi nesigură. Elimin-o din Palmium ca să nu mai poată vedea și modifica datele tale de pe site-urile pe care le accesezi, inclusiv informațiile cu caracter personal.</translation>
+<translation id="7630231338255126729">Palmium trebuie să-ți confirme identitatea pentru ca unele date să poată fi salvate în Contul Google și folosite pe toate dispozitivele. Dacă te deconectezi acum, aceste date vor fi șterse.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Relansează Palmium în cel mult o zi}few{Relansează Palmium în cel mult # zile}other{Relansează Palmium în cel mult # de zile}}</translation>
+<translation id="8438543370129609977">Când folosești Căutarea de imagini, titlul paginii, adresa URL și conținutul, inclusiv PDF-urile, sunt trimise la server. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Află mai multe despre Căutarea de imagini din Palmium</translation>
+<translation id="5516617604849689653">Arhiva programului de instalare este deteriorată sau nevalidă. Descărcați din nou Palmium.</translation>
+<translation id="3386233691435729932">Pentru a folosi și a salva datele Palmium în Contul Google, confirmă-ți identitatea</translation>
+<translation id="3435896282098175010">Afișează solicitări pentru conectarea la Palmium</translation>
+<translation id="8453092983182409025">Palmium nu este actualizat</translation>
+<translation id="8444773607735186206">Mulțumim că ai ales Palmium ca browser prestabilit!</translation>
+<translation id="796271389415847698">Palmium îți poate verifica parolele dacă le salvezi</translation>
+<translation id="8525579356836940628">Instalare oprită</translation>
+<translation id="8555465886620020932">Eroare de serviciu: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Unele funcții și extensii Palmium au comenzi rapide. Poți alege să le reactivezi.</translation>
+<translation id="8556420416730706394">Poți să fixezi Căutarea de imagini pentru acces ușor. Dă clic pe butonul Fixează din partea de sus a panoului lateral.</translation>
+<translation id="856656450041460113">Caută lista de limbi</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Nu mai permite accesul la filă pentru Căutare}few{Nu mai permite accesul la # file pentru Căutare}other{Nu mai permite accesul la # de file pentru Căutare}}</translation>
+<translation id="7226244058000744270">Mai multe organizații gestionează Palmium</translation>
+<translation id="4504998224608851642">Copyright <ph name="YEAR" /> Palmoland. Toate drepturile rezervate.</translation>
+<translation id="3463340428823828233">Se lansează Palmium...</translation>
+<translation id="8624541899164515475">Setări, se deschide într-o filă nouă.</translation>
+<translation id="8647316383949836607">Succes! Acum poți să pui cu ușurință întrebări în timp ce navighezi cu Căutarea în panoul lateral</translation>
+<translation id="8648201657708811153">Google Chrome for Testing nu poate fi setat ca browser prestabilit.</translation>
+<translation id="9187461114829553968">Caută cu Palmium de oriunde</translation>
+<translation id="6651461791506678925">Stabilește și ce pagină se afișează când porniți Palmium sau când căutați din caseta polivalentă.</translation>
+<translation id="8111170194247160453">Pentru a trimite această filă pe alt dispozitiv, conectează-te la Palmium pe dispozitivul respectiv</translation>
+<translation id="8712637175834984815">Am înțeles</translation>
+<translation id="3522691147191055069">Te conectezi la Palmium?</translation>
+<translation id="8747073452963259673">colțul din stânga jos al zonei de căutare: stânga <ph name="LEFT" /> %, jos <ph name="BOTTOM" /> %</translation>
+<translation id="878572486461146056">Eroare la instalare: administratorul de rețea a aplicat o Politică de grup care împiedică instalarea: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Amintește-mi mai târziu</translation>
+<translation id="140326903541506178">Trimite acest document la Gemini în Palmium pentru a obține o prezentare generală rapidă și a pune întrebări suplimentare</translation>
+<translation id="2315160957161499899">Te conectezi la Palmium?</translation>
+<translation id="8826492472752484139">Dă clic pe Manager de parole</translation>
+<translation id="6110922425759985730">Această limbă se folosește pentru a afișa meniuri, setări, alerte și alte texte în Palmium</translation>
+<translation id="8862326446509486874">Nu ai drepturile adecvate pentru instalarea la nivel de sistem. Încearcă să rulezi din nou programul de instalare ca Administrator.</translation>
+<translation id="459697287046455122">Adaugă un profil Palmium</translation>
+<translation id="8877356488331771056">Organizația îți solicită să te conectezi la Palmium</translation>
+<translation id="1260155842005522312">Palmium necesită Windows 10 versiunea 1809 sau o versiune ulterioară.</translation>
+<translation id="3062316551843994384">Palmium încearcă să afișeze parolele. Pentru a permite acest lucru, introduceți parola pentru Windows.</translation>
+<translation id="8910309838319708610">Succes! Acum poți să pui cu ușurință întrebări în timp ce navighezi cu Modul AI în Căutare</translation>
+<translation id="7305798420253638380">Palmium nu mai este browserul prestabilit. Setezi Palmium ca browser prestabilit?</translation>
+<translation id="1160803317511087087">Beneficiază de cele mai bune funcții de siguranță de la Palmium din mers cu Palmium</translation>
+<translation id="6538232599498082671">Palmium nu se poate actualiza</translation>
+<translation id="8944232836376404813">Această acțiune:
+          <ph name="LINE_BREAKS" />
+            • va reinițializa pagina de pornire, pagina Filă nouă, motorul de căutare și filele fixate;
+            <ph name="LINE_BREAK" />
+            • va dezactiva extensiile;
+            <ph name="LINE_BREAK" />
+            • va șterge cookie-urile și alte date temporare privind site-urile.
+            <ph name="LINE_BREAKS" />
+            Marcajele, istoricul și parolele salvate nu vor fi afectate.</translation>
+<translation id="5860722776805881787">Afișează comenzile rapide pentru site-uri din Palmium</translation>
+<translation id="7758321269794959630">Sigla Palmium Enterprise</translation>
+<translation id="8131576766982600760">Nu se poate porni Palmium, deoarece a apărut o eroare la deschiderea profilului. Repornește Palmium.</translation>
+<translation id="1972660498221404619">pentru a căuta cu Palmium sau a personaliza în <ph name="BEGIN_LINK" />Setări<ph name="END_LINK" /></translation>
+<translation id="3714014884132476326">Gestionează profilurile Palmium</translation>
+<translation id="6941856280007952447">Folosește tastatura pentru a naviga între Gemini în Palmium și fila deschisă.</translation>
+<translation id="8604418696101213069">Palmium va elimina modelele AI de pe acest dispozitiv. Este posibil ca unele site-uri și funcții Palmium să nu funcționeze.</translation>
+<translation id="9018218886431812662">Instalare finalizată</translation>
+<translation id="4300413597523191664">Conectați-vă la Palmium</translation>
+<translation id="324191384463093711">Afișează căutarea cu Palmium în bara de meniu Mac și activează comanda rapidă de la tastatură</translation>
+<translation id="4291394931808183649">Palmium a blocat descărcarea deoarece fișierul arhivă include alte fișiere care pot ascunde programe malware</translation>
+<translation id="7429268694491198187">Păstrează parolele, marcajele și istoricul perfect sincronizate pe toate dispozitivele. Accesează cu ușurință funcțiile pe care le cunoști și apreciezi actualizând browserul prestabilit la Palmium. Palmium va fi fixat în bara de activități pentru acces rapid.</translation>
+<translation id="5797466852857490868">Pentru a accesa parolele și alte date de pe <ph name="DEVICE" />, conectează-te la Palmium</translation>
+<translation id="4124039689795095170">Conectează-te la Palmium când te conectezi la alte servicii Google</translation>
+<translation id="7828666643859957442">Palmium s-a închis automat</translation>
+<translation id="8923506168840037038">Palmium nu este actualizat</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium se va relansa într-o oră}few{Palmium se va relansa în # ore}other{Palmium se va relansa în # de ore}}</translation>
+<translation id="9106236359747881194">Selectează text pentru a căuta</translation>
+<translation id="9167015158464985126">Pentru a primi actualizările Palmium viitoare, vei avea nevoie de Windows 10 sau o versiune ulterioară. Acest computer folosește Windows 8.1.</translation>
+<translation id="4033425932095792193">Deschide linkul într-o &amp;filă Palmium nouă</translation>
+<translation id="911206726377975832">Ștergi și datele de navigare?</translation>
+<translation id="9118146721060781133">Butonul Activități contextuale din bara de instrumente are o pictogramă nouă. Dă clic pe el pentru a pune întrebări în timp ce navighezi cu Activități contextuale.</translation>
+<translation id="9148058034647219655">Ieși</translation>
+<translation id="4226949492302910588">Continuă de unde ai rămas: Palmium poate restabili filele de fiecare dată când repornești. Pentru a activa opțiunea, accesează</translation>
+<translation id="4195536753490395096">Administratorul de sistem a configurat Palmium să deschidă un browser secundar pentru a accesa <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Succes! Acum poți să pui cu ușurință întrebări în timp ce navighezi cu Căutarea în Chrome</translation>
+<translation id="6734802041322504213">Relansează pentru a actualiza &amp;Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Personalizează Palmium</translation>
+<translation id="3259964120711196643">Este posibil ca Palmium să nu funcționeze corespunzător, deoarece nu mai este acceptat pe Windows XP sau Windows Vista</translation>
+<translation id="945522503751344254">Trimite feedback</translation>
+<translation id="7823791019608736074">Cine folosește Palmium?</translation>
+<translation id="1410512419599674994">Beneficiază de cel mai înalt nivel de securitate de la Palmium</translation>
+<translation id="983803489796659991">Nu s-a instalat deoarece serverul de actualizare nu are date hash pentru aplicație.</translation>
+<translation id="8109881444633318057">Folosește Palmium fără cont</translation>
+<translation id="536045169224023982">Palmoland</translation>
+<translation id="989970834842471429">Selectează orice text sau imagine pentru a căuta folosind Căutarea de imagini</translation>
+<translation id="6338927611600340594">Pentru a folosi locația, permite accesul Palmium în <ph name="BEGIN_LINK" />setările de sistem<ph name="END_LINK" /></translation>
+</translationbundle>

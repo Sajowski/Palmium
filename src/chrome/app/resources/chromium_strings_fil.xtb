@@ -1,0 +1,825 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="fil">
+<translation id="1006344083777662909">Sine-share mo ang tab na ito sa Search</translation>
+<translation id="1026101648481255140">Ituloy ang Pag-install</translation>
+<translation id="1029669172902658969">Ilunsad ulit para ma-update ang &amp;ChromiumOS</translation>
+<translation id="1212342684164393946">Inirerekomenda ng Palmium na suriin mo ang extension na ito</translation>
+<translation id="30572319798677473">Kapag humiling ang isang site na pribadong mag-preload ng mga link sa page nito, gumagamit ang Palmium ng mga server ng Google. Maitatago nito ang iyong pagkakakilanlan sa na-preload na site, pero malalaman ng Google kung anong mga site ang na-preload.</translation>
+<translation id="1065672644894730302">Hindi mabasa ang iyong mga kagustuhan.
+
+Maaaring hindi available ang ilang tampok at hindi mase-save ang mga pagbabago sa mga kagustuhan.</translation>
+<translation id="8862444232193894917">In-off ng iyong magulang ang "Mga pahintulot para sa mga site, app, at extension" para sa Palmium</translation>
+<translation id="3335204906557594186">Kailangan ng Palmium ng access sa iyong lokal na network para makatuklas at makagamit ng mga kalapit na device</translation>
+<translation id="2244894202325270176">Para maghanap ng partikular na feature o extension ng Palmium, i-type ang shortcut nito sa address bar, kasunod ang iyong napiling keyboard key</translation>
+<translation id="5861852787073550258">Ipakita ang paghahanap gamit ang Palmium sa system tray at i-on ang keyboard shortcut</translation>
+<translation id="3862332126513602992">Gustong i-export ng Palmium ang iyong mga password. I-type ang iyong password sa Windows para payagan ito.</translation>
+<translation id="112640046208448578">Tukuyin ang mga bagay o lugar at kopyahin o isalin ang text. Kapag ginamit mo ang Paghahanap ng Larawan, magpapadala ng screenshot ng page sa server. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Para makita kung ligtas ang iyong mga password mula sa mga paglabag sa data at iba pang isyu sa seguridad, <ph name="BEGIN_LINK" />mag-sign in sa Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Hinihiling ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update na ito. May Incognito o Isolated window na nakabukas. Hindi na ito muling magbubukas pagkatapos mong maglunsad ulit.}one{Hinihiling ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update na ito. May # Incognito at Isolated window na nakabukas sa mga profile. Hindi na muling magbubukas ang mga ito pagkatapos mong maglunsad ulit.}other{Hinihiling ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update na ito. May # na Incognito at Isolated window na nakabukas sa mga profile. Hindi na muling magbubukas ang mga ito pagkatapos mong maglunsad ulit.}}</translation>
+<translation id="730909258670031082">I-click ang menu ng Palmium</translation>
+<translation id="1157985233335035034">Mga kamakailang wika</translation>
+<translation id="1184145431117212167">Hindi na-install dahil hindi sinusuportahan ang iyong bersyon ng Windows.</translation>
+<translation id="1049718968647108359">Tungkol sa Palmium</translation>
+<translation id="798942346149724070">Makatanggap ng mga alerto sa pagsubaybay sa presyo gamit ang Palmium sa iyong telepono</translation>
+<translation id="1203500561924088507">Salamat sa pag-install. Dapat mong i-restart ang iyong browser bago gamitin ang <ph name="BUNDLE_NAME" />.</translation>
+<translation id="1208896746806402915">Bagong icon, parehong shortcut: I-click para magtanong habang nagba-browse ka gamit ang Search sa panel sa gilid.</translation>
+<translation id="1232234696885483911">Kapag binuksan mo ang Paghahanap ng Larawan, awtomatikong ipapadala sa server ang pamagat ng page, URL, at content, kabilang ang mga PDF. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Habang naka-sign in ka, magagamit mo ang iyong mga password at higit pa mula sa Google Account mo sa Palmium. Para baguhin ito, pumunta sa “Iyong account sa Palmium.”</translation>
+<translation id="8666847504472159798">Ipakita ang Gemini sa Palmium sa menu bar ng Mac</translation>
+<translation id="7436873351472871881">Para pumili ng bahagi ng screen sa Gemini sa Palmium, gamitin ang keyboard shortcut.</translation>
+<translation id="4750865994508677323">Habang hindi aktibo ang tab na ito, nagbakante ng memory para mapanatiling mabilis ang Palmium. Puwede mong piliing palaging huwag isama ang site na ito sa pagiging hindi aktibo.</translation>
+<translation id="7653218612663713903">Na-block ng Palmium ang pag-download na ito dahil mapanganib ang file</translation>
+<translation id="6962919913588330171">Kapag nagsa-sign in sa mga serbisyo ng Google tulad ng Gmail o YouTube gamit ang <ph name="USER_EMAIL" />, puwede kang awtomatikong mag-sign in sa Palmium gamit ang parehong account</translation>
+<translation id="1290883685122687410">Error sa pag-set up: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">May bagong icon ang button na "Search sa Chrome" sa toolbar. I-click ito para magtanong habang nagba-browse ka gamit ang Search sa Chrome.</translation>
+<translation id="4146240425133989113">I-set up ang iyong bagong profile sa Palmium</translation>
+<translation id="7984507288819656954">Subukan sa Gemini sa Palmium</translation>
+<translation id="3168013029572869169">Kailangan ng Palmium ng access sa Bluetooth para i-explore ang 
+ mga Bluetooth device. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Mag-sign in sa Palmium sa iyong telepono</translation>
+<translation id="1330562121671411446">I-detect ang wika</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Nire-require ng Advanced na Proteksyon na ilunsad mo ulit ang Palmium para ma-apply ang update. May Incognito o Isolated window na nakabukas. Hindi na ito muling magbubukas pagkatapos mong maglunsad ulit.}one{Nire-require ng Advanced na Proteksyon na ilunsad mo ulit ang Palmium para ma-apply ang update. May # Incognito at Isolated window na nakabukas sa mga profile. Hindi na muling magbubukas ang mga ito pagkatapos mong maglunsad ulit.}other{Nire-require ng Advanced na Proteksyon na ilunsad mo ulit ang Palmium para ma-apply ang update. May # na Incognito at Isolated window na nakabukas sa mga profile. Hindi na muling magbubukas ang mga ito pagkatapos mong maglunsad ulit.}}</translation>
+<translation id="1345251407431278948">Na-pin na! Maa-access mo ulit ang Paghahanap ng Larawan mula sa bagong button sa toolbar</translation>
+<translation id="1383876407941801731">Hanapin</translation>
+<translation id="141901961143729572">I-share ang iyong mga naiisip</translation>
+<translation id="5839584811397946618">Para i-share ang iyong window, payagan ang pag-record ng screen para sa Palmium sa System Settings.</translation>
+<translation id="1478370723027452770">Humingi ng tulong para sa Chrome na Pang-test</translation>
+<translation id="3152048277597403385">Para makuha ang iyong naka-save na impormasyon at higit pa mula sa <ph name="DEVICE" />, mag-sign in sa Palmium</translation>
+<translation id="1497802159252041924">Error sa pag-install: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Pinoprotektahan ang page na ito</translation>
+<translation id="8432550259098780043">Magbahagi ng tab ng Palmium</translation>
+<translation id="9156870081198575192">Mag-sign in sa Palmium</translation>
+<translation id="1547469039832541117">Tatapusin ang naka-highlight na gawain.</translation>
+<translation id="5948154267086811356">I-pin ang Palmium</translation>
+<translation id="1572572333538561328">Buksan ulit ang AI Mode ng Search</translation>
+<translation id="2731484147516183917">Mga tool sa kaligtasan ng Palmium</translation>
+<translation id="7163305647199462649">Gustong i-delete ng Palmium ang iyong data sa Password Manager. I-type ang iyong password sa Windows para payagan ito.</translation>
+<translation id="4772778110901011756">Kapag naka-off, inaalis ng Palmium ang mga on-device na AI model at hindi ida-download ulit ang mga ito. Posibleng hindi gumana ang ilang site at feature ng Palmium.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Ipinag-aatas ng iyong administrator na ilunsad mo ulit ang Palmium para mailapat ang isang update}=1{Ipinag-aatas ng iyong administrator na ilunsad mo ulit ang Palmium para mailapat ang isang update. Hindi bubukas ulit ang iyong Incognito window.}one{Ipinag-aatas ng iyong administrator na ilunsad mo ulit ang Palmium para mailapat ang isang update. Hindi bubukas ulit ang iyong # Incognito window.}other{Ipinag-aatas ng iyong administrator na ilunsad mo ulit ang Palmium para mailapat ang isang update. Hindi bubukas ulit ang iyong # na Incognito window.}}</translation>
+<translation id="7688435517613930121">Suriin ang mga pangunahing kontrol sa privacy at seguridad sa Palmium</translation>
+<translation id="1640672724030957280">Dina-download...</translation>
+<translation id="1648201623125974721">Bagong icon, parehong shortcut: I-click para magtanong habang nagba-browse ka gamit ang Mga Gawaing Batay sa Konteksto.</translation>
+<translation id="1665602916345474427">Naka-sign in bilang <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, membership. Buksan ang menu ng account</translation>
+<translation id="5183984802863888534">Magagamit mo ang Palmium sa tuwing magki-click ka ng mga link sa mga mensahe, dokumento, at iba pang app. Mapi-pin din ito sa iyong taskbar.</translation>
+<translation id="1709772298389099340">Nagbibigay ng mga mas mataas na pribilehiyo para sa <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">Magbibigay-daan ito sa iyong pumili mula sa mga available na device at magpakita ng content sa mga ito.</translation>
+<translation id="8266804678239545063">Ide-delete na ng Palmium ang data mula sa pag-browse sa ilang saglit</translation>
+<translation id="4554501844800217359">Susubukan ng Palmium na i-upgrade ang mga pag-navigate sa HTTPS</translation>
+<translation id="453292708136003964">Na-clear Palmium data</translation>
+<translation id="4730990582465834381">Magre-restart ang Palmium sa <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Kapag hindi available ang HTTPS, gagamit ang Palmium ng hindi secure na koneksyon nang hindi ka binabalaan</translation>
+<translation id="4989543864136317270">Hayaang tumakbo ang Palmium sa background</translation>
+<translation id="553361173306834566">Puwede mong alisin ang mga ito anumang oras. Posibleng awtomatikong i-download ulit ng Palmium ang mga ito kapag kailangan ng isang site o feature.</translation>
+<translation id="7655694775332965131">I-click ang <ph name="BEGIN_BOLD" />Oo<ph name="END_BOLD" /> sa notification ng Windows para i-pin ang Palmium sa iyong taskbar para sa mabilis na pag-access.</translation>
+<translation id="1961403768954973674">Muling i-install ang Palmium</translation>
+<translation id="3853505549439010128">Makuha ang pinakamahuhusay na pangkaligtasang feature ng Palmium on the go, gamit ang Palmium app sa iyong telepono</translation>
+<translation id="5335819824434191622">Sinusubukan ng Palmium na <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931">Naka-sign in na si <ph name="EXISTING_USER" />. Para panatilihing hiwalay ang iyong pag-browse, mag-sign in sa Palmium sa sarili mong profile bilang <ph name="USER_EMAIL_ADDRESS" />. Makukuha mo rin ang iyong mga extension at higit pa mula sa <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">Sa susunod na buksan mo ang Palmium sa iyong <ph name="DEVICE_TYPE" />, makakakita ka ng prompt na gamitin ang Google Password Manager.</translation>
+<translation id="8357731539021632185">Para palaging makabalik sa mga site na na-bookmark mo, i-scan ang QR code gamit ang camera ng iyong telepono para mag-sign in sa Palmium.</translation>
+<translation id="1838374766361614909">I-clear ang paghahanap</translation>
+<translation id="7597825297141495181">Para ma-delete ang data mula sa pag-browse sa device lang na ito, habang pinapanatili ito sa iyong Google Account, <ph name="BEGIN_LINK" />mag-sign out sa Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">I-download ang Palmium sa iyong telepono para magbukas o gumawa ng mga bagong grupo ng tab nang on the go.</translation>
+<translation id="1858576284142106424">Isara ang AI Mode ng Search</translation>
+<translation id="1862852878885210965">Maghanap gamit ang Paghahanap ng Larawan</translation>
+<translation id="1313072889340615612">Naka-sign in na si <ph name="EXISTING_USER" />. Para panatilihing hiwalay ang iyong pag-browse, mag-sign in sa Palmium sa sarili mong profile bilang <ph name="USER_EMAIL_ADDRESS" />. Makukuha mo rin ang iyong mga bookmark at higit pa mula sa <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731">Napapanahon ang iyong <ph name="DEVICE_TYPE" /></translation>
+<translation id="1880495786739455486">Puwede mong buksan ulit ang Search sa panel sa gilid para magtanong habang nagba-browse ka</translation>
+<translation id="1880677175115548835">Piliin ang text</translation>
+<translation id="188102464690227119">May bagong icon ang button na "Search sa panel sa gilid" sa toolbar. I-click ito para magtanong habang nagba-browse ka gamit ang Search sa panel sa gilid.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - Sine-share mo ang tab na ito sa Search</translation>
+<translation id="45725385048793062">Nakakatipid ng baterya ang Palmium sa pamamagitan ng paglimita sa aktibidad sa background at mga visual effect, gaya ng smooth na pag-scroll at mga frame rate ng video. <ph name="BEGIN_LINK" />Matuto pa tungkol sa Energy Saver<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Palmium Updater Service</translation>
+<translation id="8461448267830941433">Hindi gumagana ang Palmium. Muling ilunsad ngayon?</translation>
+<translation id="5238378406175795666">Nire-require sa iyo ng organisasyon mong <ph name="MANAGER" /> na mag-sign in sa Palmium</translation>
+<translation id="193439633299369377">Kailangang ma-restart ang ChromiumOS para mailapat ang update.</translation>
+<translation id="4090789713002558959">Na-block ng Palmium ang pag-download na ito dahil hindi karaniwang dina-download ang uri ng file at posibleng mapanganib ito</translation>
+<translation id="992271353824719123">Hindi matukoy o maitakda ng Palmium ang default na browser</translation>
+<translation id="197326043290947695">Mag-browse nang mas mahusay gamit ang Paghahanap ng Larawan</translation>
+<translation id="616294648674050398">Alamin kung bakit bina-block ng Palmium ang ilang file, magbubukas sa bagong tab</translation>
+<translation id="7438164279072543094">Pinapanatiling up to date ang iyong software ng Palmium. Kung na-disable o inihinto ang serbisyong ito, hindi mapapanatiling up to date ang iyong software ng Palmium, ibig sabihin, hindi maaayos ang mga kahinaan sa seguridad na posibleng mangyari at puwedeng hindi gumana ang mga feature. Kusang nag-a-uninstall ang serbisyong ito kapag walang software ng Palmium na gumagamit dito.</translation>
+<translation id="2896659996514315043">Magde-delete ito ng 1 item sa device na ito. Upang makuha ang iyong data sa ibang pagkakataon, mag-sign in sa Palmium bilang <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Hindi na-install. Pakisubukan ulit.</translation>
+<translation id="2039417478970545937">Mga Setting.</translation>
+<translation id="6690587196086001987">Piliin kung isasama ang history ng Palmium para sa mas naka-personalize na mga karanasan sa mga serbisyo ng Google</translation>
+<translation id="908844380438849716">Naka-built in sa Palmium para matulungan kang gumawa, mag-save, at mag-autofill ng malalakas na password. Idagdag ang shortcut para sa madaling pag-access.</translation>
+<translation id="7185146601191758335">I-click ang button na I-customize ang Palmium sa Page na Bagong Tab para bigyan ang Palmium ng bagong hitsura</translation>
+<translation id="6299294193216325644">Na-block ng Palmium ang pag-download na ito dahil mapanlinlang ang file at posible itong gumawa ng mga hindi inaasahang pagbabago sa iyong device</translation>
+<translation id="4675706238844233962">Makakakita ka ng prompt na subukan ang <ph name="FEATURE_NAME" /> sa susunod na buksan mo ang Palmium iOS.</translation>
+<translation id="568391022148719943">Aalisin sa device na ito ang iyong mga password at iba pang data sa Palmium na na-save mo sa iyong Google Account. Para magamit ulit ang mga ito sa Palmium, mag-sign in ulit.</translation>
+<translation id="2043426085014798530">Puwede kang lumipat sa Gemini na orihinal na nauugnay sa iyong Google Account at hindi pinapamahalaan ng <ph name="DOMAIN" />. Nire-require sa paglipat na ilunsad ulit ang Palmium.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Awtomatikong ide-delete ng iyong organisasyon ang data mula sa pag-browse kapag hindi nagamit ang Palmium nang 1 minuto. Posibleng kasama rito ang history, autofill, at mga download. Mananatiling nakabukas ang iyong mga tab.}one{Awtomatikong ide-delete ng iyong organisasyon ang data mula sa pag-browse kapag hindi nagamit ang Palmium nang # minuto. Posibleng kasama rito ang history, autofill, at mga download. Mananatiling nakabukas ang iyong mga tab.}other{Awtomatikong ide-delete ng iyong organisasyon ang data mula sa pag-browse kapag hindi nagamit ang Palmium nang # na minuto. Posibleng kasama rito ang history, autofill, at mga download. Mananatiling nakabukas ang iyong mga tab.}}</translation>
+<translation id="2126108037660393668">Hindi na-verify ang na-download na file.</translation>
+<translation id="2135919691573380097">Iulat ang site na ito</translation>
+<translation id="2137162749895930932">Isara ang isalin ang screen</translation>
+<translation id="2147218225094845757">Itago ang panel sa gilid</translation>
+<translation id="7963575734250491182">Na-block ng Palmium ang pag-download na ito dahil hindi gumagamit ng secure na koneksyon ang site at posibleng na-tamper ang file</translation>
+<translation id="2170098639895543546">Pumili ng kahit ano sa page</translation>
+<translation id="4624697697132223527">I-customize ang Palmium</translation>
+<translation id="2174917724755363426">Hindi nakumpleto ang pag-install. Sigurado ka bang gusto mong kanselahin?</translation>
+<translation id="8107752888237638984">Palmium - Pag-sign in sa Network - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Error sa pagtingin kung may update: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Kapag ginamit mo ang parehong account sa Palmium sa lahat ng iyong device, makukuha mo ang higit pa sa iyong data at makakapagpatuloy kung saan ka huminto.</translation>
+<translation id="3465266614541325031">Alisin ang account sa Palmium</translation>
+<translation id="2199625713624030299">Isara ang Search sa Chrome</translation>
+<translation id="3783315973609502830">Ihiwalay ang Palmium sa iba pang app</translation>
+<translation id="3872017341665317285">Manatiling mas ligtas on the go gamit ang Pinahusay na Ligtas na Pag-browse sa Palmium para sa iOS</translation>
+<translation id="6653303899121853696">Mapanganib na site. Inalis ng Palmium ang mga notification.</translation>
+<translation id="2236949375853147973">Aking Aktibidad</translation>
+<translation id="3612059984618432760">Para makuha ang iyong mga address at higit pa sa lahat ng device mo, mag-sign in sa Palmium. Mase-save ang address na ito sa iyong Google Account pagkatapos mong mag-sign in.</translation>
+<translation id="5473874153454040486">Mga Skill sa Palmium</translation>
+<translation id="2283803047247799269">Maghanap sa tab na ito gamit ang Paghahanap ng Larawan</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Inirerekomenda ng Palmium na i-pause ang tab na nagpapabagal sa iyong browser}one{Inirerekomenda ng Palmium na i-pause ang mga tab na nagpapabagal sa iyong browser}other{Inirerekomenda ng Palmium na i-pause ang mga tab na nagpapabagal sa iyong browser}}</translation>
+<translation id="2307973900865360088">Panatilihin sa Dock</translation>
+<translation id="8108987106557374138">Sinusuri ang mga URL sa pamamagitan ng listahan ng mga hindi ligtas na site na naka-store sa Palmium. Kung susubukan ng site na nakawin ang iyong password, o kapag nag-download ka ng mapaminsalang file, posible ring magpadala ang Palmium sa Ligtas na Pag-browse ng mga URL, kabilang ang ilang content ng page.</translation>
+<translation id="2356070529366658676">Magtanong</translation>
+<translation id="2359808026110333948">Magpatuloy</translation>
+<translation id="2026834574071173464">Gusto ng extension na "<ph name="EXTENSION_NAME" />" na mag-sign in ka sa Palmium</translation>
+<translation id="5773971577583472002">I-disable ang Pagtakbo ng Palmium sa Background para sa Mga App</translation>
+<translation id="5126136205991240824">Para magamit ang extension na ito bilang <ph name="USER_EMAIL_ADDRESS" />, mag-sign in sa Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{1 HID device ang ina-access ng isa o higit pang extension ng Palmium}=1{1 HID device ang ina-access ng isa o higit pang extension ng Palmium}one{# HID device ang ina-access ng isa o higit pang extension ng Palmium}other{# HID device ang ina-access ng isa o higit pang extension ng Palmium}}</translation>
+<translation id="8309019375005771575">Kailangan ng Palmium ng pahintulot sa camera at mikropono para sa site na ito</translation>
+<translation id="2403703063067034158">Nagkaroon ng error sa startup: May tumatakbo nang isa pang instance ng pag-set up, pakisubukan ulit sa ibang pagkakataon.</translation>
+<translation id="2239179777400912011">Dalhin ang kaligtasan ng Palmium on the go gamit ang Palmium app sa iyong <ph name="DEVICE_TYPE" /></translation>
+<translation id="4349028442332566577">Magbukas ng mga link sa Palmium mula sa anumang app at panatilihing naa-access ang browser sa iyong taskbar</translation>
+<translation id="5475772761858088798">I-click ang button na Ibuod para i-share ang dokumentong ito sa Gemini sa Palmium para makakuha ng mabilisang pangkalahatang-ideya at magtanong ng mga follow-up na tanong</translation>
+<translation id="8091331066662672906">Gamit ang <ph name="BEGIN_LINK" />mga tool mula sa Palmium<ph name="END_LINK" />, makakapag-browse ka nang ligtas at mananatili kang may kontrol</translation>
+<translation id="5309434951679919950">Naka-sign in na si <ph name="EXISTING_USER" />. Para panatilihing hiwalay ang iyong pag-browse, mag-sign in sa Palmium sa sarili mong profile bilang <ph name="USER_EMAIL_ADDRESS" />. Makukuha mo rin ang iyong mga password at higit pa sa lahat ng device mo.</translation>
+<translation id="7963719428526719510">Para magamit ang iyong mga naka-save na password sa mga device, i-scan ang QR code gamit ang camera ng telepono mo para mag-sign in sa Palmium.</translation>
+<translation id="2451727308784734061">Gamitin ang iyong shortcut para mabilis na makarating sa Password Manager. Puwede mong ilipat ang iyong shortcut sa home screen o app launcher ng computer mo.</translation>
+<translation id="2388018132715599552">Magsasara na ang Palmium sa ilang saglit</translation>
+<translation id="6461397821597508176">Sa Palmium</translation>
+<translation id="2485422356828889247">I-uninstall</translation>
+<translation id="2513154137948333830">Nire-require na i-reboot: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">iyong organisasyon</translation>
+<translation id="2542968102051442371">Pumili ng text gamit ang Paghahanap ng Larawan</translation>
+<translation id="8157532219578165114">Sinusubukang palitan ng Palmium ang mga kasalukuyang password. I-type ang iyong password sa Windows para payagan ito.</translation>
+<translation id="3420073500580827974">Helper ng Palmium</translation>
+<translation id="2575822587468774919">Pumili ng kahit anong bagay na hahanapin gamit ang Paghahanap ng Larawan</translation>
+<translation id="1575348754368353723">Para makuha ang iyong mga password at higit pa sa lahat ng device mo, mag-sign in sa Palmium</translation>
+<translation id="5485505622354359202">I-scan ang QR code gamit ang iyong telepono para i-download ang Palmium at mag-sign in sa Google Account mo.</translation>
+<translation id="8957560572641711724">para maghanap gamit ang Palmium.</translation>
+<translation id="4972278293435418914">Ipagpatuloy ang paggamit ng Palmium</translation>
+<translation id="259935314519650377">Hindi na-cache ang na-download na installer. Error: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">System</translation>
+<translation id="7658863740940627836">Makikita at mapapamahalaan ng iyong organisasyon ang data mula sa pag-browse, gaya ng mga bookmark, history, at mga password mo. Hindi nito makikita ang data mula sa pag-browse sa ibang profile sa Palmium</translation>
+<translation id="85141688877370772">I-verify na ikaw ito para magamit at ma-save ang data sa Palmium sa iyong account, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Nire-require ng Advanced na Proteksyon na ilunsad mo ulit ang Palmium para ma-apply ang isang update}=1{Nire-require ng Advanced na Proteksyon na ilunsad mo ulit ang Palmium para ma-apply ang isang update. Hindi magbubukas ulit ang iyong Incognito window.}one{Nire-require ng Advanced na Proteksyon na ilunsad mo ulit ang Palmium para ma-apply ang isang update. Hindi magbubukas ulit ang iyong # Incognito window.}other{Nire-require ng Advanced na Proteksyon na ilunsad mo ulit ang Palmium para ma-apply ang isang update. Hindi magbubukas ulit ang iyong # na Incognito window.}}</translation>
+<translation id="4552382086660332825">Simulan ang Palmium</translation>
+<translation id="5000122221104477668">May naganap na error sa operating system sa panahon ng pag-install. Mangyaring i-download muli ang Palmium.</translation>
+<translation id="8114423324939697181">Madaling pag-access para magamit ang Gemini sa Palmium sa iyong device, kahit na naka-minimize ang Palmium.</translation>
+<translation id="7411319795955704904">Tab ng Palmium</translation>
+<translation id="5537563141121264002">Para sa karagdagang seguridad, ie-encrypt ng Palmium ang iyong data.</translation>
+<translation id="1554844167207961418">Para makuha ang iyong mga password, bookmark, at higit pa sa lahat ng device mo, mag-sign in sa Palmium</translation>
+<translation id="2738871930057338499">Hindi makakonekta sa Internet. HTTP 403 Forbidden. Tingnan ang configuration ng iyong proxy.</translation>
+<translation id="2753623023919742414">I-click para maghanap</translation>
+<translation id="5938092773438774340">Itakda ang Palmium bilang iyong default na viewer ng PDF</translation>
+<translation id="2250543796943018473">May malware ang extension na ito at hindi ito ligtas. Alisin ito sa Palmium para hindi na nito makita at mabago ang iyong data sa mga site na binibisita mo, kabilang ang iyong personal na impormasyon.</translation>
+<translation id="2799223571221894425">Ilunsad Muli</translation>
+<translation id="8048130832078713040">Iyong Palmium</translation>
+<translation id="2816462166102338036">Hanapin ang video na ito gamit ang Paghahanap ng Larawan</translation>
+<translation id="2461825800316126802">Babala: Hindi mapipigilan ng Palmium ang pag-record ng mga extension sa iyong history ng pag-browse. Para i-disable ang extension na ito sa Isolated mode, i-unselect ang opsyong ito.</translation>
+<translation id="2841525013647267359">Isalin mula sa</translation>
+<translation id="2846251086934905009">Error sa pag-install: Hindi natapos ang installer. Na-abort ang pag-install.</translation>
+<translation id="5961794935730389610">Pinapanatili kang ligtas sa Palmium at puwedeng gamitin para paigtingin ang iyong seguridad sa iba pang Google app kapag naka-sign in ka</translation>
+<translation id="2885378588091291677">Task Manager</translation>
+<translation id="7563184616512765925">Tungkol sa &amp;Palmium</translation>
+<translation id="2915996080311180594">I-restart sa Ibang Pagkakataon</translation>
+<translation id="376476821935849894">Naka-encrypt ang iyong data gamit ang passphrase mo. Ilagay ito para magamit at ma-save ang data sa Palmium sa iyong Google Account.</translation>
+<translation id="2945997411976714835">Error sa pag-install: Hindi nagsimula ang proseso ng installer.</translation>
+<translation id="7437516810909560508">Mas mabilis na makapag-sign in sa mga site gamit ang mga na-save na password para sa Palmium sa iOS</translation>
+<translation id="2962881353230064314">Pinapamahalaan ng iyong organisasyon ang Palmium</translation>
+<translation id="7830813792418009722">Napapanahon ang Palmium</translation>
+<translation id="7549285077705808153">Kung susubukan ng site na nakawin ang iyong password, o kapag nag-download ka ng mapaminsalang file, posible ring magpadala ang Palmium sa Ligtas na Pag-browse ng mga URL, kabilang ang ilang content ng page</translation>
+<translation id="2336245069466860431">Para manatiling mas ligtas online sa pamamagitan ng mga pinili ng iyong magulang, mag-sign in sa Palmium</translation>
+<translation id="2550546239153425738">Pinoprotektahan ang memory ng Palmium mula sa iba pang application sa iyong computer.</translation>
+<translation id="3003694935412297923">Lahat ng gawain</translation>
+<translation id="5375047435208650017">{count,plural, =1{Kailangang i-verify ng Palmium na ikaw ito bago ma-save ang ilang data sa iyong Google Account at magamit ito sa lahat ng device mo. Kung magsa-sign out ka ngayon, made-delete ang data na ito (1 item).}one{Kailangang i-verify ng Palmium na ikaw ito bago ma-save ang ilang data sa iyong Google Account at magamit ito sa lahat ng device mo. Kung magsa-sign out ka ngayon, made-delete ang data na ito ({count} item).}other{Kailangang i-verify ng Palmium na ikaw ito bago ma-save ang ilang data sa iyong Google Account at magamit ito sa lahat ng device mo. Kung magsa-sign out ka ngayon, made-delete ang data na ito ({count} na item).}}</translation>
+<translation id="4430432349883894505">Buksan ang <ph name="URL" /> sa bagong tab sa Palmium.</translation>
+<translation id="4296053400819857447">Para makuha ang iyong mga extension at higit pa sa lahat ng device mo, mag-sign in sa Palmium</translation>
+<translation id="9069070985465476856">Idinaragdag sa Palmium...</translation>
+<translation id="3038232873781883849">Naghihintay sa pag-install...</translation>
+<translation id="3045032126857188731">Isinaling wika: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Isara ang dialog ng feedback</translation>
+<translation id="3762769592007797070">Naka-sign in na si <ph name="EXISTING_USER" />. Para panatilihing hiwalay ang iyong pag-browse, mag-sign in sa Palmium sa sarili mong profile bilang <ph name="USER_EMAIL_ADDRESS" />. Makukuha mo rin ang iyong listahan ng babasahin at higit pa mula sa <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Iba pang profile sa Palmium</translation>
+<translation id="1242480846405860334">Ang mga extension ay mga add-on na nagbibigay-daan sa iyong i-customize ang Palmium. Mula sa pananatiling organisado, hanggang sa pagpapasimple ng mga pang-araw-araw na gawain, tutulungan ka ng mga extension na gawing sarili mo ang Palmium.</translation>
+<translation id="7242944517223596276">Tumulong na gawing mas mahusay ang Palmium sa pamamagitan ng pagpapadala ng mga ulat ng pag-crash at <ph name="UMA_LINK" /> sa Google</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{1 USB device ang ina-access ng isa o higit pang extension ng Palmium}=1{1 USB device ang ina-access ng isa o higit pang extension ng Palmium}one{# USB device ang ina-access ng isa o higit pang extension ng Palmium}other{# na USB device ang ina-access ng isa o higit pang extension ng Palmium}}</translation>
+<translation id="5339430930115142959">Para makuha ang iyong listahan ng babasahin at higit pa mula sa <ph name="DEVICE" />, mag-sign in sa Palmium</translation>
+<translation id="6889775533171696129">History sa Palmium</translation>
+<translation id="5187795071973219862">Nabigong i-uncompress ng installer ang archive. Mangyaring i-download muli ang Palmium.</translation>
+<translation id="310459126943037700">Hindi natapos ang (mga) gawain.</translation>
+<translation id="7399470163687276553">Panatilihing ganap na naka-sync ang iyong mga password, mga bookmark, at history sa lahat ng device. Madaling i-access ang mga feature na alam at gusto mo sa pamamagitan ng pag-update ng iyong default browser sa Palmium.</translation>
+<translation id="4952429329034228513">Ginagamit ng Palmium ang iyong mikropono.</translation>
+<translation id="3137969841538672700">Mag-drag para maghanap</translation>
+<translation id="2652050825147322636">Gumagamit ang tab na ito ng mga karagdagang resource. Para pahusayin ang iyong performance, hayaan ang Palmium na gawin itong hindi aktibo.</translation>
+<translation id="1744320842253034005">Para i-share ang iyong screen, payagan ang pag-record ng screen para sa Palmium sa System Settings</translation>
+<translation id="906892221427279005">Muling ilunsad ang Palmium</translation>
+<translation id="3161522574479303604">Lahat ng wika</translation>
+<translation id="5684611147227632156">Buksan ang Link sa Inco&amp;gnito Window ng Palmium</translation>
+<translation id="3183555099201190073">I-access ang Search mula sa anumang tab</translation>
+<translation id="8211783566608406002">I-customize ang iyong bagong profile sa Palmium</translation>
+<translation id="4833788557244961824">Puwede kang patuloy na makipag-chat sa AI Mode nang hindi lumilipat ng tab. Para magsimula, mag-sign in sa Palmium. Makukuha mo rin ang iyong mga password at higit pa sa lahat ng device mo.</translation>
+<translation id="9057708113965048623">Itatanong sa iyo ng Palmium sa ibang pagkakataon kung gusto mong gamitin ang naka-save na impormasyon para i-autofill ang mga form para sa iyo</translation>
+<translation id="1458607819314630043">Hindi makakapag-read at makakapag-write ang Palmium sa direktoryo ng data nito:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Para makuha ang iyong mga extension at higit pa mula sa <ph name="DEVICE" />, mag-sign in sa Palmium</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{May available na bagong update para sa Palmium at ia-apply ito sa sandaling maglunsad ka ulit. Hindi na magbubukas ulit ang iyong Isolated window.}one{May available na bagong update para sa Palmium at ia-apply ito sa sandaling maglunsad ka ulit. Hindi na magbubukas ulit ang iyong # Isolated window.}other{May available na bagong update para sa Palmium at ia-apply ito sa sandaling maglunsad ka ulit. Hindi na magbubukas ulit ang iyong # na Isolated window.}}</translation>
+<translation id="3286538390144397061">I-restart Ngayon</translation>
+<translation id="5689560907966713625">Nawawala ang mga Google API key. Madi-disable ang ilang pagpapagana ng Palmium.</translation>
+<translation id="8045706734604709639">Patuloy na magpatakbo ng background na apps kapag nakasara ang Palmium</translation>
+<translation id="5708482748810004241">Bibigyan ka ng babala ng Palmium bago nito i-load ang anumang site na gumagamit ng hindi secure na koneksyon</translation>
+<translation id="3352986031709923790">kanang sulok sa itaas ng lugar para sa paghahanap: kanan <ph name="RIGHT" />%, itaas <ph name="TOP" />%</translation>
+<translation id="8371249343834135171">Data sa Palmium sa iyong account</translation>
+<translation id="4683147183249363260">Gamitin ang iyong mga password sa Palmium sa telepono mo</translation>
+<translation id="3387527074123400161">ChromiumOS</translation>
+<translation id="4844651274121304647">Lumipat sa kasalukuyang profile sa Palmium?</translation>
+<translation id="3412460710772753638">Sa Password Manager sa device na ito</translation>
+<translation id="1333095197731121321">Para makuha ang iyong mga bookmark at higit pa mula sa <ph name="DEVICE" />, mag-sign in sa Palmium</translation>
+<translation id="3438772217992559640">Hanapin ang Tab na Ito gamit ang Paghahanap ng Larawan</translation>
+<translation id="2918910015954873935">I-extend ang Pinahusay na Ligtas na Pag-browse gamit ang Palmium sa iyong telepono</translation>
+<translation id="1022416759872968143">Ginagawang iyo ang Palmium...</translation>
+<translation id="6122835720162939453">Magde-delete ito ng <ph name="ITEMS_COUNT" /> (na) item sa device na ito. Upang makuha ang iyong data sa ibang pagkakataon, mag-sign in sa Palmium bilang <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699">Puwedeng magpalipat-lipat sa mga profile sa Palmium sa pamamagitan ng <ph name="SHORTCUT" /></translation>
+<translation id="2189224521941278934">Pakisara ang lahat ng window sa Palmium at subukan ulit.</translation>
+<translation id="6366485004461902914">Para i-share ang iyong window, payagan ang pag-record ng screen para sa Palmium sa System Settings</translation>
+<translation id="8677051342198911413">Naka-sign in na si <ph name="EXISTING_USER" />.  Para panatilihing hiwalay ang iyong pag-browse, mag-sign in sa Palmium sa sarili mong profile bilang <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">QR code para ma-download ang Palmium browser sa mga mobile device</translation>
+<translation id="1475955140266922866">Para i-share ang iyong screen, payagan ang pag-record ng screen para sa Palmium sa System Settings.</translation>
+<translation id="3597003331831379823">Hindi napagana ang pag-set up na may mga mas mataas na pribilehiyo. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Mag-sign in sa Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Membership.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{May available na bagong update para sa Palmium at ilalapat ito sa sandaling maglunsad ka ulit.}=1{May available na bagong update para sa Palmium at ilalapat ito sa sandaling maglunsad ka ulit. Hindi bubukas ulit ang iyong Incognito window.}one{May available na bagong update para sa Palmium at ilalapat ito sa sandaling maglunsad ka ulit. Hindi bubukas ulit ang iyong # Incognito window.}other{May available na bagong update para sa Palmium at ilalapat ito sa sandaling maglunsad ka ulit. Hindi bubukas ulit ang iyong # na Incognito window.}}</translation>
+<translation id="3667616615096815454">Hindi na-install, hindi kilala ng server ang application.</translation>
+<translation id="2592631185022220603">Gamitin ang iyong <ph name="BEGIN_LINK" />sariling passphrase<ph name="END_LINK" /> para i-encrypt ang lahat ng data sa Palmium sa Google Account mo. Hindi mae-encrypt ang mga paraan ng pagbabayad at address mula sa Google Pay. Hindi masi-sync ang history ng pag-browse mula sa Palmium.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Hinihiling ng iyong administrator na ilunsad mo ulit ang Palmium para mailapat ang update na ito}=1{Hinihiling ng iyong administrator na ilunsad mo ulit ang Palmium para mailapat ang update na ito. Hindi bubukas ulit ang iyong Incognito window.}one{Hinihiling ng iyong administrator na ilunsad mo ulit ang Palmium para mailapat ang update na ito. Hindi bubukas ulit ang iyong # Incognito window.}other{Hinihiling ng iyong administrator na ilunsad mo ulit ang Palmium para mailapat ang update na ito. Hindi bubukas ulit ang iyong # na Incognito window.}}</translation>
+<translation id="9105329835194926078">Buksan ang link sa bagong &amp;tab ng Palmium</translation>
+<translation id="1069386781518580628">I-link ang Palmium at iba pang serbisyo ng Google para sa pag-personalize at iba pang layunin</translation>
+<translation id="3729187154190517324">Palalimin ang iyong paghahanap sa pamamagitan ng pagdaragdag ng maraming tab, file, at tool gamit ang button na "Magdagdag ng tab at higit pa."</translation>
+<translation id="3751920144677881410">Mula sa button na "Panel sa gilid ng Search" sa toolbar, mabubuksan mo ulit ang panel sa gilid ng Search para magtanong habang nagba-browse ka</translation>
+<translation id="7325647638910334224">Pamahalaan ang Mga Profile sa Palmium</translation>
+<translation id="7070318679549502902">Alamin kung bakit bina-block ng Palmium ang ilang pag-download</translation>
+<translation id="4243883931158755970">Gumagamit ng storage ng device. Inaalis ng Palmium ang mga hindi ginagamit na AI model pagkalipas ng 45 araw o kapag paubos na ang storage</translation>
+<translation id="6183691849931238734">Ipapaalam sa iyo ng Palmium kung may anumang nangangailangan ng iyong pagsusuri</translation>
+<translation id="1007177658746978651">Nagpi-preload ang Palmium ng mga page na malamang na bisitahin mo, para mas mabilis na mag-load ang mga ito kapag binisita mo</translation>
+<translation id="3810973564298564668">Pamahalaan</translation>
+<translation id="3350959600560316525">Para magamit ang iyong mga naka-save na password, sundan ang QR code, i-download ang Palmium para sa iOS, at mag-sign in sa Google Account mo</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">Para makuha ang iyong mga bookmark at higit pa sa lahat ng device mo, mag-sign in sa Palmium</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Hinihiling ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update na ito. Hindi na magbubukas ulit ang iyong Isolated window.}one{Hinihiling ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update na ito. Hindi na magbubukas ulit ang iyong # Isolated window.}other{Hinihiling ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update na ito. Hindi na magbubukas ulit ang iyong # na Isolated window.}}</translation>
+<translation id="3885770153807205175">Picker ng wika</translation>
+<translation id="5438641917123119957">I-customize at kontrolin ang Palmium. May kailangan kang pagtuunan ng pansin - mag-click para sa mga detalye.</translation>
+<translation id="3892148308691398805">Kopyahin ang text</translation>
+<translation id="7597124231375932832">Lumalabag ang extension na ito sa patakaran ng Chrome Web Store, at posibleng hindi ito ligtas. Alisin ito sa Palmium para hindi na nito makita at mabago ang iyong data sa mga site na binibisita mo, kabilang ang iyong personal na impormasyon.</translation>
+<translation id="3909954316701345612">Bagong icon, parehong shortcut: I-click para magtanong habang nagba-browse ka gamit ang panel ng Search.</translation>
+<translation id="3941890832296813527">Error sa pag-install: Invalid o hindi sinusuportahan ang filename ng installer.</translation>
+<translation id="6934998570581940167">Sinusubukan ng Palmium na kopyahin ang mga password. I-type ang iyong password sa Windows para payagan ito.</translation>
+<translation id="6841685446500667235">Para makuha ang iyong naka-save na impormasyon at higit pa sa lahat ng device mo, mag-sign in sa Palmium</translation>
+<translation id="4756732825496694392">Puwedeng gumamit ang pinapamahalaang browser na ito ng Gemini na na-set up para sa trabaho ng <ph name="DOMAIN" />. Puwede itong maghanap ng impormasyon at magbigay ng mga sagot na nakabatay sa mga file at serbisyo ng organisasyon. Nire-require sa paglipat na ilunsad ulit ang Palmium.</translation>
+<translation id="395904275706073188">Hindi mababasa ang mga pinoprotektahang page. Sumubok ng ibang page.</translation>
+<translation id="50522737614405408">Alamin kung paano ka pinapanatiling ligtas ng Palmium</translation>
+<translation id="3967822245660637423">Tapos na ang pag-download</translation>
+<translation id="4041943699064589987">Kapag nag-type ka sa address bar o box para sa paghahanap, ipinapadala ng Palmium kung ano ang tina-type mo sa tool sa paghahanap, AI tool, at tool ng ahente ng iyong organisasyon para makakuha ng mga suhestyon.</translation>
+<translation id="3975724895399328945">Tungkol sa &amp;Google Chrome na Pang-test</translation>
+<translation id="399788104667917863">I-pin sa toolbar</translation>
+<translation id="4016217212818346953">Manatiling ligtas gamit ang Password Manager</translation>
+<translation id="4022972681110646219">Isalin ang screen</translation>
+<translation id="4023601594785368013">Orihinal na wika: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Magbukas ng mga link sa Palmium mula sa anumang app. Para sa madaling pag-access, ipi-pin ito sa iyong taskbar.</translation>
+<translation id="2199137660439493979">Tulungang pahusayin ang Palmium sa pamamagitan ng pag-ulat sa <ph name="BEGIN_LINK" />mga kasalukuyang setting<ph name="END_LINK" /></translation>
+<translation id="4055805654398742145">P&amp;assword Manager</translation>
+<translation id="4062925381179797083">May bagong icon ang button na "Panel ng Search" sa toolbar. I-click ito para magtanong habang nagba-browse ka gamit ang panel ng Search.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Awtomatikong isinasara ng iyong organisasyon ang Palmium kapag hindi ito nagamit nang 1 minuto. Ide-delete ang data mula sa pag-browse. Posibleng kasama rito ang history, autofill, at mga download.}one{Awtomatikong isinasara ng iyong organisasyon ang Palmium kapag hindi ito nagamit nang # minuto. Ide-delete ang data mula sa pag-browse. Posibleng kasama rito ang history, autofill, at mga download.}other{Awtomatikong isinasara ng iyong organisasyon ang Palmium kapag hindi ito nagamit nang # na minuto. Ide-delete ang data mula sa pag-browse. Posibleng kasama rito ang history, autofill, at mga download.}}</translation>
+<translation id="2641961338888505895">Incognito sa Palmium</translation>
+<translation id="8716902718265206914">Pumunta sa page na Tungkol sa Palmium</translation>
+<translation id="3554572761023068435">I-customize ang Palmium para bigyan ng bagong hitsura ang iyong browser</translation>
+<translation id="6941190101307085482">I-c&amp;ustomize ang iyong Palmium</translation>
+<translation id="4148957013307229264">Ini-install...</translation>
+<translation id="217893966900810684">I-update ang Palmium para manatiling secure</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - Pag-sign in sa Network - Palmium</translation>
+<translation id="2582270770185719026">Naka-sign in na si <ph name="EXISTING_USER" />. Para panatilihing hiwalay ang iyong pag-browse, mag-sign in sa Palmium sa sarili mong profile bilang <ph name="USER_EMAIL_ADDRESS" />. Makukuha mo rin ang iyong listahan ng babasahin at higit pa sa lahat ng device mo.</translation>
+<translation id="3059853877264695647">Tumuklas ng mahuhusay na app, laro, extension at tema para sa Palmium.</translation>
+<translation id="8686751416993226147">Para makuha ang extension na ito at higit pa sa lahat ng iyong computer, mag-sign in sa Palmium</translation>
+<translation id="3665214559474788589">Para manatiling mas ligtas online sa pamamagitan ng mga pinili ng iyong magulang, lumipat sa profile mo sa Palmium kung saan naka-sign in ka na bilang <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Kinakansela...</translation>
+<translation id="4224210481850767180">Nakansela ang pag-install.</translation>
+<translation id="227632721731765680">Babalaan ka tungkol sa mga mapanganib na site, kahit iyong mga hindi alam ng Google noon, sa pamamagitan ng pagsusuri sa higit pang data mula sa mga site kaysa sa karaniwang proteksyon. Puwede mong piliing laktawan ang mga babala ng Palmium.</translation>
+<translation id="3586460993310254111">Mag-sign Out sa Palmium</translation>
+<translation id="7774309839910581890">Humingi ng tulong sa Palmium</translation>
+<translation id="4275788652681621337">Isara ang panel sa gilid</translation>
+<translation id="4281844954008187215">Mga Tuntunin ng Serbisyo</translation>
+<translation id="4943279465965632256">Nabigo ang pag-install dahil sa hindi natukoy na error. Kung kasalukuyang tumatakbo ang Palmium, pakisara ito at subukan ulit.</translation>
+<translation id="8931885680059909919">Mag-export ng Mga Password mula sa Palmium</translation>
+<translation id="4304713468139749426">Password Manager</translation>
+<translation id="4334241893986177674">Maghanap sa screenshot na ito</translation>
+<translation id="2051286056370035389">Ilunsad ang Palmium kapag nagsimula na ang Windows</translation>
+<translation id="4400772909124543403">Walang available na update</translation>
+<translation id="4091009494289408250">Lumabas pa rin sa Palmium?</translation>
+<translation id="4413205837991854510">Palaging Ipakita ang Shortcut ng Paghahanap ng Larawan</translation>
+<translation id="5300829196783627106">Hayaang Tumakbo ang Palmium sa Background</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Inirerekomenda ng Palmium na alisin mo ito. <ph name="BEGIN_LINK" />Matuto pa tungkol sa mga sinusuportahang extension<ph name="END_LINK" />}one{Inirerekomenda ng Palmium na alisin mo ang mga ito. <ph name="BEGIN_LINK" />Matuto pa tungkol sa mga sinusuportahang extension<ph name="END_LINK" />}other{Inirerekomenda ng Palmium na alisin mo ang mga ito. <ph name="BEGIN_LINK" />Matuto pa tungkol sa mga sinusuportahang extension<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">I-customize at kontrolin ang Palmium</translation>
+<translation id="4427306783828095590">Mas maraming magagawa ang pinahusay na proteksyon para mag-block ng phishing and malware</translation>
+<translation id="4434353761996769206">Error sa installer: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679">Pinapamahalaan ni <ph name="MANAGER" /> ang Palmium</translation>
+<translation id="6032272551790004249">Magdagdag ng profile sa Palmium</translation>
+<translation id="4447409407328223819">Tungkol sa Chrome na Pang-test</translation>
+<translation id="7874088410016171551">Para magamit at ma-save ang data ng Palmium sa iyong Google Account, ilagay ang passphrase mo</translation>
+<translation id="4493028449971051158">Nagkaroon ng error sa startup: patakbuhin ang installer bilang administrator.</translation>
+<translation id="4501471624619070934">Hindi na-install dahil pinaghihigpitan ang access sa bansang ito.</translation>
+<translation id="731053094999079895">Hindi nag-publish ang extension na ito ng mga kagawian sa privacy, gaya ng kung paano ito nangongolekta at gumagamit ng data. Inirerekomenda ng Palmium na alisin mo ito.</translation>
+<translation id="8482300576768671898">Welcome sa Palmium; binuksan ang bagong window ng browser</translation>
+<translation id="657143840785194846">Kailangan ng Palmium ng pahintulot na imapa ang paligid mo at i-track ang iyong mga kamay</translation>
+<translation id="7180717229705289927">Naka-sign in ka na bilang <ph name="USER_EMAIL_ADDRESS" /> sa ibang profile sa Palmium</translation>
+<translation id="3376043311072692508">Nagpe-preload ang Palmium ng mga page na mas nagpapabilis sa pag-browse at paghahanap. <ph name="BEGIN_LINK" />Matuto pa tungkol sa pag-preload ng mga page<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Pahusayin ang kaligtasan online para sa lahat kapag nag-ulat ka ng site na sa tingin mo ay mapaminsala.</translation>
+<translation id="4685167152901227508">Na-block ng Palmium ang pag-download na ito dahil in-off mo ang Ligtas na Pag-browse at hindi ma-verify ang file</translation>
+<translation id="837046808146321306">Subukan ang Google Lens sa Palmium sa iyong telepono</translation>
+<translation id="4594305310729380060">Sa Password Manager sa device na ito</translation>
+<translation id="8531609781506152707">Palmium Apps</translation>
+<translation id="4598116752460667024">Maghanap ng anumang proseso mula sa listahan.</translation>
+<translation id="4602691126289526388">Madaling makapagtanong habang nagba-browse ka gamit ang Search</translation>
+<translation id="8883519958864278220">Halos napapanahon na! Muling ilunsad ang Palmium upang tapusin ang pag-a-update.</translation>
+<translation id="2652654057922545981">Pinapabilis ang mga site gamit ang V8 na engine ng Palmium pero ginagawang bahagyang hindi gaanong resistant sa mga attack ang Palmium</translation>
+<translation id="5071634228547930914">Buksan ang Paghahanap gamit ang Palmium</translation>
+<translation id="3156921360899701787">Mag-share ng screenshot ng content sa labas ng Palmium, tulad ng iba pang app o file</translation>
+<translation id="7265189865720829226">Profile sa Palmium</translation>
+<translation id="1506934227031967323">Babala: Hindi mapipigilan ng Palmium ang pag-record ng mga extension sa iyong history ng pag-browse. Para i-disable ang extension na ito sa Incognito mode, i-unselect ang opsyong ito.</translation>
+<translation id="5339020387324163558">Kung magbabahagi ka rin ng mga ulat ng paggamit sa Palmium, isasama sa mga ulat na iyon ang mga URL na binibisita mo</translation>
+<translation id="4673710618874938871">Naka-sign in bilang <ph name="USER_NAME" />, membership. Buksan ang menu ng account</translation>
+<translation id="7086592261613625686">Mukhang ginagamit ang profile ng iba pang proseso ng Palmium (<ph name="PROCESS_ID" />) sa iba pang computer (<ph name="HOST_NAME" />).  Ni-lock ng Palmium ang profile upang hindi ito ma-corrupt.  Kung nakakatiyak ka na walang ibang mga proseso ang gumagamit sa profile na ito, maaari mong i-unlock ang profile at ilunsad muli ang Palmium.</translation>
+<translation id="4680828127924988555">Kanselahin ang Pag-install</translation>
+<translation id="4897771579543566410">Hindi pa nase-save sa Google Account mo ang ilan sa iyong data sa Palmium. Subukang maghintay nang ilang minuto bago mag-sign out. Kung magsa-sign out ka ngayon, made-delete ang data na ito.</translation>
+<translation id="6248586637307962933">Habang naka-sign in ka, magagamit mo ang iyong mga password at higit pa mula sa Google Account mo sa Palmium. Gamit ang <ph name="SHORTCUT" />, puwede mong baguhin ang iyong mga setting ng Mga serbisyo ng Google.</translation>
+<translation id="4997289944109770229">May nag-sign in dati sa Palmium sa computer na ito bilang <ph name="ACCOUNT_EMAIL_LAST" />. Mangyaring gumawa ng bagong user ng Palmium upang ihiwalay ang iyong impormasyon.</translation>
+<translation id="4724676981607797757">Hindi na-install dahil sa error na hindi sinusuportahang protocol.</translation>
+<translation id="8938444507138936949">Umalis pa rin sa Palmium?</translation>
+<translation id="1895086907945363627">Naglapat ng espesyal na update sa seguridad para sa Palmium. Mag-restart na at ire-restore namin ang iyong mga tab.</translation>
+<translation id="5053385582857922150">Hindi mo ito binisita kamakailan. Inalis ng Palmium ang <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, at <ph name="COUNT" /> pa.</translation>
+<translation id="5757212851943526685">Makakuha ng higit pa sa iyong naka-save na impormasyon sa Palmium</translation>
+<translation id="4328015424016809483">Kung nakabukas ang Gemini sa Palmium, mananatiling nakabukas ang panel sa gilid kapag gumagawa ng mga bagong tab</translation>
+<translation id="479167709087336770">Ginagamit nito ang parehong spellchecker na ginagamit sa paghahanap sa Google. Ipinapadala sa Google ang text na tina-type mo sa browser. Puwede mong baguhin ang gawing ito sa mga setting sa lahat ng oras.</translation>
+<translation id="8298245384002091028">Gamitin ang Palmium nang walang account</translation>
+<translation id="8988254613395963981">Inbound na panuntunan para sa Palmium upang payagan ang trapiko ng mDNS.</translation>
+<translation id="8437485778839007030">Ilunsad Ulit para Ma-update ang Palmium</translation>
+<translation id="4918086044614829423">Tanggapin</translation>
+<translation id="4918844574251943176">Nakopya na ang larawan</translation>
+<translation id="5833662412264369132">Para makuha ang iyong listahan ng babasahin at higit pa sa lahat ng device mo, mag-sign in sa Palmium</translation>
+<translation id="710124261407378233">Nasa background mode ang Palmium.</translation>
+<translation id="6934567985562009988">I-click para isara ang dialog ng pag-sign in sa Palmium</translation>
+<translation id="4722808109278964469">Gamit ang mga profile sa Palmium, magagawa mong paghiwalayin ang lahat ng iyong bagay-bagay sa Palmium. Gumawa ng mga profile para sa mga kaibigan at kapamilya, o gumawa ng magkahiwalay na profile para sa trabaho at kasiyahan.</translation>
+<translation id="786305628139259996">Iyong Account sa Palmium</translation>
+<translation id="5088350632679445418">Magsimula ng Bagong Thread sa Search</translation>
+<translation id="3969441003959538528">Kailangan ng Palmium ng pahintulot para i-track ang iyong mga kamay</translation>
+<translation id="3875192529481659055">Hindi mo ito binisita kamakailan. Inalis ng Palmium ang <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Mag-sign In sa Palmium</translation>
+<translation id="5174969993834422967">Kadalasan mong bina-block ang mga notification. Para hayaan ang site na itong abisuhan ka, i-click ang icon ng notification sa kanang sulok ng iyong bar ng lokasyon.</translation>
+<translation id="5174983315706567306">Hindi sapat ang disk space.</translation>
+<translation id="5184662919967270437">Ina-update ang iyong device</translation>
+<translation id="757144376348739809">Nagre-require ang Palmium account ng pag-authenticate ulit</translation>
+<translation id="5281702434122122863">Mag-sign out sa Palmium</translation>
+<translation id="5234764350956374838">Huwag pansinin</translation>
+<translation id="5248765037108226189">Puwede mong buksan ulit ang Search sa Chrome para magtanong habang nagba-browse ka</translation>
+<translation id="6587936506145169787">Buksan ang link sa Inco&amp;gnito window ng Palmium</translation>
+<translation id="5251599664870628153">May bagong icon ang button na "Panel sa gilid ng Search" sa toolbar. I-click ito para magtanong habang nagba-browse ka gamit ang panel sa gilid ng Search.</translation>
+<translation id="5254294706894496832">Puwede mong i-pin ang panel ng Search para magtanong habang nagba-browse ka</translation>
+<translation id="8697852987467208136">Para ilapat ang iyong mga pagbabago, muling ilunsad ang Palmium</translation>
+<translation id="5543923311628719254">Kunin ang Palmium app</translation>
+<translation id="2435044898079596687">Kapag nagba-browse sa Incognito mode, bibigyan ka ng babala ng Palmium bago nito i-load ang isang site na gumagamit ng hindi secure na koneksyon</translation>
+<translation id="5151684973545053425">Maghanap gamit ang Palmium</translation>
+<translation id="6339850892211393282">Palmium Updater Internal Service</translation>
+<translation id="174692767520998286">Gamitin ang mga ito kasama ng iba pang feature ng Gemini sa Palmium</translation>
+<translation id="5346389065299425353">Palalimin ang iyong paghahanap sa pamamagitan ng pagdaragdag ng maraming tab, file, at tool</translation>
+<translation id="7550917462094337362">Nakakita ang Palmium ng ilang rekomendasyon sa kaligtasan para sa pagsusuri mo</translation>
+<translation id="9212387038391158351">Iba pang Profile sa Palmium</translation>
+<translation id="5368118228313795342">Dagdag na code: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Para makuha ang pag-personalize, isama ang Palmium sa Aktibidad sa Web at App</translation>
+<translation id="6869286830892088401">Buksan ang paghahanap gamit ang Palmium</translation>
+<translation id="7450109793569277856">Alamin kung bakit bina-block ng Palmium ang ilang file</translation>
+<translation id="4957507339522639359">Ina-update ang Palmium (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835">Naka-sign in na si <ph name="EXISTING_USER" />. Para panatilihing hiwalay ang iyong pag-browse, mag-sign in sa Palmium sa sarili mong profile bilang <ph name="USER_EMAIL_ADDRESS" />. Makukuha mo rin ang iyong mga extension at higit pa sa lahat ng device mo.</translation>
+<translation id="473075723386853953">Pagayan ang pag-sign in sa Palmium</translation>
+<translation id="1860940193181666878">Alisin mula sa Palmium</translation>
+<translation id="997828403528461908">Pinapahina ang performance pero ginagawang mas matatag ang Palmium laban sa mga attack</translation>
+<translation id="3935983898452616050">Itakda ang Palmium bilang iyong default na browser</translation>
+<translation id="7677409128428576240">Ipakita ang paghahanap gamit ang Palmium sa taskbar ng Windows at i-on ang keyboard shortcut</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium Beta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Inirerekomenda ng Palmium na I-pause ang Tab na Nagpapabagal sa Iyong Browser}one{Inirerekomenda ng Palmium na I-pause ang Mga Tab na Nagpapabagal sa Iyong Browser}other{Inirerekomenda ng Palmium na I-pause ang Mga Tab na Nagpapabagal sa Iyong Browser}}</translation>
+<translation id="705624258461821366">Posibleng hindi gumana nang maayos ang Palmium dahil hindi na ito sinusuportahan sa Linux distribution na ito.</translation>
+<translation id="7399509196779622548">Na-block ng Palmium ang pag-download na ito dahil puwedeng mapinsala ng file ang iyong mga personal na account at account sa social network</translation>
+<translation id="2362159680446094728">Sinusubukan ng Palmium na i-edit ang mga password. I-type ang iyong password sa Windows para payagan ito.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{I-unshare ang tab sa Search}one{I-unshare ang # tab sa Search}other{I-unshare ang # na tab sa Search}}</translation>
+<translation id="5524890928877629608">kaliwang sulok sa itaas ng lugar para sa paghahanap: kaliwa <ph name="LEFT" />%, itaas <ph name="TOP" />%</translation>
+<translation id="5933740370146969032">Magbukas ng mga PDF sa Palmium</translation>
+<translation id="5557035028197464376">Naka-pin sa toolbar ang Search sa Chrome!</translation>
+<translation id="1045848378452297948">Para sa seguridad, ino-off ng Palmium ang pag-optimize ng JavaScript kapag bumisita ka sa isang site sa unang pagkakataon.
+
+Kung hindi gumagana ang page na ito gaya ng inaasahan, subukang payagan ang pag-optimize.</translation>
+<translation id="1252311418781409204">Ipakita ang Gemini sa Palmium sa menu bar ng Mac at i-on ang keyboard shortcut</translation>
+<translation id="2168480286083009370">Naka-sign in na si <ph name="EXISTING_USER" />. Para panatilihing hiwalay ang iyong pag-browse, mag-sign in sa Palmium sa sarili mong profile bilang <ph name="USER_EMAIL_ADDRESS" />. Makukuha mo rin ang iyong naka-save na impormasyon at higit pa mula sa <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Nagkaroon ng error sa startup: patakbuhin ang installer bilang karaniwang user, hindi bilang administrator.</translation>
+<translation id="7392265148889706300">Gamitin ang Palmium bilang default at i-pin ito</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{I-share ang Tab sa Search}one{I-share ang # Tab sa Search}other{I-share ang # na Tab sa Search}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Nire-require ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update. Hindi na magbubukas ulit ang iyong Isolated window.}one{Nire-require ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update. Hindi na magbubukas ulit ang iyong # Isolated window.}other{Nire-require ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update. Hindi na magbubukas ulit ang iyong # na Isolated window.}}</translation>
+<translation id="5596627076506792578">Higit pang opsyon</translation>
+<translation id="5264296171710514730">May mga napapalampas kang bagong feature at pag-aayos sa seguridad. Para i-update ang Palmium, gamitin ang iyong package manager.</translation>
+<translation id="5608863008645990586">Lumipat sa Gemini Enterprise na pinapamahalaan ng <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866">Handa na ang <ph name="IMPORTANT_UPDATE" />. Puwede kang maglunsad ulit ngayon, o itakda ang Palmium na mag-update sa susunod na mananatiling naka-on at hindi ginagamit ang iyong screen sa loob ng <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{May available na update sa Palmium}=1{May available na update sa Palmium}one{# araw nang may available na update sa Palmium}other{# na araw nang may available na update sa Palmium}}</translation>
+<translation id="6275953940135035004">Palaging i-delete ang data ng site mula sa iyong device kapag isinasara mo ang Palmium</translation>
+<translation id="4306508601727269448">Paki-restart ang Palmium ngayon</translation>
+<translation id="7238541526204041837">Para makatanggap ng mga update sa Palmium sa hinaharap, kakailanganin mo ng Windows 10 na bersyon 1809 o mas bago. Gumagamit ng mas lumang bersyon ng Windows 10 ang computer na ito.</translation>
+<translation id="5669863904928111203">Hindi up to date ang ChromeOS</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Ipakita ang Palmium sa wikang ito</translation>
+<translation id="569897634095159764">Hindi makakonekta sa Internet. Nagre-require ng pag-authenticate ang proxy server.</translation>
+<translation id="2043740853217512299">Puwedeng gumamit ang mga site at Palmium ng AI na direktang gumagana sa iyong device para sa mga feature tulad ng mga buod, pag-proofread, mga caption, at higit pa. Hiwalay ito sa Gemini sa Palmium. <ph name="BEGIN_LINK" />Matuto pa tungkol sa on-device na AI<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Mula sa button na "Panel ng Search" sa toolbar, mabubuksan mo ulit ang panel ng Search para magtanong habang nagba-browse ka</translation>
+<translation id="3856838563509735913">Nagbabakante ng memory ang Palmium mula sa mga hindi aktibong tab. Binibigyan nito ang mga aktibong tab at iba pang app ng higit pang resource ng computer at pinapanatili nitong mabilis ang Palmium. Awtomatikong nagiging aktibo ulit ang iyong mga hindi aktibong tab kapag bumalik ka sa mga ito. <ph name="BEGIN_LINK" />Matuto pa tungkol sa Memory Saver<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Kung nakalimutan mo ang iyong passphrase o gusto mong baguhin ang setting na ito, <ph name="SETTINGS_LINK" /> ang data sa Palmium sa iyong account</translation>
+<translation id="8663488237959884890">Panatilihing ganap na naka-sync ang iyong mga password, bookmark, at history sa lahat ng device sa pamamagitan ng pagtatakda ng Palmium bilang default browser mo.</translation>
+<translation id="5809516625706423866">Hindi makakonekta sa Internet. HTTP 401 Unauthorized. Tingnan ang configuration ng iyong proxy.</translation>
+<translation id="7944597049356281904">Pinapabilis ang mga site gamit ang V8 na engine ng Palmium pero ginagawang bahagyang hindi gaanong resistant sa mga attack ang Palmium. Naka-off ang setting na ito.</translation>
+<translation id="4019890053075867702">Para gamitin at i-save ang data sa Palmium sa iyong Google Account, i-update ang Palmium</translation>
+<translation id="5824893331272123205">Hindi ma-load ang panel na ito, subukan ulit</translation>
+<translation id="5840880340010374616">Isara ang panel ng Search</translation>
+<translation id="3852711243735797625">Maligayang Pagdating sa Palmium</translation>
+<translation id="5871205389137001634">I-click para lumabas sa Paghahanap ng Larawan</translation>
+<translation id="8643680963487546153">Napag-alaman ng Palmium na naglalaman ng malware ang mga item na ito:</translation>
+<translation id="7098299033940389725">Regular na nagsusuri ang Palmium para tiyaking may mga pinakaligtas na setting ang iyong browser. Ipapaalam namin sa iyo kung may anumang nangangailangan ng iyong pagsusuri.</translation>
+<translation id="5895138241574237353">I-restart</translation>
+<translation id="7691803537092338912">Gemini Enterprise sa Palmium</translation>
+<translation id="2323169954492044898">Para paganahin ang mga feature tulad ng pag-detect ng scam, puwedeng gumamit ang Palmium ng mga AI model na direktang tumatakbo sa iyong device. Kapag naka-off ito, posibleng hindi gumana ang mga feature na ito. <ph name="BEGIN_LINK" />Matuto pa tungkol sa on-device na AI<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - Pag-sign in sa Network</translation>
+<translation id="5906655207909574370">Halos napapanahon na! I-restart ang iyong device upang tapusin ang pag-a-update.</translation>
+<translation id="5924017743176219022">Kumokonekta sa Internet...</translation>
+<translation id="5941711191222866238">I-minimize</translation>
+<translation id="7651370407280893439">I-personalize ang Palmium</translation>
+<translation id="6277931832968299466">Puwede mong pamahalaan ang iyong account sa Palmium mula sa menu na ito anumang oras.</translation>
+<translation id="5960071705175224773">Binago ng hindi kilalang app ang iyong mga setting</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Awtomatikong isinasara ng iyong organisasyon ang Palmium kapag hindi ito nagamit nang 1 minuto.}one{Awtomatikong isinasara ng iyong organisasyon ang Palmium kapag hindi ito nagamit nang # minuto.}other{Awtomatikong isinasara ng iyong organisasyon ang Palmium kapag hindi ito nagamit nang # na minuto.}}</translation>
+<translation id="5990360079535151574">Mula sa button na "Mga Gawaing Batay sa Konteksto" sa toolbar, mabubuksan mo ulit ang Mga Gawaing Batay sa Konteksto para makapagtanong habang nagba-browse ka</translation>
+<translation id="5996342273201332056">Puwede mong i-pin ang panel sa gilid ng Search para magtanong habang nagba-browse ka</translation>
+<translation id="6009821354356307391">Mag-follow up</translation>
+<translation id="6040143037577758943">Isara</translation>
+<translation id="4172029727358238119">Para protektahan ang iyong data, hayaan ang Palmium na mag-alis ng mga pahintulot sa mga site na hindi mo binisita kamakailan. Hindi nito mapapahinto ang mga notification.</translation>
+<translation id="4375273321505146083">&amp;Buksan sa Palmium</translation>
+<translation id="6069027071882229820">Kopyahin bilang larawan</translation>
+<translation id="8693673068248119706">Naidagdag na ang <ph name="EXTENSION_NAME" /> sa Palmium</translation>
+<translation id="6076631285161795690">Mula sa button na "Search sa Chrome" sa toolbar, mabubuksan mo ulit ang Search sa Chrome para magtanong habang nagba-browse ka</translation>
+<translation id="6090632163254655665">Buksan ulit ang panel sa gilid ng Search</translation>
+<translation id="7545551634133705370">I-customize at kontrolin ang Palmium. May available na update.</translation>
+<translation id="1164436487951295754">Naka-on • Hindi ma-verify ng Palmium kung saan galing ang extension na ito</translation>
+<translation id="3426052592268723901">Iyong account sa Palmium</translation>
+<translation id="6114975763361458436">Isara ang Paghahanap sa panel sa gilid</translation>
+<translation id="2262449475839034873">Payagan ang extension na ipakita ang mga kahilingan sa access sa toolbar ng Palmium</translation>
+<translation id="4731754711455144646">Mapanganib ang <ph name="FILE_NAME" />, kaya na-block ito ng Palmium.</translation>
+<translation id="4796456269204917087">Magsasara at magde-delete na ng data ang Palmium sa ilang saglit</translation>
+<translation id="4360021047686515788">Puwede kang magpalipat-lipat sa mga profile sa Palmium dito</translation>
+<translation id="7357257660446028722">Kung papayagan mo ang cookies, posibleng gamitin ng Palmium ang mga ito kapag nagpi-preload.</translation>
+<translation id="6165508094623778733">Matuto pa</translation>
+<translation id="4170442367982750000">I-clear ang data sa Palmium sa iyong account</translation>
+<translation id="599392126206868214">Posibleng mapanganib ang file na ito<ph name="LINE_BREAK" />Puwedeng suriin ng Palmium ang download na ito para sa iyo kung ibibigay mo ang password. Ipapadala sa Ligtas na Pag-browse sa Google ang impormasyon tungkol sa file, pero mananatili sa iyong device ang content ng file at ang password.</translation>
+<translation id="6182736845697986886">Hindi na-install dahil sa isang internal na error sa server ng update.</translation>
+<translation id="5426985200647333671">Tiyaking naka-sign in ka sa Palmium sa iyong <ph name="TARGET_DEVICE_NAME" /> at pagkatapos ay subukang ipadala ulit.</translation>
+<translation id="5021896125801501824">Maghanap at magtanong mula sa kahit saan, kahit na naka-minimize ang Palmium. Pinapayagan ang Palmium na tumakbo sa background.</translation>
+<translation id="6210269448287455102">Buksan ulit ang Search sa panel sa gilid</translation>
+<translation id="5148842560021953932">May mas bagong bersyon ng Palmium na ang computer na ito. Kung hindi gumagana ang software, mangyaring i-uninstall ang Palmium at subukan ulit.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Muli nang ilulunsad ang Palmium ngayon}=1{Muli nang ilulunsad ang Palmium sa loob ng 1 segundo}one{Muli nang ilulunsad ang Palmium sa loob ng # segundo}other{Muli nang ilulunsad ang Palmium sa loob ng # na segundo}}</translation>
+<translation id="7128297303619644849">Mag-a-update ang Palmium kapag hindi ginagamit ang iyong screen</translation>
+<translation id="5964827785551827365">Sinusuri ang mga URL sa pamamagitan ng listahan ng mga hindi ligtas na site na naka-store sa Palmium</translation>
+<translation id="1856068737357069473">Gawing default na browser ang Palmium</translation>
+<translation id="6248988683584659830">Mga setting sa paghahanap</translation>
+<translation id="3189253672808684335">Awtomatikong dina-download at ina-update ng Palmium ang mga AI model na ito</translation>
+<translation id="6869647767229086056">Mag-sign out sa Palmium?</translation>
+<translation id="4307506800840801355">Gumagamit ang mga tab na ito ng mga karagdagang resource. Para pahusayin ang iyong performance, hayaan ang Palmium na gawing hindi aktibo ang mga ito.</translation>
+<translation id="5461251569339895355">I-customize ang iyong profile sa Palmium</translation>
+<translation id="8433301445908135191">Pangalanan ang iyong profile sa Palmium</translation>
+<translation id="2336777918528015984">Gusto ng isang extension na mag-sign in ka sa Palmium</translation>
+<translation id="6347784541005925125">Maaaring mapanganib ang <ph name="FILE_NAME" />, kaya na-block ito ng Palmium.</translation>
+<translation id="1104191532580568101">Ginagamit ng Palmium ang iyong camera.</translation>
+<translation id="3223158023596286565">May kasalukuyang isinasagawang isa pang pagpapatakbo sa Palmium. Pakisubukang muli sa ibang pagkakataon.</translation>
+<translation id="5255193928036766466">Magkaroon ng madaling access sa mga feature na alam, gusto, at pinagkakatiwalaan mo sa pamamagitan ng pagtatakda sa Palmium bilang default browser mo.</translation>
+<translation id="4040111786670456030">Shortcut ng Palmium</translation>
+<translation id="3292861845055998933">Na-block ng Palmium ang pag-download na ito dahil hindi karaniwang dina-download ang file at posibleng mapanganib ito</translation>
+<translation id="4501417169847314923">Sigurado ka bang nais mong i-uninstall ang Palmium?</translation>
+<translation id="6375219077595103062">Magdagdag ng shortcut papuntang Password Manager</translation>
+<translation id="9107266137951955898">Para magpatuloy, mag-sign in sa Palmium bilang <ph name="EMAIL" />. Tinitiyak nitong mayroon ka ng mga patakaran ng iyong organisasyon.</translation>
+<translation id="2439884965056228673">Logo ng Palmium sa loob ng screen ng computer.</translation>
+<translation id="4815198138119043408">Ang Palmium ay isang web browser na nagpapatakbo ng mga webpage at application sa bilis ng kidlat. Ito ay mabilis, maaasahan, at madaling gamitin. Mas maingat na mag-browse sa web gamit ang proteksyon ng Palmium laban sa malware at phishing.</translation>
+<translation id="8350094170552990309">Mas mabilis na tatakbo ang Palmium at gagana ang mga feature na gumagamit ng JavaScript ayon sa pagkakadisenyo sa mga ito</translation>
+<translation id="6434631832954028336">Buksan ulit ang panel ng Search</translation>
+<translation id="6436260184216827876">Hindi available ang Paghahanap ng Larawan. Subukan ulit sa ibang pagkakataon.</translation>
+<translation id="6436991218539695041">Bagong icon, parehong shortcut: I-click para magtanong habang nagba-browse ka gamit ang Search sa Chrome.</translation>
+<translation id="6442900851116057561">I-restart ang ChromiumOS</translation>
+<translation id="999136507359686556">Nagpi-preload ang Palmium ng mas marami pang page na malamang na bibisitahin mo, para mas mabilis na mag-load ang mga ito kapag binisita mo.</translation>
+<translation id="1096906674970488582">I-download ang Palmium sa iyong telepono para i-track ang mga presyo at makatanggap ng mga alerto kapag bumaba ang presyo sa anumang site</translation>
+<translation id="4884043838149206873">Naka-off • Hindi ma-verify ng Palmium kung saan galing ang extension na ito</translation>
+<translation id="5804611920841974363">Welcome sa mga profile sa Palmium</translation>
+<translation id="8311636502080627437">Sa susunod na buksan mo ang Palmium sa iyong <ph name="DEVICE_TYPE" />, makakakita ka ng prompt na gumamit ng mga grupo ng tab.</translation>
+<translation id="5283866842436025690">Alisin ang Account sa Palmium</translation>
+<translation id="6475125381371849386">Magsimula ng bagong thread sa Search</translation>
+<translation id="6685272175842769866">Kinokontrol din nito kung anong pahina ang ipinapakita kapag sinimulan mo ang Palmium.</translation>
+<translation id="6738012355078948648">I-uninstall ang Palmium</translation>
+<translation id="7046644336157404926">Magbubukas ang mga shortcut sa Palmium</translation>
+<translation id="6534946732446042463">Puwede mong buksan ulit ang panel sa gilid ng Search para magtanong habang nagba-browse ka</translation>
+<translation id="2342325774552117926">Isinasara ng iyong organisasyon ang Palmium kapag hindi ito ginagamit sa loob ng <ph name="TIMEOUT_DURATION" />. Na-delete ang data mula sa pag-browse. Posibleng kasama rito ang history, autofill, at mga download.</translation>
+<translation id="6556755379298048869">Maghanap gamit ang keyboard shortcut.</translation>
+<translation id="4246132858597079796">Matuto pa tungkol sa kung <ph name="BEGIN_LINK" />paano pinapanatiling pribado ng Palmium ang iyong data<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Ia-apply ang mga pagbabago sa setting na ito kapag nag-restart ang Palmium.</translation>
+<translation id="3644830890733282605">Pamahalaan ang iyong mga extension sa pamamagitan ng pag-click sa Mga Extension sa pangunahing menu ng Palmium.</translation>
+<translation id="7072553514713704499">Puwede kang lumipat para makita ang mga password mula sa ibang profile sa Palmium</translation>
+<translation id="6152883885608030170">Para maayos ang mga error sa pagbabaybay, ipinapadala ng Palmium sa Google ang text na na-type mo sa mga text field</translation>
+<translation id="2970920454314043018">Pumunta sa mga setting ng notification ng Palmium</translation>
+<translation id="6600016381025017075">Maghanap ng kahit ano sa page na ito</translation>
+<translation id="2918186562541064499">Magkakabisa ang iyong mga pagbabago sa susunod na ilunsad mong muli ang Palmium.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{I-share ang tab sa Search}one{I-share ang # tab sa Search}other{I-share ang # na tab sa Search}}</translation>
+<translation id="564746517175975729">Sa susunod na buksan mo ang Palmium sa iyong <ph name="DEVICE_TYPE" />, makakakita ka ng prompt na kunin ang pinakamahuhusay na pangkaligtasang feature ng Palmium.</translation>
+<translation id="2136789135984234672">Ilulunsad na ngayon ang Palmium kapag nagsimula na ang Windows para magsimula kang mag-browse kaagad. Puwede mo itong i-off sa mga setting.</translation>
+<translation id="6644846457769259194">Ina-update ang iyong device (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Kailangan ng Palmium ng pahintulot sa camera para makagawa ng 3D na mapa ng iyong kapaligiran</translation>
+<translation id="2675031341604170225">Kung sine-save mo rin ang iyong mga bookmark sa Google Account mo, puwede mong subaybayan sa Palmium ang mga presyo ng produkto at puwede kang maabisuhan kapag bumaba ang presyo</translation>
+<translation id="6676384891291319759">I-access ang Internet</translation>
+<translation id="3264020891225803735">Alisin ang data ng app na ito sa Palmium</translation>
+<translation id="5461911209461389707">Kailangan ng Palmium ng pahintulot sa mikropono para sa site na ito</translation>
+<translation id="6712881677154121168">Error sa pag-download: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Hindi maaaring gamitin ang iyong profile dahil mula ito sa isang mas bagong bersyon ng Palmium.
+
+Maaaring hindi available ang ilang tampok. Mangyaring tumukoy ng ibang direktoryo ng profile o gumamit ng mas bagong bersyon ng Palmium.</translation>
+<translation id="5975433119549248358">Para makuha ang pag-personalize at iba pang feature, isama ang Palmium sa Aktibidad sa Web at App at mga naka-link na serbisyo ng Google</translation>
+<translation id="1180857353545743870">Naka-install na ang Palmium para sa lahat ng user sa iyong computer.</translation>
+<translation id="6737759643107005803">Bumalik sa Gemini na hindi pinapamahalaan ng <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">Para makuha ang iyong mga bookmark at higit pa sa lahat ng device mo, mag-sign in sa Palmium. Mase-save ang bookmark na ito sa iyong Google Account pagkatapos mong mag-sign in.</translation>
+<translation id="674891594898436429">I-dismiss ang aktibong paghahanap sa tab na ito</translation>
+<translation id="8114651479569997652">Pinapabilis ang mga site gamit ang V8 na engine ng Palmium pero ginagawang bahagyang hindi gaanong resistant sa mga attack ang Palmium. Naka-on ang setting na ito.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Hindi pa nase-save sa Google Account mo ang ilan sa iyong data sa Palmium. Subukang maghintay nang ilang minuto bago mag-sign out. Kung magsa-sign out ka ngayon, made-delete ang data na ito (1 item).}one{Hindi pa nase-save sa Google Account mo ang ilan sa iyong data sa Palmium. Subukang maghintay nang ilang minuto bago mag-sign out. Kung magsa-sign out ka ngayon, made-delete ang data na ito ({count} item).}other{Hindi pa nase-save sa Google Account mo ang ilan sa iyong data sa Palmium. Subukang maghintay nang ilang minuto bago mag-sign out. Kung magsa-sign out ka ngayon, made-delete ang data na ito ({count} na item).}}</translation>
+<translation id="6804256634866838775">I-dismiss ang aktibong paghahanap</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Membership.</translation>
+<translation id="6831043979455480757">Isalin</translation>
+<translation id="684888714667046800">Hindi makakonekta sa Internet. Kung gumagamit ka ng firewall, tiyaking nasa allowlist ang <ph name="PRODUCT_EXE_NAME" />.</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Pindutin ang tab para magpatuloy</translation>
+<translation id="6862030660799253820">Hanapin ang larawang ito gamit ang Paghahanap ng Larawan</translation>
+<translation id="6869568587896659271">Madaling pag-access sa mga website sa ibaba ng address bar</translation>
+<translation id="1946907811751136785">Napag-alaman ng Palmium na naglalaman ng malware ang "<ph name="EXTENSION_NAME" />"</translation>
+<translation id="6877155553248388166">kanang sulok sa ibaba ng lugar para sa paghahanap: kanan <ph name="RIGHT" />%, ibaba <ph name="BOTTOM" />%</translation>
+<translation id="6896758677409633944">Copy</translation>
+<translation id="6898028264630240901">Puwede mong i-pin ang Mga Gawaing Batay sa Konteksto para makapagtanong habang nagba-browse ka</translation>
+<translation id="9102322220158797274">Itakda ang Palmium bilang iyong default browser at i-pin ito sa taskbar mo</translation>
+<translation id="5608135499596741793">&amp;Pamahalaan ang mga profile sa Palmium</translation>
+<translation id="1457881726409764318">Magagawa ng aksyong ito na:
+          <ph name="LINE_BREAKS" />
+            • I-reset ang iyong page sa pagsisimula, page ng bagong tab, search engine, at mga naka-pin na tab
+            <ph name="LINE_BREAK" />
+            • I-disable ang mga extension
+            <ph name="LINE_BREAK" />
+            • I-delete ang cookies at iba pang pansamantalang data ng site
+            <ph name="LINE_BREAK" />
+            • I-reset ang mga shortcut ng Palmium
+            <ph name="LINE_BREAKS" />
+            Hindi maaapektuhan ang mga bookmark, history, at naka-save na password.</translation>
+<translation id="6399091052567910179">Naabot mo ang limitasyon ng Palmium na <ph name="BOOKMARK_LIMIT" /> (na) bookmark, kaya hindi pa nase-save sa iyong Google Account ang ilan sa mga bookmark mo.
+
+Hindi mase-save ang mga bagong bookmark sa iyong account hangga't hindi ka nagde-delete ng ilan. Kung magsa-sign out ka ngayon, made-delete ang mga hindi na-save na bookmark.</translation>
+<translation id="3936186492393401632">Buksan ang link sa inco&amp;gnito window ng Palmium</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3038140799900171787">Ilagay ang iyong passphrase para magamit at ma-save ang data sa Palmium sa account mo, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="7011190694940573312">Hindi na-install dahil hindi sinusuportahan ang bersyong ito ng operating system.</translation>
+<translation id="7024536598735240744">Error sa pag-unpack: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Nire-require ng Advanced na Proteksyon na ilunsad mo ulit ang Palmium para ma-apply ang update. Hindi na magbubukas ulit ang iyong Isolated window.}one{Nire-require ng Advanced na Proteksyon na ilunsad mo ulit ang Palmium para ma-apply ang update. Hindi na magbubukas ulit ang iyong # Isolated window.}other{Nire-require ng Advanced na Proteksyon na ilunsad mo ulit ang Palmium para ma-apply ang update. Hindi na magbubukas ulit ang iyong # na Isolated window.}}</translation>
+<translation id="286544598618473130">Gawing Iyo ang Palmium</translation>
+<translation id="7047386856539490735">Kapaki-pakinabang ba ang mga resultang ito?</translation>
+<translation id="7056949952597412593">Mula sa button na "Search sa panel sa gilid" sa toolbar, mabubuksan mo ulit ang Search sa panel sa gilid para magtanong habang nagba-browse ka</translation>
+<translation id="2406823738168803522">I-update ang Palmium</translation>
+<translation id="9215841637163999238">Kung hindi sapat ang deskripsyon ng isang larawan, susubukan ng Palmium na ayusin ito para sa iyo. Para gumawa ng mga deskripsyon, ipinapadala ang mga larawan sa Google.</translation>
+<translation id="7141270731789036260">I-customize ang Chrome for Testing</translation>
+<translation id="5986153100782225340">Magagamit mo ang Palmium sa tuwing magki-click ka ng mga link sa mga mensahe, dokumento, at iba pang app</translation>
+<translation id="7230944915342005178">Alisin ang <ph name="EXTENSION_NAME" /> sa Palmium</translation>
+<translation id="3495782167951821428">Nagde-delete ang iyong organisasyon ng data ng Palmium kapag hindi ito ginagamit sa loob ng <ph name="TIMEOUT_DURATION" />. Posibleng kasama rito ang history, autofill, at mga download.</translation>
+<translation id="2527605795710606511">Kailangan ng Palmium ng pahintulot sa camera para sa site na ito</translation>
+<translation id="734193633904114621">Hindi mailunsad ang Palmium. Subukang muli.</translation>
+<translation id="6147147319904114789">Magtanong, nasaan ka man, gamit ang Gemini sa Palmium</translation>
+<translation id="8942857356951103327">Panatilihin ang Palmium sa iyong Dock para mabilis itong mapuntahan anumang oras</translation>
+<translation id="6605188800836262628">Gamitin ang Palmium sa tuwing magki-click ka ng mga link sa mga mensahe, dokumento, at iba pang app</translation>
+<translation id="7216228761061470870">Kapag ginamit mo ang Paghahanap ng Larawan sa desktop, ipapadala sa server ang pamagat ng page, URL, at content, kasama ang mga PDF.</translation>
+<translation id="3417088917117379270">Task Manager - Palmium</translation>
+<translation id="3120814476060922521">Naka-sign in na si <ph name="EXISTING_USER" />. Para panatilihing hiwalay ang iyong pag-browse, mag-sign in sa Palmium sa sarili mong profile bilang <ph name="USER_EMAIL_ADDRESS" />. Makukuha mo rin ang iyong naka-save na impormasyon at higit pa sa lahat ng device mo.</translation>
+<translation id="2190205855137977443">Magsimulang mag-browse kaagad: Puwede na ngayong ilunsad ang Palmium kapag nagsimula na ang Windows.</translation>
+<translation id="7274695763216404502">Na-pin na! Gamitin ulit ang Paghahanap ng Larawan mula sa toolbar</translation>
+<translation id="7288567540154601580">Mga tab at extension</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Inirerekomenda ng Palmium na alisin mo ito}one{Inirerekomenda ng Palmium na alisin mo ang mga ito}other{Inirerekomenda ng Palmium na alisin mo ang mga ito}}</translation>
+<translation id="1655492945336029856">Para i-share ang audio ng system, buksan ang Mga Setting ng System at payagan ang 'Pag-record Lang ng Audio ng System' para sa Palmium. Pagkatapos, kakailanganin mong i-restart ang Palmium.</translation>
+<translation id="7299899569525778554">Maghanap mula sa desktop</translation>
+<translation id="7747338438560604638">Ina-update ang Palmium</translation>
+<translation id="6506095677350297935">Sira o di-wasto ang file ng iyong mga kagustuhan.
+
+Hindi mabawi ng Palmium ang iyong mga setting.</translation>
+<translation id="7324051657739063017">Mabubuksan mo ulit ang Mga Gawaing Batay sa Konteksto para makapagtanong habang nagba-browse ka</translation>
+<translation id="8869199280922037906">Ang taong may passphrase mo lang ang makakapagbasa ng iyong naka-encrypt na data. Hindi ipinapadala sa o hindi sino-store ng Google ang passphrase. Kung makakalimutan mo ang iyong passphrase o gusto mong baguhin ang setting na ito, kakailanganin mong <ph name="BEGIN_LINK" />i-delete ang data sa Palmium sa iyong account<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Na-configure ng iyong system administrator ang Palmium para buksan ang <ph name="ALTERNATIVE_BROWSER_NAME" /> para ma-access ang <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">Nagkaroon ng problema</translation>
+<translation id="9036028031492470677">Para makatanggap ng mga update sa Palmium sa hinaharap, kakailanganin mo ng macOS 13 o mas bago. Gumagamit ng macOS 12 ang computer na ito.</translation>
+<translation id="7845859396844826566">Hindi mo ito binisita kamakailan. Inalis ng Palmium ang <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Buksan ang Chrome Web Store</translation>
+<translation id="6885886824944526229">Ipakita ang Gemini sa Palmium sa system tray</translation>
+<translation id="7401687852903179959">Hanapin ang Video na Ito gamit ang Paghahanap ng Larawan</translation>
+<translation id="11844896663604401">Palmium na ang iyong default browser</translation>
+<translation id="4462051100596722389">Magpatuloy kung saan ka huminto: Nire-restore ng Palmium ang iyong mga tab sa tuwing magre-restart ka. Para i-off ito, pumunta sa</translation>
+<translation id="5001708458823944412">Mag-import ng Mga Password sa Palmium</translation>
+<translation id="1656708950845133734">1. I-click ang <ph name="BUTTON_LABEL" /> sa ibaba
+2. I-click ang <ph name="BUTTON_2" /> sa iyong mga setting ng Windows
+3. I-click ang <ph name="BUTTON_3" /> sa notification ng Windows para i-pin ang Palmium sa iyong taskbar para sa mabilis na pag-access</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium Dev</translation>
+<translation id="7450541714075000668">Nakopya ang text</translation>
+<translation id="1147541248444547710">Para magamit ang iyong mikropono, bigyan ng access ang Palmium sa <ph name="BEGIN_LINK" />mga setting ng system<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Para makatanggap ng mga update sa Palmium sa hinaharap, mangangailangan ka ng Windows 10 o mas bago. Ang computer na ito ay gumagamit ng Windows 7.</translation>
+<translation id="9047554974848937088">Muling ilunsad ang Palmium?</translation>
+<translation id="8031652644903219045">Hindi ma-install ang parehong Bersyon ng Palmium na kasalukuyang tumatakbo. Pakisara ang Palmium at subukan ulit.</translation>
+<translation id="941953408202738693">Malamang na gagana ang mga site na gaya ng inaasahan. Masa-sign out ka sa karamihan ng mga site kapag isinara mo ang lahat ng window ng Palmium, maliban sa iyong Google Account kung naka-sign in ka sa Palmium.</translation>
+<translation id="7527373353833064142">Puwede mong buksan ulit ang panel ng Search para magtanong habang nagba-browse ka</translation>
+<translation id="3844440667855128425">{0,plural, =1{Muling ilulunsad ang Palmium sa loob ng 1 minuto}one{Muling ilulunsad ang Palmium sa loob ng # minuto}other{Muling ilulunsad ang Palmium sa loob ng # na minuto}}</translation>
+<translation id="8150098122755216466">Para protektahan ang iyong data, hayaan ang Palmium na mag-alis ng mga pahintulot sa mga site na hindi mo binisita kamakailan.</translation>
+<translation id="7582826101081069259">Buksan ulit ang Search sa Chrome</translation>
+<translation id="6882688304003395967">Awtomatikong ilunsad ang Palmium para magsimulang mag-browse kaagad.</translation>
+<translation id="7583399374488819119">Installer ng <ph name="COMPANY_NAME" /></translation>
+<translation id="7583487342282700781">Bagong icon, parehong shortcut: I-click para magtanong habang nagba-browse ka gamit ang panel sa gilid ng Search.</translation>
+<translation id="7603292664535326725">Tagumpay! Madali ka na ngayong makakapagtanong habang nagba-browse ka gamit ang panel sa gilid ng Search</translation>
+<translation id="6124704637939804381">Ginagamit ng Palmium ang iyong camera at mikropono.</translation>
+<translation id="4321504047429774438">Mayroon ka na ngayong mas maraming feature na available sa Palmium</translation>
+<translation id="7624307931717240213">Ginagamit namin ang impormasyon para pahusayin ang serbisyong ito. Tingnan ang Patakaran sa Privacy at Mga Tuntunin ng Serbisyo.</translation>
+<translation id="7649070708921625228">Tulong</translation>
+<translation id="6395761762418797020">Kunin ang Palmium App</translation>
+<translation id="7658239707568436148">Kanselahin</translation>
+<translation id="325855049525176834">Hindi Palmium ang iyong default na browser</translation>
+<translation id="7092883459014437785">I-sync at i-personalize ang Palmium sa lahat ng iyong device</translation>
+<translation id="6450215060345577738">Update sa Palmium</translation>
+<translation id="4530258745022841229">Nase-secure ang iyong gawa sa Palmium</translation>
+<translation id="7716950018788545737">Natapos na ang (mga) gawain.</translation>
+<translation id="77283119132245232">Nagbibigay ng mga serbisyo ng pag-trace ng system para sa <ph name="BROWSER_NAME" />. Kung naka-disable ang serbisyong ito, hindi isasama sa mga trace ng performance na ginawa ng browser ang mga system-wide na event gaya ng mga event na context switch at ready thread.</translation>
+<translation id="6710277899425955001">Ide-delete nito ang iyong data sa pag-browse sa device na ito. Upang makuha ang iyong data sa ibang pagkakataon, mag-sign in sa Palmium bilang <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Hindi makalikha ng pansamantalang direktoryo ang installer. Paki-suri para sa puwang sa disk na walang laman at pahintulot upang i-install ang software.</translation>
+<translation id="6006818591831122987">I-reset sa Default na Palmium</translation>
+<translation id="5100326468841712286">Para ma-secure ang iyong gawa sa Palmium, matitingnan o mapapamahalaan ng organisasyon mo ang ilang partikular na impormasyon kapag naka-sign in ka sa Palmium.</translation>
+<translation id="2508707910604173603">Itakda ang Palmium bilang default at i-pin ito sa taskbar</translation>
+<translation id="5388421040624610363">Gawing mas mabilis ang Palmium</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">Gawing mas mahirap para sa mga taong may access sa iyong internet traffic na makita kung aling mga site ang binibisita mo. Gumagamit ang Palmium ng secure na koneksyon para hanapin ang IP address ng isang site sa DNS (Domain Name System).</translation>
+<translation id="7810005234485217901">Puwede mong i-pin ang Paghahanap ng Larawan para madali itong ma-access</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{May available na bagong update para sa Palmium at ia-apply ito sa sandaling maglunsad ka ulit. May Incognito o Isolated window na nakabukas. Hindi na ito muling magbubukas pagkatapos mong maglunsad ulit.}one{May available na bagong update para sa Palmium at ia-apply ito sa sandaling maglunsad ka ulit. May # Incognito at Isolated window na nakabukas sa mga profile. Hindi na muling magbubukas ang mga ito pagkatapos mong maglunsad ulit.}other{May available na bagong update para sa Palmium at ia-apply ito sa sandaling maglunsad ka ulit. May # na Incognito at Isolated window na nakabukas sa mga profile. Hindi na muling magbubukas ang mga ito pagkatapos mong maglunsad ulit.}}</translation>
+<translation id="306615031947363982">Piliin kung ano ang ise-share sa Palmium</translation>
+<translation id="6763536503146961867">Mayroon nang profile sa Palmium na gumagamit ng account na ito sa device na ito</translation>
+<translation id="7845233973568007926">Salamat sa pag-install. Dapat mong i-restart ang iyong computer bago gamitin ang <ph name="BUNDLE_NAME" />.</translation>
+<translation id="5177003232695934371">Binago ang iyong search engine mula sa labas ng Palmium. Para protektahan ka, ni-reset ito ng Palmium sa orihinal na default nito. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">I-customize ang Palmium para bigyan ito ng bagong hitsura</translation>
+<translation id="4485096745123412951">Kapag nag-type ka sa address bar o sa box para sa paghahanap, ipapadala ng Palmium kung ano ang tina-type mo sa iyong default na search engine para makakuha ng mas magagandang suhestyon. Naka-off ito sa Incognito.</translation>
+<translation id="9113305324930002859">Hindi ma-update ang Palmium sa pinakabagong bersyon, kaya may napapalampas kang mga bagong feature at pag-aayos sa seguridad.</translation>
+<translation id="7080496186229737402">Kung nakalimutan mo ang iyong passphrase o gusto mong baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Palmium sa iyong account<ph name="END_LINK" />.</translation>
+<translation id="3198439630284901649">Mabilisang buksan ang Gemini sa Palmium sa tuwing kailangan mo ito</translation>
+<translation id="8987148478038659602">Awtomatikong ina-upgrade ng Palmium ang mga hindi secure na koneksyon sa HTTPS kapag posible</translation>
+<translation id="3524904970962670834">Naka-sign in ka sa Palmium bilang <ph name="USER_EMAIL_ADDRESS" />. Pakigamit ang parehong account upang mag-sign in muli.</translation>
+<translation id="193293044336142700">Naka-sign in na si <ph name="EXISTING_USER" />. Para panatilihing hiwalay ang iyong pag-browse, mag-sign in sa Palmium sa sarili mong profile bilang <ph name="USER_EMAIL_ADDRESS" />. Makukuha mo rin ang iyong mga bookmark at higit pa sa lahat ng device mo.</translation>
+<translation id="7947655529129620297">Puwede mong i-pin ang Search sa panel sa gilid para magtanong habang nagba-browse ka</translation>
+<translation id="3385743281462714709">Pangalawang pag-install ito ng Palmium at hindi ito maaaring gawing iyong default na browser.</translation>
+<translation id="6424896781661393954">Puwedeng mapinsala ng mga extension, app, at tema mula sa mga hindi kilalang source ang iyong device. Inirerekomenda ng Palmium na i-install lang ang mga ito mula sa <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /></translation>
+<translation id="8004582292198964060">Browser</translation>
+<translation id="8008233848513969696">Isara ang panel sa gilid ng Search</translation>
+<translation id="4060785981053476752">Kapag mayroon nang access ang Palmium, makakahingi na ang mga website ng access sa iyo.</translation>
+<translation id="8014387184082426885">Tagumpay! Madali ka na ngayong makakapagtanong habang nagba-browse ka gamit ang panel ng Search</translation>
+<translation id="8194972480256291557">I-pin ang Palmium sa iyong taskbar para mabilis itong mapuntahan anumang oras</translation>
+<translation id="80471789339884597">Salamat sa pag-install. Dapat mong i-restart ang lahat ng iyong browser bago gamitin ang <ph name="BUNDLE_NAME" />.</translation>
+<translation id="8054112667659782652">Palaging ipakita ang shortcut ng Paghahanap ng Larawan</translation>
+<translation id="6450005762681017061">I-disable ang pagtakbo ng Palmium sa background para sa mga app</translation>
+<translation id="80790299200510644">Paghahanap ng Larawan</translation>
+<translation id="8086881907087796310">Hindi na-install dahil hindi natutugunan ng iyong computer ang mga minimum na requirement sa hardware.</translation>
+<translation id="8095439028686936591">Up to date ang Chrome OS</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome for Testing</translation>
+<translation id="33502160916260248">Kailangan ng Palmium ng pahintulot sa lokasyon para sa site na ito</translation>
+<translation id="3884066561243940133">Sa susunod na buksan mo ang Palmium sa iyong <ph name="DEVICE_TYPE" />, makakakita ka ng prompt na i-enable ang mga alerto sa pagsubaybay sa presyo.</translation>
+<translation id="8118331347066725040">Magpadala ng feedback para sa paghahanap gamit ang Lens</translation>
+<translation id="5497210688611368026">Gawing iyo ang Palmium</translation>
+<translation id="813913629614996137">Sinisimulan...</translation>
+<translation id="8158143604667288086">Puwede mong i-pin ang Search sa Chrome para magtanong habang nagba-browse ka</translation>
+<translation id="2094668033289052069">Buksan ang Gemini sa Palmium gamit ang keyboard shortcut.</translation>
+<translation id="8632911735094327442">Mga Karagdagang Tuntunin ng Serbisyo ng Palmium</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Nire-require ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update. May Incognito o Isolated window na nakabukas. Hindi na ito muling magbubukas pagkatapos mong maglunsad ulit.}one{Nire-require ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update. May # Incognito at Isolated window na nakabukas sa mga profile. Hindi na muling magbubukas ang mga ito pagkatapos mong maglunsad ulit.}other{Nire-require ng iyong administrator na ilunsad mo ulit ang Palmium para ma-apply ang update. May # na Incognito at Isolated window na nakabukas sa mga profile. Hindi na muling magbubukas ang mga ito pagkatapos mong maglunsad ulit.}}</translation>
+<translation id="4658474365904969853">Mapanganib ang file na ito, kaya na-block ito ng Palmium.</translation>
+<translation id="8177472873527554730">Hindi makita ang content sa page</translation>
+<translation id="5484505586165211562">Ilagay ang iyong passphrase para magamit at ma-save ang data sa Palmium sa account mong <ph name="USER_EMAIL" /></translation>
+<translation id="820759916613250543">Hanapin ang Larawang Ito gamit ang Paghahanap ng Larawan</translation>
+<translation id="8221491193165283816">Kadalasan mong bina-block ang mga notification. Para hayaan ang site na itong abisuhan ka, mag-click dito.</translation>
+<translation id="4063013401578121302">Para magamit ang iyong camera, bigyan ng access ang Palmium sa <ph name="BEGIN_LINK" />mga setting ng system<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">Hindi ma-verify ng Palmium kung saan galing ang extension na ito, at posibleng hindi ito ligtas. Alisin ito sa Palmium para hindi na nito makita at mabago ang iyong data sa mga site na binibisita mo, kabilang ang personal na impormasyon.</translation>
+<translation id="9116008463278067715">Kung hindi sapat ang deskripsyon ng isang larawan, susubukan ng Palmium na ayusin ito para sa iyo. Para gumawa ng mga deskripsyon, ipinapadala ang mga larawan sa Google. Puwede mo itong i-off sa mga setting anumang oras.</translation>
+<translation id="2634281200242673564">Mag-sign in sa Palmium sa bagong profile?</translation>
+<translation id="3142503539315053582">Naka-sign in na si <ph name="EXISTING_USER" />. Para panatilihing hiwalay ang iyong pag-browse, mag-sign in sa Palmium sa sarili mong profile bilang <ph name="USER_EMAIL_ADDRESS" />. Makukuha mo rin ang iyong mga password at higit pa mula sa <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Ipakita ang Gemini sa Palmium sa system tray at i-on ang keyboard shortcut</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Babalaan ka ng Palmium<ph name="END_LINK" /> tungkol sa mga hindi ligtas na site at download</translation>
+<translation id="6080118495041811514">Hindi mo ito binisita kamakailan. Inalis ng Palmium ang <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Bilhin, isalin, at tukuyin ang nakikita mo gamit ang iyong camera sa Palmium iOS app</translation>
+<translation id="7832982059260682929">QR code para mag-sign in sa Palmium bilang <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Nagkaroon ng error sa startup: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Isinasara ng iyong organisasyon ang Palmium kapag hindi ito ginagamit sa loob ng <ph name="TIMEOUT_DURATION" />.</translation>
+<translation id="4539799275371668656">Palmium ang dating ginagamit ng <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4276863832506443737">I-enable ang Mga Skill sa Palmium</translation>
+<translation id="6888006510771994722">I-update ang Palmium para patuloy na magamit ang data sa Palmium sa iyong Google Account, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="3672229950015641955">Para makatanggap ng mga update sa Palmium sa hinaharap, kakailanganin mo ng Windows 10 o mas bago. Gumagamit ng Windows 8 ang computer na ito.</translation>
+<translation id="8362914115861174987">Isalin sa</translation>
+<translation id="8370517070665726704">Copyright <ph name="YEAR" /> Google LLC. Nakalaan ang lahat ng karapatan.</translation>
+<translation id="8321143991757396514">Para makuha ang iyong mga password at higit pa sa lahat ng device mo, mag-sign in sa Palmium. Mase-save ang password na ito sa iyong Google Account pagkatapos mong mag-sign in.</translation>
+<translation id="6808783695842417224">Pagkatapos, kakailanganin mong i-restart ang Palmium.</translation>
+<translation id="4323483622495858135">Inirerekomenda ng Palmium na alisin mo ito. <ph name="BEGIN_LINK" />Matuto pa tungkol sa mga sinusuportahang extension<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">In-unpublish ng developer nito ang extension na ito, at posibleng hindi ito ligtas. Alisin ito sa Palmium para hindi na nito makita at mabago ang iyong data sa mga site na binibisita mo, kabilang ang iyong personal na impormasyon.</translation>
+<translation id="7630231338255126729">Kailangang i-verify ng Palmium na ikaw ito bago ma-save ang ilang data sa iyong Google Account at magamit ito sa lahat ng device mo. Kung magsa-sign out ka ngayon, made-delete ang data na ito.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Muling ilunsad ang Palmium sa loob ng isang araw}one{Muling ilunsad ang Palmium sa loob ng # araw}other{Muling ilunsad ang Palmium sa loob ng # na araw}}</translation>
+<translation id="8438543370129609977">Kapag ginamit mo ang Paghahanap ng Larawan, ipapadala sa server ang pamagat ng page, URL, at content, pati ang mga PDF. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Matuto pa tungkol sa paghahanap gamit ang Paghahanap ng Larawan sa Palmium</translation>
+<translation id="5516617604849689653">Sira o di-wasto ang archive ng installer. Mangyaring i-download muli ang Palmium.</translation>
+<translation id="3386233691435729932">Para magamit at ma-save ang data ng Palmium sa iyong Google Account, i-verify na ikaw ito</translation>
+<translation id="3435896282098175010">Nagpapakita ng mga prompt na mag-sign in sa Palmium</translation>
+<translation id="8453092983182409025">Luma na ang Palmium</translation>
+<translation id="8444773607735186206">Salamat sa pagpili sa Palmium bilang iyong default browser!</translation>
+<translation id="796271389415847698">Masusuri ng Palmium ang iyong mga password kapag na-save mo ang mga ito</translation>
+<translation id="8525579356836940628">Inihinto ang Pag-install</translation>
+<translation id="8555465886620020932">Error sa serbisyo: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">May mga shortcut ang ilang feature at extension ng Palmium. Puwede mong piliing i-on ulit ang mga ito.</translation>
+<translation id="8556420416730706394">Puwede mong i-pin ang Paghahanap ng Larawan para madali itong ma-access; i-click ang button na I-pin sa itaas ng panel sa gilid</translation>
+<translation id="856656450041460113">Maghanap sa listahan ng wika</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{I-unshare ang Tab sa Search}one{I-unshare ang # Tab sa Search}other{I-unshare ang # na Tab sa Search}}</translation>
+<translation id="7226244058000744270">Maraming organisasyon ang namamahala sa Palmium</translation>
+<translation id="4504998224608851642">Copyright <ph name="YEAR" /> Ang Mga May-akda ng Palmium. Nakalaan ang lahat ng karapatan.</translation>
+<translation id="3463340428823828233">Inilulunsad ang Palmium...</translation>
+<translation id="8624541899164515475">Mga setting, magbubukas sa bagong tab.</translation>
+<translation id="8647316383949836607">Tagumpay! Madali ka na ngayong makakapagtanong habang nagba-browse ka gamit ang Search sa panel sa gilid</translation>
+<translation id="8648201657708811153">Hindi puwedeng gawing default na browser mo ang Google Chrome na Pang-test.</translation>
+<translation id="9187461114829553968">Maghanap gamit ang Palmium mula sa kahit saan</translation>
+<translation id="6651461791506678925">Kinokontrol din nito kung anong pahina ang ipinapakita kapag sinimulan mo ang Palmium o naghanap mula sa Omnibox.</translation>
+<translation id="8111170194247160453">Para maipadala ang tab na ito sa ibang device, mag-sign in sa Palmium doon</translation>
+<translation id="8712637175834984815">Nakuha ko</translation>
+<translation id="3522691147191055069">Mag-sign in sa Palmium?</translation>
+<translation id="8747073452963259673">kaliwang sulok sa ibaba ng lugar para sa paghahanap: kaliwa <ph name="LEFT" />%, ibaba <ph name="BOTTOM" />%</translation>
+<translation id="878572486461146056">Error sa pag-install: Nag-apply ang administrator ng network mo ng Group Policy na pumipigil sa pag-install: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Ipaalala sa akin sa ibang pagkakataon</translation>
+<translation id="140326903541506178">I-share ang dokumentong ito sa Gemini sa Palmium para makakuha ng mabilisang pangkalahatang-ideya at magtanong ng mga follow-up na tanong</translation>
+<translation id="2315160957161499899">Mag-sign In sa Palmium?</translation>
+<translation id="8826492472752484139">I-click ang “Password Manager”</translation>
+<translation id="6110922425759985730">Ginagamit ang wikang ito para magpakita ng mga menu, setting, alerto, at iba pang text sa Palmium</translation>
+<translation id="8862326446509486874">Wala kang naaangkop na mga karapatan para sa pag-install sa antas ng system. Subukan muling patakbuhin ang installer bilang Administrator.</translation>
+<translation id="459697287046455122">Magdagdag ng Profile sa Palmium</translation>
+<translation id="8877356488331771056">Nire-require sa iyo ng organisasyon mo na mag-sign in sa Palmium</translation>
+<translation id="1260155842005522312">Nagre-require ang Palmium ng Windows 10 na bersyon 1809 o mas bago.</translation>
+<translation id="3062316551843994384">Sinusubukan ng Palmium na ipakita ang mga password. I-type ang password sa Windows upang payagan ito.</translation>
+<translation id="8910309838319708610">Tagumpay! Madali ka na ngayong makakapagtanong habang nagba-browse ka gamit ang AI Mode ng Search</translation>
+<translation id="7305798420253638380">Hindi na Palmium ang iyong default browser. Gawing default browser ang Palmium?</translation>
+<translation id="1160803317511087087">Makuha ang pinakamahuhusay na pangkaligtasang feature ng Palmium on the go gamit ang Palmium</translation>
+<translation id="6538232599498082671">Hindi ma-update ang Palmium</translation>
+<translation id="8944232836376404813">Magagawa ng aksyong ito na:
+          <ph name="LINE_BREAKS" />
+            • I-reset ang iyong page sa pagsisimula, page ng bagong tab, search engine, at mga naka-pin na tab
+            <ph name="LINE_BREAK" />
+            • I-disable ang mga extension
+            <ph name="LINE_BREAK" />
+            • I-delete ang cookies at iba pang pansamantalang data ng site
+            <ph name="LINE_BREAKS" />
+            Hindi maaapektuhan ang mga bookmark, history, at naka-save na password.</translation>
+<translation id="5860722776805881787">Ipakita ang mga shortcut sa site ng Palmium</translation>
+<translation id="7758321269794959630">Logo ng Palmium Enterprise</translation>
+<translation id="8131576766982600760">Hindi masimulan ang Palmium dahil nagkaproblema noong binubuksan ang iyong profile. Subukang i-restart ang Palmium.</translation>
+<translation id="1972660498221404619">para maghanap gamit ang Palmium o mag-customize sa <ph name="BEGIN_LINK" />Mga Setting<ph name="END_LINK" /></translation>
+<translation id="3714014884132476326">Pamahalaan ang mga profile sa Palmium</translation>
+<translation id="6941856280007952447">Gamitin ang iyong keyboard para mag-navigate sa pagitan ng Gemini sa Palmium at ng nakabukas mong tab.</translation>
+<translation id="8604418696101213069">Aalisin ng Palmium ang mga AI model sa device na ito. Posibleng hindi gumana ang ilang site at feature ng Palmium.</translation>
+<translation id="9018218886431812662">Tapos na ang pag-install</translation>
+<translation id="4300413597523191664">Mag-sign in sa Palmium</translation>
+<translation id="324191384463093711">Ipakita ang paghahanap gamit ang Palmium sa menu bar ng Mac at i-on ang keyboard shortcut</translation>
+<translation id="4291394931808183649">Na-block ng Palmium ang pag-download na ito dahil naglalaman ang naka-archive na file ng iba pang file na posibleng nagtatago ng malware</translation>
+<translation id="7429268694491198187">Panatilihing ganap na naka-sync ang iyong mga password, mga bookmark, at history sa lahat ng device. Madaling ma-access ang mga feature na alam at gusto mo sa pamamagitan ng pag-update ng iyong default browser sa Palmium. Ipi-pin ang Palmium sa taskbar mo para sa mabilis na pag-access.</translation>
+<translation id="5797466852857490868">Para makuha ang iyong mga password at higit pa mula sa <ph name="DEVICE" />, mag-sign in sa Palmium</translation>
+<translation id="4124039689795095170">Mag-sign in sa Palmium kapag nag-sign in ka sa iba pang serbisyo ng Google</translation>
+<translation id="7828666643859957442">Awtomatikong isinara ang Palmium</translation>
+<translation id="8923506168840037038">Luma na ang Palmium</translation>
+<translation id="4991458826648605094">{0,plural, =1{Muling ilulunsad ang Palmium sa loob ng isang oras}one{Muling ilulunsad ang Palmium sa loob ng # oras}other{Muling ilulunsad ang Palmium sa loob ng # na oras}}</translation>
+<translation id="9106236359747881194">Piliin ang text para maghanap</translation>
+<translation id="9167015158464985126">Para makatanggap ng mga update sa Palmium sa hinaharap, mangangailangan ka ng Windows 10 o mas bago. Ang computer na ito ay gumagamit ng Windows 8.1.</translation>
+<translation id="4033425932095792193">Buksan ang Link sa bagong &amp;tab ng Palmium</translation>
+<translation id="911206726377975832">Tatanggalin din ang iyong data sa pag-browse?</translation>
+<translation id="9118146721060781133">May bagong icon ang button na "Mga Gawaing Batay sa Konteksto" sa toolbar. I-click ito para magtanong habang nagba-browse ka gamit ang Mga Gawaing Batay sa Konteksto.</translation>
+<translation id="9148058034647219655">Lumabas</translation>
+<translation id="4226949492302910588">Magpatuloy kung saan ka huminto: Puwedeng i-restore ng Palmium ang iyong mga tab sa tuwing magre-restart ka. Para i-on ito, pumunta sa</translation>
+<translation id="4195536753490395096">Na-configure ng iyong system administrator ang Palmium na magbukas ng alternatibong browser para i-access ang <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Tagumpay! Madali ka na ngayong makakapagtanong habang nagba-browse ka gamit ang Search sa Chrome</translation>
+<translation id="6734802041322504213">Ilunsad ulit para ma-update ang Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Gawing iyo ang Palmium</translation>
+<translation id="3259964120711196643">Maaaring hindi gumana nang maayos ang Palmium dahil hindi na ito sinusuportahan sa Windows XP o Windows Vista</translation>
+<translation id="945522503751344254">Magpadala ng feedback</translation>
+<translation id="7823791019608736074">Sino ang gumagamit ng Palmium?</translation>
+<translation id="1410512419599674994">Kunin ang pinakamahusay na seguridad ng Palmium</translation>
+<translation id="983803489796659991">Hindi na-install dahil walang anumang data ng hash para sa application ang server ng update.</translation>
+<translation id="8109881444633318057">Gamitin ang Palmium nang Walang Account</translation>
+<translation id="536045169224023982">Ang Mga May-akda ng Palmium</translation>
+<translation id="989970834842471429">Pumili ng anumang text o larawan na hahanapin gamit ang Paghahanap ng Larawan</translation>
+<translation id="6338927611600340594">Para magamit ang iyong lokasyon, bigyan ng access ang Palmium sa <ph name="BEGIN_LINK" />mga setting ng system<ph name="END_LINK" /></translation>
+</translationbundle>

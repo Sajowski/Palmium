@@ -1,0 +1,822 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="sq">
+<translation id="1006344083777662909">Po e ndan këtë skedë me "Kërko"</translation>
+<translation id="1026101648481255140">Rifillo instalimin</translation>
+<translation id="1029669172902658969">Nise sërish për të përditësuar ChromiumOS</translation>
+<translation id="1212342684164393946">Palmium rekomandon që ta rinovosh këtë shtesë</translation>
+<translation id="30572319798677473">Kur një sajt kërkon të ngarkojë paraprakisht lidhje në mënyrë private në faqen e tij, Palmium përdor serverët e Google. Kjo e fsheh identitetin tënd nga sajti i ngarkuar paraprakisht, por Google mëson se çfarë sajtesh ngarkohen paraprakisht.</translation>
+<translation id="1065672644894730302">Preferencat e tua nuk mund të lexohen.
+
+Disa funksione mund të mos ofrohen dhe ndryshimet në preferenca nuk do të ruhen.</translation>
+<translation id="8862444232193894917">Prindi yt ka çaktivizuar "Lejet për sajtet, aplikacionet dhe shtesat" për Palmium</translation>
+<translation id="3335204906557594186">Palmium ka nevojë për qasje te rrjeti yt lokal për të zbuluar dhe përdorur pajisjet në afërsi</translation>
+<translation id="2244894202325270176">Për të kërkuar një veçori ose shtesë specifike të Palmium, shkruaj shkurtoren e saj në shiritin e adresave, të ndjekur nga tasti i zgjedhur i tastierës</translation>
+<translation id="5861852787073550258">Shfaq kërkimin me Palmium në tabakanë e sistemit dhe aktivizo shkurtoren e tastierës</translation>
+<translation id="3862332126513602992">Palmium dëshiron të eksportojë fjalëkalimet e tua. Shkruaj fjalëkalimin tënd të Windows për ta lejuar këtë.</translation>
+<translation id="112640046208448578">Identifiko gjërat ose vendet dhe kopjo ose përkthe tekstin. Kur përdor "Kërkimin nëpërmjet imazheve", një pamje ekrani e faqes dërgohet te serveri. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Për të kontrolluar nëse fjalëkalimet e tua janë të sigurta nga nxjerrjet e paautorizuara të të dhënave dhe probleme të tjera të sigurisë, <ph name="BEGIN_LINK" />identifikohu në Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Administratori yt kërkon që të nisësh sërish Palmium për të zbatuar këtë përditësim. Është hapur një "Dritare e izoluar" ose "E fshehtë". Ajo nuk do të rihapet pasi ta nisësh sërish.}other{Administratori yt kërkon që të nisësh sërish Palmium për të zbatuar këtë përditësim. Janë hapur # "Dritare të izoluara" dhe "Të fshehta" nëpër profile. Ato nuk do të rihapen pasi ta nisësh sërish.}}</translation>
+<translation id="730909258670031082">Kliko te menyja e Palmium</translation>
+<translation id="1157985233335035034">Gjuhët e fundit</translation>
+<translation id="1184145431117212167">Instalimi dështoi pasi versioni yt i Windows nuk mbështetet.</translation>
+<translation id="1049718968647108359">Rreth Palmium</translation>
+<translation id="798942346149724070">Merr sinjalizime për monitorimin e çmimeve me Palmium në telefonin tënd</translation>
+<translation id="1203500561924088507">Faleminderit që e instalove. Duhet të rinisësh shfletuesin përpara se të përdorësh <ph name="BUNDLE_NAME" />.</translation>
+<translation id="1208896746806402915">Ikonë e re, e njëjta shkurtore: Kliko për të bërë pyetje ndërkohë që shfleton me "Kërko" në panelin anësor.</translation>
+<translation id="1232234696885483911">Kur hap "Kërkimin e imazheve", titulli i faqes, URL-ja dhe përmbajtja, duke përfshirë skedarët PDF, do të dërgohen automatikisht te serveri. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Kur je i identifikuar, mund të përdorësh fjalëkalimet dhe më shumë nga "Llogaria jote e Google" në Palmium. Për ta ndryshuar këtë, shko te "Llogaria jote në Palmium".</translation>
+<translation id="8666847504472159798">Shfaq Gemini në Palmium në shiritin e menysë së Mac</translation>
+<translation id="7436873351472871881">Për të zgjedhur një pjesë të ekranit në Gemini në Palmium, përdor shkurtoren e tastierës.</translation>
+<translation id="4750865994508677323">Kur kjo skedë ishte joaktive, memoria u lirua që Palmium të vazhdojë të jetë i shpejtë. Mund të zgjedhësh që ta përjashtosh gjithmonë këtë sajt nga caktimi si joaktiv.</translation>
+<translation id="7653218612663713903">Palmium e bllokoi këtë shkarkim sepse skedari është i rrezikshëm</translation>
+<translation id="6962919913588330171">Kur identifikohesh me <ph name="USER_EMAIL" /> në shërbimet e Google, si p.sh. Gmail ose YouTube, mund të identifikohesh automatikisht në Palmium me të njëjtën llogari</translation>
+<translation id="1290883685122687410">Gabim në konfigurim: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Butoni "'Kërko' në Chrome" në shiritin e veglave ka një ikonë të re. Kliko tek ai për të bërë pyetje ndërkohë që shfleton me "Kërko" në Chrome.</translation>
+<translation id="4146240425133989113">Konfiguro profilin tënd të ri të Palmium</translation>
+<translation id="7984507288819656954">Provo me Gemini në Palmium</translation>
+<translation id="3168013029572869169">Palmium ka nevojë për qasje te Bluetooth-i për të eksploruar pajisjet me Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Identifikohu në Palmium në telefonin tënd</translation>
+<translation id="1330562121671411446">Zbulo gjuhën</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{"Mbrojtja e përparuar" kërkon që të nisësh sërish Palmium për të zbatuar një përditësim. Është hapur një "Dritare e izoluar" ose "E fshehtë". Ajo nuk do të rihapet pasi ta nisësh sërish.}other{"Mbrojtja e përparuar" kërkon që të nisësh sërish Palmium për të zbatuar një përditësim. Janë hapur # "Dritare të izoluara" dhe "Të fshehta" nëpër profile. Ato nuk do të rihapen pasi ta nisësh sërish.}}</translation>
+<translation id="1345251407431278948">U gozhdua! Mund të qasesh përsëri te "Kërkimi nëpërmjet imazheve" nga butoni i ri në shiritin e veglave</translation>
+<translation id="1383876407941801731">Kërko</translation>
+<translation id="141901961143729572">Ndaj mendimet e tua</translation>
+<translation id="5839584811397946618">Për të ndarë dritaren tënde, lejo regjistrimin e ekranit për Palmium te "Cilësimet e sistemit".</translation>
+<translation id="1478370723027452770">Merr ndihmë për Chrome for Testing</translation>
+<translation id="3152048277597403385">Për të marrë informacionet e ruajtura etj. nga <ph name="DEVICE" />, identifikohu në Palmium</translation>
+<translation id="1497802159252041924">Gabim gjatë instalimit: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Kjo faqe është e mbrojtur</translation>
+<translation id="8432550259098780043">Ndaj një skedë të Palmium</translation>
+<translation id="9156870081198575192">Identifikohu në Palmium</translation>
+<translation id="1547469039832541117">Përfundon detyrën e theksuar.</translation>
+<translation id="5948154267086811356">Gozhdo Palmium</translation>
+<translation id="1572572333538561328">Rihap "Modalitetin e IA-së" të "Kërko"</translation>
+<translation id="2731484147516183917">Veglat e sigurisë të Palmium</translation>
+<translation id="7163305647199462649">Palmium dëshiron të fshijë të dhënat e tua të "Menaxherit të fjalëkalimeve". Shkruaj fjalëkalimin tënd të Windows për ta lejuar këtë.</translation>
+<translation id="4772778110901011756">Kur është joaktiv, Palmium i heq modelet e IA-së në pajisje dhe nuk do t'i shkarkojë më. Disa sajte dhe veçori të Palmium mund të mos funksionojnë.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Administratori yt kërkon që të hapësh përsëri Palmium për të zbatuar këtë përditësim}=1{Administratori yt kërkon që të hapësh përsëri Palmium për të zbatuar këtë përditësim Dritarja jote "e fshehtë" nuk do të rihapet.}other{Administratori yt kërkon që të hapësh përsëri Palmium për të zbatuar këtë përditësim # dritaret e tua "të fshehta" nuk do të rihapen.}}</translation>
+<translation id="7688435517613930121">Shqyrto kontrollet kryesore të sigurisë dhe privatësisë në Palmium</translation>
+<translation id="1640672724030957280">Po shkarkohet...</translation>
+<translation id="1648201623125974721">Ikonë e re, e njëjta shkurtore: Kliko për të bërë pyetje ndërkohë që shfleton me "Detyrat kontekstuale".</translation>
+<translation id="1665602916345474427">Identifikuar si <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, anëtarësim. Hap menynë e llogarisë</translation>
+<translation id="5183984802863888534">Mund të përdorësh Palmium sa herë që klikon te lidhjet në mesazhe, dokumente dhe aplikacione të tjera. Ai do të gozhdohet gjithashtu te shiriti i detyrave.</translation>
+<translation id="1709772298389099340">Ofron privilegje të larta për <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">Kjo do të të lejojë që të zgjedhësh nga pajisjet e disponueshme dhe të shfaqësh përmbajtjet në to.</translation>
+<translation id="8266804678239545063">Palmium do t'i fshijë së shpejti të dhënat e shfletimit</translation>
+<translation id="4554501844800217359">Palmium do të përpiqet t'i përmirësojë navigimet në HTTPS</translation>
+<translation id="453292708136003964">Të dhënat e Palmium u pastruan</translation>
+<translation id="4730990582465834381">Palmium do të riniset pas <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Kur HTTPS nuk ofrohet, Palmium do të përdorë një lidhje të pasigurt pa të të paralajmëruar</translation>
+<translation id="4989543864136317270">Lejo që Palmium të ekzekutohet në sfond</translation>
+<translation id="553361173306834566">Mund t'i heqësh në çdo kohë. Palmium mund t'i shkarkojë përsëri automatikisht kur një sajt ose një veçori ka nevojë për to.</translation>
+<translation id="7655694775332965131">Kliko te <ph name="BEGIN_BOLD" />Po<ph name="END_BOLD" /> në njoftimin e Windows për të gozhduar Palmium te shiriti i detyrave për qasje të shpejtë.</translation>
+<translation id="1961403768954973674">Instalo përsëri Palmium</translation>
+<translation id="3853505549439010128">Merr veçoritë më të mira të sigurisë të Palmium kur je në lëvizje me aplikacionin e Palmium në telefonin tënd</translation>
+<translation id="5335819824434191622">Palmium po përpiqet <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> është identifikuar tashmë. Për ta mbajtur shfletimin tënd të ndarë, identifikohu në Palmium në profilin tënd si <ph name="USER_EMAIL_ADDRESS" />. Do të marrësh gjithashtu shtesat e tua etj. nga <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">Herën tjetër që të hapësh Palmium në <ph name="DEVICE_TYPE" />, do të shikosh një kërkesë për të përdorur "Menaxherin e fjalëkalimeve të Google".</translation>
+<translation id="8357731539021632185">Për t'u kthyer gjithmonë te sajtet që ke shënuar si faqeshënues, skano kodin QR me kamerën e telefonit për t'u identifikuar në Palmium.</translation>
+<translation id="1838374766361614909">Fshi kërkimin</translation>
+<translation id="7597825297141495181">Për t'i fshirë të dhënat e shfletimit vetëm nga kjo pajisje, ndërkohë që i mban ato në "Llogarinë tënde të Google", <ph name="BEGIN_LINK" />dil nga llogaria në Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Shkarko Palmium në telefon për të hapur ose krijuar grupe të reja skedash kur je në lëvizje.</translation>
+<translation id="1858576284142106424">Mbyll "Modalitetin e IA-së" të "Kërko"</translation>
+<translation id="1862852878885210965">Kërko me "Kërkimin nëpërmjet imazheve"</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> është identifikuar tashmë. Për ta mbajtur shfletimin tënd të ndarë, identifikohu në Palmium në profilin tënd si <ph name="USER_EMAIL_ADDRESS" />. Do të marrësh gjithashtu faqeshënuesit e tu etj. nga <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731">Pajisja jote <ph name="DEVICE_TYPE" /> është e përditësuar</translation>
+<translation id="1880495786739455486">Mund ta rihapësh "Kërko" në panelin anësor për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="1880677175115548835">Përzgjidh tekstin</translation>
+<translation id="188102464690227119">Butoni "'Kërko' në panelin anësor" në shiritin e veglave ka një ikonë të re. Kliko tek ai për të bërë pyetje ndërkohë që shfleton me "Kërko" në panelin anësor.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - Po e ndan këtë skedë me "Kërko"</translation>
+<translation id="45725385048793062">Palmium kursen energjinë e baterisë duke kufizuar aktivitetin në sfond dhe efektet vizuale, si p.sh. lëvizjen e butë dhe shpejtësitë e kuadrove të videove. <ph name="BEGIN_LINK" />Mëso më shumë për "Kursyesin e energjisë"<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Palmium Updater Service</translation>
+<translation id="8461448267830941433">Palmium nuk përgjigjet. Dëshiron ta hapësh sërish tani?</translation>
+<translation id="5238378406175795666">Organizata jote, <ph name="MANAGER" />, kërkon që të identifikohesh në Palmium</translation>
+<translation id="193439633299369377">ChromiumOS ka nevojë të riniset për të zbatuar përditësimin.</translation>
+<translation id="4090789713002558959">Palmium e bllokoi këtë shkarkim sepse lloji i skedarit nuk është shkarkuar zakonisht dhe mund të jetë i rrezikshëm</translation>
+<translation id="992271353824719123">Palmium nuk mund të përcaktojë ose caktojë shfletuesin e parazgjedhur</translation>
+<translation id="197326043290947695">Shfleto në mënyrë më inteligjente me "Kërkimin e imazheve"</translation>
+<translation id="616294648674050398">Mëso se pse Palmium i bllokon disa skedarë, hapet në një skedë të re</translation>
+<translation id="7438164279072543094">E mban të përditësuar softuerin e Palmium. Nëse ky shërbim çaktivizohet ose ndalohet, softueri yt i Palmium nuk do të mbahet i përditësuar, që do të thotë se dobësitë e sigurisë që mund të lindin nuk mund të rregullohen dhe veçoritë mund të mos funksionojnë. Ky shërbim çinstalohet vetë kur nuk ka një softuer të Palmium që e përdor atë.</translation>
+<translation id="2896659996514315043">Kjo do të fshijë 1 artikull nga kjo pajisje. Për t'i marrë më vonë të dhënat, identifikohu te Palmium si <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Instalimi nuk u krye. Provo përsëri.</translation>
+<translation id="2039417478970545937">Cilësimet.</translation>
+<translation id="6690587196086001987">Zgjidh nëse do ta përfshish historikun e Palmium për përvoja më të personalizuara në shërbimet e Google</translation>
+<translation id="908844380438849716">I integruar në Palmium për të të ndihmuar të krijosh, ruash dhe plotësosh automatikisht fjalëkalime të forta. Shto shkurtoren për qasje të lehtë.</translation>
+<translation id="7185146601191758335">Kliko te butoni "Personalizo Palmium" në faqen e skedës së re për t'i dhënë Palmium një pamje të re</translation>
+<translation id="6299294193216325644">Palmium e bllokoi këtë shkarkim sepse skedari është mashtrues dhe mund të bëjë ndryshime të papritura në pajisjen tënde</translation>
+<translation id="4675706238844233962">Do të shikosh një kërkesë për të provuar <ph name="FEATURE_NAME" /> herën tjetër kur të hapësh Palmium për iOS.</translation>
+<translation id="568391022148719943">Fjalëkalimet e tua dhe të dhënat e tjera të Palmium që ke ruajtur në "Llogarinë tënde të Google" do të hiqen nga kjo pajisje. Për t'i përdorur përsëri në Palmium, identifikohu përsëri.</translation>
+<translation id="2043426085014798530">Mund të kalosh te Gemini i lidhur fillimisht me "Llogarinë tënde të Google" dhe që nuk menaxhohet nga <ph name="DOMAIN" />. Ndërrimi kërkon nisjen sërish të Palmium.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Organizata jote i fshin automatikisht të dhënat e shfletimit kur Palmium nuk përdoret për 1 minutë. Kjo mund të përfshijë historikun, plotësimin automatik dhe shkarkimet. Skedat e tua do të qëndrojnë të hapura.}other{Organizata jote i fshin automatikisht të dhënat e shfletimit kur Palmium nuk përdoret për # minuta. Kjo mund të përfshijë historikun, plotësimin automatik dhe shkarkimet. Skedat e tua do të qëndrojnë të hapura.}}</translation>
+<translation id="2126108037660393668">Skedari i shkarkuar nuk u verifikua.</translation>
+<translation id="2135919691573380097">Raportoje këtë sajt</translation>
+<translation id="2137162749895930932">Mbyll ekranin e përkthimit</translation>
+<translation id="2147218225094845757">Fshihe panelin anësor</translation>
+<translation id="7963575734250491182">Palmium e bllokoi këtë shkarkim sepse sajti nuk po përdor një lidhje të sigurt dhe mund të ketë pasur ndërhyrje te skedari</translation>
+<translation id="2170098639895543546">Zgjidh çdo gjë në faqe</translation>
+<translation id="4624697697132223527">Personalizo Palmium</translation>
+<translation id="2174917724755363426">Instalimi nuk përfundoi. E konfirmon që dëshiron ta anulosh?</translation>
+<translation id="8107752888237638984">Palmium - identifikimi në rrjet - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Gabim në kontrollin e përditësimeve: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Kur përdor të njëjtën llogari në Palmium në të gjitha pajisjet e tua, mund të marrësh më shumë nga të dhënat e tua dhe të vazhdosh aty ku e ke lënë.</translation>
+<translation id="3465266614541325031">Hiqe llogarinë nga Palmium</translation>
+<translation id="2199625713624030299">Mbyll "Kërko" në Chrome</translation>
+<translation id="3783315973609502830">Izolo Palmium nga aplikacionet e tjera</translation>
+<translation id="3872017341665317285">Qëndro më i sigurt në lëvizje me "Shfletimin e sigurt të përmirësuar" në Palmium për iOS</translation>
+<translation id="6653303899121853696">Sajt i rrezikshëm. Palmium ka hequr njoftimet.</translation>
+<translation id="2236949375853147973">Aktiviteti im</translation>
+<translation id="3612059984618432760">Për të marrë adresat etj. në të gjitha pajisjet e tua, identifikohu në Palmium. Kjo adresë do të ruhet në "Llogarinë tënde të Google" pasi të identifikohesh.</translation>
+<translation id="5473874153454040486">"Aftësitë" në Palmium</translation>
+<translation id="2283803047247799269">Kërko në këtë skedë me "Kërkimin e imazheve"</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium rekomandon vendosjen në pauzë të skedës që ngadalëson shfletuesin}other{Palmium rekomandon vendosjen në pauzë të skedave që ngadalësojnë shfletuesin}}</translation>
+<translation id="2307973900865360088">Mbaje në "Stacion"</translation>
+<translation id="8108987106557374138">Kontrollon URL-të kundrejt një liste sajtesh të pasigurta të ruajtur në Palmium. Nëse një sajt përpiqet të vjedhë fjalëkalimin tënd ose kur shkarkon një skedar të dëmshëm, Palmium mund t'i dërgojë gjithashtu URL-të, duke përfshirë pjesë të përmbajtjes së faqes, te "Shfletimi i sigurt".</translation>
+<translation id="2356070529366658676">Pyet</translation>
+<translation id="2359808026110333948">Vazhdo</translation>
+<translation id="2026834574071173464">Shtesa "<ph name="EXTENSION_NAME" />" kërkon që të identifikohesh në Palmium</translation>
+<translation id="5773971577583472002">Çaktivizo ekzekutimin e Palmium në sfond për aplikacionet</translation>
+<translation id="5126136205991240824">Për ta përdorur këtë shtesë si <ph name="USER_EMAIL_ADDRESS" />, identifikohu në Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Një ose disa shtesa të Palmium kanë pasur qasje në 1 pajisje HID}=1{Një ose disa shtesa të Palmium kanë qasje në 1 pajisje HID}other{Një ose disa shtesa të Palmium kanë qasje në # pajisje HID}}</translation>
+<translation id="8309019375005771575">Palmium ka nevojë për lejet e kamerës dhe të mikrofonit për këtë sajt</translation>
+<translation id="2403703063067034158">Gabim në nisje: aktualisht po ekzekutohet një shembull tjetër i konfigurimit; provo përsëri më vonë.</translation>
+<translation id="2239179777400912011">Merr sigurinë e Palmium kur je në lëvizje me aplikacionin e Palmium në <ph name="DEVICE_TYPE" /></translation>
+<translation id="4349028442332566577">Hap lidhjet në Palmium nga çdo aplikacion dhe mbaje shfletuesin të qasshëm në shiritin e detyrave</translation>
+<translation id="5475772761858088798">Kliko te butoni "Përmblidh" për ta ndarë këtë dokument me Gemini në Palmium për të marrë një përmbledhje të shpejtë dhe për të bërë pyetje vijuese</translation>
+<translation id="8091331066662672906">Me <ph name="BEGIN_LINK" />veglat nga Palmium<ph name="END_LINK" />, mund të shfletosh në mënyrë të sigurt dhe të qëndrosh në kontroll</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> është identifikuar tashmë. Për ta mbajtur shfletimin tënd të ndarë, identifikohu në Palmium në profilin tënd si <ph name="USER_EMAIL_ADDRESS" />. Do të marrësh gjithashtu fjalëkalimet etj. në të gjitha pajisjet e tua.</translation>
+<translation id="7963719428526719510">Për të përdorur fjalëkalimet e ruajtura nëpër pajisje, skano kodin QR me kamerën e telefonit për t'u identifikuar në Palmium.</translation>
+<translation id="2451727308784734061">Përdor shkurtoren tënde për të shkuar me shpejtësi te "Menaxheri i fjalëkalimeve". Mund ta zhvendosësh shkurtoren tënde tek ekrani bazë i kompjuterit ose te nisësi i aplikacionit.</translation>
+<translation id="2388018132715599552">Palmium do të mbyllet së shpejti</translation>
+<translation id="6461397821597508176">Në Palmium</translation>
+<translation id="2485422356828889247">Çinstalo</translation>
+<translation id="2513154137948333830">Nevojitet rindezja: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">organizata jote</translation>
+<translation id="2542968102051442371">Zgjidh tekstin nga "Kërkimi nëpërmjet imazheve"</translation>
+<translation id="8157532219578165114">Palmium po përpiqet të zëvendësojë fjalëkalimet ekzistuese. Shkruaj fjalëkalimin tënd të Windows për ta lejuar këtë.</translation>
+<translation id="3420073500580827974">Ndihmuesi i Palmium</translation>
+<translation id="2575822587468774919">Zgjidh çdo gjë për të kërkuar me "Kërkimin nëpërmjet imazheve"</translation>
+<translation id="1575348754368353723">Për të marrë fjalëkalimet etj. në të gjitha pajisjet e tua, identifikohu në Palmium</translation>
+<translation id="5485505622354359202">Skano kodin QR me telefonin tënd për të shkarkuar Palmium dhe identifikohu në "Llogarinë tënde të Google".</translation>
+<translation id="8957560572641711724">për të kërkuar me Palmium.</translation>
+<translation id="4972278293435418914">Vazhdo të përdorësh Palmium</translation>
+<translation id="259935314519650377">Instaluesi i shkarkuar nuk u ruajt te memoria specifike. Gabim: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Sistemi</translation>
+<translation id="7658863740940627836">Organizata jote mund të shikojë dhe të menaxhojë të dhënat e shfletimit, si p.sh. faqeshënuesit, historikun dhe fjalëkalimet e tua. Ajo nuk mund të shikojë të dhënat e shfletimit në profilet e tjera të Palmium</translation>
+<translation id="85141688877370772">Verifiko që je ti për të përdorur dhe ruajtur të dhënat e Palmium në llogarinë tënde <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="922755717763690903">{COUNT,plural, =0{"Mbrojtja e përparuar" kërkon që të hapësh përsëri Palmium për të zbatuar një përditësim}=1{"Mbrojtja e përparuar" kërkon që të hapësh përsëri Palmium për të zbatuar një përditësim. Dritarja jote "e fshehtë" nuk do të rihapet.}other{"Mbrojtja e përparuar" kërkon që të hapësh përsëri Palmium për të zbatuar një përditësim. # dritaret e tua "të fshehta" nuk do të rihapen.}}</translation>
+<translation id="4552382086660332825">Nis Palmium</translation>
+<translation id="5000122221104477668">Ndodhi një gabim në sistemin operativ gjatë instalimit. Shkarko përsëri Palmium.</translation>
+<translation id="8114423324939697181">Qasu me lehtësi për të përdorur Gemini në Palmium në pajisjen tënde, edhe nëse Palmium është i minimizuar.</translation>
+<translation id="7411319795955704904">Skeda Palmium</translation>
+<translation id="5537563141121264002">Për më shumë siguri, Palmium do t'i enkriptojë të dhënat e tua.</translation>
+<translation id="1554844167207961418">Për të marrë fjalëkalimet, faqeshënuesit etj. në të gjitha pajisjet e tua, identifikohu në Palmium</translation>
+<translation id="2738871930057338499">Lidhja me internetin nuk mund të kryhej. HTTP 403 (E ndaluar). Kontrollo konfigurimin e proxy-t.</translation>
+<translation id="2753623023919742414">Kliko për të kërkuar</translation>
+<translation id="5938092773438774340">Cakto Palmium si shikuesin e parazgjedhur të skedarëve PDF</translation>
+<translation id="2250543796943018473">Kjo shtesë përmban softuerë keqdashës dhe nuk është e sigurt. Hiqe atë nga Palmium që të mos arrijë të shikojë dhe të ndryshojë më të dhënat e tua në sajtin që viziton ti, duke përfshirë informacionet e tua personale.</translation>
+<translation id="2799223571221894425">Nis sërish</translation>
+<translation id="8048130832078713040">Shfletuesi yt Palmium</translation>
+<translation id="2816462166102338036">Kërkoje këtë video me "Kërkimin e imazheve"</translation>
+<translation id="2461825800316126802">Paralajmërim: Palmium nuk mund të parandalojë regjistrimin e historikut tënd të shfletimit nga shtesat. Për ta çaktivizuar këtë shtesë në "Modalitetin e izoluar", anulo zgjedhjen e këtij opsioni.</translation>
+<translation id="2841525013647267359">Përkthe nga</translation>
+<translation id="2846251086934905009">Gabim gjatë instalimit: Instaluesi nuk përfundoi. Instalimi është ndërprerë.</translation>
+<translation id="5961794935730389610">Të mban të sigurt në Palmium dhe mund të përdoret për të përmirësuar sigurinë tënde në aplikacionet e tjera të Google kur je i identifikuar</translation>
+<translation id="2885378588091291677">Menaxheri i detyrave</translation>
+<translation id="7563184616512765925">Rreth &amp;Palmium</translation>
+<translation id="2915996080311180594">Rinise më vonë</translation>
+<translation id="376476821935849894">Të dhënat e tua janë të enkriptuara me frazën tënde të kalimit. Fute atë për të përdorur dhe ruajtur të dhënat e Palmium në "Llogarinë tënde të Google".</translation>
+<translation id="2945997411976714835">Gabim gjatë instalimit: Nisja e procesit të instaluesit dështoi.</translation>
+<translation id="7437516810909560508">Identifikohu më shpejt në sajte duke përdorur fjalëkalimet e ruajtura për Palmium në iOS</translation>
+<translation id="2962881353230064314">Organizata jote menaxhon Palmium</translation>
+<translation id="7830813792418009722">Palmium është i përditësuar</translation>
+<translation id="7549285077705808153">Nëse një sajt përpiqet të vjedhë fjalëkalimin tënd ose kur shkarkon një skedar të dëmshëm, Palmium mund t'i dërgojë gjithashtu URL-të, duke përfshirë pjesë të përmbajtjes së faqeve, te "Shfletimi i sigurt".</translation>
+<translation id="2336245069466860431">Për të qëndruar më i sigurt online me zgjedhjet e prindit tënd, identifikohu në Palmium</translation>
+<translation id="2550546239153425738">Mbron memorien e Palmium nga aplikacionet e tjera në kompjuterin tënd.</translation>
+<translation id="3003694935412297923">Të gjitha detyrat</translation>
+<translation id="5375047435208650017">{count,plural, =1{Palmium duhet të verifikojë që je ti përpara se të mund të ruhen disa të dhëna në "Llogarinë tënde të Google" dhe të përdoren në të gjitha pajisjet e tua. Nëse del tani, këto të dhëna (1 artikull) do të fshihen.}other{Palmium duhet të verifikojë që je ti përpara se të mund të ruhen disa të dhëna në "Llogarinë tënde të Google" dhe të përdoren në të gjitha pajisjet e tua. Nëse del tani, këto të dhëna ({count} artikuj) do të fshihen.}}</translation>
+<translation id="4430432349883894505">Hap <ph name="URL" /> në një skedë të re në Palmium.</translation>
+<translation id="4296053400819857447">Për të marrë shtesat e tua etj. në të gjitha pajisjet e tua, identifikohu në Palmium</translation>
+<translation id="9069070985465476856">Po shton në Palmium...</translation>
+<translation id="3038232873781883849">Në pritje të instalimit...</translation>
+<translation id="3045032126857188731">Gjuha e përkthyer: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Mbyll dialogun e komenteve</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> është identifikuar tashmë. Për ta mbajtur shfletimin tënd të ndarë, identifikohu në Palmium në profilin tënd si <ph name="USER_EMAIL_ADDRESS" />. Do të marrësh gjithashtu listën tënde të leximit etj. nga <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Profilet e tjera të Palmium</translation>
+<translation id="1242480846405860334">Shtesat janë veçori shtesë që të lejojnë të personalizosh Palmium. Nga ruajtja e organizimit e deri te thjeshtimi i detyrave të përditshme, shtesat të ndihmojnë të personalizosh Palmium.</translation>
+<translation id="7242944517223596276">Ndihmo në përmirësimin e Palmium duke dërguar te Google raportet e ndërprerjeve aksidentale dhe <ph name="UMA_LINK" /></translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Një ose disa shtesa të Palmium kanë pasur qasje në 1 pajisje USB}=1{Një ose disa shtesa të Palmium kanë qasje në 1 pajisje USB}other{Një ose disa shtesa të Palmium kanë qasje në # pajisje USB}}</translation>
+<translation id="5339430930115142959">Për të marrë listën tënde të leximit etj. nga <ph name="DEVICE" />, identifikohu në Palmium</translation>
+<translation id="6889775533171696129">Historiku i Palmium</translation>
+<translation id="5187795071973219862">Instaluesi nuk arriti ta nxjerrë arkivin. Shkarko përsëri Palmium.</translation>
+<translation id="310459126943037700">Përfundimi i detyrave dështoi.</translation>
+<translation id="7399470163687276553">Mbaji fjalëkalimet, faqeshënuesit dhe historikun të sinkronizuar në mënyrë të përsosur në pajisje. Qasu me lehtësi te veçoritë që njeh dhe që të pëlqejnë duke e përditësuar shfletuesin tënd të parazgjedhur në Palmium.</translation>
+<translation id="4952429329034228513">Palmium po përdor mikrofonin tënd.</translation>
+<translation id="3137969841538672700">Zvarrit për të kërkuar</translation>
+<translation id="2652050825147322636">Kjo skedë po përdor burime shtesë. Për të përmirësuar performancën tënde, lejo që Palmium ta bëjë atë joaktive.</translation>
+<translation id="1744320842253034005">Për të ndarë ekranin, lejo regjistrimin e ekranit për Palmium te "Cilësimet e sistemit"</translation>
+<translation id="906892221427279005">Rinis Palmium</translation>
+<translation id="3161522574479303604">Të gjitha gjuhët</translation>
+<translation id="5684611147227632156">Hape lidhjen në një dritare të fshe&amp;htë të Palmium</translation>
+<translation id="3183555099201190073">Qasu te "Kërko" nga çdo skedë</translation>
+<translation id="8211783566608406002">Personalizo profilin tënd të ri të Palmium</translation>
+<translation id="4833788557244961824">Mund të vazhdosh të bisedosh me "Modalitetin e IA-së" pa ndërruar skedat. Për të filluar, identifikohu në Palmium. Do të marrësh gjithashtu fjalëkalimet dhe më shumë në të gjitha pajisjet e tua.</translation>
+<translation id="9057708113965048623">Më vonë, Palmium mund të të pyesë nëse dëshiron të përdorësh informacionet e ruajtura për të plotësuar automatikisht formularët për ty</translation>
+<translation id="1458607819314630043">Palmium nuk mund të lexojë dhe shkruajë në direktorinë e tij të të dhënave:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Për të marrë shtesat e tua etj. nga <ph name="DEVICE" />, identifikohu në Palmium</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Ofrohet një përditësim i ri për Palmium dhe do të zbatohet sapo ta nisësh sërish. "Dritarja jote e izoluar" nuk do të rihapet.}other{Ofrohet një përditësim i ri për Palmium dhe do të zbatohet sapo ta nisësh sërish. # "Dritaret e tua të izoluara" nuk do të rihapen.}}</translation>
+<translation id="3286538390144397061">Rindiz tani</translation>
+<translation id="5689560907966713625">Çelësat API të Google mungojnë. Disa funksione të Palmium do të çaktivizohen.</translation>
+<translation id="8045706734604709639">Vazhdo funksionimin e aplikacioneve në sfond kur Palmium është i mbyllur</translation>
+<translation id="5708482748810004241">Palmium do të të paralajmërojë para se të ngarkojë një sajt duke përdorur një lidhje të pasigurt</translation>
+<translation id="3352986031709923790">këndi lart djathtas i zonës së kërkimit: djathtas <ph name="RIGHT" />%, lart<ph name="TOP" />%</translation>
+<translation id="8371249343834135171">Të dhënat e Palmium në llogarinë tënde</translation>
+<translation id="4683147183249363260">Përdor fjalëkalimet e tua me Palmium në telefonin tënd</translation>
+<translation id="3387527074123400161">ChromiumOS</translation>
+<translation id="4844651274121304647">Të kalohet te profili ekzistues i Palmium?</translation>
+<translation id="3412460710772753638">Në "Menaxherin e fjalëkalimeve" në këtë pajisje</translation>
+<translation id="1333095197731121321">Për të marrë faqeshënuesit etj. nga <ph name="DEVICE" />, identifikohu në Palmium</translation>
+<translation id="3438772217992559640">Kërkoje këtë skedë me "Kërkimin e imazheve"</translation>
+<translation id="2918910015954873935">Zgjero "Shfletimin e sigurt të përmirësuar" me Palmium në telefonin tënd</translation>
+<translation id="1022416759872968143">Palmium po personalizohet...</translation>
+<translation id="6122835720162939453">Kjo do të fshijë <ph name="ITEMS_COUNT" /> artikuj nga kjo pajisje. Për t'i marrë më vonë të dhënat, identifikohu te Palmium si <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699"><ph name="SHORTCUT" /> mund të kalojë nga një profil i Palmium te një tjetër</translation>
+<translation id="2189224521941278934">Mbyll të gjitha dritaret e Palmium dhe provo sërish.</translation>
+<translation id="6366485004461902914">Për të ndarë dritaren tënde, lejo regjistrimin e ekranit për Palmium te "Cilësimet e sistemit"</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> është i identifikuar tashmë. Për ta mbajtur shfletimin tënd të ndarë, identifikohu në Palmium në profilin tënd si <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">Kodi QR për të shkarkuar shfletuesin Palmium në pajisjet celulare</translation>
+<translation id="1475955140266922866">Për të ndarë ekranin, lejo regjistrimin e ekranit për Palmium te "Cilësimet e sistemit".</translation>
+<translation id="3597003331831379823">Ekzekutimi i konfigurimit me privilegje të larta dështoi. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Identifikohu në Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Anëtarësim.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Ka një përditësim të ri për Palmium dhe do të zbatohet sapo ta rinisësh.}=1{Ka një përditësim të ri për Palmium dhe do të zbatohet sapo ta rinisësh. Dritarja jote "e fshehtë" nuk do të rihapet.}other{Ka një përditësim të ri për Palmium dhe do të zbatohet sapo ta rinisësh. # dritaret e tua "të fshehta" nuk do të rihapen.}}</translation>
+<translation id="3667616615096815454">Instalimi nuk mund të kryhej. Aplikacioni është i panjohur për serverin.</translation>
+<translation id="2592631185022220603">Përdor <ph name="BEGIN_LINK" />frazën tënde të kalimit<ph name="END_LINK" /> për të enkriptuar të gjitha të dhënat e Palmium në "Llogarinë tënde të Google". Mënyrat e pagesës dhe adresat nga Google Pay nuk do të enkriptohen. Historiku i shfletimit nga Palmium nuk do të sinkronizohet.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Administratori yt kërkon që të hapësh përsëri Palmium për të zbatuar këtë përditësim}=1{Administratori yt kërkon që të hapësh përsëri Palmium për të zbatuar këtë përditësim Dritarja jote "e fshehtë" nuk do të rihapet.}other{Administratori yt kërkon që të hapësh përsëri Palmium për të zbatuar këtë përditësim # dritaret e tua "të fshehta" nuk do të rihapen.}}</translation>
+<translation id="9105329835194926078">Hape lidhjen në një &amp;skedë të re të Palmium</translation>
+<translation id="1069386781518580628">Lidh Palmium dhe shërbimet e tjera të Google për personalizimin dhe qëllime të tjera</translation>
+<translation id="3729187154190517324">Thelloje kërkimin duke shtuar disa skeda, skedarë dhe vegla duke përdorur butonin "Shto një skedë dhe më shumë".</translation>
+<translation id="3751920144677881410">Nga butoni "Paneli anësor i 'Kërko'" në shiritin e veglave, mund të rihapësh panelin anësor të "Kërko" për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="7325647638910334224">Menaxho profilet e Palmium</translation>
+<translation id="7070318679549502902">Mëso se pse Palmium i bllokon disa shkarkime</translation>
+<translation id="4243883931158755970">Përdor hapësirën ruajtëse të pajisjes. Palmium i heq modelet e papërdorura të IA-së pas 45 ditësh ose kur hapësira ruajtëse është në nivel të ulët</translation>
+<translation id="6183691849931238734">Palmium do të të informojë nëse duhet të rishikosh diçka</translation>
+<translation id="1007177658746978651">Palmium ngarkon paraprakisht faqet që mund t'i vizitosh që ato të ngarkohen më shpejt kur t'i vizitosh</translation>
+<translation id="3810973564298564668">Menaxho</translation>
+<translation id="3350959600560316525">Për të përdorur fjalëkalimet e ruajtura, ndiq kodin QR, shkarko Palmium për iOS dhe identifikohu në "Llogarinë tënde të Google"</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">Për të marrë faqeshënuesit etj. në të gjitha pajisjet e tua, identifikohu në Palmium</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Administratori yt kërkon që të nisësh sërish Palmium për të zbatuar këtë përditësim. "Dritarja jote e izoluar" nuk do të rihapet.}other{Administratori yt kërkon që të nisësh sërish Palmium për të zbatuar këtë përditësim. # "Dritaret e tua të izoluara" nuk do të rihapen.}}</translation>
+<translation id="3885770153807205175">Zgjedhësi i gjuhës</translation>
+<translation id="5438641917123119957">Personalizo dhe kontrollo Palmium. Diçka ka nevojë për vëmendjen tënde - kliko për detaje.</translation>
+<translation id="3892148308691398805">Kopjo tekstin</translation>
+<translation id="7597124231375932832">Kjo shtesë shkel politikën e "Dyqanit të uebit të Chrome" dhe mund të mos jetë e sigurt. Hiqe atë nga Palmium që të mos arrijë të shikojë dhe të ndryshojë më të dhënat e tua në sajtin që viziton ti, duke përfshirë informacionet e tua personale.</translation>
+<translation id="3909954316701345612">Ikonë e re, e njëjta shkurtore: Kliko për të bërë pyetje ndërkohë që shfleton me panelin e "Kërko".</translation>
+<translation id="3941890832296813527">Gabim gjatë instalimit: Emri i skedarit të instaluesit është i pavlefshëm ose nuk mbështetet.</translation>
+<translation id="6934998570581940167">Palmium po përpiqet të kopjojë fjalëkalimet. Shkruaj fjalëkalimin tënd të Windows për ta lejuar këtë.</translation>
+<translation id="6841685446500667235">Për të marrë informacionet e tua të ruajtura etj. në të gjitha pajisjet e tua, identifikohu në Palmium</translation>
+<translation id="4756732825496694392">Ky shfletues i menaxhuar mund të përdorë Gemini të konfiguruar për punë nga <ph name="DOMAIN" />. Ai mund të gjejë informacione dhe të japë përgjigje të bazuara në skedarët dhe shërbimet e organizatës. Ndërrimi kërkon nisjen sërish të Palmium.</translation>
+<translation id="395904275706073188">Faqet e mbrojtura nuk mund të lexohen. Provo një faqe tjetër.</translation>
+<translation id="50522737614405408">Mëso se si të mban të sigurt Palmium</translation>
+<translation id="3967822245660637423">Shkarkimi përfundoi</translation>
+<translation id="4041943699064589987">Kur shkruan në shiritin e adresave ose kutinë e kërkimit, Palmium i dërgon ato që ti shkruan te veglat e kërkimit, IA-së dhe agjentit të organizatës sate për të marrë sugjerime.</translation>
+<translation id="3975724895399328945">Rreth &amp;Google Chrome for Testing</translation>
+<translation id="399788104667917863">Gozhdo te shiriti i veglave</translation>
+<translation id="4016217212818346953">Qëndro i sigurt me "Menaxherin e fjalëkalimeve"</translation>
+<translation id="4022972681110646219">Përkthe ekranin</translation>
+<translation id="4023601594785368013">Gjuha origjinale: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Hap lidhjet në Palmium nga çdo aplikacion. Dhe për qasje të lehtë, ai gozhdohet te shiriti yt i veglave.</translation>
+<translation id="2199137660439493979">Ndihmo në përmirësimin e Palmium duke raportuar <ph name="BEGIN_LINK" />cilësimet aktuale<ph name="END_LINK" /></translation>
+<translation id="4055805654398742145">Men&amp;axheri i fjalëkalimeve</translation>
+<translation id="4062925381179797083">Butoni "Paneli i 'Kërko'" në shiritin e veglave ka një ikonë të re. Kliko tek ai për të bërë pyetje ndërkohë që shfleton me panelin e "Kërko".</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Organizata jote e mbyll automatikisht Palmium kur ai nuk përdoret për 1 minutë. Të dhënat e shfletimit do të fshihen. Kjo mund të përfshijë historikun, plotësimin automatik dhe shkarkimet.}other{Organizata jote e mbyll automatikisht Palmium kur ai nuk përdoret për # minuta. Të dhënat e shfletimit do të fshihen. Kjo mund të përfshijë historikun, plotësimin automatik dhe shkarkimet.}}</translation>
+<translation id="2641961338888505895">Modaliteti "i fshehtë" i Palmium</translation>
+<translation id="8716902718265206914">Shko te faqja "Rreth Palmium"</translation>
+<translation id="3554572761023068435">Personalizo Palmium për t'i dhënë një pamje të re shfletuesit tënd</translation>
+<translation id="6941190101307085482">Personalizo Palmium</translation>
+<translation id="4148957013307229264">Po instalohet...</translation>
+<translation id="217893966900810684">Përditëso Palmium për të qëndruar i sigurt</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - identifikimi në rrjet - Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> është identifikuar tashmë. Për ta mbajtur shfletimin tënd të ndarë, identifikohu në Palmium në profilin tënd si <ph name="USER_EMAIL_ADDRESS" />. Do të marrësh gjithashtu listën tënde të leximit etj. në të gjitha pajisjet e tua.</translation>
+<translation id="3059853877264695647">Zbulo aplikacione, lojëra, shtesa dhe tema të mrekullueshme për Palmium.</translation>
+<translation id="8686751416993226147">Për të marrë këtë shtesë dhe më shumë në të gjithë kompjuterët e tu, identifikohu në Palmium</translation>
+<translation id="3665214559474788589">Për të qëndruar më i sigurt online me zgjedhjet e prindit tënd, kalo te profili yt i Palmium ku je i identifikuar tashmë si <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Po e anulon...</translation>
+<translation id="4224210481850767180">Instalimi është anuluar.</translation>
+<translation id="227632721731765680">Të paralajmëron për sajtet e rrezikshme, edhe ato që Google nuk i ka njohur më parë, duke analizuar më shumë të dhëna nga sajtet sesa nga mbrojtja standarde. Mund të zgjedhësh që t'i kapërcesh paralajmërimet e Palmium.</translation>
+<translation id="3586460993310254111">Dil nga Palmium</translation>
+<translation id="7774309839910581890">Merr ndihmë me Palmium</translation>
+<translation id="4275788652681621337">Mbyll panelin anësor</translation>
+<translation id="4281844954008187215">Kushtet e shërbimit</translation>
+<translation id="4943279465965632256">Instalimi dështoi për shkak të një gabimi të paspecifikuar. Nëse Palmium është aktualisht në ekzekutim, mbylle dhe provo përsëri.</translation>
+<translation id="8931885680059909919">Eksporto fjalëkalimet nga Palmium</translation>
+<translation id="4304713468139749426">Menaxheri i fjalëkalimeve</translation>
+<translation id="4334241893986177674">Kërko në këtë pamje ekrani</translation>
+<translation id="2051286056370035389">Nis Palmium kur të niset Windows</translation>
+<translation id="4400772909124543403">Nuk ofrohet asnjë përditësim</translation>
+<translation id="4091009494289408250">Dëshiron të dalësh nga Palmium gjithsesi?</translation>
+<translation id="4413205837991854510">Shfaq gjithmonë shkurtoren e "Kërkimit nëpërmjet imazheve"</translation>
+<translation id="5300829196783627106">Lejo që Palmium të ekzekutohet në sfond</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium rekomandon që ta heqësh atë. <ph name="BEGIN_LINK" />Mëso më shumë rreth shtesave të mbështetura<ph name="END_LINK" />}other{Palmium rekomandon që t'i heqësh ato. <ph name="BEGIN_LINK" />Mëso më shumë rreth shtesave të mbështetura<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Personalizo dhe kontrollo Palmium</translation>
+<translation id="4427306783828095590">Mbrojtja e përmirësuar bën edhe më shumë për bllokimin e mashtrimeve dhe softuerëve keqdashës</translation>
+<translation id="4434353761996769206">Gabim i instaluesit: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> menaxhon Palmium</translation>
+<translation id="6032272551790004249">Shto profilin e Palmium</translation>
+<translation id="4447409407328223819">Rreth Chrome for Testing</translation>
+<translation id="7874088410016171551">Për të përdorur dhe për të ruajtur të dhënat e Palmium në "Llogarinë tënde të Google", fut frazën tënde të kalimit</translation>
+<translation id="4493028449971051158">Gabim në nisje: ekzekuto instaluesin si administrator.</translation>
+<translation id="4501471624619070934">Instalimi nuk u krye sepse qasja është e kufizuar në këtë shtet.</translation>
+<translation id="731053094999079895">Kjo shtesë nuk i ka publikuar praktikat e privatësisë, si p.sh. se si i mbledh dhe i përdor të dhënat. Palmium rekomandon që ta heqësh atë.</translation>
+<translation id="8482300576768671898">Mirë se erdhe në Palmium. U hap një dritare e re e shfletuesit</translation>
+<translation id="657143840785194846">Palmium ka nevojë për leje për të krijuar një hartë të ambientit rrethues dhe për të ndjekur duart e tua</translation>
+<translation id="7180717229705289927">Je i identifikuar tashmë si <ph name="USER_EMAIL_ADDRESS" /> në një profil tjetër të Palmium</translation>
+<translation id="3376043311072692508">Palmium i ngarkon paraprakisht faqet, gjë që e bën më të shpejtë shfletimin dhe kërkimin. <ph name="BEGIN_LINK" />Mëso më shumë për ngarkimin paraprak të faqeve<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Përmirëso sigurinë online për të gjithë kur raporton një sajt që mendon se është i dëmshëm.</translation>
+<translation id="4685167152901227508">Palmium e bllokoi këtë shkarkim sepse ke çaktivizuar "Shfletimin e sigurt" dhe skedari nuk mund të verifikohet</translation>
+<translation id="837046808146321306">Provo "Lenten e Google" me Palmium në telefonin tënd</translation>
+<translation id="4594305310729380060">Te "Menaxheri i Fjalëkalimeve" në këtë pajisje</translation>
+<translation id="8531609781506152707">Aplikacionet Palmium</translation>
+<translation id="4598116752460667024">Kërko për çdo proces nga lista.</translation>
+<translation id="4602691126289526388">Bëj me lehtësi pyetje ndërkohë që shfleton me "Kërko"</translation>
+<translation id="8883519958864278220">Pothuajse i përditësuar! Hape përsëri Palmium për të përfunduar përditësimin.</translation>
+<translation id="2652654057922545981">Shpejton sajtet me motorin V8 të Palmium, por e bën Palmium disi më pak rezistent ndaj sulmeve</translation>
+<translation id="5071634228547930914">Hap kërkimin me Palmium</translation>
+<translation id="3156921360899701787">Ndaj një pamje ekrani të përmbajtjeve jashtë Palmium, si p.sh. aplikacione ose skedarë të tjerë</translation>
+<translation id="7265189865720829226">Profili i Palmium</translation>
+<translation id="1506934227031967323">Paralajmërim: Palmium nuk mund të parandalojë regjistrimin e historikut të shfletimit nga shtesat. Për të çaktivizuar këtë shtesë në modalitetin "e fshehtë", anulo zgjedhjen e këtij opsioni.</translation>
+<translation id="5339020387324163558">Nëse ndan edhe raportet e përdorimit të Palmium, ato raporte përfshijnë URL-të që ti viziton</translation>
+<translation id="4673710618874938871">Identifikuar si <ph name="USER_NAME" />, anëtarësim. Hap menynë e llogarisë</translation>
+<translation id="7086592261613625686">Profili duket të jetë në përdorim nga një tjetër proces i Palmium (<ph name="PROCESS_ID" />) në një tjetër kompjuter (<ph name="HOST_NAME" />). Palmium ka kyçur profilin që të mos dëmtohet. Nëse je i sigurt që asnjë proces tjetër nuk po e përdor këtë profil, mund të shkyçësh profilin dhe ta nisësh sërish Palmium.</translation>
+<translation id="4680828127924988555">Anulo instalimin</translation>
+<translation id="4897771579543566410">Disa nga të dhënat e tua të Palmium nuk janë ruajtur ende në "Llogarinë tënde të Google". Provo të presësh për disa minuta para se të dalësh nga ajo. Nëse del tani, këto të dhëna do të fshihen.</translation>
+<translation id="6248586637307962933">Kur je i identifikuar, mund të përdorësh fjalëkalimet dhe më shumë nga "Llogaria jote e Google" në Palmium. <ph name="SHORTCUT" /> mund të ndryshojë cilësimet e shërbimeve të tua të Google.</translation>
+<translation id="4997289944109770229">Dikush është identifikuar më parë në Palmium në këtë kompjuter si <ph name="ACCOUNT_EMAIL_LAST" />. Krijo një përdorues të ri të Palmium për t'i mbajtur të ndara informacionet e tua.</translation>
+<translation id="4724676981607797757">Instalimi dështoi për shkak të një gabimi të protokollit të pambështetur.</translation>
+<translation id="8938444507138936949">Dëshiron ta mbyllësh Palmium gjithsesi?</translation>
+<translation id="1895086907945363627">Sapo është zbatuar një përditësim special i sigurisë për Palmium. Rinise tani dhe do të restaurojmë skedat e tua.</translation>
+<translation id="5053385582857922150">Nuk ke vizituar së fundi. Palmium ka hequr lejen "<ph name="PERMISSION_1" />", "<ph name="PERMISSION_2" />" dhe <ph name="COUNT" /> më shumë.</translation>
+<translation id="5757212851943526685">Merr më shumë nga informacionet e tua të ruajtura në Palmium</translation>
+<translation id="4328015424016809483">Nëse Gemini në Palmium është i hapur, paneli anësor qëndron i hapur kur krijohen skeda të reja</translation>
+<translation id="479167709087336770">Kjo përdor të njëjtin kontrollues drejtshkrimor që përdoret në kërkimin e Google. Teksti që shkruan në shfletues dërgohet te Google. Mund ta ndryshosh këtë sjellje gjithmonë te cilësimet.</translation>
+<translation id="8298245384002091028">Përdor Palmium pa pasur llogari</translation>
+<translation id="8988254613395963981">Rregulli hyrës për Palmium për të lejuar trafikun mDNS.</translation>
+<translation id="8437485778839007030">Nise përsëri për të përditësuar &amp;Palmium</translation>
+<translation id="4918086044614829423">Prano</translation>
+<translation id="4918844574251943176">Imazhi u kopjua</translation>
+<translation id="5833662412264369132">Për të marrë listën tënde të leximit etj. në të gjitha pajisjet e tua, identifikohu në Palmium</translation>
+<translation id="710124261407378233">Palmium është në modalitetin e sfondit.</translation>
+<translation id="6934567985562009988">Kliko për të mbyllur dialogun e identifikimit në Palmium</translation>
+<translation id="4722808109278964469">Me profilet e Palmium, mund t'i ndash të gjitha gjërat e tua të Palmium. Krijo profile për miqtë dhe familjen ose ndaje punën nga argëtimi.</translation>
+<translation id="786305628139259996">Llogaria jote në Palmium</translation>
+<translation id="5088350632679445418">Fillo një bashkëbisedim të ri me "Kërko"</translation>
+<translation id="3969441003959538528">Palmium ka nevojë për leje për të gjurmuar duart e tua</translation>
+<translation id="3875192529481659055">Nuk ke vizituar së fundi. Palmium ka hequr lejen "<ph name="PERMISSION_1" />", "<ph name="PERMISSION_2" />", "<ph name="PERMISSION_3" />".</translation>
+<translation id="958566272473231400">Identifikohu në Palmium</translation>
+<translation id="5174969993834422967">Ti i bllokon zakonisht njoftimet. Për ta lejuar këtë sajt që të të njoftojë, kliko tek ikona e njoftimit në këndin e djathtë të shiritit të vendndodhjes.</translation>
+<translation id="5174983315706567306">Nuk ka hapësirë të mjaftueshme në disk.</translation>
+<translation id="5184662919967270437">Po përditëson pajisjen</translation>
+<translation id="757144376348739809">Llogaria e Palmium kërkon rivërtetim</translation>
+<translation id="5281702434122122863">Dil nga Palmium</translation>
+<translation id="5234764350956374838">Hiq</translation>
+<translation id="5248765037108226189">Mund ta rihapësh "Kërko" në Chrome për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="6587936506145169787">Hape lidhjen në një dritare të fshe&amp;htë të Palmium</translation>
+<translation id="5251599664870628153">Butoni "Paneli anësor i 'Kërko'" në shiritin e veglave ka një ikonë të re. Kliko tek ai për të bërë pyetje ndërkohë që shfleton me panelin anësor të "Kërko".</translation>
+<translation id="5254294706894496832">Mund ta gozhdosh panelin e "Kërko" për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="8697852987467208136">Për të zbatuar ndryshimet, rinis Palmium</translation>
+<translation id="5543923311628719254">Merr aplikacionin e Palmium</translation>
+<translation id="2435044898079596687">Kur shfleton në "Modalitetin 'e fshehtë'", Palmium do të të paralajmërojë para se të ngarkojë një sajt duke përdorur një lidhje të pasigurt</translation>
+<translation id="5151684973545053425">Kërko me Palmium</translation>
+<translation id="6339850892211393282">Palmium Updater Internal Service</translation>
+<translation id="174692767520998286">Përdori ato bashkë me veçoritë e tjera të Gemini në Palmium</translation>
+<translation id="5346389065299425353">Thelloje kërkimin duke shtuar disa skeda, skedarë dhe vegla</translation>
+<translation id="7550917462094337362">Palmium gjeti disa rekomandime për sigurinë për t'u rishikuar nga ti</translation>
+<translation id="9212387038391158351">Profilet e tjera të Palmium</translation>
+<translation id="5368118228313795342">Kodi shtesë: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Për të marrë personalizimin, përfshi Palmium në "Aktivitetin e uebit dhe të aplikacioneve"</translation>
+<translation id="6869286830892088401">Hap kërkimin me Palmium</translation>
+<translation id="7450109793569277856">Mëso se pse Palmium i bllokon disa skedarë</translation>
+<translation id="4957507339522639359">Po përditëson Palmium (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> është identifikuar tashmë. Për ta mbajtur shfletimin tënd të ndarë, identifikohu në Palmium në profilin tënd si <ph name="USER_EMAIL_ADDRESS" />. Do të marrësh gjithashtu shtesat etj. në të gjitha pajisjet e tua.</translation>
+<translation id="473075723386853953">Lejo identifikimin në Palmium</translation>
+<translation id="1860940193181666878">Hiq nga Palmium</translation>
+<translation id="997828403528461908">Zvogëlon performancën, por e bën Palmium më rezistent ndaj sulmeve</translation>
+<translation id="3935983898452616050">Caktoje Palmium si shfletuesin tënd të parazgjedhur</translation>
+<translation id="7677409128428576240">Shfaq kërkimin me Palmium në shiritin e detyrave të Windows dhe aktivizo shkurtoren e tastierës</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium Beta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium rekomandon vendosjen në pauzë të skedës që ngadalëson shfletuesin}other{Palmium rekomandon vendosjen në pauzë të skedave që ngadalësojnë shfletuesin}}</translation>
+<translation id="705624258461821366">Palmium mund të mos funksionojë si duhet sepse nuk mbështetet më në këtë version të Linux</translation>
+<translation id="7399509196779622548">Palmium e bllokoi këtë shkarkim sepse skedari mund të dëmtojë llogaritë e tua personale dhe të rrjeteve sociale</translation>
+<translation id="2362159680446094728">Palmium po përpiqet t'i modifikojë fjalëkalimet. Shkruaj fjalëkalimin tënd të Windows për ta lejuar këtë.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Anulo ndarjen e skedës me "Kërko"}other{Anulo ndarjen e # skedave me "Kërko"}}</translation>
+<translation id="5524890928877629608">këndi lart majtas i zonës së kërkimit: majtas <ph name="LEFT" />%, lart <ph name="TOP" />%</translation>
+<translation id="5933740370146969032">Hap PDF-të në Palmium</translation>
+<translation id="5557035028197464376">"Kërko" në Chrome u gozhdua te shiriti i veglave!</translation>
+<translation id="1045848378452297948">Për arsye sigurie, Palmium e çaktivizon optimizimin e JavaScript kur ti viziton një sajt për herë të parë.
+
+Nëse kjo faqe nuk funksionon siç pritet, provo të lejosh optimizimin.</translation>
+<translation id="1252311418781409204">Shfaq Gemini në Palmium në shiritin e menysë së Mac dhe aktivizo shkurtoren e tastierës</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> është identifikuar tashmë. Për ta mbajtur shfletimin tënd të ndarë, identifikohu në Palmium në profilin tënd si <ph name="USER_EMAIL_ADDRESS" />. Do të marrësh gjithashtu informacionet e tua të ruajtura etj. nga <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Gabim në nisje: ekzekuto instaluesin si përdorues i rregullt, jo si administrator.</translation>
+<translation id="7392265148889706300">Përdor Palmium si parazgjedhje dhe gozhdoje</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Ndaj skedën me "Kërko"}other{Ndaj # skeda me "Kërko"}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Administratori yt kërkon që të nisësh sërish Palmium për të zbatuar këtë përditësim. "Dritarja jote e izoluar" nuk do të rihapet.}other{Administratori yt kërkon që të nisësh sërish Palmium për të zbatuar këtë përditësim. # "Dritaret e tua të izoluara" nuk do të rihapen.}}</translation>
+<translation id="5596627076506792578">Më shumë opsione</translation>
+<translation id="5264296171710514730">Po i humb veçoritë e reja dhe rregullimet e sigurisë. Për të përditësuar Palmium, përdor menaxherin e paketave.</translation>
+<translation id="5608863008645990586">Kalo te Gemini Enterprise që menaxhohet nga <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866">Një <ph name="IMPORTANT_UPDATE" /> është gati. Mund ta nisësh sërish tani ose caktoje Palmium që të përditësohet herën tjetër kur ekrani të mbetet i ndezur dhe i papërdorur për <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Ofrohet një përditësim i Palmium}=1{Ofrohet një përditësim i Palmium}other{Një përditësim i Palmium ofrohet prej # ditësh}}</translation>
+<translation id="6275953940135035004">Fshi gjithmonë të dhënat e sajteve nga pajisja jote kur të mbyllësh Palmium</translation>
+<translation id="4306508601727269448">Rinise Palmium tani</translation>
+<translation id="7238541526204041837">Për të marrë përditësimet e ardhshme të Palmium, do të të duhet Windows 10, versioni 1809 ose një version i mëvonshëm. Ky kompjuter përdor një version më të vjetër të Windows 10.</translation>
+<translation id="5669863904928111203">ChromeOS është i papërditësuar</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Shfaqe Palmium në këtë gjuhë</translation>
+<translation id="569897634095159764">Lidhja me internetin nuk mund të kryhej. Serveri proxy kërkon vërtetim.</translation>
+<translation id="2043740853217512299">Sajtet dhe Palmium mund të përdorin IA-në që ekzekutohet drejtpërdrejt në pajisjen tënde për veçori të tilla si përmbledhjet, korrigjimi, titrat etj. Kjo është e veçantë nga Gemini në Palmium. <ph name="BEGIN_LINK" />Mëso më shumë rreth IA-së në pajisje<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Nga butoni "Paneli i 'Kërko'" në shiritin e veglave, mund të rihapësh panelin e "Kërko" për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="3856838563509735913">Palmium liron memorien nga skedat joaktive. Kjo u jep më shumë burime kompjuterike skedave aktive dhe aplikacioneve të tjera dhe bën që Palmium të jetë i shpejtë. Skedat e tua joaktive bëhen përsëri aktive në mënyrë automatike kur kthehesh tek ato. <ph name="BEGIN_LINK" />Mëso më shumë për "Kursyesin e memories"<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Nëse ke harruar frazën tënde të kalimit apo dëshiron ta ndryshosh këtë cilësim, <ph name="SETTINGS_LINK" /> të dhënat e Palmium në llogarinë tënde</translation>
+<translation id="8663488237959884890">Mbaji fjalëkalimet, faqeshënuesit dhe historikun të sinkronizuar në mënyrë të përsosur në pajisje duke caktuar Palmium si shfletuesin tënd të parazgjedhur.</translation>
+<translation id="5809516625706423866">Lidhja me internetin nuk mund të kryhej. HTTP 401 (E paautorizuar). Kontrollo konfigurimin e proxy-t.</translation>
+<translation id="7944597049356281904">Shpejton sajtet me motorin V8 të Palmium, por e bën Palmium disi më pak rezistent ndaj sulmeve. Ky cilësim është joaktiv.</translation>
+<translation id="4019890053075867702">Për të përdorur dhe ruajtur të dhënat e Palmium te "Llogaria jote e Google", përditëso Palmium</translation>
+<translation id="5824893331272123205">Ky panel nuk mund të ngarkohej. Provo përsëri</translation>
+<translation id="5840880340010374616">Mbyll panelin e "Kërko"</translation>
+<translation id="3852711243735797625">Mirë se vjen në Palmium</translation>
+<translation id="5871205389137001634">Kliko për të dalë nga "Kërkimi nëpërmjet imazheve"</translation>
+<translation id="8643680963487546153">Palmium vuri re se këta artikuj përmbajnë softuer keqdashës:</translation>
+<translation id="7098299033940389725">Palmium kontrollon rregullisht për t'u siguruar që shfletuesi yt ka cilësimet më të sigurta. Do të të informojmë nëse ka nevojë të rishikosh diçka.</translation>
+<translation id="5895138241574237353">Rinis</translation>
+<translation id="7691803537092338912">Gemini Enterprise në Palmium</translation>
+<translation id="2323169954492044898">Për të mundësuar veçori si "Zbulimi i mashtrimeve", Palmium mund të përdorë modele të IA-së që ekzekutohen drejtpërdrejt në pajisjen tënde. Kur ky cilësim është joaktiv, këto veçori mund të mos funksionojnë. <ph name="BEGIN_LINK" />Mëso më shumë rreth IA-së në pajisje<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - identifikimi në rrjet</translation>
+<translation id="5906655207909574370">Pothuajse i përditësuar! Rinise pajisjen për të përfunduar përditësimin.</translation>
+<translation id="5924017743176219022">Po lidhet me internetin...</translation>
+<translation id="5941711191222866238">Minimizo</translation>
+<translation id="7651370407280893439">Personalizo Palmium sipas dëshirës</translation>
+<translation id="6277931832968299466">Mund ta menaxhosh gjithmonë llogarinë tënde në Palmium nga kjo meny.</translation>
+<translation id="5960071705175224773">Cilësimet e tua u ndryshuan nga një aplikacion i panjohur</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Organizata jote e mbyll automatikisht Palmium kur ai nuk përdoret për 1 minutë.}other{Organizata jote e mbyll automatikisht Palmium kur ai nuk përdoret për # minuta.}}</translation>
+<translation id="5990360079535151574">Nga butoni "Detyrat kontekstuale" në shiritin e veglave, mund t'i rihapësh "Detyrat kontekstuale" për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="5996342273201332056">Mund ta gozhdosh panelin anësor të "Kërko" për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="6009821354356307391">Kërko një përgjigje vijuese</translation>
+<translation id="6040143037577758943">Mbyll</translation>
+<translation id="4172029727358238119">Për të mbrojtur të dhënat e tua, lejo që Palmium të heqë lejet nga sajtet që nuk i ke vizituar së fundi. Kjo nuk i ndalon njoftimet.</translation>
+<translation id="4375273321505146083">&amp;Hape në Palmium</translation>
+<translation id="6069027071882229820">Kopjo si imazh</translation>
+<translation id="8693673068248119706"><ph name="EXTENSION_NAME" /> është shtuar te Palmium</translation>
+<translation id="6076631285161795690">Nga butoni "'Kërko' në Chrome" në shiritin e veglave, mund të rihapësh "Kërko" në Chrome për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="6090632163254655665">Rihap panelin anësor të "Kërko"</translation>
+<translation id="7545551634133705370">Personalizo dhe kontrollo Palmium. Ofrohet përditësim.</translation>
+<translation id="1164436487951295754">Aktive • Palmium nuk mund të verifikojë se nga vjen kjo shtesë</translation>
+<translation id="3426052592268723901">Llogaria jote në Palmium</translation>
+<translation id="6114975763361458436">Mbyll "Kërko" në panelin anësor</translation>
+<translation id="2262449475839034873">Lejo që shtesat të shfaqin kërkesat për qasje në shiritin e veglave të Palmium</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> është i rrezikshëm, prandaj Palmium e ka bllokuar.</translation>
+<translation id="4796456269204917087">Palmium do të mbyllet dhe do t'i fshijë të dhënat së shpejti</translation>
+<translation id="4360021047686515788">Këtu mund të kalosh nga një profil i Palmium te një tjetër</translation>
+<translation id="7357257660446028722">Nëse lejon kukit, Palmium mund t'i përdorë ato gjatë ngarkimit paraprak</translation>
+<translation id="6165508094623778733">Mëso më shumë</translation>
+<translation id="4170442367982750000">Pastro të dhënat e Palmium në llogarinë tënde</translation>
+<translation id="599392126206868214">Ky skedar mund të jetë i rrezikshëm<ph name="LINE_BREAK" />Palmium mund ta kontrollojë këtë shkarkim për ty nëse ti jep fjalëkalimin. Informacionet për skedarin dërgohen te "Shfletimi i sigurt i Google", por përmbajtjet dhe fjalëkalimi i skedarit qëndrojnë në pajisjen tënde.</translation>
+<translation id="6182736845697986886">Instalimi dështoi për shkak të një gabimi të brendshëm të serverit të përditësimit.</translation>
+<translation id="5426985200647333671">Sigurohu që të jesh i identifikuar në Palmium në pajisjen tënde <ph name="TARGET_DEVICE_NAME" /> dhe më pas provo ta dërgosh përsëri.</translation>
+<translation id="5021896125801501824">Kërko dhe bëj pyetje nga kudo, edhe nëse Palmium është minimizuar. Lejon që Palmium të ekzekutohet në sfond.</translation>
+<translation id="6210269448287455102">Rihap "Kërko" në panelin anësor</translation>
+<translation id="5148842560021953932">Ky kompjuter e ka tashmë një version më të ri të Palmium. Nëse softueri nuk punon, çinstaloje Palmium dhe provo përsëri.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium do të hapet përsëri tani}=1{Palmium do të hapet përsëri për 1 sekondë}other{Palmium do të hapet përsëri për # sekonda}}</translation>
+<translation id="7128297303619644849">Palmium do të përditësohet kur ekrani yt të mos përdoret</translation>
+<translation id="5964827785551827365">Kontrollon URL-të kundrejt një liste sajtesh të pasigurta të ruajtur në Palmium.</translation>
+<translation id="1856068737357069473">Bëje Palmium, shfletuesin tënd të parazgjedhur</translation>
+<translation id="6248988683584659830">Cilësimet e kërkimit</translation>
+<translation id="3189253672808684335">Palmium i shkarkon dhe i përditëson automatikisht këto modele të IA-së</translation>
+<translation id="6869647767229086056">Dëshiron të dalësh nga Palmium?</translation>
+<translation id="4307506800840801355">Këto skeda po përdorin burime shtesë. Për të përmirësuar performancën tënde, lejo që Palmium t'i bëjë ato joaktive.</translation>
+<translation id="5461251569339895355">Personalizo profilin tënd të Palmium</translation>
+<translation id="8433301445908135191">Emërto profilin tënd të Palmium</translation>
+<translation id="2336777918528015984">Një shtesë kërkon që të identifikohesh në Palmium</translation>
+<translation id="6347784541005925125"><ph name="FILE_NAME" /> mund të jetë i rrezikshëm, prandaj Palmium e ka bllokuar.</translation>
+<translation id="1104191532580568101">Palmium po përdor kamerën tënde.</translation>
+<translation id="3223158023596286565">Një veprim tjetër në Palmium është në vazhdim. Provo përsëri më vonë.</translation>
+<translation id="5255193928036766466">Përfito qasje të lehtë te veçoritë që njeh, që të pëlqejnë dhe që u beson duke caktuar Palmium si shfletuesin tënd të parazgjedhur.</translation>
+<translation id="4040111786670456030">Shkurtorja e Palmium</translation>
+<translation id="3292861845055998933">Palmium e bllokoi këtë shkarkim sepse skedari nuk është shkarkuar zakonisht dhe mund të jetë i rrezikshëm</translation>
+<translation id="4501417169847314923">Je i sigurt që dëshiron ta çinstalosh Palmium?</translation>
+<translation id="6375219077595103062">Shto një shkurtore për te "Menaxheri i fjalëkalimeve"</translation>
+<translation id="9107266137951955898">Për të vazhduar, identifikohu në Palmium si <ph name="EMAIL" />. Kjo siguron që të kesh politikat e organizatës sate.</translation>
+<translation id="2439884965056228673">Logoja e Palmium brenda një ekrani kompjuteri.</translation>
+<translation id="4815198138119043408">Palmium është një shfletues uebi që ekzekuton faqe uebi dhe aplikacione me një shpejtësi jashtëzakonisht të lartë. Është i shpejtë, i qëndrueshëm dhe i lehtë në përdorim. Shfleto në ueb në mënyrë më të sigurt, me mbrojtje të integruar në Palmium kundër mashtrimeve dhe softuerëve keqdashës.</translation>
+<translation id="8350094170552990309">Palmium funksionon më shpejt dhe veçoritë që përdorin JavaScript do të punojnë siç pritet</translation>
+<translation id="6434631832954028336">Rihap panelin e "Kërko"</translation>
+<translation id="6436260184216827876">"Kërkimi nëpërmjet imazheve" nuk ofrohet. Provo përsëri më vonë.</translation>
+<translation id="6436991218539695041">Ikonë e re, e njëjta shkurtore: Kliko për të bërë pyetje ndërkohë që shfleton me "Kërko" në Chrome.</translation>
+<translation id="6442900851116057561">Rinis ChromiumOS</translation>
+<translation id="999136507359686556">Palmium ngarkon paraprakisht edhe faqe të tjera që mund t'i vizitosh që ato të ngarkohen më shpejt kur t'i vizitosh.</translation>
+<translation id="1096906674970488582">Shkarko Palmium në telefon për të monitoruar çmimet dhe për të marrë sinjalizime kur ka rënie çmimi në ndonjë sajt</translation>
+<translation id="4884043838149206873">Joaktive • Palmium nuk mund të verifikojë se nga vjen kjo shtesë</translation>
+<translation id="5804611920841974363">Mirë se vjen në profilet e Palmium</translation>
+<translation id="8311636502080627437">Herën tjetër që të hapësh Palmium në <ph name="DEVICE_TYPE" />, do të shikosh një kërkesë për të përdorur grupet e skedave.</translation>
+<translation id="5283866842436025690">Hiqe llogarinë nga Palmium</translation>
+<translation id="6475125381371849386">Fillo një bashkëbisedim të ri me "Kërko"</translation>
+<translation id="6685272175842769866">Gjithashtu kontrollon se cila faqe shfaqet kur fillon Palmium</translation>
+<translation id="6738012355078948648">Çinstaloje Palmium</translation>
+<translation id="7046644336157404926">Shkurtoret janë hapur në Palmium</translation>
+<translation id="6534946732446042463">Mund ta rihapësh panelin anësor të "Kërko" për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="2342325774552117926">Organizata jote e mbyll Palmium kur ai nuk përdoret për <ph name="TIMEOUT_DURATION" />. Të dhënat e shfletimit u fshinë. Kjo mund të përfshijë historikun, plotësimin automatik dhe shkarkimet.</translation>
+<translation id="6556755379298048869">Kërko me një shkurtore tastiere.</translation>
+<translation id="4246132858597079796">Mëso më shumë se <ph name="BEGIN_LINK" />si Palmium i mban private të dhënat e tua<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Ndryshimet në këtë cilësim do të zbatohen pasi Palmium të riniset.</translation>
+<translation id="3644830890733282605">Menaxho shtesat e tua duke klikuar te "Shtesat" në menynë kryesore të Palmium.</translation>
+<translation id="7072553514713704499">Mund ta ndërrosh për të parë fjalëkalimet nga një profil tjetër i Palmium</translation>
+<translation id="6152883885608030170">Për të korrigjuar gabimet drejtshkrimore, Palmium e dërgon te Google tekstin që ti shkruan në fushat e tekstit</translation>
+<translation id="2970920454314043018">Shko te "Cilësimet e njoftimeve" të Palmium</translation>
+<translation id="6600016381025017075">Kërko për çdo gjë në këtë faqe</translation>
+<translation id="2918186562541064499">Ndryshimet e tua do të hyjnë në fuqi herën tjetër kur të rinisësh Palmium.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Ndaj skedën me "Kërko"}other{Ndaj # skeda me "Kërko"}}</translation>
+<translation id="564746517175975729">Herën tjetër që do të hapësh Palmium në <ph name="DEVICE_TYPE" />, do të shikosh një kërkesë për të marrë veçoritë më të mira të sigurisë të Palmium.</translation>
+<translation id="2136789135984234672">Palmium tani niset kur niset Windows që të mund të fillosh të shfletosh menjëherë. Mund ta çaktivizosh këtë te cilësimet.</translation>
+<translation id="6644846457769259194">Po përditëson pajisjen (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium ka nevojë për lejen e kamerës për të krijuar një hartë 3D të ambientit tënd rrethues</translation>
+<translation id="2675031341604170225">Nëse i ruan faqeshënuesit e tu vetëm në "Llogarinë tënde të Google", mund t'i monitorosh çmimet e produkteve në Palmium dhe të marrësh njoftime kur të ulet çmimi</translation>
+<translation id="6676384891291319759">Qasu në internet</translation>
+<translation id="3264020891225803735">Hiq të dhënat e këtij aplikacioni nga Palmium</translation>
+<translation id="5461911209461389707">Palmium ka nevojë për lejen e mikrofonit për këtë sajt</translation>
+<translation id="6712881677154121168">Gabim shkarkimi: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Profili yt nuk mund të përdoret sepse është nga një version më i ri i Palmium.
+
+Disa funksione mund të mos ofrohen. Specifiko një direktori tjetër profili ose përdor një version më të ri të Palmium.</translation>
+<translation id="5975433119549248358">Për të marrë personalizimin dhe veçoritë e tjera, përfshi Palmium në "Aktivitetin e uebit dhe të aplikacioneve" dhe në shërbimet e lidhura të Google</translation>
+<translation id="1180857353545743870">Palmium është i instaluar tashmë për të gjithë përdoruesit në kompjuterin tënd.</translation>
+<translation id="6737759643107005803">Kalo përsëri te Gemini që nuk menaxhohet nga <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">Për të marrë fjalëkalimet, faqeshënuesit etj. në të gjitha pajisjet e tua, identifikohu në Palmium. Ky faqeshënues do të ruhet në "Llogarinë tënde të Google" pasi të identifikohesh.</translation>
+<translation id="674891594898436429">Hiq kërkimin aktiv në këtë skedë</translation>
+<translation id="8114651479569997652">Shpejton sajtet me motorin V8 të Palmium, por e bën Palmium disi më pak rezistent ndaj sulmeve. Ky cilësim është aktiv.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Disa nga të dhënat e tua të Palmium nuk janë ruajtur ende në "Llogarinë tënde të Google". Provo të presësh për disa minuta para se të dalësh nga ajo. Nëse del tani, këto të dhëna (1 artikull) do të fshihen.}other{Disa nga të dhënat e tua të Palmium nuk janë ruajtur ende në "Llogarinë tënde të Google". Provo të presësh për disa minuta para se të dalësh nga ajo. Nëse del tani, këto të dhëna ({count} artikuj) do të fshihen.}}</translation>
+<translation id="6804256634866838775">Hiq kërkimin aktiv</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Anëtarësim.</translation>
+<translation id="6831043979455480757">Përkthe</translation>
+<translation id="684888714667046800">Lidhja me internetin nuk mund të kryhej. Nëse përdor një mur mbrojtës, sigurohu që <ph name="PRODUCT_EXE_NAME" /> të jetë në listën e lejimeve.</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Shtyp tastin Tab për të vazhduar</translation>
+<translation id="6862030660799253820">Kërkoje këtë imazh me "Kërkimin e imazheve"</translation>
+<translation id="6869568587896659271">Qasje e lehtë në uebsajtet poshtë shiritit të adresave</translation>
+<translation id="1946907811751136785">Palmium vuri re se "<ph name="EXTENSION_NAME" />" përmban softuer keqdashës</translation>
+<translation id="6877155553248388166">këndi poshtë djathtas i zonës së kërkimit: djathtas <ph name="RIGHT" />%, poshtë <ph name="BOTTOM" />%</translation>
+<translation id="6896758677409633944">Kopjo</translation>
+<translation id="6898028264630240901">Mund t'i gozhdosh "Detyrat kontekstuale" për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="9102322220158797274">Cakto Palmium si shfletuesin tënd të parazgjedhur dhe gozhdoje te shiriti i detyrave</translation>
+<translation id="5608135499596741793">&amp;Menaxho profilet e Palmium</translation>
+<translation id="1457881726409764318">Ky veprim:
+          <ph name="LINE_BREAKS" />
+            • Do të rivendosë faqen e parë, faqen e skedës së re, motorin e kërkimit dhe skedat e gozhduara
+            <ph name="LINE_BREAK" />
+            • Do të çaktivizojë shtesat
+            <ph name="LINE_BREAK" />
+            • Do të fshijë kukit dhe të dhënat e tjera të përkohshme të sajtit
+            <ph name="LINE_BREAK" />
+            • Do të rivendosë shkurtoret e Palmium
+            <ph name="LINE_BREAKS" />
+            Faqeshënuesit, historiku dhe fjalëkalimet e ruajtura nuk do të preken.</translation>
+<translation id="6399091052567910179">Ke arritur kufirin e Palmium prej <ph name="BOOKMARK_LIMIT" /> faqeshënuesish, prandaj disa nga faqeshënuesit e tu nuk janë ruajtur ende në "Llogarinë tënde të Google".
+
+Faqeshënuesit e rinj nuk mund të ruhen në llogarinë tënde derisa të fshish disa. Nëse del tani, faqeshënuesit e paruajtur do të fshihen.</translation>
+<translation id="3936186492393401632">Hape lidhjen në një dritare të fshe&amp;htë të Palmium</translation>
+<translation id="6965382102122355670">Në rregull</translation>
+<translation id="3038140799900171787">Fut frazën e kalimit për të përdorur dhe ruajtur të dhënat e Palmium në llogarinë tënde <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="7011190694940573312">Instalimi dështoi sepse ky version i sistemit operativ nuk mbështetet.</translation>
+<translation id="7024536598735240744">Gabim shpaketimi: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{"Mbrojtja e përparuar" kërkon që të nisësh sërish Palmium për të zbatuar një përditësim. "Dritarja jote e izoluar" nuk do të rihapet.}other{"Mbrojtja e përparuar" kërkon që të nisësh sërish Palmium për të zbatuar një përditësim. # "Dritaret e tua të izoluara" nuk do të rihapen.}}</translation>
+<translation id="286544598618473130">Bëje Palmium tëndin</translation>
+<translation id="7047386856539490735">A janë të dobishme këto rezultate?</translation>
+<translation id="7056949952597412593">Nga butoni "'Kërko' në panelin anësor" në shiritin e veglave, mund të rihapësh "Kërko" në panelin anësor për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="2406823738168803522">Përditëso Palmium</translation>
+<translation id="9215841637163999238">Nëse një imazh nuk ka një përshkrim të dobishëm, Palmium do të përpiqet të të japë një përshkrim. Për të krijuar përshkrime, imazhet dërgohen te Google.</translation>
+<translation id="7141270731789036260">Personalizo Chrome for Testing</translation>
+<translation id="5986153100782225340">Mund të përdorësh Palmium sa herë që klikon te lidhjet në mesazhe, dokumente dhe aplikacione të tjera</translation>
+<translation id="7230944915342005178">Hiq <ph name="EXTENSION_NAME" /> nga Palmium</translation>
+<translation id="3495782167951821428">Organizata jote i fshin të dhënat e Palmium kur ato nuk përdoren për <ph name="TIMEOUT_DURATION" />. Kjo mund të përfshijë historikun, plotësimin automatik dhe shkarkimet.</translation>
+<translation id="2527605795710606511">Palmium ka nevojë për lejen e kamerës për këtë sajt</translation>
+<translation id="734193633904114621">Palmium nuk mund të hapej. Provo përsëri.</translation>
+<translation id="6147147319904114789">Pyet për çdo gjë, pikërisht aty ku je, me Gemini në Palmium</translation>
+<translation id="8942857356951103327">Mbaje Palmium në "Stacion" për ta hapur atë me shpejtësi në çdo kohë</translation>
+<translation id="6605188800836262628">Përdor Palmium sa herë që klikon te lidhjet në mesazhe, dokumente dhe aplikacione të tjera</translation>
+<translation id="7216228761061470870">Kur përdor "Kërkimin e imazheve" në desktop, titulli i faqes, URL-ja dhe përmbajtja, duke përfshirë skedarët PDF, dërgohen te serveri</translation>
+<translation id="3417088917117379270">Menaxheri i detyrave - Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> është identifikuar tashmë. Për ta mbajtur shfletimin tënd të ndarë, identifikohu në Palmium në profilin tënd si <ph name="USER_EMAIL_ADDRESS" />. Do të marrësh gjithashtu informacionet e ruajtura etj. në të gjitha pajisjet e tua.</translation>
+<translation id="2190205855137977443">Fillo të shfletosh menjëherë: Palmium tani mund të niset kur të niset Windows.</translation>
+<translation id="7274695763216404502">U gozhdua! Përdor përsëri "Kërkimin nëpërmjet imazheve" nga shiriti i veglave</translation>
+<translation id="7288567540154601580">Skedat dhe shtesat</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium rekomandon që ta heqësh atë}other{Palmium rekomandon që t'i heqësh ato}}</translation>
+<translation id="1655492945336029856">Për të ndarë audion e sistemit, hap "Cilësimet e sistemit" dhe lejo "Vetëm regjistrimin e audios së sistemit" për Palmium. Më pas do të të duhet të rinisësh Palmium.</translation>
+<translation id="7299899569525778554">Kërko nga desktopi</translation>
+<translation id="7747338438560604638">Po përditëson Palmium</translation>
+<translation id="6506095677350297935">Skedari i preferencave është i dëmtuar ose i pavlefshëm.
+
+Palmium nuk është në gjendje të rikuperojë cilësimet e tua.</translation>
+<translation id="7324051657739063017">Mund t'i rihapësh "Detyrat kontekstuale" për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="8869199280922037906">Vetëm dikush me frazën tënde të kalimit mund të lexojë të dhënat e tua të enkriptuara. Fraza e kalimit nuk dërgohet apo ruhet nga Google. Nëse e harron frazën tënde të kalimit apo dëshiron ta ndryshosh këtë cilësim, do të të duhet të <ph name="BEGIN_LINK" />fshish të dhënat e Palmium në llogarinë tënde<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Administratori i sistemit ka konfiguruar Palmium që të hapë <ph name="ALTERNATIVE_BROWSER_NAME" /> për t'u qasur te <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">Diçka shkoi keq</translation>
+<translation id="9036028031492470677">Për të marrë përditësimet e ardhshme të Palmium, do të të duhet macOS 13 ose një version i mëvonshëm. Ky kompjuter përdor macOS 12.</translation>
+<translation id="7845859396844826566">Nuk ke vizituar së fundi. Palmium ka hequr lejen "<ph name="PERMISSION_1" />", "<ph name="PERMISSION_2" />".</translation>
+<translation id="73786666777299047">Hap "Dyqanin e uebit të Chrome"</translation>
+<translation id="6885886824944526229">Shfaq Gemini në Palmium në tabakanë e sistemit</translation>
+<translation id="7401687852903179959">Kërkoje këtë video me "Kërkimin e imazheve"</translation>
+<translation id="11844896663604401">Palmium është tani shfletuesi yt i parazgjedhur</translation>
+<translation id="4462051100596722389">Vazhdo aty ku e ke lënë: Palmium i restauron skedat e tua sa herë që e rinis. Për ta çaktivizuar këtë, shko te</translation>
+<translation id="5001708458823944412">Importo fjalëkalimet në Palmium</translation>
+<translation id="1656708950845133734">1. Kliko <ph name="BUTTON_LABEL" /> më poshtë Kliko <ph name="BUTTON_2" /> te cilësimet e Windows Kliko <ph name="BUTTON_3" /> në njoftimin e Windows për të gozhduar Palmium te shiriti i detyrave për qasje të shpejtë</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium Dev</translation>
+<translation id="7450541714075000668">Teksti u kopjua</translation>
+<translation id="1147541248444547710">Për të përdorur mikrofonin, jepi Palmium qasje te <ph name="BEGIN_LINK" />cilësimet e sistemit<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Për të marrë përditësimet e ardhshme të Palmium, do të të duhet Windows 10 ose një version i mëvonshëm. Ky kompjuter përdor Windows 7.</translation>
+<translation id="9047554974848937088">Të niset sërish Palmium?</translation>
+<translation id="8031652644903219045">Nuk mund të instalohet i njëjti version i Palmium që po ekzekutohet aktualisht. Mbylle Palmium dhe provo përsëri.</translation>
+<translation id="941953408202738693">Sajtet ndoshta do të punojnë siç pritet. Do të dalësh nga shumica e sajteve kur të mbyllësh të gjitha dritaret e Palmium, përveçse nga "Llogaria jote e Google" nëse je i identifikuar në Palmium.</translation>
+<translation id="7527373353833064142">Mund të rihapësh panelin e "Kërko" për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium do të hapet përsëri për 1 minutë}other{Palmium do të hapet përsëri për # minuta}}</translation>
+<translation id="8150098122755216466">Për të mbrojtur të dhënat e tua, lejo që Palmium të heqë lejet nga sajtet që nuk i ke vizituar së fundi.</translation>
+<translation id="7582826101081069259">Rihap "Kërko" në Chrome</translation>
+<translation id="6882688304003395967">Nis Palmium automatikisht për të filluar të shfletosh menjëherë.</translation>
+<translation id="7583399374488819119">Instaluesi i <ph name="COMPANY_NAME" /></translation>
+<translation id="7583487342282700781">Ikonë e re, e njëjta shkurtore: Kliko për të bërë pyetje ndërkohë që shfleton me panelin anësor të "Kërko".</translation>
+<translation id="7603292664535326725">Me sukses! Tani mund të bësh me lehtësi pyetje ndërkohë që shfleton me panelin anësor të "Kërko"</translation>
+<translation id="6124704637939804381">Palmium po përdor kamerën dhe mikrofonin tënd.</translation>
+<translation id="4321504047429774438">Tani ke më shumë veçori të disponueshme në Palmium</translation>
+<translation id="7624307931717240213">Ne i përdorim informacionet për ta përmirësuar këtë shërbim. Shiko "Politikën e privatësisë" dhe "Kushtet e shërbimit".</translation>
+<translation id="7649070708921625228">Ndihma</translation>
+<translation id="6395761762418797020">Merr aplikacionin e Palmium</translation>
+<translation id="7658239707568436148">Anulo</translation>
+<translation id="325855049525176834">Palmium nuk është shfletuesi i parazgjedhur</translation>
+<translation id="7092883459014437785">Sinkronizo dhe personalizo Palmium nëpër pajisjet e tua</translation>
+<translation id="6450215060345577738">Përditësimi i Palmium</translation>
+<translation id="4530258745022841229">Puna jote e sigurt në Palmium</translation>
+<translation id="7716950018788545737">Detyrat u përfunduan.</translation>
+<translation id="77283119132245232">Ofron shërbime të gjurmimit të sistemit për <ph name="BROWSER_NAME" />. Nëse ky shërbim është i çaktivizuar, gjurmët e performancës të krijuara nga shfletuesi nuk do të përfshijnë ngjarjet e të gjithë sistemit, si p.sh. ngjarjet e ndryshimit të kontekstit dhe të nënprocesit të gatshëm.</translation>
+<translation id="6710277899425955001">Kjo do të fshijë të dhënat e shfletimit nga kjo pajisje. Për t'i marrë më vonë të dhënat, identifikohu te Palmium si <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Instaluesi nuk mund të krijonte një direktori të përkohshme. Kontrollo për hapësirë të lirë në disk dhe për lejen për të instaluar softuerin.</translation>
+<translation id="6006818591831122987">Rivendos shfletuesin e parazgjedhur të Palmium</translation>
+<translation id="5100326468841712286">Për të siguruar punën tënde në Palmium, organizata jote do të mund të shikojë ose të menaxhojë informacione të caktuara kur të jesh identifikuar në Palmium.</translation>
+<translation id="2508707910604173603">Cakto Palmium si parazgjedhje dhe gozhdoje te shiriti i detyrave</translation>
+<translation id="5388421040624610363">Bëje Palmium më të shpejtë</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">Bëj që personat që kanë qasje në trafikun tënd të internetit ta kenë më të vështirë të shikojnë sajtet që viziton ti. Palmium përdor një lidhje të sigurt për të kërkuar për adresën IP të një sajt në sistemin e emrave të domeneve (DNS).</translation>
+<translation id="7810005234485217901">Mund të gozhdosh "Kërkimin nëpërmjet imazheve" për qasje të lehtë</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Ofrohet një përditësim i ri për Palmium dhe do të zbatohet sapo ta nisësh sërish. Është hapur një "Dritare e izoluar" ose "E fshehtë". Ajo nuk do të rihapet pasi ta nisësh sërish.}other{Ofrohet një përditësim i ri për Palmium dhe do të zbatohet sapo ta nisësh sërish. Janë hapur # "Dritare të izoluara" dhe "Të fshehta" nëpër profile. Ato nuk do të rihapen pasi ta nisësh sërish.}}</translation>
+<translation id="306615031947363982">Zgjidh se çfarë do të ndash me Palmium</translation>
+<translation id="6763536503146961867">Një profil i Palmium me këtë llogari ekziston tashmë në këtë pajisje</translation>
+<translation id="7845233973568007926">Faleminderit që e instalove. Duhet të rinisësh kompjuterin përpara se të përdorësh <ph name="BUNDLE_NAME" />.</translation>
+<translation id="5177003232695934371">Motori i kërkimit u ndryshua nga jashtë Palmium. Për të të mbrojtur, Palmium e rivendosi atë në parazgjedhjen e tij origjinale. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Personalizo Palmium për t'i dhënë një pamje të re</translation>
+<translation id="4485096745123412951">Kur shkruan në shiritin e adresës ose në kutinë e kërkimit, Palmium i dërgon ato që shkruan te motori i parazgjedhur i kërkimit për të marrë sugjerime më të mira. Kjo është joaktive në modalitetin "e fshehtë".</translation>
+<translation id="9113305324930002859">Palmium nuk mund të përditësohej me versionin më të fundit, kështu që të mungojnë rregullimet e sigurisë dhe funksionet e reja.</translation>
+<translation id="7080496186229737402">Nëse ke harruar frazën tënde të kalimit apo dëshiron ta ndryshosh këtë cilësim, <ph name="BEGIN_LINK" />fshi të dhënat e Palmium në llogarinë tënde<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">Hap me shpejtësi Gemini në Palmium sa herë që të nevojitet</translation>
+<translation id="8987148478038659602">Palmium i përmirëson lidhjet e pasigurta automatikisht në HTTPS kur është e mundur</translation>
+<translation id="3524904970962670834">Je i identifikuar në Palmium si <ph name="USER_EMAIL_ADDRESS" />. Përdor të njëjtën llogari për t'u identifikuar sërish.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> është identifikuar tashmë. Për ta mbajtur shfletimin tënd të ndarë, identifikohu në Palmium në profilin tënd si <ph name="USER_EMAIL_ADDRESS" />. Do të marrësh gjithashtu faqeshënuesit etj. në të gjitha pajisjet e tua.</translation>
+<translation id="7947655529129620297">Mund ta gozhdosh "Kërko" në panelin anësor për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="3385743281462714709">Ky është instalim dytësor i Palmium dhe nuk mund të bëhet shfletuesi yt i parazgjedhur.</translation>
+<translation id="6424896781661393954">Shtesat, aplikacionet dhe temat nga burime të panjohura mund ta dëmtojnë pajisjen tënde. Palmium rekomandon që t'i instalosh ato vetëm nga<ph name="IDS_EXTENSION_WEB_STORE_TITLE" /></translation>
+<translation id="8004582292198964060">Shfletuesi</translation>
+<translation id="8008233848513969696">Mbyll panelin anësor të "Kërko"</translation>
+<translation id="4060785981053476752">Pasi Palmium të ketë qasje, uebsajtet do të jenë në gjendje të kërkojnë prej teje qasje.</translation>
+<translation id="8014387184082426885">Me sukses! Tani mund të bësh me lehtësi pyetje ndërkohë që shfleton me panelin e "Kërko"</translation>
+<translation id="8194972480256291557">Gozhdo Palmium te shiriti i veglave për të shkuar tek ai me shpejtësi në çdo kohë</translation>
+<translation id="80471789339884597">Faleminderit që e instalove. Duhet të rinisësh të gjithë shfletuesit e tu përpara se të përdorësh <ph name="BUNDLE_NAME" />.</translation>
+<translation id="8054112667659782652">Shfaq gjithmonë shkurtoren e "Kërkimit nëpërmjet imazheve"</translation>
+<translation id="6450005762681017061">Çaktivizo ekzekutimin e Palmium në sfond për aplikacionet</translation>
+<translation id="80790299200510644">Kërkimi nëpërmjet imazheve</translation>
+<translation id="8086881907087796310">Instalimi dështoi sepse kompjuteri yt nuk i përmbush kërkesat minimale për harduerin.</translation>
+<translation id="8095439028686936591">ChromeOS është i përditësuar</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome for Testing</translation>
+<translation id="33502160916260248">Palmium ka nevojë për lejen e vendndodhjes për të këtë sajt</translation>
+<translation id="3884066561243940133">Herën tjetër që të hapësh Palmium në <ph name="DEVICE_TYPE" />, do të shikosh një kërkesë për të aktivizuar sinjalizimet për monitorimin e çmimeve.</translation>
+<translation id="8118331347066725040">Dërgo komente për kërkimin me "Lenten"</translation>
+<translation id="5497210688611368026">Personalizo Palmium sipas dëshirës</translation>
+<translation id="813913629614996137">Po fillon...</translation>
+<translation id="8158143604667288086">Mund ta gozhdosh "Kërko" në Chrome për të bërë pyetje ndërkohë që shfleton</translation>
+<translation id="2094668033289052069">Hap Gemini në Palmium me një shkurtore të tastierës.</translation>
+<translation id="8632911735094327442">"Kushtet shtesë të shërbimit" të Palmium</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Administratori yt kërkon që të nisësh sërish Palmium për të zbatuar këtë përditësim. Është hapur një "Dritare e izoluar" ose "E fshehtë". Ajo nuk do të rihapet pasi ta nisësh sërish.}other{Administratori yt kërkon që të nisësh sërish Palmium për të zbatuar këtë përditësim. Janë hapur # "Dritare të izoluara" dhe "Të fshehta" nëpër profile. Ato nuk do të rihapen pasi ta nisësh sërish.}}</translation>
+<translation id="4658474365904969853">Ky skedar është i rrezikshëm, prandaj Palmium e ka bllokuar.</translation>
+<translation id="8177472873527554730">Nuk mund të gjenden përmbajtjet në faqe</translation>
+<translation id="5484505586165211562">Fut frazën e kalimit për të përdorur dhe ruajtur të dhënat e Palmium në llogarinë tënde <ph name="USER_EMAIL" /></translation>
+<translation id="820759916613250543">Kërkoje këtë imazh me "Kërkimin e imazheve"</translation>
+<translation id="8221491193165283816">Ti i bllokon zakonisht njoftimet. Për ta lejuar këtë sajt që të të njoftojë, kliko këtu.</translation>
+<translation id="4063013401578121302">Për të përdorur kamerën, jepi Palmium qasje te <ph name="BEGIN_LINK" />cilësimet e sistemit<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">Palmium nuk mund të verifikojë se nga vjen kjo shtesë dhe ajo mund të jetë e pasigurt. Hiqe atë nga Palmium që të mos arrijë të shikojë dhe të ndryshojë më të dhënat e tua në sajtin që viziton ti, duke përfshirë informacionet personale.</translation>
+<translation id="9116008463278067715">Nëse një imazh nuk ka një përshkrim të dobishëm, Palmium do të përpiqet të të japë një përshkrim. Për të krijuar përshkrime, imazhet dërgohen te Google. Këtë mund ta çaktivizosh te cilësimet në çdo moment.</translation>
+<translation id="2634281200242673564">Do të identifikohesh në Palmium në një profil të ri?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> është identifikuar tashmë. Për ta mbajtur shfletimin tënd të ndarë, identifikohu në Palmium në profilin tënd si <ph name="USER_EMAIL_ADDRESS" />. Do të marrësh gjithashtu fjalëkalimet e tua etj. nga <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Shfaq Gemini në Palmium në tabakanë e sistemit dhe aktivizo shkurtoren e tastierës</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Palmium të paralajmëron<ph name="END_LINK" /> për sajtet dhe shkarkimet e pasigurta</translation>
+<translation id="6080118495041811514">Nuk ke vizituar së fundi. Palmium ka hequr lejen "<ph name="PERMISSION" />".</translation>
+<translation id="8583495636962581606">Bli, përkthe dhe identifiko ato që shikon me kamerën tënde në aplikacionin e Palmium për iOS</translation>
+<translation id="7832982059260682929">Kodi QR për t'u identifikuar në Palmium si <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Gabim në nisje: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Organizata jote e mbyll Palmium kur ai nuk përdoret për <ph name="TIMEOUT_DURATION" />.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> ka përdorur më parë Palmium</translation>
+<translation id="4276863832506443737">Aktivizo "Aftësitë" në Palmium</translation>
+<translation id="6888006510771994722">Përditëso Palmium për të vazhduar të përdorësh të dhënat e Palmium në "Llogarinë tënde të Google" <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="3672229950015641955">Për të marrë përditësimet e ardhshme të Palmium, do të të duhet Windows 10 ose një version i mëvonshëm. Ky kompjuter përdor Windows 8.</translation>
+<translation id="8362914115861174987">Përkthe në</translation>
+<translation id="8370517070665726704">Të drejtat e autorit <ph name="YEAR" /> Google LLC. Të gjitha të drejtat e rezervuara.</translation>
+<translation id="8321143991757396514">Për të marrë fjalëkalimet etj. në të gjitha pajisjet e tua, identifikohu në Palmium. Ky fjalëkalim do të ruhet në "Llogarinë tënde të Google" pasi të identifikohesh.</translation>
+<translation id="6808783695842417224">Më pas do të të duhet të rinisësh Palmium.</translation>
+<translation id="4323483622495858135">Palmium rekomandon që ta heqësh atë. <ph name="BEGIN_LINK" />Mëso më shumë rreth shtesave të mbështetura<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">Publikimi i kësaj shtese është anuluar nga zhvilluesi i saj dhe ajo mund të mos jetë e sigurt. Hiqe atë nga Palmium që të mos arrijë të shikojë dhe të ndryshojë më të dhënat e tua në sajtin që viziton ti, duke përfshirë informacionet e tua personale.</translation>
+<translation id="7630231338255126729">Palmium duhet të verifikojë që je ti përpara se të mund të ruhen disa të dhëna në "Llogarinë tënde të Google" dhe të përdoren në të gjitha pajisjet e tua. Nëse del tani, këto të dhëna do të fshihen.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Hap përsëri Palmium brenda një dite}other{Hap përsëri Palmium brenda # ditësh}}</translation>
+<translation id="8438543370129609977">Kur përdor "Kërkimin nëpërmjet imazheve", titulli i faqes, URL-ja dhe përmbajtja, duke përfshirë skedarët PDF, dërgohen te serveri. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Mëso më shumë rreth kërkimit me "Kërkimin e imazheve" në Palmium</translation>
+<translation id="5516617604849689653">Arkivi i instaluesit është i dëmtuar ose i pavlefshëm. Shkarkoje Palmium përsëri.</translation>
+<translation id="3386233691435729932">Për të përdorur dhe për të ruajtur të dhënat e Palmium në "Llogarinë tënde të Google", verifiko që je ti</translation>
+<translation id="3435896282098175010">Shfaq kërkesat për t'u identifikuar në Palmium</translation>
+<translation id="8453092983182409025">Palmium nuk është i përditësuar</translation>
+<translation id="8444773607735186206">Faleminderit që zgjodhe Palmium si shfletuesin tënd të parazgjedhur!</translation>
+<translation id="796271389415847698">Palmium mund t'i kontrollojë fjalëkalimet e tua kur ti i ruan ato</translation>
+<translation id="8525579356836940628">Instalimi ndaloi</translation>
+<translation id="8555465886620020932">Gabim shërbimi: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Disa veçori dhe shtesa të Palmium vijnë me shkurtore. Mund të zgjedhësh që t'i aktivizosh përsëri.</translation>
+<translation id="8556420416730706394">Mund të gozhdosh "Kërkimin nëpërmjet imazheve" për qasje të lehtë; kliko te butoni "Gozhdo" në krye të panelit anësor</translation>
+<translation id="856656450041460113">Kërko në listën e gjuhëve</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Anulo ndarjen e skedës me "Kërko"}other{Anulo ndarjen e # skedave me "Kërko"}}</translation>
+<translation id="7226244058000744270">Disa organizata menaxhojnë Palmium</translation>
+<translation id="4504998224608851642">Të drejtat e autorit <ph name="YEAR" /> Autorët e Palmium. Të gjitha të drejtat të rezervuara.</translation>
+<translation id="3463340428823828233">Po hapet Palmium...</translation>
+<translation id="8624541899164515475">Cilësimet, hapet në një skedë të re.</translation>
+<translation id="8647316383949836607">Me sukses! Tani mund të bësh me lehtësi pyetje ndërkohë që shfleton me "Kërko" në panelin anësor</translation>
+<translation id="8648201657708811153">Google Chrome for Testing nuk mund të bëhet shfletuesi yt i parazgjedhur.</translation>
+<translation id="9187461114829553968">Kërko me Palmium nga kudo</translation>
+<translation id="6651461791506678925">Kontrollon po ashtu se cila faqe shfaqet kur nis Palmium ose kur kërkon nga Omnibox.</translation>
+<translation id="8111170194247160453">Për ta dërguar këtë skedë te një pajisje tjetër, identifikohu në Palmium në të</translation>
+<translation id="8712637175834984815">E kuptova</translation>
+<translation id="3522691147191055069">Do të identifikohesh në Palmium?</translation>
+<translation id="8747073452963259673">këndi poshtë majtas i zonës së kërkimit: majtas <ph name="LEFT" />%, poshtë <ph name="BOTTOM" />%</translation>
+<translation id="878572486461146056">Gabim gjatë instalimit: Administratori i rrjetit ka zbatuar një politikë grupi që parandalon instalimin: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Më kujto më vonë</translation>
+<translation id="140326903541506178">Ndaje këtë dokument me Gemini në Palmium për të marrë një përmbledhje të shpejtë dhe për të bërë pyetje vijuese</translation>
+<translation id="2315160957161499899">Do të identifikohesh në Palmium?</translation>
+<translation id="8826492472752484139">Kliko te “Menaxheri i fjalëkalimeve”</translation>
+<translation id="6110922425759985730">Kjo gjuhë përdoret për të shfaqur menytë, cilësimet, sinjalizimet dhe tekste të tjera në Palmium</translation>
+<translation id="8862326446509486874">Nuk ke të drejtat e duhura për instalimin në nivel sistemi. Provo ta ekzekutosh përsëri instaluesin si "Administrator".</translation>
+<translation id="459697287046455122">Shto profilin e Palmium</translation>
+<translation id="8877356488331771056">Organizata jote kërkon që të identifikohesh në Palmium</translation>
+<translation id="1260155842005522312">Palmium kërkon Windows 10, versioni 1809 ose një version më të lartë.</translation>
+<translation id="3062316551843994384">Palmium po përpiqet të shfaqë fjalëkalime. Shkruaj fjalëkalimin tënd të Windows për ta lejuar këtë.</translation>
+<translation id="8910309838319708610">Me sukses! Tani mund të bësh me lehtësi pyetje ndërkohë që shfleton me "Modalitetin e IA-së" të "Kërko"</translation>
+<translation id="7305798420253638380">Palmium nuk është më shfletuesi yt i parazgjedhur. Të bëhet Palmium shfletuesi yt i parazgjedhur?</translation>
+<translation id="1160803317511087087">Merr veçoritë më të mira të sigurisë të Palmium kur je në lëvizje me Palmium</translation>
+<translation id="6538232599498082671">Palmium nuk mund të përditësohet</translation>
+<translation id="8944232836376404813">Ky veprim:
+          <ph name="LINE_BREAKS" />
+            • Do të rivendosë faqen e parë, faqen e skedës së re, motorin e kërkimit dhe skedat e gozhduara
+            <ph name="LINE_BREAK" />
+            • Do të çaktivizojë shtesat
+            <ph name="LINE_BREAK" />
+            • Do të fshijë kukit dhe të dhënat e tjera të përkohshme të sajtit
+            <ph name="LINE_BREAKS" />
+            Faqeshënuesit, historiku dhe fjalëkalimet e ruajtura nuk do të preken.</translation>
+<translation id="5860722776805881787">Shfaq shkurtoret e sajteve të Palmium</translation>
+<translation id="7758321269794959630">Logoja e Palmium Enterprise</translation>
+<translation id="8131576766982600760">Palmium nuk mund të niset sepse ka ndodhur një gabim gjatë hapjes së profilit tënd. Provo të rinisësh Palmium.</translation>
+<translation id="1972660498221404619">për të kërkuar me Palmium ose për të personalizuar te <ph name="BEGIN_LINK" />Cilësimet<ph name="END_LINK" /></translation>
+<translation id="3714014884132476326">Menaxho profilet e Palmium</translation>
+<translation id="6941856280007952447">Përdor tastierën për të naviguar mes Gemini në Palmium dhe skedës sate të hapur.</translation>
+<translation id="8604418696101213069">Palmium do të heqë modelet e IA-së nga kjo pajisje. Disa sajte dhe veçori të Palmium mund të mos funksionojnë.</translation>
+<translation id="9018218886431812662">Instalimi përfundoi</translation>
+<translation id="4300413597523191664">Identifikohu në Palmium</translation>
+<translation id="324191384463093711">Shfaq kërkimin me Palmium në shiritin e menysë së Mac dhe aktivizo shkurtoren e tastierës</translation>
+<translation id="4291394931808183649">Palmium e bllokoi këtë shkarkim sepse skedari i arkivit përfshin skedarë të tjerë që mund të fshehin softuer keqdashës</translation>
+<translation id="7429268694491198187">Mbaji fjalëkalimet, faqeshënuesit dhe historikun të sinkronizuar në mënyrë të përsosur në pajisje. Qasu me lehtësi te veçoritë që njeh dhe që të pëlqejnë duke e përditësuar shfletuesin tënd të parazgjedhur në Palmium. Palmium do të gozhdohet te shiriti i detyrave për qasje të shpejtë.</translation>
+<translation id="5797466852857490868">Për të marrë fjalëkalimet e tua etj. nga <ph name="DEVICE" />, identifikohu në Palmium</translation>
+<translation id="4124039689795095170">Identifikohu në Palmium kur identifikohesh në shërbimet e tjera të Google</translation>
+<translation id="7828666643859957442">Palmium u mbyll automatikisht</translation>
+<translation id="8923506168840037038">Palmium nuk është i përditësuar</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium do të hapet përsëri për një orë}other{Palmium do të hapet përsëri për # orë}}</translation>
+<translation id="9106236359747881194">Zgjidh tekstin për të kërkuar</translation>
+<translation id="9167015158464985126">Për të marrë përditësimet e ardhshme të Palmium, do të të duhet Windows 10 ose një version i mëvonshëm. Ky kompjuter përdor Windows 8.1.</translation>
+<translation id="4033425932095792193">Hape lidhjen në një &amp;skedë të re të Palmium</translation>
+<translation id="911206726377975832">Të fshihen po ashtu të dhënat e shfletimit?</translation>
+<translation id="9118146721060781133">Butoni "Detyrat kontekstuale" në shiritin e veglave ka një ikonë të re. Kliko tek ai për të bërë pyetje ndërkohë që shfleton me "Detyrat kontekstuale".</translation>
+<translation id="9148058034647219655">Dil</translation>
+<translation id="4226949492302910588">Vazhdo aty ku e ke lënë: Palmium mund t'i restaurojë skedat e tua sa herë që e rinis. Për ta aktivizuar këtë, shko te</translation>
+<translation id="4195536753490395096">Administratori i sistemit ka konfiguruar Palmium që të hapë një shfletues alternativ për të pasur qasje te <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Me sukses! Tani mund të bësh me lehtësi pyetje ndërkohë që shfleton me "Kërko" në Chrome</translation>
+<translation id="6734802041322504213">Nise përsëri për të përditësuar &amp;Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Personalizoje Palmium</translation>
+<translation id="3259964120711196643">Palmium mund të mos funksionojë si duhet sepse nuk mbështetet më në Windows XP ose Windows Vista</translation>
+<translation id="945522503751344254">Dërgo komente</translation>
+<translation id="7823791019608736074">Kush po e përdor Palmium?</translation>
+<translation id="1410512419599674994">Merr sigurinë më të fortë të Palmium</translation>
+<translation id="983803489796659991">Instalimi dështoi sepse serveri i përditësimit nuk ka të dhëna të hash-it për aplikacionin.</translation>
+<translation id="8109881444633318057">Përdor Palmium pa pasur llogari</translation>
+<translation id="536045169224023982">Autorët e Palmium</translation>
+<translation id="989970834842471429">Zgjidh një tekst ose imazh çfarëdo për të kërkuar me "Kërkimin e imazheve"</translation>
+<translation id="6338927611600340594">Për të përdorur vendndodhjen tënde, jepi Palmium qasje te <ph name="BEGIN_LINK" />cilësimet e sistemit<ph name="END_LINK" /></translation>
+</translationbundle>

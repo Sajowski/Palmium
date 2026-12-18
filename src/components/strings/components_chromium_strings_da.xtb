@@ -1,0 +1,54 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="da">
+<translation id="130631256467250065">Dine ændringer træder i kraft, næste gang du genstarter din enhed.</translation>
+<translation id="5866853865299794537">Tip til Palmium: Gem adgangskoder</translation>
+<translation id="8728644861134493146">Gå til
+          Palmium-menuen &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          , og sørg for, at din konfiguration er indstillet til "ingen proxy" eller "direkte".</translation>
+<translation id="5090471771983986661">Nedbrudsrapportering er ikke tilgængeligt i Palmium.</translation>
+<translation id="6433641439080871078">Du ser en sikker Palmium-side</translation>
+<translation id="3411556616828698986">Palmium forsøger at ændre indstillinger for udfyldning af betalingsmetoder.</translation>
+<translation id="5691779683018644365">Palmium-logo</translation>
+<translation id="5338717964701147409">Tip til Palmium: Udvidet beskyttet browsing</translation>
+<translation id="8288191178049265036">Palmium forsøger at redigere betalingsmetoder.</translation>
+<translation id="3949281740780501811">Palmium er realiseret ved hjælp af <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" />-open source-projektet og anden <ph name="BEGIN_LINK_OSS" />open source-software<ph name="END_LINK_OSS" />.</translation>
+<translation id="6335021983138186734">Palmium har blokeret denne side</translation>
+<translation id="9108320486734883830">Tillad, at Palmium får adgang til netværket i dine indstillinger for firewall eller
+        antivirus.</translation>
+<translation id="4949828774841497663">Gå til Apps &gt; Systemindstillinger &gt; Netværk, vælg det aktive netværk, klik på knappen Oplysninger…, og fravælg eventuelle proxyer, der måtte være valgt.</translation>
+<translation id="7711700899042200193">Påmindelse: Få Chromiums bedste sikkerhedsfunktioner med i lommen</translation>
+<translation id="4824964725235646846">Gå til
+          Palmium-menuen &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          Netværk og internet &gt; Proxy,
+          og fravælg "Registrer indstillinger automatisk".</translation>
+<translation id="6266202460376462729">Disse sider er beregnet til brug af Palmium-udviklere og vedligeholdes eller testes muligvis ikke aktivt. Hvis du vil aktivere dem, skal du gå til <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, klikke på knappen for at aktivere fejlretningssider og derefter gå til denne side igen.</translation>
+<translation id="682387559912217736">Palmium leveres også ved hjælp af andet <ph name="BEGIN_LINK_OSS" />open source-software<ph name="END_LINK_OSS" />.</translation>
+<translation id="2918186562541064499">Dine ændringer træder i kraft, næste gang du genstarter Palmium.</translation>
+<translation id="3296050609057494916">Palmium skal have adgang til Bluetooth for at fortsætte 
+ parringen. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Brug Palmium-appen til at få Chromiums sikkerhedsfunktioner med på farten</translation>
+<translation id="4112527199693317738">Palmium leveres ved hjælp af open source-projektet <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" />.</translation>
+<translation id="1958474597699735452">Gå til
+          Palmium-menuen &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="ADVANCED_TITLE" />
+          og fjern markeringen af "<ph name="NO_PREFETCH_DESCRIPTION" />".
+          Hvis det ikke løser problemet, bør du markere dette afkrydsningsfelt
+          igen for at forbedre effektiviteten.</translation>
+<translation id="8597726643333341451">Du ser en sikker Chrome for Testing-side</translation>
+<translation id="2236459624890609252">Palmium blev ikke afsluttet korrekt.</translation>
+<translation id="504289644307469760">Tip til Palmium: Søg med Lens</translation>
+</translationbundle>

@@ -1,0 +1,823 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="ca">
+<translation id="1006344083777662909">Estàs compartint aquesta pestanya amb la Cerca</translation>
+<translation id="1026101648481255140">Reprèn la instal·lació</translation>
+<translation id="1029669172902658969">Reinicia per actualitzar &amp;Chromium OS</translation>
+<translation id="1212342684164393946">Palmium et recomana que revisis aquesta extensió</translation>
+<translation id="30572319798677473">Quan un lloc web demana precarregar de manera privada enllaços de la seva pàgina, Palmium fa servir els servidors de Google. Això amaga la teva identitat del lloc web precarregat, però Google sap quins llocs web es precarreguen.</translation>
+<translation id="1065672644894730302">No es poden llegir les vostres preferències. És possible que algunes funcions no estiguin disponibles i que els canvis a les preferències no es desin.</translation>
+<translation id="8862444232193894917">El teu pare o mare ha desactivat Permisos per a llocs web, aplicacions i extensions en relació amb Palmium</translation>
+<translation id="3335204906557594186">Palmium necessita accés a la teva xarxa local per descobrir i utilitzar dispositius propers</translation>
+<translation id="2244894202325270176">Per cercar una funció o una extensió específiques de Palmium, escriu la seva drecera a la barra d'adreces, seguida de la tecla que hagis seleccionat</translation>
+<translation id="5861852787073550258">Mostra la cerca amb Palmium a la safata del sistema i activa les tecles de drecera</translation>
+<translation id="3862332126513602992">Palmium vol exportar les teves contrasenyes. Escriu la contrasenya de Windows per permetre-ho.</translation>
+<translation id="112640046208448578">Identifica coses o llocs i copia o tradueix text. Quan utilitzes la cerca d'imatges, s'envia al servidor una captura de pantalla de la pàgina. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Per comprovar si les teves contrasenyes estan protegides contra violacions de les dades i contra altres problemes de seguretat, <ph name="BEGIN_LINK" />inicia la sessió a Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{L'administrador et demana que reiniciïs Palmium per aplicar aquesta actualització. Hi ha una finestra d'incògnit o aïllada oberta. No es tornarà a obrir després de reiniciar.}other{L'administrador et demana que reiniciïs Palmium per aplicar aquesta actualització. Hi ha # finestres d'incògnit i aïllades obertes en tots els perfils. No es tornaran a obrir després de reiniciar.}}</translation>
+<translation id="730909258670031082">Fes clic al menú de Palmium</translation>
+<translation id="1157985233335035034">Idiomes recents</translation>
+<translation id="1184145431117212167">La instal·lació ha fallat perquè la versió de Windows del dispositiu no s'admet.</translation>
+<translation id="1049718968647108359">Sobre Palmium</translation>
+<translation id="798942346149724070">Rep alertes de seguiment de preus amb Palmium al telèfon</translation>
+<translation id="1203500561924088507">T'agraïm la instal·lació. Has de reiniciar el navegador abans d'utilitzar <ph name="BUNDLE_NAME" />.</translation>
+<translation id="1208896746806402915">Nova icona, mateixa drecera: fes clic per fer preguntes mentre navegues amb la Cerca al tauler lateral.</translation>
+<translation id="1232234696885483911">Quan obris la cerca d'imatges, el títol, l'URL i el contingut de la pàgina (inclosos els PDF) s'enviaran automàticament al servidor. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Amb la sessió iniciada, pots utilitzar les teves contrasenyes i altres elements del teu Compte de Google a Palmium. Per canviar-ho, ves a El teu compte a Palmium.</translation>
+<translation id="8666847504472159798">Mostra Gemini a Palmium a la barra de menú de Mac</translation>
+<translation id="7436873351472871881">Per seleccionar una part de la pantalla a Gemini a Palmium, utilitza les tecles de drecera.</translation>
+<translation id="4750865994508677323">Mentre aquesta pestanya estava inactiva, s'ha alliberat memòria perquè Palmium funcioni sempre de pressa. Pots optar per excloure sempre aquest lloc web d'estar inactiu.</translation>
+<translation id="7653218612663713903">Palmium ha bloquejat aquesta baixada perquè el fitxer és perillós</translation>
+<translation id="6962919913588330171">Si inicies la sessió en serveis de Google com ara Gmail o YouTube amb <ph name="USER_EMAIL" />, pots utilitzar el mateix compte per iniciar la sessió automàticament a Palmium</translation>
+<translation id="1290883685122687410">Error de configuració: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">El botó "Cerca a Chrome" de la barra d'eines té una icona nova. Fes-hi clic per fer preguntes mentre navegues amb la funció Cerca a Chrome.</translation>
+<translation id="4146240425133989113">Configura el teu perfil de Palmium nou</translation>
+<translation id="7984507288819656954">Prova-ho amb Gemini a Palmium</translation>
+<translation id="3168013029572869169">Palmium necessita accedir al Bluetooth per explorar 
+ dispositius Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" />.</translation>
+<translation id="5544720702863301174">Inicia la sessió a Palmium al telèfon</translation>
+<translation id="1330562121671411446">Detecta l'idioma</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{La Protecció avançada requereix que reiniciïs Palmium per aplicar una actualització. Hi ha una finestra d'incògnit o aïllada oberta. No es tornarà a obrir després de reiniciar.}other{La Protecció avançada requereix que reiniciïs Palmium per aplicar una actualització. Hi ha # finestres d'incògnit i aïllades obertes en tots els perfils. No es tornaran a obrir després de reiniciar.}}</translation>
+<translation id="1345251407431278948">S'ha fixat. Pots tornar a accedir a la cerca d'imatges des del botó nou de la barra d'eines.</translation>
+<translation id="1383876407941801731">Cerca</translation>
+<translation id="141901961143729572">Comparteix què penses</translation>
+<translation id="5839584811397946618">Per compartir la finestra, permet que Palmium gravi la pantalla a Configuració del sistema.</translation>
+<translation id="1478370723027452770">Obtén ajuda amb Chrome for Testing</translation>
+<translation id="3152048277597403385">Per obtenir la teva informació desada i altres dades de <ph name="DEVICE" />, inicia la sessió a Palmium</translation>
+<translation id="1497802159252041924">Error d'instal·lació: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Aquesta pàgina està protegida</translation>
+<translation id="8432550259098780043">Comparteix una pestanya de Palmium</translation>
+<translation id="9156870081198575192">Inicia la sessió a Palmium</translation>
+<translation id="1547469039832541117">Finalitza la tasca destacada.</translation>
+<translation id="5948154267086811356">Fixa Palmium</translation>
+<translation id="1572572333538561328">Torna a obrir el mode IA de la Cerca</translation>
+<translation id="2731484147516183917">Eines de seguretat de Palmium</translation>
+<translation id="7163305647199462649">Palmium vol suprimir les dades del gestor de contrasenyes. Escriu la teva contrasenya de Windows per permetre-ho.</translation>
+<translation id="4772778110901011756">Quan l'opció està desactivada, Palmium suprimeix els models d'IA del dispositiu i no els torna a baixar. És possible que alguns llocs web i algunes funcions de Palmium no funcionin.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{L'administrador necessita que reiniciïs Palmium per aplicar una actualització}=1{L'administrador necessita que reiniciïs Palmium per aplicar una actualització. La finestra d'incògnit no es tornarà a obrir.}other{L'administrador necessita que reiniciïs Palmium per aplicar una actualització. Les # finestres d'incògnit no es tornaran a obrir.}}</translation>
+<translation id="7688435517613930121">Revisa els controls principals de privadesa i seguretat a Palmium</translation>
+<translation id="1640672724030957280">S'està baixant...</translation>
+<translation id="1648201623125974721">Nova icona, mateixa drecera: fes clic per fer preguntes mentre navegues amb Tasques contextuals.</translation>
+<translation id="1665602916345474427">Has iniciat la sessió com a <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, subscripció. Obre el menú del compte</translation>
+<translation id="5183984802863888534">Pots utilitzar Palmium cada vegada que facis clic en enllaços de missatges, documents i altres aplicacions. També es fixarà a la barra de tasques.</translation>
+<translation id="1709772298389099340">Proporciona privilegis elevats per a <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">Això et permetrà seleccionar un dels dispositius disponibles i mostrar-hi contingut.</translation>
+<translation id="8266804678239545063">Palmium suprimirà les dades de navegació aviat</translation>
+<translation id="4554501844800217359">Palmium provarà de navegar mitjançant HTTPS</translation>
+<translation id="453292708136003964">Dades de Palmium esborrades</translation>
+<translation id="4730990582465834381">Palmium es reiniciarà d'aquí a <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Quan l'HTTPS no estigui disponible, Palmium utilitzarà una connexió no segura sense avisar-te</translation>
+<translation id="4989543864136317270">Permet que Palmium s'executi en segon pla</translation>
+<translation id="553361173306834566">Pots suprimir-los en qualsevol moment. És possible que Palmium els torni a baixar automàticament quan un lloc web o una funció els necessitin.</translation>
+<translation id="7655694775332965131">Fes clic a <ph name="BEGIN_BOLD" />Sí<ph name="END_BOLD" /> a la notificació de Windows per fixar Palmium a la barra de tasques i accedir-hi ràpidament.</translation>
+<translation id="1961403768954973674">Torna a instal·lar Palmium</translation>
+<translation id="3853505549439010128">Obtén les millors funcions de seguretat de Palmium siguis on siguis amb l'aplicació Palmium al telèfon</translation>
+<translation id="5335819824434191622">Palmium està intentant <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> ja ha iniciat la sessió. Per mantenir la navegació per separat, inicia la sessió a Palmium amb el teu perfil com a <ph name="USER_EMAIL_ADDRESS" />. També obtindràs les extensions i altres dades de <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">La propera vegada que obris Palmium al teu <ph name="DEVICE_TYPE" />, veuràs una indicació per utilitzar el gestor de contrasenyes de Google.</translation>
+<translation id="8357731539021632185">Per tornar sempre als llocs web que has afegit a les adreces d'interès, escaneja el codi QR amb la càmera del telèfon i inicia la sessió a Palmium.</translation>
+<translation id="1838374766361614909">Esborra la cerca</translation>
+<translation id="7597825297141495181">Per suprimir les dades de navegació només d'aquest dispositiu i conservar-les al teu Compte de Google, <ph name="BEGIN_LINK" />tanca la sessió de Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Baixa Palmium al telèfon per obrir o crear grups de pestanyes nous siguis on siguis.</translation>
+<translation id="1858576284142106424">Tanca el mode IA de la Cerca</translation>
+<translation id="1862852878885210965">Cerca amb la cerca d'imatges</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> ja ha iniciat la sessió. Per mantenir la navegació per separat, inicia la sessió a Palmium amb el teu perfil com a <ph name="USER_EMAIL_ADDRESS" />. També obtindràs les adreces d'interès i altres dades de <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731">El dispositiu <ph name="DEVICE_TYPE" /> està actualitzat</translation>
+<translation id="1880495786739455486">Pots tornar a obrir la Cerca al tauler lateral per fer preguntes mentre navegues</translation>
+<translation id="1880677175115548835">Selecciona el text</translation>
+<translation id="188102464690227119">El botó "Cerca al tauler lateral" de la barra d'eines té una icona nova. Fes-hi clic per fer preguntes mentre navegues amb la Cerca al tauler lateral.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - Estàs compartint aquesta pestanya amb la Cerca</translation>
+<translation id="45725385048793062">Palmium estalvia bateria limitant l'activitat en segon pla i els efectes visuals, com ara el desplaçament suau i els fotogrames per segon dels vídeos. <ph name="BEGIN_LINK" />Obtén més informació sobre la funció Estalvi d'energia<ph name="END_LINK" />.</translation>
+<translation id="8121939178003045865">Servei de l'actualitzador de Palmium</translation>
+<translation id="8461448267830941433">Palmium no respon. Voleu tornar-lo a iniciar ara?</translation>
+<translation id="5238378406175795666">La teva organització, <ph name="MANAGER" />, requereix que iniciïs la sessió a Palmium</translation>
+<translation id="193439633299369377">Cal reiniciar Chromium OS per aplicar l'actualització.</translation>
+<translation id="4090789713002558959">Palmium ha bloquejat aquesta baixada perquè el tipus de fitxer no se sol baixar i pot ser perillós</translation>
+<translation id="992271353824719123">Palmium no pot determinar ni definir el navegador predeterminat</translation>
+<translation id="197326043290947695">Navega de manera més intel·ligent amb la cerca d'imatges</translation>
+<translation id="616294648674050398">Descobreix per què Palmium bloqueja alguns fitxers (s'obre en una pestanya nova)</translation>
+<translation id="7438164279072543094">Manté el programari de Palmium actualitzat. Si aquest servei es desactiva o s'atura, el programari Palmium no es mantindrà actualitzat i, per tant, no es podran corregir les vulnerabilitats de seguretat que puguin sorgir i és possible que les funcions no estiguin operatives. Aquest servei es desinstal·la sol quan no hi ha cap programari de Palmium que l'utilitzi.</translation>
+<translation id="2896659996514315043">Amb aquesta acció, se suprimirà 1 element d'aquest dispositiu. Per recuperar les teves dades més endavant, inicia la sessió a Palmium com a <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">La instal·lació ha fallat. Torna-ho a provar.</translation>
+<translation id="2039417478970545937">Configuració.</translation>
+<translation id="6690587196086001987">Tria si vols incloure l'historial de Palmium per obtenir experiències més personalitzades als serveis de Google</translation>
+<translation id="908844380438849716">Integrat a Palmium per ajudar-te a crear, desar i emplenar automàticament contrasenyes segures. Afegeix la drecera per accedir-hi fàcilment</translation>
+<translation id="7185146601191758335">Per renovar l'aspecte de Palmium, a la pàgina Pestanya nova, fes clic al botó Personalitza Palmium</translation>
+<translation id="6299294193216325644">Palmium ha bloquejat aquesta baixada perquè el fitxer és enganyós i és possible que faci canvis inesperats al dispositiu</translation>
+<translation id="4675706238844233962">Veuràs una indicació per provar <ph name="FEATURE_NAME" /> la propera vegada que obris Palmium a iOS.</translation>
+<translation id="568391022148719943">Les contrasenyes i altres dades de Palmium que hagis desat al teu Compte de Google se suprimiran d'aquest dispositiu. Per tornar-les a utilitzar a Palmium, inicia la sessió de nou.</translation>
+<translation id="2043426085014798530">Pots canviar a l'assistent de Gemini associat originalment al teu Compte de Google i que no gestiona <ph name="DOMAIN" />. Per canviar, cal reiniciar Palmium.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{La teva organització suprimeix automàticament les dades de navegació quan Palmium no s'utilitza durant 1 minut. Això pot incloure l'historial, les dades d'Emplenament automàtic i les baixades. Les pestanyes continuaran obertes.}other{La teva organització suprimeix automàticament les dades de navegació quan Palmium no s'utilitza durant # minuts. Això pot incloure l'historial, les dades d'Emplenament automàtic i les baixades. Les pestanyes continuaran obertes.}}</translation>
+<translation id="2126108037660393668">La verificació del fitxer baixat ha fallat.</translation>
+<translation id="2135919691573380097">Informa d'aquest lloc web</translation>
+<translation id="2137162749895930932">Tanca la pantalla de traducció</translation>
+<translation id="2147218225094845757">Amaga el tauler lateral</translation>
+<translation id="7963575734250491182">Palmium ha bloquejat aquesta baixada perquè el lloc web no utilitza una connexió segura i és possible que el fitxer s'hagi manipulat</translation>
+<translation id="2170098639895543546">Selecciona alguna cosa a la pàgina</translation>
+<translation id="4624697697132223527">Personalitza Palmium</translation>
+<translation id="2174917724755363426">La instal·lació no s'ha completat. Confirmes que vols cancel·lar-la?</translation>
+<translation id="8107752888237638984">Palmium - Inici de sessió a la xarxa - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Error de comprovació d'actualització: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Si utilitzes el mateix compte a Palmium en tots els teus dispositius, podràs accedir a més dades teves i reprendre el que estaves fent des d'on ho vas deixar.</translation>
+<translation id="3465266614541325031">Suprimeix el compte de Palmium</translation>
+<translation id="2199625713624030299">Tanca la funció Cerca a Chrome</translation>
+<translation id="3783315973609502830">Aïlla Palmium d'altres aplicacions</translation>
+<translation id="3872017341665317285">Protegeix-te més siguis on siguis amb la funció Navegació segura millorada a Palmium per a iOS</translation>
+<translation id="6653303899121853696">Lloc web perillós. Palmium ha suprimit les notificacions.</translation>
+<translation id="2236949375853147973">La meva activitat</translation>
+<translation id="3612059984618432760">Per obtenir les teves adreces i altres dades en tots els dispositius, inicia la sessió a Palmium. Aquesta adreça es desarà al teu Compte de Google després d'iniciar-hi la sessió.</translation>
+<translation id="5473874153454040486">Habilitats a Palmium</translation>
+<translation id="2283803047247799269">Cerca en aquesta pestanya amb la cerca d'imatges</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium recomana posar en pausa la pestanya que està alentint el navegador}other{Palmium recomana posar en pausa les pestanyes que estan alentint el navegador}}</translation>
+<translation id="2307973900865360088">Mantén al Dock</translation>
+<translation id="8108987106557374138">Compara els URL amb una llista de llocs web no segurs emmagatzemada a Palmium. Si un lloc web prova de robar-te la contrasenya o si baixes un fitxer maliciós, és possible que Palmium també n'enviï els URL, inclosos fragments de contingut de les pàgines, a Navegació segura.</translation>
+<translation id="2356070529366658676">Pregunta</translation>
+<translation id="2359808026110333948">Continua</translation>
+<translation id="2026834574071173464">L'extensió "<ph name="EXTENSION_NAME" />" vol que iniciïs la sessió a Palmium</translation>
+<translation id="5773971577583472002">Desactiva l'execució de Palmium en segon pla per a les aplicacions</translation>
+<translation id="5126136205991240824">Per utilitzar aquesta extensió com a <ph name="USER_EMAIL_ADDRESS" />, inicia la sessió a Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Una o més extensions de Palmium estaven accedint a 1 dispositiu d'interfície humana}=1{Una o més extensions de Palmium estan accedint a 1 dispositiu d'interfície humana}other{Una o més extensions de Palmium estan accedint a # dispositius d'interfície humana}}</translation>
+<translation id="8309019375005771575">Palmium necessita permís d'accés a la càmera i al micròfon per a aquest lloc web</translation>
+<translation id="2403703063067034158">Error d'inici: s'està executant una altra instància de la configuració. Torna-ho a provar més tard.</translation>
+<translation id="2239179777400912011">Gaudeix de la seguretat de Palmium siguis on siguis amb l'aplicació Palmium al teu <ph name="DEVICE_TYPE" /></translation>
+<translation id="4349028442332566577">Obre enllaços a Palmium des de qualsevol aplicació i mantén el navegador accessible a la barra de tasques</translation>
+<translation id="5475772761858088798">Fes clic al botó Resumeix per compartir aquest document amb Gemini a Palmium a fi d'obtenir una visió general ràpida i fer preguntes de seguiment</translation>
+<translation id="8091331066662672906">Amb les <ph name="BEGIN_LINK" />eines de Palmium<ph name="END_LINK" />, pots navegar de manera segura i mantenir el control</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> ja ha iniciat la sessió. Per mantenir la navegació per separat, inicia la sessió a Palmium amb el teu perfil com a <ph name="USER_EMAIL_ADDRESS" />. També obtindràs les contrasenyes i altres dades en tots els teus dispositius.</translation>
+<translation id="7963719428526719510">Per utilitzar les contrasenyes desades en tots els dispositius, escaneja el codi QR amb la càmera del telèfon i inicia la sessió a Palmium.</translation>
+<translation id="2451727308784734061">Utilitza la drecera per accedir ràpidament al gestor de contrasenyes. Pots moure la drecera a la pantalla d'inici o al menú d'aplicacions de l'ordinador.</translation>
+<translation id="2388018132715599552">Palmium es tancarà aviat</translation>
+<translation id="6461397821597508176">A Palmium</translation>
+<translation id="2485422356828889247">Desinstal·la</translation>
+<translation id="2513154137948333830">Reinici necessari: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">la teva organització</translation>
+<translation id="2542968102051442371">Selecciona text amb la cerca d'imatges</translation>
+<translation id="8157532219578165114">Palmium està provant de substituir les contrasenyes existents. Escriu la teva contrasenya de Windows per permetre-ho.</translation>
+<translation id="3420073500580827974">Aplicació d'ajuda de Palmium</translation>
+<translation id="2575822587468774919">Selecciona el que vulguis per cercar-ho amb la cerca d'imatges</translation>
+<translation id="1575348754368353723">Per obtenir les teves contrasenyes i altres dades en tots els dispositius, inicia la sessió a Palmium</translation>
+<translation id="5485505622354359202">Escaneja el codi QR amb el telèfon per baixar Palmium i iniciar la sessió al teu Compte de Google.</translation>
+<translation id="8957560572641711724">per cercar amb Palmium.</translation>
+<translation id="4972278293435418914">Continua utilitzant Palmium</translation>
+<translation id="259935314519650377">No s'ha pogut desar l'instal·lador baixat a la memòria cau. Error: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Sistema</translation>
+<translation id="7658863740940627836">La teva organització pot veure i gestionar les dades de navegació, com ara les adreces d'interès, l'historial i les contrasenyes. No pot veure les dades de navegació dels altres perfils de Palmium.</translation>
+<translation id="85141688877370772">Verifica la teva identitat per utilitzar i desar les dades de Palmium al teu compte, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="922755717763690903">{COUNT,plural, =0{La Protecció avançada requereix que reiniciïs Palmium per aplicar una actualització}=1{La Protecció avançada requereix que reiniciïs Palmium per aplicar una actualització. La finestra d'incògnit no es tornarà a obrir.}other{La Protecció avançada requereix que reiniciïs Palmium per aplicar una actualització. # finestres d'incògnit no es tornaran a obrir.}}</translation>
+<translation id="4552382086660332825">Inicia Palmium</translation>
+<translation id="5000122221104477668">Hi ha hagut un error en el sistema operatiu durant la instal·lació. Torneu a baixar Palmium.</translation>
+<translation id="8114423324939697181">Accedeix fàcilment a Gemini a Palmium en tot el dispositiu, fins i tot si Palmium està minimitzat.</translation>
+<translation id="7411319795955704904">Pestanya de Palmium</translation>
+<translation id="5537563141121264002">Per a més seguretat, Palmium encriptarà les teves dades.</translation>
+<translation id="1554844167207961418">Per obtenir les teves contrasenyes, adreces d'interès i altres dades en tots els teus dispositius, inicia la sessió a Palmium</translation>
+<translation id="2738871930057338499">No es pot connectar a Internet. Error d'HTTP "403 Forbidden". Comprova la configuració del servidor intermediari.</translation>
+<translation id="2753623023919742414">Fes clic per cercar</translation>
+<translation id="5938092773438774340">Defineix Palmium com el visor de PDF predeterminat</translation>
+<translation id="2250543796943018473">Aquesta extensió conté programari maliciós i no és segura. Suprimeix-la de Palmium perquè ja no pugui veure ni canviar les teves dades als llocs web que visitis, inclosa la teva informació personal.</translation>
+<translation id="2799223571221894425">Reinicia</translation>
+<translation id="8048130832078713040">El teu Palmium</translation>
+<translation id="2816462166102338036">Cerca en aquest vídeo amb la cerca d'imatges</translation>
+<translation id="2461825800316126802">Advertiment: Palmium no pot impedir que les extensions registrin l'historial de navegació. Per desactivar aquesta extensió en mode Aïllat, desselecciona aquesta opció.</translation>
+<translation id="2841525013647267359">Tradueix de</translation>
+<translation id="2846251086934905009">Error d'instal·lació: l'instal·lador no ha completat el procés. La instal·lació s'ha anul·lat.</translation>
+<translation id="5961794935730389610">Et protegeix a Palmium i és possible que s'utilitzi per millorar la teva seguretat en altres aplicacions de Google quan tinguis la sessió iniciada</translation>
+<translation id="2885378588091291677">Gestor de tasques</translation>
+<translation id="7563184616512765925">Quant a &amp;Palmium</translation>
+<translation id="2915996080311180594">Reinicia més tard</translation>
+<translation id="376476821935849894">Les teves dades s'encripten amb la teva frase de contrasenya. Per utilitzar i desar les dades de Palmium al teu Compte de Google, introdueix la frase de contrasenya.</translation>
+<translation id="2945997411976714835">Error d'instal·lació: no s'ha pogut iniciar el procés d'instal·lació.</translation>
+<translation id="7437516810909560508">Inicia la sessió en llocs web més ràpidament utilitzant les contrasenyes desades per a Palmium a iOS</translation>
+<translation id="2962881353230064314">La teva organització gestiona Palmium</translation>
+<translation id="7830813792418009722">Palmium està actualitzat</translation>
+<translation id="7549285077705808153">Si un lloc web prova de robar-te la contrasenya o si baixes un fitxer maliciós, és possible que Palmium també n'enviï els URL, inclosos fragments de contingut de les pàgines, a Navegació segura.</translation>
+<translation id="2336245069466860431">Per protegir-te més en línia amb les eleccions del teu pare o mare, inicia la sessió a Palmium</translation>
+<translation id="2550546239153425738">Protegeix la memòria de Palmium d'altres aplicacions de l'ordinador.</translation>
+<translation id="3003694935412297923">Totes les tasques</translation>
+<translation id="5375047435208650017">{count,plural, =1{Palmium ha de verificar la teva identitat perquè algunes dades es puguin desar al teu Compte de Google i utilitzar-se en tots els teus dispositius. Si tanques la sessió ara, aquestes dades (1 element) se suprimiran.}other{Palmium ha de verificar la teva identitat perquè algunes dades es puguin desar al teu Compte de Google i utilitzar-se en tots els teus dispositius. Si tanques la sessió ara, aquestes dades ({count} elements) se suprimiran.}}</translation>
+<translation id="4430432349883894505">Obre <ph name="URL" /> en una pestanya nova a Palmium.</translation>
+<translation id="4296053400819857447">Per obtenir les teves extensions i altres elements des de tots els teus dispositius, inicia la sessió a Palmium</translation>
+<translation id="9069070985465476856">S'està afegint a Palmium...</translation>
+<translation id="3038232873781883849">S'està esperant per instal·lar...</translation>
+<translation id="3045032126857188731">Idioma de traducció: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Tanca el quadre de diàleg de comentaris</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> ja ha iniciat la sessió. Per mantenir la navegació per separat, inicia la sessió a Palmium amb el teu perfil com a <ph name="USER_EMAIL_ADDRESS" />. També obtindràs la llista de lectura i altres dades de <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Altres perfils de Palmium</translation>
+<translation id="1242480846405860334">Les extensions són complements que et permeten personalitzar Palmium. Des de mantenir l'ordre fins a simplificar les tasques quotidianes, les extensions t'ajuden a fer-te teu Palmium.</translation>
+<translation id="7242944517223596276">Ajudeu a millorar Palmium; envieu informes d'error i <ph name="UMA_LINK" /> a Google.</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Una o més extensions de Palmium estaven accedint a 1 dispositiu USB}=1{Una o més extensions de Palmium estan accedint a 1 dispositiu USB}other{Una o més extensions de Palmium estan accedint a # dispositius USB}}</translation>
+<translation id="5339430930115142959">Per obtenir la teva llista de lectura i altres dades de <ph name="DEVICE" />, inicia la sessió a Palmium</translation>
+<translation id="6889775533171696129">Historial de Palmium</translation>
+<translation id="5187795071973219862">L'instal·lador no ha pogut descomprimir l'arxiu. Torneu a baixar Palmium.</translation>
+<translation id="310459126943037700">No s'han pogut finalitzar les tasques.</translation>
+<translation id="7399470163687276553">Mantén les contrasenyes, les adreces d'interès i l'historial perfectament sincronitzats en tots els dispositius. Accedeix fàcilment a les funcions que coneixes i que tant t'agraden actualitzant el navegador predeterminat a Palmium.</translation>
+<translation id="4952429329034228513">Palmium està utilitzant el micròfon.</translation>
+<translation id="3137969841538672700">Arrossega per cercar</translation>
+<translation id="2652050825147322636">Aquesta pestanya utilitza recursos addicionals. Per millorar el rendiment, permet que Palmium la desactivi.</translation>
+<translation id="1744320842253034005">Per compartir la pantalla, permet que Palmium gravi la pantalla a Configuració del sistema</translation>
+<translation id="906892221427279005">Torna a iniciar Palmium</translation>
+<translation id="3161522574479303604">Tots els idiomes</translation>
+<translation id="5684611147227632156">Obre l'enllaç en una finestra d'incò&amp;gnit a Palmium</translation>
+<translation id="3183555099201190073">Accedeix a la Cerca des de qualsevol pestanya</translation>
+<translation id="8211783566608406002">Personalitza el teu perfil de Palmium nou</translation>
+<translation id="4833788557244961824">Pots continuar xatejant amb el mode IA sense canviar de pestanya. Per començar, inicia la sessió a Palmium. També obtindràs les contrasenyes i altres dades en tots els teus dispositius.</translation>
+<translation id="9057708113965048623">Més tard, Palmium et pot preguntar si vols utilitzar la informació desada per emplenar automàticament formularis per tu</translation>
+<translation id="1458607819314630043">Palmium no pot llegir ni escriure en el directori de dades:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Per obtenir les teves extensions i altres dades de <ph name="DEVICE" />, inicia la sessió a Palmium</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Hi ha una actualització nova de Palmium disponible i s'aplicarà tan aviat com el reiniciïs. La finestra aïllada no es tornarà a obrir.}other{Hi ha una actualització nova de Palmium disponible i s'aplicarà tan aviat com el reiniciïs. # finestres aïllades no es tornaran a obrir.}}</translation>
+<translation id="3286538390144397061">Reinicia ara</translation>
+<translation id="5689560907966713625">Falten les claus de l'API de Google. Es desactivaran algunes de les funcions de Palmium.</translation>
+<translation id="8045706734604709639">Continua executant les aplicacions en segon pla quan es tanqui Palmium</translation>
+<translation id="5708482748810004241">Palmium t'avisarà abans de carregar qualsevol lloc web amb una connexió no segura</translation>
+<translation id="3352986031709923790">extrem superior dret de l'àrea de cerca: <ph name="RIGHT" /> % per la dreta i <ph name="TOP" /> % per dalt</translation>
+<translation id="8371249343834135171">Dades de Palmium al teu compte</translation>
+<translation id="4683147183249363260">Utilitza les teves contrasenyes amb Palmium al telèfon</translation>
+<translation id="3387527074123400161">Chromium OS</translation>
+<translation id="4844651274121304647">Vols canviar al perfil de Palmium existent?</translation>
+<translation id="3412460710772753638">Al gestor de contrasenyes en aquest dispositiu</translation>
+<translation id="1333095197731121321">Per obtenir les teves adreces d'interès i altres dades de <ph name="DEVICE" />, inicia la sessió a Palmium</translation>
+<translation id="3438772217992559640">Cerca en aquesta pestanya amb la cerca d'imatges</translation>
+<translation id="2918910015954873935">Amplia la funció Navegació segura millorada amb Palmium al telèfon</translation>
+<translation id="1022416759872968143">S'està personalitzant Palmium...</translation>
+<translation id="6122835720162939453">Amb aquesta acció, se suprimiran <ph name="ITEMS_COUNT" /> elements d'aquest dispositiu. Per recuperar les teves dades més endavant, inicia la sessió a Palmium com a <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699"><ph name="SHORTCUT" /> permet canviar entre perfils de Palmium</translation>
+<translation id="2189224521941278934">Tanqueu totes les finestres de Palmium i torneu-ho a provar.</translation>
+<translation id="6366485004461902914">Per compartir la finestra, permet que Palmium gravi la pantalla a Configuració del sistema</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> ja ha iniciat la sessió.  Per mantenir la navegació per separat, inicia la sessió a Palmium amb el teu perfil com a <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">Codi QR per baixar el navegador Palmium en dispositius mòbils</translation>
+<translation id="1475955140266922866">Per compartir la pantalla, permet que Palmium gravi la pantalla a Configuració del sistema.</translation>
+<translation id="3597003331831379823">No s'ha pogut executar la configuració amb privilegis elevats. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Inicia la sessió a Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Subscripció.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Hi ha una actualització nova de Palmium disponible i s'aplicarà tan aviat com el reiniciïs.}=1{Hi ha una actualització nova de Palmium disponible i s'aplicarà tan aviat com el reiniciïs. La finestra d'incògnit no es tornarà a obrir.}other{Hi ha una actualització nova de Palmium disponible i s'aplicarà tan aviat com el reiniciïs. Les # finestres d'incògnit no es tornaran a obrir.}}</translation>
+<translation id="3667616615096815454">No es pot instal·lar; el servidor no coneix l'aplicació.</translation>
+<translation id="2592631185022220603">Utilitza la <ph name="BEGIN_LINK" />teva frase de contrasenya<ph name="END_LINK" /> per encriptar totes les dades de Palmium al teu Compte de Google Les formes de pagament i les adreces de Google Pay no s'encriptaran. L'historial de navegació de Palmium no se sincronitzarà.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{L'administrador et demana que reiniciïs Palmium per aplicar aquesta actualització}=1{L'administrador et demana que reiniciïs Palmium per aplicar aquesta actualització. La finestra d'incògnit no es tornarà a obrir.}other{L'administrador et demana que reiniciïs Palmium per aplicar aquesta actualització. Les # finestres d'incògnit no es tornaran a obrir.}}</translation>
+<translation id="9105329835194926078">Obre l'enllaç en una pes&amp;tanya nova a Palmium</translation>
+<translation id="1069386781518580628">Enllaça Palmium i altres serveis de Google per a la personalització i altres finalitats</translation>
+<translation id="3729187154190517324">Aprofundeix en la cerca afegint diverses pestanyes, fitxers i eines amb el botó Afegeix una pestanya i més.</translation>
+<translation id="3751920144677881410">Des del botó "Tauler lateral de la Cerca" de la barra d'eines, pots tornar a obrir el tauler lateral de la Cerca per fer preguntes mentre navegues</translation>
+<translation id="7325647638910334224">Gestiona els perfils de Palmium</translation>
+<translation id="7070318679549502902">Descobreix per què Palmium bloqueja algunes baixades</translation>
+<translation id="4243883931158755970">Utilitza l'emmagatzematge del dispositiu. Palmium suprimeix els models d'IA que no s'utilitzen al cap de 45 dies o quan queda poc emmagatzematge</translation>
+<translation id="6183691849931238734">Palmium t'avisarà si hi ha res que hagis de revisar</translation>
+<translation id="1007177658746978651">Palmium precarrega les pàgines que és probable que visitis perquè es carreguin més ràpidament quan ho facis</translation>
+<translation id="3810973564298564668">Gestiona</translation>
+<translation id="3350959600560316525">Per utilitzar les contrasenyes desades, segueix el codi QR, baixa Palmium per a iOS i inicia la sessió al teu Compte de Google</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" />: Palmium</translation>
+<translation id="6256574627302468924">Per obtenir les teves adreces d'interès i altres dades en tots els dispositius, inicia la sessió a Palmium</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{L'administrador et demana que reiniciïs Palmium per aplicar aquesta actualització. La finestra aïllada no es tornarà a obrir.}other{L'administrador et demana que reiniciïs Palmium per aplicar aquesta actualització. # finestres aïllades no es tornaran a obrir.}}</translation>
+<translation id="3885770153807205175">Selector d'idioma</translation>
+<translation id="5438641917123119957">Personalitza i controla Palmium. Cal la teva intervenció. Fes clic per obtenir més informació.</translation>
+<translation id="3892148308691398805">Copia el text</translation>
+<translation id="7597124231375932832">Aquesta extensió infringeix la política de Chrome Web Store i podria no ser segura. Suprimeix-la de Palmium perquè ja no pugui veure ni canviar les teves dades als llocs web que visitis, inclosa la teva informació personal.</translation>
+<translation id="3909954316701345612">Nova icona, mateixa drecera: fes-hi clic per fer preguntes mentre navegues amb el tauler de la Cerca.</translation>
+<translation id="3941890832296813527">Error d'instal·lació: el nom de fitxer de l'instal·lador no és vàlid o no s'admet.</translation>
+<translation id="6934998570581940167">Palmium està provant de copiar les contrasenyes. Escriu la teva contrasenya de Windows per permetre-ho.</translation>
+<translation id="6841685446500667235">Per obtenir la teva informació desada i més en tots els teus dispositius, inicia la sessió a Palmium</translation>
+<translation id="4756732825496694392">Aquest navegador gestionat pot utilitzar Gemini que <ph name="DOMAIN" /> ha configurat per a la feina. Pot cercar informació i proporcionar respostes basades en els fitxers i els serveis de l'organització. Per canviar, cal reiniciar Palmium.</translation>
+<translation id="395904275706073188">Les pàgines protegides no es poden llegir. Prova una altra pàgina.</translation>
+<translation id="50522737614405408">Informació sobre com et protegeix Palmium</translation>
+<translation id="3967822245660637423">S'ha completat la baixada</translation>
+<translation id="4041943699064589987">Quan escrius a la barra d'adreces o al quadre de cerca, Palmium envia el que escrius a les eines de cerca, d'IA i d'agent de la teva organització per obtenir suggeriments.</translation>
+<translation id="3975724895399328945">Sobre &amp;Google Chrome for Testing</translation>
+<translation id="399788104667917863">Fixa a la barra d'eines</translation>
+<translation id="4016217212818346953">Protegeix-te amb el gestor de contrasenyes</translation>
+<translation id="4022972681110646219">Tradueix la pantalla</translation>
+<translation id="4023601594785368013">Idioma original: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Obre enllaços a Palmium des de qualsevol aplicació. A més, perquè sigui més fàcil accedir-hi, es fixa a la barra de tasques.</translation>
+<translation id="2199137660439493979">Informa de la <ph name="BEGIN_LINK" />configuració actual<ph name="END_LINK" /> per ajudar-nos a millorar Palmium</translation>
+<translation id="4055805654398742145">G&amp;estor de contrasenyes</translation>
+<translation id="4062925381179797083">El botó "Tauler de la Cerca" de la barra d'eines té una icona nova. Fes-hi clic per fer preguntes mentre navegues amb el tauler de la Cerca.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{La teva organització tanca Palmium automàticament quan no s'utilitza durant 1 minut. Les dades de navegació se suprimeixen. Això pot incloure l'historial, les dades d'Emplenament automàtic i les baixades.}other{La teva organització tanca Palmium automàticament quan no s'utilitza durant # minuts. Les dades de navegació se suprimeixen. Això pot incloure l'historial, les dades d'Emplenament automàtic i les baixades.}}</translation>
+<translation id="2641961338888505895">Mode d'incògnit a Palmium</translation>
+<translation id="8716902718265206914">Ves a la pàgina Quant a Palmium</translation>
+<translation id="3554572761023068435">Personalitza Chrome per renovar l'aspecte del navegador</translation>
+<translation id="6941190101307085482">&amp;Personalitza Palmium</translation>
+<translation id="4148957013307229264">S'està instal·lant...</translation>
+<translation id="217893966900810684">Actualitza Palmium per mantenir la protecció</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - Inici de sessió a la xarxa - Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> ja ha iniciat la sessió. Per mantenir la navegació per separat, inicia la sessió a Palmium amb el teu perfil com a <ph name="USER_EMAIL_ADDRESS" />. També obtindràs la llista de lectura i altres dades en tots els teus dispositius.</translation>
+<translation id="3059853877264695647">Descobriu aplicacions, jocs, extensions i temes genials per a Palmium.</translation>
+<translation id="8686751416993226147">Per accedir a aquesta extensió i a altres elements des de tots els teus ordinadors, inicia la sessió a Palmium</translation>
+<translation id="3665214559474788589">Per protegir-te més en línia amb les opcions del teu pare o mare, canvia al perfil de Palmium en què ja tens la sessió iniciada amb <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">S'està cancel·lant...</translation>
+<translation id="4224210481850767180">S'ha cancel·lat la instal·lació.</translation>
+<translation id="227632721731765680">T'avisa de llocs web perillosos, fins i tot dels que Google no coneixia abans, ja que analitza més dades dels llocs web que la protecció estàndard. Pots optar per ometre els advertiments de Palmium.</translation>
+<translation id="3586460993310254111">Tanca la sessió de Palmium</translation>
+<translation id="7774309839910581890">Obtén ajuda per a Palmium</translation>
+<translation id="4275788652681621337">Tanca el tauler lateral</translation>
+<translation id="4281844954008187215">Condicions del servei</translation>
+<translation id="4943279465965632256">S'ha produït un error no especificat durant la instal·lació. Si Palmium s'està executant en aquests moments, tanqueu-lo i torneu-ho a provar.</translation>
+<translation id="8931885680059909919">Exporta les contrasenyes de Palmium</translation>
+<translation id="4304713468139749426">Gestor de contrasenyes</translation>
+<translation id="4334241893986177674">Cerca aquesta captura de pantalla</translation>
+<translation id="2051286056370035389">Obre Palmium quan s'iniciï Windows</translation>
+<translation id="4400772909124543403">No hi ha cap actualització disponible</translation>
+<translation id="4091009494289408250">Vols sortir de Palmium igualment?</translation>
+<translation id="4413205837991854510">Mostra sempre la drecera de la cerca d'imatges</translation>
+<translation id="5300829196783627106">Permet que Palmium s'executi en segon pla</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium et recomana que la suprimeixis. <ph name="BEGIN_LINK" />Més informació sobre les extensions admeses<ph name="END_LINK" />}other{Palmium et recomana que les suprimeixis. <ph name="BEGIN_LINK" />Més informació sobre les extensions admeses<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Personalitza i controla Palmium</translation>
+<translation id="4427306783828095590">La protecció millorada és més efiçaç a l'hora de bloquejar la pesca de credencials i el programari maliciós</translation>
+<translation id="4434353761996769206">Error de l'instal·lador: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> gestiona Palmium</translation>
+<translation id="6032272551790004249">Afegeix un perfil de Palmium</translation>
+<translation id="4447409407328223819">Sobre Chrome for Testing</translation>
+<translation id="7874088410016171551">Per utilitzar i desar les dades de Palmium al teu Compte de Google, introdueix la frase de contrasenya</translation>
+<translation id="4493028449971051158">Error d'arrencada: executa l'instal·lador com a administrador.</translation>
+<translation id="4501471624619070934">La instal·lació ha fallat perquè l'accés està restringit en aquest país.</translation>
+<translation id="731053094999079895">Aquesta extensió no ha publicat les seves pràctiques de privadesa, per exemple, la manera com recull i utilitza les dades. Palmium et recomana que la suprimeixis.</translation>
+<translation id="8482300576768671898">Et donem la benvinguda a Palmium; s'ha obert una altra finestra del navegador</translation>
+<translation id="657143840785194846">Palmium necessita permís per mapar el teu entorn i fer un seguiment de les teves mans</translation>
+<translation id="7180717229705289927">Ja has iniciat la sessió amb <ph name="USER_EMAIL_ADDRESS" /> en un altre perfil de Palmium</translation>
+<translation id="3376043311072692508">Palmium precarrega les pàgines perquè la navegació i la cerca siguin més ràpides. <ph name="BEGIN_LINK" />Obtén més informació sobre la precàrrega de pàgines<ph name="END_LINK" />.</translation>
+<translation id="4549180975214802957">Millora la seguretat en línia per a tothom informant d'un lloc web que creus que és perjudicial.</translation>
+<translation id="4685167152901227508">Palmium ha bloquejat aquesta baixada perquè has desactivat Navegació segura i el fitxer no es pot verificar</translation>
+<translation id="837046808146321306">Prova Google Lens amb Palmium al telèfon</translation>
+<translation id="4594305310729380060">Al gestor de contrasenyes en aquest dispositiu</translation>
+<translation id="8531609781506152707">Aplicacions de Palmium</translation>
+<translation id="4598116752460667024">Cerca qualsevol procés de la llista.</translation>
+<translation id="4602691126289526388">Fes preguntes fàcilment mentre navegues amb la Cerca</translation>
+<translation id="8883519958864278220">Gairebé has acabat amb l'actualització. Reinicia Palmium per completar-la.</translation>
+<translation id="2652654057922545981">Agilitza els llocs web amb el motor V8 de Palmium, però fa que Palmium sigui una mica menys resistent als atacs</translation>
+<translation id="5071634228547930914">Obre la cerca amb Palmium</translation>
+<translation id="3156921360899701787">Comparteix una captura de pantalla de contingut extern a Palmium, com ara altres aplicacions o fitxers</translation>
+<translation id="7265189865720829226">Perfil de Palmium</translation>
+<translation id="1506934227031967323">Advertiment: Palmium no pot evitar que les extensions registrin l'historial de navegació. Per desactivar aquesta extensió en mode d'incògnit, desselecciona aquesta opció.</translation>
+<translation id="5339020387324163558">Si també comparteixes els informes d'ús de Palmium, aquests informes inclouen els URL que visites</translation>
+<translation id="4673710618874938871">Has iniciat la sessió com a <ph name="USER_NAME" />, subscripció. Obre el menú del compte</translation>
+<translation id="7086592261613625686">Sembla que un altre procés de Palmium (<ph name="PROCESS_ID" />) està fent servir el perfil en un altre ordinador (<ph name="HOST_NAME" />). Palmium ha bloquejat el perfil perquè no es malmeti. Si esteu segur que no hi ha cap altre procés que utilitzi el perfil, podeu desbloquejar-lo i tornar a iniciar Palmium.</translation>
+<translation id="4680828127924988555">Cancel·la la instal·lació</translation>
+<translation id="4897771579543566410">Algunes dades de Palmium encara no s'han desat al teu Compte de Google. Prova d'esperar uns quants minuts abans de tancar la sessió. Si tanques la sessió ara, aquestes dades se suprimiran.</translation>
+<translation id="6248586637307962933">Mentre tinguis la sessió iniciada, pots utilitzar les teves contrasenyes i altres elements del teu Compte de Google a Palmium. Fes servir <ph name="SHORTCUT" /> per canviar la configuració dels serveis de Google.</translation>
+<translation id="4997289944109770229">Algú ha iniciat anteriorment la sessió a Palmium en aquest ordinador com a <ph name="ACCOUNT_EMAIL_LAST" />. Crea un usuari de Palmium per mantenir la informació separada.</translation>
+<translation id="4724676981607797757">La instal·lació ha fallat a causa d'un error de protocol no admès.</translation>
+<translation id="8938444507138936949">Vols sortir de Palmium igualment?</translation>
+<translation id="1895086907945363627">S'acaba d'aplicar una actualització de seguretat especial per a Palmium. Reinicia el navegador i restaurarem les pestanyes.</translation>
+<translation id="5053385582857922150">No l'has visitat recentment. Palmium ha suprimit <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> i <ph name="COUNT" /> més.</translation>
+<translation id="5757212851943526685">Accedeix a més informació que tens desada a Palmium</translation>
+<translation id="4328015424016809483">Si Gemini a Palmium està obert, el tauler lateral es manté obert quan es creen pestanyes noves</translation>
+<translation id="479167709087336770">Fa servir el mateix corrector ortogràfic que s'utilitza a la Cerca de Google. El text que escrius al navegador s'envia a Google. Pots canviar aquest comportament sempre que vulguis a la configuració.</translation>
+<translation id="8298245384002091028">Fes servir Palmium sense cap compte</translation>
+<translation id="8988254613395963981">Regla d'entrada de Palmium per permetre el trànsit de mDNS.</translation>
+<translation id="8437485778839007030">Reinicia per actualitzar &amp;Palmium</translation>
+<translation id="4918086044614829423">Accepta</translation>
+<translation id="4918844574251943176">La imatge s'ha copiat</translation>
+<translation id="5833662412264369132">Per obtenir la teva llista de lectura i altres dades en tots els teus dispositius, inicia la sessió a Palmium</translation>
+<translation id="710124261407378233">Palmium està en mode de segon pla.</translation>
+<translation id="6934567985562009988">Fes clic per tancar el quadre de diàleg d'inici de sessió de Palmium</translation>
+<translation id="4722808109278964469">Els perfils de Palmium et permeten separar tot el contingut de Palmium. Crea perfils per a amics i familiars, o separa la feina de la diversió.</translation>
+<translation id="786305628139259996">El teu compte a Palmium</translation>
+<translation id="5088350632679445418">Inicia un fil de discussió nou amb la Cerca</translation>
+<translation id="3969441003959538528">Palmium necessita permís per fer un seguiment de les teves mans</translation>
+<translation id="3875192529481659055">No l'has visitat recentment. Palmium ha suprimit <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> i <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Inicia la sessió a Palmium</translation>
+<translation id="5174969993834422967">Normalment bloqueges les notificacions. Per permetre que aquest lloc web et mostri notificacions, fes clic a la icona de notificacions que hi ha a l'extrem dret de la barra d'ubicacions.</translation>
+<translation id="5174983315706567306">No hi ha prou espai de disc.</translation>
+<translation id="5184662919967270437">S'està actualitzant el dispositiu</translation>
+<translation id="757144376348739809">El compte de Palmium requereix una reautenticació</translation>
+<translation id="5281702434122122863">Tanca la sessió de Palmium</translation>
+<translation id="5234764350956374838">Ignora</translation>
+<translation id="5248765037108226189">Pots tornar a obrir la funció Cerca a Chrome per fer preguntes mentre navegues</translation>
+<translation id="6587936506145169787">Obre l'enllaç en una finestra d'incò&amp;gnit a Palmium</translation>
+<translation id="5251599664870628153">El botó "Tauler lateral de la Cerca" de la barra d'eines té una icona nova. Fes-hi clic per fer preguntes mentre navegues amb el tauler lateral de la Cerca.</translation>
+<translation id="5254294706894496832">Pots fixar el tauler de la Cerca per fer preguntes mentre navegues</translation>
+<translation id="8697852987467208136">Torna a iniciar Palmium perquè s'apliquin els canvis</translation>
+<translation id="5543923311628719254">Obtén l'aplicació Palmium</translation>
+<translation id="2435044898079596687">Quan naveguis en mode d'incògnit, Palmium t'avisarà abans de carregar un lloc web amb una connexió no segura</translation>
+<translation id="5151684973545053425">Cerca amb Palmium</translation>
+<translation id="6339850892211393282">Servei intern de l'actualitzador de Palmium</translation>
+<translation id="174692767520998286">Utilitza-les juntament amb altres funcions de Gemini a Palmium</translation>
+<translation id="5346389065299425353">Aprofundeix en la cerca afegint diverses pestanyes, fitxers i eines</translation>
+<translation id="7550917462094337362">Palmium ha trobat algunes recomanacions de seguretat que hauries de revisar</translation>
+<translation id="9212387038391158351">Altres perfils de Palmium</translation>
+<translation id="5368118228313795342">Codi addicional: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Per obtenir personalització, inclou Palmium a Activitat al web i en aplicacions</translation>
+<translation id="6869286830892088401">Obre la cerca amb Palmium</translation>
+<translation id="7450109793569277856">Descobreix per què Palmium bloqueja alguns fitxers</translation>
+<translation id="4957507339522639359">S'està actualitzant Palmium (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> ja ha iniciat la sessió. Per mantenir la navegació per separat, inicia la sessió a Palmium amb el teu perfil com a <ph name="USER_EMAIL_ADDRESS" />. També obtindràs les extensions i altres dades en tots els teus dispositius.</translation>
+<translation id="473075723386853953">Permet l'inici de sessió a Palmium</translation>
+<translation id="1860940193181666878">Elimina de Palmium</translation>
+<translation id="997828403528461908">Redueix el rendiment, però fa que Palmium sigui més resistent als atacs</translation>
+<translation id="3935983898452616050">Defineix Palmium com a navegador predeterminat</translation>
+<translation id="7677409128428576240">Mostra la cerca amb Palmium a la barra de tasques de Windows i activa les tecles de drecera</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium Beta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium recomana posar en pausa la pestanya que està alentint el navegador}other{Palmium recomana posar en pausa les pestanyes que estan alentint el navegador}}</translation>
+<translation id="705624258461821366">Pot ser que Palmium no funcioni correctament perquè ja no és compatible amb aquesta distribució de Linux</translation>
+<translation id="7399509196779622548">Palmium ha bloquejat aquesta baixada perquè el fitxer pot malmetre els teus comptes personals i de xarxes socials</translation>
+<translation id="2362159680446094728">Palmium està provant d'editar les contrasenyes. Escriu la teva contrasenya de Windows per permetre-ho.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Deixa de compartir la pestanya amb la Cerca}other{Deixa de compartir # pestanyes amb la Cerca}}</translation>
+<translation id="5524890928877629608">extrem superior esquerre de l'àrea de cerca: <ph name="LEFT" /> % per l'esquerra i <ph name="TOP" /> % per dalt</translation>
+<translation id="5933740370146969032">Obre els fitxers PDF a Palmium</translation>
+<translation id="5557035028197464376">La funció Cerca a Chrome s'ha fixat a la barra d'eines.</translation>
+<translation id="1045848378452297948">Per motius de seguretat, Palmium desactiva l'optimització de JavaScript quan visites un lloc web per primera vegada.
+
+Si aquesta pàgina no funciona de la manera prevista, prova de permetre l'optimització.</translation>
+<translation id="1252311418781409204">Mostra Gemini a Palmium a la barra de menú de Mac i activa les tecles de drecera</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> ja ha iniciat la sessió. Per mantenir la navegació per separat, inicia la sessió a Palmium amb el teu perfil com a <ph name="USER_EMAIL_ADDRESS" />. També obtindràs la informació desada i altres dades de <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Error d'arrencada: executa l'instal·lador com a usuari normal, no com a administrador.</translation>
+<translation id="7392265148889706300">Utilitza Palmium de manera predeterminada i fixa'l</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Comparteix la pestanya amb la Cerca}other{Comparteix # pestanyes amb la Cerca}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{L'administrador necessita que reiniciïs Palmium per aplicar una actualització. La finestra aïllada no es tornarà a obrir.}other{L'administrador necessita que reiniciïs Palmium per aplicar una actualització. # finestres aïllades no es tornaran a obrir.}}</translation>
+<translation id="5596627076506792578">Més opcions</translation>
+<translation id="5264296171710514730">T'estàs perdent funcions noves i correccions de seguretat. Per actualitzar Palmium, utilitza el gestor de paquets.</translation>
+<translation id="5608863008645990586">Canvia a Gemini Enterprise gestionat per <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866">Hi ha una <ph name="IMPORTANT_UPDATE" /> a punt. Pots reiniciar Palmium ara o establir que s'actualitzi la propera vegada que la pantalla es mantingui activada i sense utilitzar durant <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Hi ha una actualització de Palmium disponible}=1{Hi ha una actualització de Palmium disponible}other{Fa # dies que hi ha una actualització de Palmium disponible}}</translation>
+<translation id="6275953940135035004">Suprimeix sempre les dades dels llocs web del dispositiu quan tanquis Palmium</translation>
+<translation id="4306508601727269448">Reinicia Palmium ara</translation>
+<translation id="7238541526204041837">Per obtenir actualitzacions de Palmium en el futur, necessitaràs Windows 10 (versió 1809) o una versió posterior. Aquest ordinador utilitza una versió anterior de Windows 10.</translation>
+<translation id="5669863904928111203">ChromeOS no està actualitzat</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Mostra Palmium en aquest idioma</translation>
+<translation id="569897634095159764">No es pot connectar a Internet. El servidor intermediari necessita autenticació.</translation>
+<translation id="2043740853217512299">Els llocs web i Palmium poden utilitzar la IA que s'executa directament al dispositiu per a funcions com ara resums, correccions, subtítols i més. Aquesta funció és independent de Gemini a Palmium. <ph name="BEGIN_LINK" />Més informació sobre la IA al dispositiu<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Des del botó "Tauler de la Cerca" de la barra d'eines, pots tornar a obrir el tauler de la Cerca per fer preguntes mentre navegues</translation>
+<translation id="3856838563509735913">Palmium allibera memòria de les pestanyes inactives. Així, les pestanyes actives i altres aplicacions disposen de més recursos de l'ordinador i es manté l'agilitat de Palmium. Les pestanyes inactives s'activen de nou automàticament quan hi tornes. <ph name="BEGIN_LINK" />Obtén més informació sobre la funció Estalvi de memòria<ph name="END_LINK" />.</translation>
+<translation id="7791948104812136129">Si has oblidat la frase de contrasenya o vols canviar aquesta opció de configuració, <ph name="SETTINGS_LINK" /> les dades de Palmium del teu compte</translation>
+<translation id="8663488237959884890">Mantén les contrasenyes, les adreces d'interès i l'historial perfectament sincronitzats en tots els dispositius definint Palmium com a navegador predeterminat.</translation>
+<translation id="5809516625706423866">No es pot connectar a Internet. Error d'HTTP "401 Unauthorized". Comprova la configuració del servidor intermediari.</translation>
+<translation id="7944597049356281904">Agilitza els llocs web amb el motor V8 de Palmium, però fa que Palmium sigui una mica menys resistent als atacs. Aquesta opció de configuració està desactivada.</translation>
+<translation id="4019890053075867702">Per utilitzar i desar les dades de Palmium al teu Compte de Google, actualitza Palmium</translation>
+<translation id="5824893331272123205">Aquest tauler no s'ha pogut carregar. Torna-ho a provar.</translation>
+<translation id="5840880340010374616">Tanca el tauler de la Cerca</translation>
+<translation id="3852711243735797625">Us donem la benvinguda a Palmium</translation>
+<translation id="5871205389137001634">Fes clic per sortir de la cerca d'imatges</translation>
+<translation id="8643680963487546153">Palmium ha detectat que aquests elements contenen programari maliciós:</translation>
+<translation id="7098299033940389725">Palmium comprova regularment que el navegador tingui la configuració més segura. T'avisarem si hi ha res que hagis de revisar.</translation>
+<translation id="5895138241574237353">Reinicia</translation>
+<translation id="7691803537092338912">Gemini Enterprise a Palmium</translation>
+<translation id="2323169954492044898">Per potenciar funcions com la detecció d'estafes, Palmium pot utilitzar models d'IA que s'executen directament al dispositiu. Si aquesta opció està desactivada, és possible que aquestes funcions no s'activin. <ph name="BEGIN_LINK" />Més informació sobre la IA al dispositiu<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - Inici de sessió a la xarxa</translation>
+<translation id="5906655207909574370">Gairebé has acabat amb l'actualització. Reinicia el dispositiu per completar-la.</translation>
+<translation id="5924017743176219022">S'està connectant a Internet...</translation>
+<translation id="5941711191222866238">Minimitza</translation>
+<translation id="7651370407280893439">Personalitza Palmium al teu gust</translation>
+<translation id="6277931832968299466">Pots gestionar el teu compte a Palmium en qualsevol moment des d'aquest menú.</translation>
+<translation id="5960071705175224773">Una aplicació desconeguda ha canviat la configuració</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{La teva organització tanca Palmium automàticament quan no s'utilitza durant 1 minut.}other{La teva organització tanca Palmium automàticament quan no s'utilitza durant # minuts.}}</translation>
+<translation id="5990360079535151574">Des del botó Tasques contextuals de la barra d'eines, pots tornar a obrir les tasques contextuals per fer preguntes mentre navegues</translation>
+<translation id="5996342273201332056">Pots fixar el tauler lateral de la Cerca per fer preguntes mentre navegues</translation>
+<translation id="6009821354356307391">Fes una pregunta de seguiment</translation>
+<translation id="6040143037577758943">Tanca</translation>
+<translation id="4172029727358238119">Per protegir les teves dades, permet que Palmium suprimeixi els permisos dels llocs web que no has visitat recentment. En continuaràs rebent notificacions.</translation>
+<translation id="4375273321505146083">&amp;Obre a Palmium</translation>
+<translation id="6069027071882229820">Copia com a imatge</translation>
+<translation id="8693673068248119706"><ph name="EXTENSION_NAME" /> s'ha afegit a Palmium</translation>
+<translation id="6076631285161795690">Des del botó "Cerca a Chrome" de la barra d'eines, pots tornar a obrir la funció Cerca a Chrome per fer preguntes mentre navegues</translation>
+<translation id="6090632163254655665">Torna a obrir el tauler lateral de la Cerca</translation>
+<translation id="7545551634133705370">Personalitza i controla Palmium. Hi ha una actualització disponible.</translation>
+<translation id="1164436487951295754">Activat • Palmium no pot verificar d'on prové aquesta extensió</translation>
+<translation id="3426052592268723901">El teu compte a Palmium</translation>
+<translation id="6114975763361458436">Tanca la Cerca al tauler lateral</translation>
+<translation id="2262449475839034873">Permet que l'extensió mostri sol·licituds d'accés a la barra d'eines de Palmium</translation>
+<translation id="4731754711455144646">Palmium ha bloquejat <ph name="FILE_NAME" /> perquè és perillós.</translation>
+<translation id="4796456269204917087">Palmium es tancarà aviat i suprimirà les dades</translation>
+<translation id="4360021047686515788">Pots canviar entre perfils de Palmium aquí</translation>
+<translation id="7357257660446028722">Si permets les galetes, Palmium pot utilitzar-les en la precàrrega</translation>
+<translation id="6165508094623778733">Més informació</translation>
+<translation id="4170442367982750000">Esborra les dades de Palmium del teu compte</translation>
+<translation id="599392126206868214">Aquest fitxer pot ser perillós<ph name="LINE_BREAK" />Palmium pot comprovar aquesta baixada per tu si proporciones la contrasenya. La informació sobre el fitxer s'envia a Navegació segura de Google, però el contingut i la contrasenya del fitxer es queden al dispositiu.</translation>
+<translation id="6182736845697986886">La instal·lació ha fallat a causa d'un error intern del servidor d'actualitzacions.</translation>
+<translation id="5426985200647333671">Assegura't que tinguis la sessió iniciada a Palmium a <ph name="TARGET_DEVICE_NAME" /> i prova d'enviar-ho de nou.</translation>
+<translation id="5021896125801501824">Fes cerques i preguntes des de qualsevol lloc, fins i tot si Palmium està minimitzat. Permet que Palmium s'executi en segon pla.</translation>
+<translation id="6210269448287455102">Torna a obrir la Cerca al tauler lateral</translation>
+<translation id="5148842560021953932">Aquest equip ja té una versió més recent de Palmium. Si el programari no funciona, desinstal·leu Palmium i torneu-ho a provar.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium es reiniciarà ara}=1{Palmium es reiniciarà d'aquí a 1 segon}other{Palmium es reiniciarà d'aquí a # segons}}</translation>
+<translation id="7128297303619644849">Palmium s'actualitzarà quan la pantalla no s'utilitzi</translation>
+<translation id="5964827785551827365">Compara els URL amb una llista de llocs web no segurs emmagatzemada a Palmium</translation>
+<translation id="1856068737357069473">Estableix Palmium com a navegador predeterminat</translation>
+<translation id="6248988683584659830">Cerca a la configuració</translation>
+<translation id="3189253672808684335">Palmium baixa i actualitza aquests models d'IA automàticament</translation>
+<translation id="6869647767229086056">Voleu tancar la sessió de Palmium?</translation>
+<translation id="4307506800840801355">Aquestes pestanyes utilitzen recursos addicionals. Per millorar el rendiment, permet que Palmium les desactivi.</translation>
+<translation id="5461251569339895355">Personalitza el teu perfil de Palmium</translation>
+<translation id="8433301445908135191">Posa nom al teu perfil de Palmium</translation>
+<translation id="2336777918528015984">Una extensió vol que iniciïs la sessió a Palmium</translation>
+<translation id="6347784541005925125">Palmium ha bloquejat <ph name="FILE_NAME" /> perquè pot ser perillós.</translation>
+<translation id="1104191532580568101">Palmium està utilitzant la càmera.</translation>
+<translation id="3223158023596286565">Hi ha una altra operació en curs a Palmium. Torna-ho a provar més tard.</translation>
+<translation id="5255193928036766466">Accedeix fàcilment a les funcions que coneixes, que tant t'agraden i en què confies establint Palmium com a navegador predeterminat.</translation>
+<translation id="4040111786670456030">Drecera de Palmium</translation>
+<translation id="3292861845055998933">Palmium ha bloquejat aquesta baixada perquè el fitxer no se sol baixar i pot ser perillós</translation>
+<translation id="4501417169847314923">Confirmeu que voleu desinstal·lar Palmium?</translation>
+<translation id="6375219077595103062">Afegeix una drecera al gestor de contrasenyes</translation>
+<translation id="9107266137951955898">Per continuar, inicia la sessió a Palmium com a <ph name="EMAIL" />. D'aquesta manera, podem garantir que s'apliquen les polítiques de la teva organització.</translation>
+<translation id="2439884965056228673">Logotip de Palmium a l'interior d'una pantalla d'ordinador.</translation>
+<translation id="4815198138119043408">Palmium és un navegador web que executa les pàgines web i les aplicacions a gran velocitat. És ràpid, estable i fàcil d'utilitzar. Navegueu per Internet amb més seguretat amb protecció inserida a Palmium contra el programari maliciós i contra la pesca de credencials.</translation>
+<translation id="8350094170552990309">Palmium s'executa més ràpidament i les funcions que utilitzen JavaScript haurien de funcionar tal com es van dissenyar</translation>
+<translation id="6434631832954028336">Torna a obrir el tauler de la Cerca</translation>
+<translation id="6436260184216827876">La cerca d'imatges no està disponible. Torna-ho a provar més tard.</translation>
+<translation id="6436991218539695041">Nova icona, mateixa drecera: fes clic per fer preguntes mentre navegues amb la funció Cerca a Chrome.</translation>
+<translation id="6442900851116057561">Reinicia Chromium OS</translation>
+<translation id="999136507359686556">Palmium precarrega encara més pàgines que és probable que visitis perquè es carreguin més ràpidament quan ho facis</translation>
+<translation id="1096906674970488582">Baixa Palmium al telèfon per fer un seguiment dels preus i rebre alertes quan un preu baixi en qualsevol lloc web</translation>
+<translation id="4884043838149206873">Desactivat • Palmium no pot verificar d'on prové aquesta extensió</translation>
+<translation id="5804611920841974363">Et donem la benvinguda als perfils de Palmium</translation>
+<translation id="8311636502080627437">La propera vegada que obris Palmium al teu <ph name="DEVICE_TYPE" />, veuràs una indicació per utilitzar grups de pestanyes.</translation>
+<translation id="5283866842436025690">Suprimeix el compte de Palmium</translation>
+<translation id="6475125381371849386">Inicia un fil de discussió nou amb la Cerca</translation>
+<translation id="6685272175842769866">També controla la pàgina que es mostra quan inicieu Palmium.</translation>
+<translation id="6738012355078948648">Desinstal·la Palmium</translation>
+<translation id="7046644336157404926">Dreceres obertes a Palmium</translation>
+<translation id="6534946732446042463">Pots tornar a obrir el tauler lateral de la Cerca per fer preguntes mentre navegues</translation>
+<translation id="2342325774552117926">La teva organització tanca Palmium quan no s'utilitza durant <ph name="TIMEOUT_DURATION" />. Les dades de navegació s'han suprimit. Això pot incloure l'historial, les dades d'Emplenament automàtic i les baixades.</translation>
+<translation id="6556755379298048869">Cerca amb tecles de drecera.</translation>
+<translation id="4246132858597079796">Més informació sobre <ph name="BEGIN_LINK" />com Palmium manté la privadesa de les teves dades<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Els canvis en aquesta opció de configuració s'aplicaran quan Palmium es reiniciï.</translation>
+<translation id="3644830890733282605">Per gestionar les extensions, fes clic a Extensions, al menú principal de Palmium.</translation>
+<translation id="7072553514713704499">Pots canviar de perfil per veure les contrasenyes d'un altre perfil de Palmium</translation>
+<translation id="6152883885608030170">Per corregir els errors d'ortografia, Palmium envia a Google el que escrius als camps de text</translation>
+<translation id="2970920454314043018">Ves a la configuració de notificacions de Palmium</translation>
+<translation id="6600016381025017075">Cerca qualsevol cosa en aquesta pàgina</translation>
+<translation id="2918186562541064499">Els canvis s'aplicaran la propera vegada que reinicieu Palmium.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Comparteix la pestanya amb la Cerca}other{Comparteix # pestanyes amb la Cerca}}</translation>
+<translation id="564746517175975729">La propera vegada que obris Palmium al teu <ph name="DEVICE_TYPE" />, veuràs una indicació per obtenir les millors funcions de seguretat de Palmium.</translation>
+<translation id="2136789135984234672">Ara Palmium s'obre quan s'inicia Windows perquè puguis començar a navegar a l'instant. Pots desactivar aquesta opció a la configuració.</translation>
+<translation id="6644846457769259194">S'està actualitzant el dispositiu (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium necessita permís d'accés a la càmera per poder crear un mapa en 3D del teu entorn</translation>
+<translation id="2675031341604170225">Si també deses les teves adreces d'interès al teu Compte de Google, pots fer un seguiment dels preus dels productes a Palmium i rebre una notificació quan baixi el preu</translation>
+<translation id="6676384891291319759">Accedeix a Internet</translation>
+<translation id="3264020891225803735">Suprimeix les dades d'aquesta aplicació de Palmium</translation>
+<translation id="5461911209461389707">Palmium necessita permís d'accés al micròfon per a aquest lloc web</translation>
+<translation id="6712881677154121168">Error de baixada: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">El vostre perfil no es pot utilitzar perquè es va crear amb una versió més recent de Palmium.
+
+És possible que algunes funcions no estiguin disponibles. Especifiqueu un altre directori de perfil o utilitzeu una versió més nova de Palmium.</translation>
+<translation id="5975433119549248358">Per obtenir personalització i altres funcions, inclou Palmium a Activitat al web i en aplicacions i als serveis de Google enllaçats</translation>
+<translation id="1180857353545743870">Ja tens instal·lat Palmium per a tots els usuaris de l'ordinador.</translation>
+<translation id="6737759643107005803">Torna a l'assistent de Gemini que no gestiona <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">Per obtenir les teves adreces d'interès i altres dades en tots els dispositius, inicia la sessió a Palmium. Aquesta adreça d'interès es desarà al teu Compte de Google després d'iniciar-hi la sessió.</translation>
+<translation id="674891594898436429">Ignora la cerca activa en aquesta pestanya</translation>
+<translation id="8114651479569997652">Agilitza els llocs web amb el motor V8 de Palmium, però fa que Palmium sigui una mica menys resistent als atacs. Aquesta opció de configuració està activada.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Algunes dades de Palmium encara no s'han desat al teu Compte de Google. Prova d'esperar uns quants minuts abans de tancar la sessió. Si tanques la sessió ara, aquestes dades (1 element) se suprimiran.}other{Algunes dades de Palmium encara no s'han desat al teu Compte de Google. Prova d'esperar uns quants minuts abans de tancar la sessió. Si tanques la sessió ara, aquestes dades ({count} elements) se suprimiran.}}</translation>
+<translation id="6804256634866838775">Ignora la cerca activa</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Subscripció.</translation>
+<translation id="6831043979455480757">Tradueix</translation>
+<translation id="684888714667046800">No es pot connectar a Internet. Si fas servir un tallafoc, assegura't que <ph name="PRODUCT_EXE_NAME" /> sigui a la llista d'accés permès.</translation>
+<translation id="3907197399650119456">Palmium: <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Prem el tabulador per continuar</translation>
+<translation id="6862030660799253820">Cerca en aquesta imatge amb la cerca d'imatges</translation>
+<translation id="6869568587896659271">Accés fàcil als llocs web a sota de la barra d'adreces</translation>
+<translation id="1946907811751136785">Palmium ha detectat que l'extensió "<ph name="EXTENSION_NAME" />" conté programari maliciós</translation>
+<translation id="6877155553248388166">extrem inferior dret de l'àrea de cerca: <ph name="RIGHT" /> % per la dreta i <ph name="BOTTOM" /> % per baix</translation>
+<translation id="6896758677409633944">Copia</translation>
+<translation id="6898028264630240901">Pots fixar les tasques contextuals per fer preguntes mentre navegues</translation>
+<translation id="9102322220158797274">Defineix Palmium com a navegador predeterminat i fixa'l a la barra de tasques</translation>
+<translation id="5608135499596741793">&amp;Gestiona els perfils de Palmium</translation>
+<translation id="1457881726409764318">Amb aquesta acció:
+          <ph name="LINE_BREAKS" />
+            • Es restabliran la pàgina d'arrencada, la pàgina Pestanya nova, el motor de cerca i les pestanyes fixades.
+            <ph name="LINE_BREAK" />
+            • Es desactivaran les extensions.
+            <ph name="LINE_BREAK" />
+            • Se suprimiran les galetes i altres dades temporals dels llocs web.
+            <ph name="LINE_BREAK" />
+            • Es restabliran les dreceres de Palmium.
+            <ph name="LINE_BREAKS" />
+            Les adreces d'interès, l'historial i les contrasenyes desades no es veuran afectats.</translation>
+<translation id="6399091052567910179">Has arribat al límit de <ph name="BOOKMARK_LIMIT" /> adreces d'interès de Palmium, de manera que algunes encara no s'han desat al teu Compte de Google.
+
+No es poden desar adreces d'interès noves al teu compte fins que no en suprimeixis algunes. Si tanques la sessió ara, se suprimiran les adreces d'interès no desades.</translation>
+<translation id="3936186492393401632">Obre l'enllaç en una finestra d'incò&amp;gnit a Palmium</translation>
+<translation id="6965382102122355670">D'acord</translation>
+<translation id="3038140799900171787">Introdueix la frase de contrasenya per utilitzar i desar les dades de Palmium al teu compte, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="7011190694940573312">La instal·lació ha fallat perquè aquesta versió del sistema operatiu no és compatible.</translation>
+<translation id="7024536598735240744">Error de descompressió: <ph name="UNPACK_ERROR" /></translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{La Protecció avançada requereix que reiniciïs Palmium per aplicar una actualització. La finestra aïllada no es tornarà a obrir.}other{La Protecció avançada requereix que reiniciïs Palmium per aplicar una actualització. # finestres aïllades no es tornaran a obrir.}}</translation>
+<translation id="286544598618473130">Personalitza Palmium</translation>
+<translation id="7047386856539490735">Aquests resultats són útils?</translation>
+<translation id="7056949952597412593">Des del botó "Cerca al tauler lateral" de la barra d'eines, pots tornar a obrir la Cerca al tauler lateral per fer preguntes mentre navegues</translation>
+<translation id="2406823738168803522">Actualitza Palmium</translation>
+<translation id="9215841637163999238">Si una imatge no té una descripció útil, Palmium provarà d'oferir-te'n una. Per crear les descripcions, les imatges s'envien a Google.</translation>
+<translation id="7141270731789036260">Personalitza Chrome for Testing</translation>
+<translation id="5986153100782225340">Pots utilitzar Palmium cada vegada que facis clic en enllaços en missatges, documents i altres aplicacions</translation>
+<translation id="7230944915342005178">Suprimeix <ph name="EXTENSION_NAME" /> de Palmium</translation>
+<translation id="3495782167951821428">La teva organització suprimeix les dades de Palmium quan no s'utilitzen durant <ph name="TIMEOUT_DURATION" />. Això pot incloure l'historial, les dades d'Emplenament automàtic i les baixades.</translation>
+<translation id="2527605795710606511">Palmium necessita permís d'accés a la càmera per a aquest lloc web</translation>
+<translation id="734193633904114621">No s'ha pogut iniciar Palmium. Torna-ho a provar.</translation>
+<translation id="6147147319904114789">Fes una pregunta, des d'on siguis, amb Gemini a Palmium</translation>
+<translation id="8942857356951103327">Mantén Palmium al Dock per accedir-hi ràpidament en qualsevol moment</translation>
+<translation id="6605188800836262628">Utilitza Palmium cada vegada que facis clic en enllaços en missatges, documents i altres aplicacions</translation>
+<translation id="7216228761061470870">Quan utilitzes la cerca d'imatges a l'ordinador, el títol, l'URL i el contingut de la pàgina (inclosos els PDF) s'envien al servidor</translation>
+<translation id="3417088917117379270">Gestor de tasques: Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> ja ha iniciat la sessió. Per mantenir la navegació per separat, inicia la sessió a Palmium amb el teu perfil com a <ph name="USER_EMAIL_ADDRESS" />. També obtindràs la informació desada i altres dades en tots els teus dispositius.</translation>
+<translation id="2190205855137977443">Comença a navegar a l'instant: ara Palmium es pot obrir quan s'inicia Windows.</translation>
+<translation id="7274695763216404502">S'ha fixat. Torna a utilitzar la cerca d'imatges des de la barra d'eines.</translation>
+<translation id="7288567540154601580">Pestanyes i extensions</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium et recomana que la suprimeixis}other{Palmium et recomana que les suprimeixis}}</translation>
+<translation id="1655492945336029856">Per compartir l'àudio del sistema, obre Configuració del sistema i permet l'opció Només gravació d'àudio del sistema per a Palmium. Després hauràs de reiniciar Palmium.</translation>
+<translation id="7299899569525778554">Cerca des de l'ordinador</translation>
+<translation id="7747338438560604638">S'està actualitzant Palmium</translation>
+<translation id="6506095677350297935">El fitxer de preferències està malmès o no és vàlid.
+
+Palmium no pot recuperar la configuració.</translation>
+<translation id="7324051657739063017">Pots tornar a obrir les tasques contextuals per fer preguntes mentre navegues</translation>
+<translation id="8869199280922037906">Només les persones que sàpiguen la teva frase de contrasenya podran llegir les dades encriptades. La frase de contrasenya no s'envia a Google, i Google tampoc no l'emmagatzema. Si oblides la frase de contrasenya o vols canviar aquesta opció de configuració, has de <ph name="BEGIN_LINK" />suprimir les dades de Palmium del compte<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">L'administrador del sistema ha configurat Palmium perquè obri <ph name="ALTERNATIVE_BROWSER_NAME" /> per accedir a <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">S'ha produït un error</translation>
+<translation id="9036028031492470677">Per obtenir actualitzacions de Palmium en un futur, necessitaràs macOS 13 o una versió posterior. Aquest ordinador utilitza macOS 12.</translation>
+<translation id="7845859396844826566">No l'has visitat recentment. Palmium ha suprimit <ph name="PERMISSION_1" /> i <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Obre Chrome Web Store</translation>
+<translation id="6885886824944526229">Mostra Gemini a Palmium a la safata del sistema</translation>
+<translation id="7401687852903179959">Cerca en aquest vídeo amb la cerca d'imatges</translation>
+<translation id="11844896663604401">Ara Palmium és el teu navegador predeterminat</translation>
+<translation id="4462051100596722389">Continua des d'on ho vas deixar: Palmium restaura les teves pestanyes cada vegada que reinicies el navegador. Per desactivar-ho, ves a</translation>
+<translation id="5001708458823944412">Importa les contrasenyes a Palmium</translation>
+<translation id="1656708950845133734">1. Fes clic a <ph name="BUTTON_LABEL" /> a continuació.
+2. Fes clic a <ph name="BUTTON_2" /> a la configuració de Windows.
+3. Fes clic a <ph name="BUTTON_3" /> a la notificació de Windows per fixar Palmium a la barra de tasques i accedir-hi ràpidament.</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium Dev</translation>
+<translation id="7450541714075000668">El text s'ha copiat</translation>
+<translation id="1147541248444547710">Per poder utilitzar el micròfon, dona accés a Palmium des de la <ph name="BEGIN_LINK" />configuració del sistema<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Per obtenir actualitzacions de Palmium en el futur, necessitaràs Windows 10 o una versió posterior. Aquest ordinador utilitza Windows 7.</translation>
+<translation id="9047554974848937088">Vols tornar a iniciar Palmium?</translation>
+<translation id="8031652644903219045">No es pot instal·lar la mateixa versió de Palmium que s'està executant actualment. Tanqueu Palmium i torneu-ho a provar.</translation>
+<translation id="941953408202738693">És probable que els llocs web funcionin de la manera prevista. Quan tanquis totes les finestres de Palmium, se't tancarà la sessió de la majoria de llocs web, tret del Compte de Google si tens la sessió iniciada a Palmium.</translation>
+<translation id="7527373353833064142">Pots tornar a obrir el tauler de la Cerca per fer preguntes mentre navegues</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium es reiniciarà d'aquí a 1 minut}other{Palmium es reiniciarà d'aquí a # minuts}}</translation>
+<translation id="8150098122755216466">Per protegir les teves dades, permet que Palmium suprimeixi els permisos dels llocs web que no has visitat recentment.</translation>
+<translation id="7582826101081069259">Torna a obrir la funció Cerca a Chrome</translation>
+<translation id="6882688304003395967">Obre Palmium automàticament per començar a navegar a l'instant.</translation>
+<translation id="7583399374488819119">Instal·lador de <ph name="COMPANY_NAME" /></translation>
+<translation id="7583487342282700781">Nova icona, mateixa drecera: fes clic per fer preguntes mentre navegues amb el tauler lateral de la Cerca.</translation>
+<translation id="7603292664535326725">Fet! Ara pots fer preguntes fàcilment mentre navegues amb el tauler lateral de la Cerca</translation>
+<translation id="6124704637939804381">Palmium està utilitzant la càmera i el micròfon.</translation>
+<translation id="4321504047429774438">Ara tens més funcions disponibles a Palmium</translation>
+<translation id="7624307931717240213">Utilitzem la informació per millorar aquest servei. Consulta la política de privadesa i les condicions del servei.</translation>
+<translation id="7649070708921625228">Ajuda</translation>
+<translation id="6395761762418797020">Obtén l'aplicació Palmium</translation>
+<translation id="7658239707568436148">Cancel·la</translation>
+<translation id="325855049525176834">Palmium no és el navegador predeterminat</translation>
+<translation id="7092883459014437785">Sincronitza i personalitza Palmium en tots els teus dispositius</translation>
+<translation id="6450215060345577738">Actualització de Palmium</translation>
+<translation id="4530258745022841229">La teva feina està protegida a Palmium</translation>
+<translation id="7716950018788545737">Les tasques s'han finalitzat.</translation>
+<translation id="77283119132245232">Proporciona serveis de traçabilitat del sistema per a <ph name="BROWSER_NAME" />. Si aquest servei es desactiva, les traces de rendiment creades pel navegador no inclouran esdeveniments de tot el sistema, com ara els esdeveniments de canvi de context i de fils preparats.</translation>
+<translation id="6710277899425955001">Amb aquesta acció, se suprimiran les teves dades de navegació d'aquest dispositiu. Per recuperar les teves dades més endavant, inicia la sessió a Palmium com a <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">L'instal·lador no ha pogut crear un directori temporal. Comprova que hi ha espai lliure al disc i que tens permís per instal·lar el programari.</translation>
+<translation id="6006818591831122987">Restableix el tema predeterminat de Palmium</translation>
+<translation id="5100326468841712286">Per protegir la teva feina a Palmium, la teva organització podrà veure o gestionar determinada informació quan tinguis la sessió iniciada a Palmium.</translation>
+<translation id="2508707910604173603">Defineix Palmium com a navegador predeterminat i fixa'l a la barra de tasques</translation>
+<translation id="5388421040624610363">Fes que Palmium sigui més ràpid</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">Dificulta que les persones amb accés al teu trànsit d'Internet vegin els llocs web que visites. Palmium utilitza una connexió segura per cercar l'adreça IP d'un lloc web al sistema de noms de domini (DNS).</translation>
+<translation id="7810005234485217901">Pots fixar la cerca d'imatges per accedir-hi fàcilment</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Hi ha una actualització nova de Palmium disponible i s'aplicarà tan aviat com el reiniciïs. Hi ha una finestra d'incògnit o aïllada oberta. No es tornarà a obrir després de reiniciar.}other{Hi ha una actualització nova de Palmium disponible i s'aplicarà tan aviat com el reiniciïs. Hi ha # finestres d'incògnit i aïllades obertes en tots els perfils. No es tornaran a obrir després de reiniciar.}}</translation>
+<translation id="306615031947363982">Tria què vols compartir amb Palmium</translation>
+<translation id="6763536503146961867">Ja existeix un perfil de Palmium amb aquest compte en aquest dispositiu</translation>
+<translation id="7845233973568007926">T'agraïm la instal·lació. Has de reiniciar l'equip abans d'utilitzar <ph name="BUNDLE_NAME" />.</translation>
+<translation id="5177003232695934371">El motor de cerca s'ha canviat des de fora de Palmium. Per protegir-te, Palmium l'ha restablert a la configuració predeterminada original. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Personalitza Palmium per renovar-ne l'aspecte</translation>
+<translation id="4485096745123412951">Quan escrius a la barra d'adreces o al quadre de cerca, Palmium envia el que escrius al teu motor de cerca predeterminat per obtenir millors suggeriments. Aquesta opció està desactivada en el mode d'incògnit.</translation>
+<translation id="9113305324930002859">Palmium no s'ha pogut actualitzar a la darrera versió, així que no pots gaudir de les noves funcions ni de les correccions de seguretat.</translation>
+<translation id="7080496186229737402">Si has oblidat la frase de contrasenya o vols canviar aquesta opció de configuració, <ph name="BEGIN_LINK" />suprimeix les dades de Palmium del compte<ph name="END_LINK" />.</translation>
+<translation id="3198439630284901649">Obre ràpidament Gemini a Palmium sempre que et calgui</translation>
+<translation id="8987148478038659602">Quan és possible, Palmium actualitza automàticament les connexions no segures a HTTPS</translation>
+<translation id="3524904970962670834">Teníeu la sessió iniciada a Palmium com a <ph name="USER_EMAIL_ADDRESS" />. Utilitzeu el mateix compte per tornar a iniciar-hi la sessió.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> ja ha iniciat la sessió. Per mantenir la navegació per separat, inicia la sessió a Palmium amb el teu perfil com a <ph name="USER_EMAIL_ADDRESS" />. També obtindràs les adreces d'interès i altres dades en tots els teus dispositius.</translation>
+<translation id="7947655529129620297">Pots fixar la Cerca al tauler lateral per fer preguntes mentre navegues</translation>
+<translation id="3385743281462714709">Aquesta és una instal·lació secundària de Palmium i no pot definir-se com a navegador predeterminat.</translation>
+<translation id="6424896781661393954">Les extensions, les aplicacions i els temes de fonts desconegudes poden malmetre el dispositiu. Palmium recomana que només n'instal·lis de <ph name="IDS_EXTENSION_WEB_STORE_TITLE" />.</translation>
+<translation id="8004582292198964060">Navegador</translation>
+<translation id="8008233848513969696">Tanca el tauler lateral de la Cerca</translation>
+<translation id="4060785981053476752">Un cop Palmium tingui accés, els llocs web et podran demanar accés.</translation>
+<translation id="8014387184082426885">Fet! Ara pots fer preguntes fàcilment mentre navegues amb el tauler de la Cerca</translation>
+<translation id="8194972480256291557">Fixa Palmium a la barra de tasques per accedir-hi ràpidament en qualsevol moment</translation>
+<translation id="80471789339884597">T'agraïm la instal·lació. Has de reiniciar tots els navegadors abans d'utilitzar <ph name="BUNDLE_NAME" />.</translation>
+<translation id="8054112667659782652">Mostra sempre la drecera de la cerca d'imatges</translation>
+<translation id="6450005762681017061">Desactiva l'execució de Palmium en segon pla per a les aplicacions</translation>
+<translation id="80790299200510644">Cerca d'imatges</translation>
+<translation id="8086881907087796310">La instal·lació ha fallat perquè l'ordinador no compleix els requisits mínims de maquinari.</translation>
+<translation id="8095439028686936591">ChromeOS està actualitzat</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome for Testing</translation>
+<translation id="33502160916260248">Palmium necessita permís d'accés a la ubicació per a aquest lloc web</translation>
+<translation id="3884066561243940133">La propera vegada que obris Palmium al teu <ph name="DEVICE_TYPE" />, veuràs una indicació per activar les alertes de seguiment de preus.</translation>
+<translation id="8118331347066725040">Envia comentaris per a la cerca amb Lens</translation>
+<translation id="5497210688611368026">Personalitza Palmium</translation>
+<translation id="813913629614996137">S'està inicialitzant…</translation>
+<translation id="8158143604667288086">Pots fixar la funció Cerca a Chrome per fer preguntes mentre navegues</translation>
+<translation id="2094668033289052069">Obre Gemini a Palmium amb una drecera de teclat.</translation>
+<translation id="8632911735094327442">Condicions del servei addicionals de Palmium</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{L'administrador necessita que reiniciïs Palmium per aplicar una actualització. Hi ha una finestra d'incògnit o aïllada oberta. No es tornarà a obrir després de reiniciar.}other{L'administrador necessita que reiniciïs Palmium per aplicar una actualització. Hi ha # finestres d'incògnit i aïllades obertes en tots els perfils. No es tornaran a obrir després de reiniciar.}}</translation>
+<translation id="4658474365904969853">Palmium ha bloquejat aquest fitxer perquè és perillós.</translation>
+<translation id="8177472873527554730">No es troba contingut a la pàgina</translation>
+<translation id="5484505586165211562">Introdueix la frase de contrasenya per utilitzar i desar les dades de Palmium al teu compte, <ph name="USER_EMAIL" /></translation>
+<translation id="820759916613250543">Cerca en aquesta imatge amb la cerca d'imatges</translation>
+<translation id="8221491193165283816">Normalment bloqueges les notificacions. Per permetre que aquest lloc web et mostri notificacions, fes clic aquí.</translation>
+<translation id="4063013401578121302">Per poder utilitzar la càmera, dona accés a Palmium des de la <ph name="BEGIN_LINK" />configuració del sistema<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">Palmium no pot verificar d'on prové aquesta extensió i és possible que no sigui segura. Suprimeix-la de Palmium perquè ja no pugui veure ni canviar les teves dades als llocs web que visitis, inclosa la informació personal.</translation>
+<translation id="9116008463278067715">Si una imatge no té una descripció útil, Palmium provarà d'oferir-te'n una. Per crear les descripcions, les imatges s'envien a Google. Pots desactivar aquesta funció en qualsevol moment a la configuració.</translation>
+<translation id="2634281200242673564">Vols iniciar la sessió a Palmium en un altre perfil?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> ja ha iniciat la sessió. Per mantenir la navegació per separat, inicia la sessió a Palmium amb el teu perfil com a <ph name="USER_EMAIL_ADDRESS" />. També obtindràs les contrasenyes i altres dades de <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Mostra Gemini a Palmium a la safata del sistema i activa les tecles de drecera</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Palmium t'avisa<ph name="END_LINK" /> sobre baixades i llocs web que no són segurs</translation>
+<translation id="6080118495041811514">No l'has visitat recentment. Palmium ha suprimit <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Compra, tradueix i identifica el que veus amb la càmera a l'aplicació Palmium per a iOS</translation>
+<translation id="7832982059260682929">Codi QR per iniciar la sessió a Palmium com a <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Error d'arrencada: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">La teva organització tanca Palmium quan no s'utilitza durant <ph name="TIMEOUT_DURATION" />.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> abans utilitzava Palmium</translation>
+<translation id="4276863832506443737">Activa les habilitats a Palmium</translation>
+<translation id="6888006510771994722">Actualitza Palmium per continuar utilitzant les dades de Palmium al teu Compte de Google, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="3672229950015641955">Per obtenir actualitzacions de Palmium en el futur, necessitaràs Windows 10 o una versió posterior. Aquest ordinador utilitza Windows 8.</translation>
+<translation id="8362914115861174987">Tradueix a</translation>
+<translation id="8370517070665726704">Copyright <ph name="YEAR" /> Google LLC. Tots els drets reservats.</translation>
+<translation id="8321143991757396514">Per obtenir les teves contrasenyes i altres dades en tots els dispositius, inicia la sessió a Palmium. Aquesta contrasenya es desarà al teu Compte de Google després d'iniciar-hi la sessió.</translation>
+<translation id="6808783695842417224">Després hauràs de reiniciar Palmium.</translation>
+<translation id="4323483622495858135">Palmium et recomana que la suprimeixis. <ph name="BEGIN_LINK" />Més informació sobre les extensions admeses<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">El desenvolupador ha anul·lat la publicació d'aquesta extensió, cosa que podria fer-la poc segura. Suprimeix-la de Palmium perquè ja no pugui veure ni canviar les teves dades als llocs web que visitis, inclosa la teva informació personal.</translation>
+<translation id="7630231338255126729">Palmium ha de verificar la teva identitat perquè algunes dades es puguin desar al teu Compte de Google i utilitzar-se en tots els teus dispositius. Si tanques la sessió ara, aquestes dades se suprimiran.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Reinicia Palmium en 1 dia}other{Reinicia Palmium en # dies}}</translation>
+<translation id="8438543370129609977">Quan utilitzes la cerca d'imatges, el títol, l'URL i el contingut de la pàgina (inclosos els PDF) s'envien al servidor. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Més informació sobre les consultes amb la cerca d'imatges a Palmium</translation>
+<translation id="5516617604849689653">L'arxiu d'instal·lació està malmès o no és vàlid. Torneu a baixar Palmium.</translation>
+<translation id="3386233691435729932">Per utilitzar i desar les dades de Palmium al teu Compte de Google, verifica la teva identitat</translation>
+<translation id="3435896282098175010">Mostra sol·licituds per iniciar la sessió a Palmium</translation>
+<translation id="8453092983182409025">Palmium no està actualitzat</translation>
+<translation id="8444773607735186206">Gràcies per triar Palmium com a navegador predeterminat.</translation>
+<translation id="796271389415847698">Palmium pot comprovar les teves contrasenyes quan les deses</translation>
+<translation id="8525579356836940628">La instal·lació s'ha aturat</translation>
+<translation id="8555465886620020932">Error de servei: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Algunes funcions i extensions de Palmium inclouen dreceres. Pots decidir si vols tornar-les a activar.</translation>
+<translation id="8556420416730706394">Pots fixar la cerca d'imatges per accedir-hi fàcilment. Fes clic al botó per fixar que hi ha a la part superior del tauler lateral.</translation>
+<translation id="856656450041460113">Cerca a la llista d'idiomes</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Deixa de compartir la pestanya amb la Cerca}other{Deixa de compartir # pestanyes amb la Cerca}}</translation>
+<translation id="7226244058000744270">Diverses organitzacions gestionen Palmium</translation>
+<translation id="4504998224608851642">Copyright <ph name="YEAR" /> Els autors de Palmium. Tots els drets reservats.</translation>
+<translation id="3463340428823828233">S'està iniciant Palmium...</translation>
+<translation id="8624541899164515475">Configuració; s'obre en una pestanya nova.</translation>
+<translation id="8647316383949836607">Fet! Ara pots fer preguntes fàcilment mentre navegues amb la Cerca al tauler lateral</translation>
+<translation id="8648201657708811153">Google Chrome for Testing no pot definir-se com a navegador predeterminat.</translation>
+<translation id="9187461114829553968">Cerca amb Palmium des de qualsevol lloc</translation>
+<translation id="6651461791506678925">També controla la pàgina que es mostra quan inicieu Palmium o quan feu una cerca des de l'omnibox.</translation>
+<translation id="8111170194247160453">Per enviar aquesta pestanya a un altre dispositiu, inicia la sessió a Palmium al dispositiu en qüestió</translation>
+<translation id="8712637175834984815">Entesos</translation>
+<translation id="3522691147191055069">Vols iniciar la sessió a Palmium?</translation>
+<translation id="8747073452963259673">extrem inferior esquerre de l'àrea de cerca: <ph name="LEFT" /> % per l'esquerra i <ph name="BOTTOM" /> % per baix</translation>
+<translation id="878572486461146056">Error d'instal·lació: l'administrador de la xarxa ha aplicat una norma de grup que impedeix la instal·lació (<ph name="INSTALL_ERROR" />)</translation>
+<translation id="8813277370772331957">Recorda-m'ho més tard</translation>
+<translation id="140326903541506178">Comparteix aquest document amb Gemini a Palmium per obtenir-ne una visió general ràpida i fer preguntes de seguiment</translation>
+<translation id="2315160957161499899">Vols iniciar la sessió a Palmium?</translation>
+<translation id="8826492472752484139">Fes clic a Gestor de contrasenyes</translation>
+<translation id="6110922425759985730">Aquest idioma s'utilitza per mostrar menús, opcions de configuració, alertes i altres textos a Palmium</translation>
+<translation id="8862326446509486874">No disposeu dels drets necessaris per instal·lar aplicacions al sistema. Proveu de tornar a executar l'instal·lador com a administrador.</translation>
+<translation id="459697287046455122">Afegeix un perfil de Palmium</translation>
+<translation id="8877356488331771056">La teva organització requereix que iniciïs la sessió a Palmium</translation>
+<translation id="1260155842005522312">Palmium requereix Windows 10 (versió 1809) o una versió posterior.</translation>
+<translation id="3062316551843994384">Palmium està provant de mostrar contrasenyes. Escriviu la vostra contrasenya de Windows per permetre-ho.</translation>
+<translation id="8910309838319708610">Fet! Ara pots fer preguntes fàcilment mentre navegues amb el mode IA de la Cerca</translation>
+<translation id="7305798420253638380">Palmium ja no és el teu navegador predeterminat. Vols establir Palmium com a navegador predeterminat?</translation>
+<translation id="1160803317511087087">Obtén les millors funcions de seguretat de Palmium siguis on siguis amb Palmium</translation>
+<translation id="6538232599498082671">Palmium no es pot actualitzar</translation>
+<translation id="8944232836376404813">Amb aquesta acció:
+          <ph name="LINE_BREAKS" />
+            • Es restabliran la pàgina d'arrencada, la pàgina Pestanya nova, el motor de cerca i les pestanyes fixades.
+            <ph name="LINE_BREAK" />
+            • Es desactivaran les extensions.
+            <ph name="LINE_BREAK" />
+            • Se suprimiran les galetes i altres dades temporals dels llocs web.
+            <ph name="LINE_BREAKS" />
+            Les adreces d'interès, l'historial i les contrasenyes desades no es veuran afectats.</translation>
+<translation id="5860722776805881787">Mostra les dreceres de llocs web de Palmium</translation>
+<translation id="7758321269794959630">Logotip de Palmium Enterprise</translation>
+<translation id="8131576766982600760">No es pot iniciar Palmium perquè hi ha hagut un error en obrir el teu perfil. Prova de reiniciar Palmium.</translation>
+<translation id="1972660498221404619">per cercar amb Palmium o personalitzar-ho a <ph name="BEGIN_LINK" />Configuració<ph name="END_LINK" /></translation>
+<translation id="3714014884132476326">Gestiona els perfils de Palmium</translation>
+<translation id="6941856280007952447">Utilitza el teclat per navegar entre Gemini a Palmium i la pestanya oberta.</translation>
+<translation id="8604418696101213069">Palmium suprimirà els models d'IA d'aquest dispositiu. És possible que alguns llocs web i algunes funcions de Palmium no funcionin.</translation>
+<translation id="9018218886431812662">La instal·lació s'ha completat</translation>
+<translation id="4300413597523191664">Inicia la sessió a Palmium</translation>
+<translation id="324191384463093711">Mostra la cerca amb Palmium a la barra de menú de Mac i activa les tecles de drecera</translation>
+<translation id="4291394931808183649">Palmium ha bloquejat aquesta baixada perquè el fitxer d'arxiu inclou altres fitxers que poden amagar programari maliciós</translation>
+<translation id="7429268694491198187">Mantén les contrasenyes, les adreces d'interès i l'historial perfectament sincronitzats en tots els dispositius. Accedeix fàcilment a les funcions que coneixes i que tant t'agraden actualitzant el navegador predeterminat a Palmium. Palmium es fixarà a la barra de tasques perquè hi puguis accedir ràpidament.</translation>
+<translation id="5797466852857490868">Per obtenir les teves contrasenyes i altres dades de <ph name="DEVICE" />, inicia la sessió a Palmium</translation>
+<translation id="4124039689795095170">Inicia la sessió a Palmium quan iniciïs la sessió en altres serveis de Google</translation>
+<translation id="7828666643859957442">Palmium s'ha tancat automàticament</translation>
+<translation id="8923506168840037038">Palmium no està actualitzat</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium es reiniciarà d'aquí a 1 hora}other{Palmium es reiniciarà d'aquí a # hores}}</translation>
+<translation id="9106236359747881194">Selecciona text per cercar</translation>
+<translation id="9167015158464985126">Per obtenir actualitzacions de Palmium en el futur, necessitaràs Windows 10 o una versió posterior. Aquest ordinador utilitza Windows 8.1.</translation>
+<translation id="4033425932095792193">Obre l'enllaç en una pes&amp;tanya nova a Palmium</translation>
+<translation id="911206726377975832">També voleu suprimir les dades de navegació?</translation>
+<translation id="9118146721060781133">El botó Tasques contextuals de la barra d'eines té una icona nova. Fes-hi clic per fer preguntes mentre navegues amb Tasques contextuals.</translation>
+<translation id="9148058034647219655">Surt</translation>
+<translation id="4226949492302910588">Continua des d'on ho vas deixar: Palmium pot restaurar les teves pestanyes cada vegada que reiniciïs el navegador. Per activar-ho, ves a</translation>
+<translation id="4195536753490395096">L'administrador del sistema ha configurat Palmium perquè obri un navegador alternatiu per accedir a <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Fet! Ara pots fer preguntes fàcilment mentre navegues amb la funció Cerca a Chrome</translation>
+<translation id="6734802041322504213">Reinicia per actualitzar &amp;Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Personalitza Palmium</translation>
+<translation id="3259964120711196643">Pot ser que Palmium no funcioni correctament perquè ja no és compatible amb Windows XP ni Windows Vista</translation>
+<translation id="945522503751344254">Envia comentaris</translation>
+<translation id="7823791019608736074">Qui està utilitzant Palmium?</translation>
+<translation id="1410512419599674994">Obtén la seguretat més efectiva de Palmium</translation>
+<translation id="983803489796659991">La instal·lació ha fallat perquè el servidor d'actualitzacions no disposa de dades de valor resum per a l'aplicació.</translation>
+<translation id="8109881444633318057">Fes servir Palmium sense cap compte</translation>
+<translation id="536045169224023982">Els autors de Palmium</translation>
+<translation id="989970834842471429">Selecciona el text o la imatge que vulguis cercar amb la cerca d'imatges</translation>
+<translation id="6338927611600340594">Per poder utilitzar la ubicació, dona accés a Palmium des de la <ph name="BEGIN_LINK" />configuració del sistema<ph name="END_LINK" /></translation>
+</translationbundle>

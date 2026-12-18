@@ -1,0 +1,51 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="hi">
+<translation id="130631256467250065">अगली बार अपना डिवाइस फिर से शुरू करने पर आपके बदलाव लागू हो जाएंगे.</translation>
+<translation id="5866853865299794537">Palmium की सलाह: पासवर्ड सेव करें</translation>
+<translation id="8728644861134493146">Palmium मेन्यू &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          पर जाएं और पक्का करें कि कॉन्फ़िगरेशन "कोई प्रॉक्सी नहीं" या "डायरेक्ट" पर सेट किया गया हो.</translation>
+<translation id="5090471771983986661">क्रोमियम में खराबी रिपोर्ट नहीं कर सकते.</translation>
+<translation id="6433641439080871078">एक सुरक्षित Palmium पेज देखा जा रहा है</translation>
+<translation id="3411556616828698986">Palmium, पेमेंट के तरीके की जानकारी भरने के लिए, सेटिंग में बदलाव करने की कोशिश कर रहा है.</translation>
+<translation id="5691779683018644365">क्रोमियम लोगो</translation>
+<translation id="5338717964701147409">Palmium की सलाह: बेहतर सुरक्षित ब्राउज़िंग की सुविधा इस्तेमाल करें</translation>
+<translation id="8288191178049265036">Palmium पेमेंट के तरीकों में बदलाव करने की कोशिश कर रहा है.</translation>
+<translation id="3949281740780501811">क्रोमियम <ph name="BEGIN_LINK_CHROMIUM" />क्रोमियम<ph name="END_LINK_CHROMIUM" /> खुला स्रोत प्रोजेक्ट और अन्‍य <ph name="BEGIN_LINK_OSS" />खुले स्रोत प्रोजेक्ट<ph name="END_LINK_OSS" /> द्वारा संभव बनाया गया है.</translation>
+<translation id="6335021983138186734">इस पेज को Palmium ने ब्लॉक कर दिया है</translation>
+<translation id="9108320486734883830">क्रोमियम को अपनी फ़ायरवॉल या एंटीवायरस सेटिंग में
+          नेटवर्क को एक्सेस करने दें.</translation>
+<translation id="4949828774841497663">ऐप्लिकेशन &gt; सिस्टम सेटिंग &gt; नेटवर्क पर जाकर, ऐक्टिव नेटवर्क को चुनें. इसके बाद, 'जानकारी...' बटन पर क्लिक करें और चुनी गई किसी भी प्रॉक्सी से चुने हुए का निशान हटाएं.</translation>
+<translation id="7711700899042200193">रिमाइंडर: Palmium की बेहतरीन सुरक्षा सुविधाएं अब आपके फ़ोन में</translation>
+<translation id="4824964725235646846">Palmium मेन्यू &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          नेटवर्क और इंटरनेट &gt; प्रॉक्सी पर जाएं
+          और "ऑटोमैटिक तरीके से पता लगाने की सेटिंग" से चुने हुए का निशान हटाएं.</translation>
+<translation id="6266202460376462729">इन पेजों को Palmium डेवलपर के इस्तेमाल के लिए बनाया गया है. ऐसा हो सकता है कि समय-समय पर इनका रखरखाव या इनकी जांच न की जाती हो. इन पेजों की सेटिंग को चालू करने के लिए, <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" /> पर जाएं. इसके बाद, बटन पर क्लिक करके डीबग पेजों की सेटिंग को चालू करें और फिर इस पेज पर वापस जाएं.</translation>
+<translation id="682387559912217736">Palmium को अन्य <ph name="BEGIN_LINK_OSS" />ओपन सोर्स सॉफ़्टवेयर<ph name="END_LINK_OSS" /> की मदद से भी बनाया गया है.</translation>
+<translation id="2918186562541064499">अगली बार जब आप क्रोमियम फिर से लॉन्‍च करेंगे तो आपके बदलाव लागू होंगे .</translation>
+<translation id="3296050609057494916">दूसरे डिवाइस से जोड़े रखने के लिए, Palmium को ब्लूटूथ का ऐक्सेस 
+ चाहिए. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Palmium ऐप्लिकेशन इस्तेमाल करें और Palmium की सुरक्षा सुविधाओं का फ़ायदा कभी भी, कहीं भी पाएं</translation>
+<translation id="4112527199693317738">Palmium को <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> ओपन सोर्स प्रोजेक्ट की मदद से बनाया गया है.</translation>
+<translation id="1958474597699735452">यहां जाएं
+          क्रोमियम मेन्यू &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="ADVANCED_TITLE" />
+          और "<ph name="NO_PREFETCH_DESCRIPTION" />" चुना हुआ हटाएं.
+          अगर इससे समस्‍या हल नहीं होती, तो बेहतर प्रदर्शन के लिए हम इस विकल्‍प को फिर से चुनने का सुझाव देते हैं.</translation>
+<translation id="8597726643333341451">आप एक सुरक्षित Chrome for Testing पेज पर हैं</translation>
+<translation id="2236459624890609252">क्रोमियम सही तरीके से बंद नहीं हुआ.</translation>
+<translation id="504289644307469760">Palmium की सलाह: Lens की मदद से खोजें</translation>
+</translationbundle>

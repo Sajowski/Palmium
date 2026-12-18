@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="ka">
+<translation id="130631256467250065">ცვლილებები გააქტიურდება მოწყობილობის შემდეგი გადატვირთვისას.</translation>
+<translation id="5866853865299794537">Palmium მინიშნება: პაროლების შენახვა</translation>
+<translation id="8728644861134493146">გახსენით:
+          Palmium-ის მენიუ &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          და დარწმუნდით, რომ თქვენი კონფიგურაცია შეიცავს შემდეგი პარამეტრებიდან ერთ-ერთს: „პროქსი-სერვერის გარეშე“ ან „პირდაპირი“.</translation>
+<translation id="5090471771983986661">ჩაშლის ანგარიშები ხელმისაწვდომი არ არის Palmium-ზე.</translation>
+<translation id="6433641439080871078">თქვენ ათვალიერებთ Palmium-ის დაცულ გვერდს</translation>
+<translation id="3411556616828698986">Palmium ცდილობს პარამეტრების შეცვლას, გადახდის მეთოდების შესავსებად.</translation>
+<translation id="5691779683018644365">Palmium-ის ლოგო</translation>
+<translation id="5338717964701147409">Palmium მინიშნება: გაძლიერებული Safe Browsing</translation>
+<translation id="8288191178049265036">Palmium ცდილობს გადახდის მეთოდების რედაქტირებას.</translation>
+<translation id="3949281740780501811">Palmium არსებობს <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> ღია წყაროს პროექტის და სხვა <ph name="BEGIN_LINK_OSS" />ღია წყაროს პროგრამული უზრუნველყოფის<ph name="END_LINK_OSS" /> წყალობით.</translation>
+<translation id="6335021983138186734">ეს გვერდი დაბლოკილია Palmium-ის მიერ</translation>
+<translation id="9108320486734883830">თქვენი ქსელის დაცვის ან ანტივირუსის პარამეტრებში, მიეცით Palmium-ს ქსელზე წვდომის
+          უფლება.</translation>
+<translation id="4949828774841497663">გახსენით: აპები &gt; სისტემის პარამეტრები &gt; ქსელი, აირჩიეთ
+          აქტიური ქსელი, დააწკაპუნეთ ღილაკზე „დეტალები...“ და გააუქმეთ ნებისმიერი პროქსი-სერვერის
+          არჩევა.</translation>
+<translation id="7711700899042200193">შეხსენება: Palmium-ის უსაფრთხოების საუკეთესო ფუნქციები თქვენს ჯიბეში</translation>
+<translation id="4824964725235646846">გახსენით:
+          Palmium-ის მენიუ &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          ქსელი და ინტერნეტი &gt; პროქსი-სერვერი
+          და გააუქმეთ არჩევა „პარამეტრების ავტომატური ამოცნობა“.</translation>
+<translation id="6266202460376462729">ეს გვერდები განკუთვნილია Palmium დეველოპერების მიერ გამოყენებისთვის და მათი აქტიურად შენარჩუნება ან ტესტირება დაუშვებელია. მათ ჩასართავად გახსენით <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, დააწკაპუნეთ ღილაკზე გვერდების გამართვის ჩასართავად და შემდეგ ისევ გადადით ამ გვერდზე.</translation>
+<translation id="682387559912217736">Palmium, ასევე, მუშაობს <ph name="BEGIN_LINK_OSS" />ღია კოდის სხვა პროგრამული უზრუნველყოფის<ph name="END_LINK_OSS" /> დამსახურებით.</translation>
+<translation id="2918186562541064499">თქვენი ცვლილებები გააქტიურდება Palmium-ის შემდეგი გაშვებისას.</translation>
+<translation id="3296050609057494916">დაწყვილების გასაგრძელებლად Palmium საჭიროებს Bluetooth-ზე წვდომას. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">გამოიყენეთ Palmium აპი, რომ Palmium-ის უსაფრთხოება ყველგან თან იქონიოთ</translation>
+<translation id="4112527199693317738">Palmium არსებობს <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" />-ის ღია კოდის პროექტის წყალობით.</translation>
+<translation id="1958474597699735452">გახსენით
+         Palmium-ის მენიუ &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="ADVANCED_TITLE" />
+          და მოხსენით მონიშვნა ელემენტიდან „<ph name="NO_PREFETCH_DESCRIPTION" />“.
+          თუ პრობლემა ვერ გადაწყდა, გირჩევთ ხელახლა აირჩიოთ
+          ეს პარამეტრი, გაუმჯობესებული ეფექტურობისთვის.</translation>
+<translation id="8597726643333341451">თქვენი უყურებთ Chrome for Testing-ის დაცულ გვერდს</translation>
+<translation id="2236459624890609252">Palmium სწორად ვერ გაითიშა.</translation>
+<translation id="504289644307469760">მინიშნება Palmium-ისთვის: Lens-ით ძიება</translation>
+</translationbundle>

@@ -1,0 +1,825 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="sw">
+<translation id="1006344083777662909">Unairuhusu huduma ya Tafuta ifikie kichupo hiki</translation>
+<translation id="1026101648481255140">Endelea na Usakinishaji</translation>
+<translation id="1029669172902658969">Fungua tena ili usasishe Mfumo wa Uendeshaji wa Palmium</translation>
+<translation id="1212342684164393946">Palmium inapendekeza ukague kiendelezi hiki</translation>
+<translation id="30572319798677473">Palmium hutumia seva za Google, tovuti inapoomba viungo vipakiwe mapema kwenye ukurasa wake kwa njia ya faragha. Hali hii huficha utambulisho wako usionekane kwenye tovuti inayopakiwa mapema lakini Google hufahamu tovuti zinazopakiwa mapema.</translation>
+<translation id="1065672644894730302">Mapendeleo yako hayawezi kusomwa.
+
+Baadhi ya vipengele huenda visipatikane na mabadiliko katika mapendeleo hayatahifadhiwa.</translation>
+<translation id="8862444232193894917">Mzazi wako amezima "Ruhusa za tovuti, programu na viendelezi" kwenye Palmium</translation>
+<translation id="3335204906557594186">Palmium inahitaji uwezo wa kufikia mtandao wako wa karibu ili kugundua na kutumia vifaa vilivyo karibu</translation>
+<translation id="2244894202325270176">Ili utafute kipengele au kiendelezi mahususi cha Palmium, andika njia yake ya mkato katika sehemu ya anwani, ikifuatiwa na kitufe cha kibodi ulichochagua</translation>
+<translation id="5861852787073550258">Onyesha huduma ya kutafuta ukitumia Palmium katika ubao wa aikoni kisha uwashe mikato ya kibodi</translation>
+<translation id="3862332126513602992">Palmium ingependa kuhamisha manenosiri yako. Andika nenosiri lako la Windows ili uruhusu shughuli hii.</translation>
+<translation id="112640046208448578">Tambua vitu au maeneo kisha unakili au utafsiri maandishi. Unapotumia kipengele cha Kutafuta kwa Picha, picha ya skrini ya ukurasa hutumwa kwenye seva. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Ili uangalie kama manenosiri yako ni salama dhidi ya ufichuzi haramu wa data na matatizo mengine ya usalama, <ph name="BEGIN_LINK" />ingia katika akaunti kwenye Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Msimamizi wako anataka ufungue Palmium tena ili utumie sasisho hili. Kuna dirisha Huru au la Faraghani lililofunguliwa. Ukifungua tena, halitafunguka upya.}other{Msimamizi wako anataka ufungue Palmium tena ili utumie sasisho hili. Kuna madirisha # Huru na ya Faraghani yaliyofunguliwa kwenye wasifu mbalimbali. Ukifungua tena programu, hayatafunguka upya.}}</translation>
+<translation id="730909258670031082">Bofya menyu ya Palmium</translation>
+<translation id="1157985233335035034">Lugha ulizotumia hivi majuzi</translation>
+<translation id="1184145431117212167">Imeshindwa kuweka kwenye kifaa kwa sababu toleo la Windows ulilonalo halitumiki.</translation>
+<translation id="1049718968647108359">Kuhusu Palmium</translation>
+<translation id="798942346149724070">Pata arifa za ufuatiliaji wa bei ukitumia Palmium kwenye simu yako</translation>
+<translation id="1203500561924088507">Asante kwa kusakinisha. Ni lazima uzime kisha uwashe tena kivinjari chako kabla ya kutumia <ph name="BUNDLE_NAME" />.</translation>
+<translation id="1208896746806402915">Aikoni mpya, njia ile ile ya mkato: Bofya ili uulize maswali unapovinjari ukitumia huduma ya Tafuta katika kidirisha cha pembeni.</translation>
+<translation id="1232234696885483911">Ukifungua kipengele cha Kutafuta kwa Picha, jina la ukurasa, URL na maudhui, ikiwa ni pamoja na PDF, yatatumwa kiotomatiki kwenye seva. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Wakati umeingia katika akaunti, unaweza kutumia manenosiri yako na mengineyo kwenye Akaunti yako ya Google katika Palmium. Ili ubadilishe mipangilio hii, nenda kwenye “Akaunti yako katika Palmium”.</translation>
+<translation id="8666847504472159798">Onyesha Gemini kwenye Palmium katika upau wa menyu wa Mac</translation>
+<translation id="7436873351472871881">Tumia mikato ya kibodi kuchagua sehemu ya skrini katika Gemini kwenye Palmium.</translation>
+<translation id="4750865994508677323">Kichupo hiki kilipokuwa hakitumiki, nafasi ya hifadhi ilirejeshwa ili Palmium iwe na kasi ya utendaji. Unaweza kuchagua tovuti hii iendelee kutumika kila wakati.</translation>
+<translation id="7653218612663713903">Palmium imezuia upakuaji huu kwa sababu faili si salama</translation>
+<translation id="6962919913588330171">Unapoingia katika akaunti za huduma za Google kama Gmail au YouTube ukitumia <ph name="USER_EMAIL" />, unaweza kuingia katika akaunti kiotomatiki kwenye Palmium ukitumia akaunti ile ile</translation>
+<translation id="1290883685122687410">Hitilafu ya kuweka mipangilio: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Kitufe cha "Huduma ya Tafuta katika Chrome" kwenye upau wa vidhibiti kina aikoni mpya. Ibofye ili uulize maswali unapovinjari ukitumia huduma ya Tafuta katika Chrome.</translation>
+<translation id="4146240425133989113">Weka mipangilio ya wasifu wako mpya wa Palmium</translation>
+<translation id="7984507288819656954">Jaribu ukitumia Gemini kwenye Palmium</translation>
+<translation id="3168013029572869169">Palmium inahitaji ruhusa ya kufikia Bluetooth ili kugundua 
+ vifaa vyenye Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Ingia katika Palmium kwenye simu yako</translation>
+<translation id="1330562121671411446">Tambua lugha</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Mipangilio ya Ulinzi wa Hali ya Juu huhitaji ufungue Palmium tena ili utumie sasisho. Kuna dirisha Huru au la Faraghani lililofunguliwa. Ukifungua tena, halitafunguka upya.}other{Mipangilio ya Ulinzi wa Hali ya Juu huhitaji ufungue Palmium tena ili utumie sasisho. Kuna madirisha # Huru na ya Faraghani yaliyofunguliwa kwenye wasifu mbalimbali. Ukifungua tena programu, hayatafunguka upya.}}</translation>
+<translation id="1345251407431278948">Kimebandikwa! Unaweza kufikia tena kipengele cha Kutafuta kwa Picha katika kitufe kipya kilicho kwenye upau wa vidhibiti</translation>
+<translation id="1383876407941801731">Tafuta</translation>
+<translation id="141901961143729572">Eleza mawazo yako</translation>
+<translation id="5839584811397946618">Ili uonyeshe dirisha lako, washa kinasa skrini katika Palmium kwenye Mipangilio ya Mfumo.</translation>
+<translation id="1478370723027452770">Pata usaidizi kuhusu Chrome ya Majaribio</translation>
+<translation id="3152048277597403385">Ili upate taarifa ulizohifadhi na mengineyo kutoka <ph name="DEVICE" />, ingia katika Palmium</translation>
+<translation id="1497802159252041924">Hitilafu ya kusakinisha: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Ukurasa huu umelindwa</translation>
+<translation id="8432550259098780043">Shiriki kichupo cha Palmium</translation>
+<translation id="9156870081198575192">Ingia katika Palmium</translation>
+<translation id="1547469039832541117">Hukamilisha jukumu lililoangaziwa.</translation>
+<translation id="5948154267086811356">Bandika Palmium</translation>
+<translation id="1572572333538561328">Fungua tena Modi ya AI kwenye huduma ya Tafuta</translation>
+<translation id="2731484147516183917">Zana usalama za Palmium</translation>
+<translation id="7163305647199462649">Palmium ingependa kufuta data yako ya Kidhibiti cha Manenosiri. Weka nenosiri lako la Windows ili uruhusu hatua hii.</translation>
+<translation id="4772778110901011756">Palmium huondoa mifumo ya AI iliyo kwenye kifaa na haitapakua tena ikiwa umeizima. Huenda baadhi ya tovuti na vipengele vya Palmium visifanye kazi.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Msimamizi wako anataka ufungue Palmium tena ili utumie sasisho}=1{Msimamizi wako anataka ufungue Palmium tena ili utumie sasisho. Haitafungua upya dirisha fiche.}other{Msimamizi wako anataka ufungue Palmium tena ili utumie sasisho. Haitafungua upya madirisha # fiche.}}</translation>
+<translation id="7688435517613930121">Kagua vidhibiti muhimu vya faragha na usalama katika Palmium</translation>
+<translation id="1640672724030957280">Inapakua...</translation>
+<translation id="1648201623125974721">Aikoni mpya, njia ile ile ya mkato: Bofya ili uulize maswali unapovinjari ukitumia Majukumu ya Kimuktadha.</translation>
+<translation id="1665602916345474427">Umeingia ukitumia akaunti ya <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, uanachama. Fungua menyu ya akaunti</translation>
+<translation id="5183984802863888534">Unaweza kutumia Palmium wakati wowote unapobofya viungo kwenye ujumbe, hati na programu nyingine. Pia itabandikwa kwenye upauzana wako.</translation>
+<translation id="1709772298389099340">Huwezesha ufikiaji maalum wa <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">Hii itakuruhusu kuchagua kwenye vifaa vinavyopatikana na kuonyesha maudhui kwenye vifaa hivyo.</translation>
+<translation id="8266804678239545063">Palmium itafuta data ya kuvinjari hivi karibuni</translation>
+<translation id="4554501844800217359">Palmium itajaribu kuboresha usogezaji ili utumie HTTPS</translation>
+<translation id="453292708136003964">Imefuta data ya Palmium</translation>
+<translation id="4730990582465834381">Palmium itazima kisha iwake baada ya <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Wakati kiendelezi cha HTTPS hakipatikani, Palmium itatumia muunganisho usio salama bila kukutahadharisha</translation>
+<translation id="4989543864136317270">Acha Palmium iendeshe katika mandharinyuma</translation>
+<translation id="553361173306834566">Unaweza kuiondoa wakati wowote. Huenda Palmium ikaipakua tena kiotomatiki wakati tovuti au kipengele kinaihitaji.</translation>
+<translation id="7655694775332965131">Bofya <ph name="BEGIN_BOLD" />Ndiyo<ph name="END_BOLD" /> kwenye arifa ya Windows ili ubandike Palmium kwenye upauzana wako ili uifikie kwa haraka.</translation>
+<translation id="1961403768954973674">Sakinisha Palmium Upya</translation>
+<translation id="3853505549439010128">Pata vipengele bora vya usalama vya Palmium popote ulipo, ukitumia programu ya Palmium kwenye simu yako</translation>
+<translation id="5335819824434191622">Palmium inajaribu <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931">Tayari umeingia katika akaunti ya <ph name="EXISTING_USER" />. Ili utenganishe shughuli zako za kuvinjari, ingia katika akaunti kwenye Palmium katika wasifu wako binafsi ukitumia <ph name="USER_EMAIL_ADDRESS" />. Pia utapata viendelezi vyako na zaidi kwenye <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">Utakapofungua Palmium tena kwenye <ph name="DEVICE_TYPE" /> yako, utaona kidokezo cha kutumia Kidhibiti cha Manenosiri cha Google.</translation>
+<translation id="8357731539021632185">Ili urudi wakati wowote kwenye tovuti ulizoalamisha, changanua msimbo wa QR ukitumia kamera ya simu yako uingie katika akaunti ya Palmium.</translation>
+<translation id="1838374766361614909">Futa utafutaji</translation>
+<translation id="7597825297141495181">Ili ufute data ya kuvinjari kwenye kifaa hiki pekee, bila kuifuta katika Akaunti yako ya Google, <ph name="BEGIN_LINK" />ondoka kwenye akaunti ya Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Pakua Palmium kwenye simu yako ili ufungue au uanzishe vikundi vipya vya vichupo popote ulipo.</translation>
+<translation id="1858576284142106424">Funga Modi ya AI katika huduma ya Tafuta</translation>
+<translation id="1862852878885210965">Tafuta ukitumia kipengele cha Kutafuta kwa Picha</translation>
+<translation id="1313072889340615612">Tayari umeingia katika akaunti ya <ph name="EXISTING_USER" />. Ili utenganishe shughuli zako za kuvinjari, ingia katika akaunti ya Palmium kwenye wasifu wako binafsi ukitumia <ph name="USER_EMAIL_ADDRESS" />. Pia utapata alamisho zako na zaidi kwenye <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731">Kifaa chako cha <ph name="DEVICE_TYPE" /> kimesasishwa</translation>
+<translation id="1880495786739455486">Unaweza kufungua tena huduma ya Tafuta kwenye kidirisha cha pembeni ili uulize maswali unapovinjari</translation>
+<translation id="1880677175115548835">Chagua maandishi</translation>
+<translation id="188102464690227119">Kitufe cha "Huduma ya Tafuta katika kidirisha cha pembeni" kwenye upau wa vidhibiti kina aikoni mpya. Ibofye ili uulize maswali unapovinjari ukitumia huduma ya Tafuta kwenye kidirisha cha pembeni.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - Unairuhusu huduma ya Tafuta ifikie kichupo hiki</translation>
+<translation id="45725385048793062">Palmium huhifadhi chaji ya betri kwa kudhibiti shughuli za chinichini na madoido ya picha, kama vile usogezaji rahisi na kasi za picha za video. <ph name="BEGIN_LINK" />Pata maelezo zaidi kuhusu Kiokoa Nishati<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Huduma ya Kisasishaji cha Palmium</translation>
+<translation id="8461448267830941433">Palmium haiamiliki. Zindua upya sasa?</translation>
+<translation id="5238378406175795666">Shirika lako, <ph name="MANAGER" /> linataka uingie katika akaunti ya Palmium</translation>
+<translation id="193439633299369377">Mfumo wa Uendeshaji wa Palmium unahitaji kuzimwa na kuwashwa ili utekeleze usasishaji.</translation>
+<translation id="4090789713002558959">Palmium imezuia upakuaji huu kwa sababu aina hii ya faili kwa kawaida haipakuliwi na huenda si salama</translation>
+<translation id="992271353824719123">Palmium haijafaulu kubainisha wala kuweka kivinjari chaguomsingi</translation>
+<translation id="197326043290947695">Vinjari kwa umahiri ukitumia kipengele cha Kutafuta kwa Picha</translation>
+<translation id="616294648674050398">Fahamu kwa nini Palmium huzuia baadhi ya faili, huzifungua kwenye kichupo kipya</translation>
+<translation id="7438164279072543094">Husasisha programu yako ya Palmium. Huduma hii ikizimwa au kusimamishwa, programu yako ya Palmium haitasasishwa, hali inayomaanisha kuwa hatari za usalama zinazoweza kutokea haziwezi kurekebishwa na huenda vipengele visifanye kazi. Huduma hii hujiondoa kwenye kifaa ikiwa hakuna programu ya Palmium inayoitumia.</translation>
+<translation id="2896659996514315043">Hatua hii itafuta kipengee 1 kwenye kifaa hiki. Ili urejeshe data yako baadaye, ingia katika Palmium ukitumia <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Imeshindwa kusakinisha. Tafadhali jaribu tena.</translation>
+<translation id="2039417478970545937">Mipangilio.</translation>
+<translation id="6690587196086001987">Chagua iwapo ungependa kujumuisha historia kwenye Palmium ili upate hali ya utumiaji inayokufaa zaidi katika huduma za Google</translation>
+<translation id="908844380438849716">Kimejumuishwa kwenye Palmium ili kukusaidia kubuni, kuhifadhi na kujaza kiotomatiki manenosiri thabiti. Weka njia ya mkato ili ufikie kwa urahisi.</translation>
+<translation id="7185146601191758335">Bofya kitufe cha Weka Palmium upendavyo kwenye Ukurasa Mpya wa Kichupo ili uipe Palmium mwonekano mpya</translation>
+<translation id="6299294193216325644">Palmium imezuia upakuaji huu kwa sababu faili inapotosha na huenda ikafanya mabadiliko yasiyotarajiwa kwenye kifaa chako</translation>
+<translation id="4675706238844233962">Utaona kidokezo cha kujaribu <ph name="FEATURE_NAME" /> utakapofungua Palmium kwenye kifaa cha iOS tena.</translation>
+<translation id="568391022148719943">Manenosiri na data yako nyingine ya Palmium uliyohifadhi kwenye Akaunti yako ya Google itaondolewa kwenye kifaa hiki. Ili uzitumie tena kwenye Palmium, ingia tena katika akaunti.</translation>
+<translation id="2043426085014798530">Unaweza kubadili utumie Gemini iliyohusishwa awali na Akaunti yako ya Google na isiyodhibitiwa na <ph name="DOMAIN" />. Unahitaji kufungua Palmium tena ili ubadili.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Shirika lako hufuta kiotomatiki data ya kuvinjari Palmium isipotumika kwa dakika 1. Data hii inaweza kujumuisha historia, maelezo yaliyojazwa kiotomatiki na vipakuliwa. Vichupo vyako havitafungwa.}other{Shirika lako hufuta kiotomatiki data ya kuvinjari Palmium isipotumika kwa dakika #. Data hii inaweza kujumuisha historia, maelezo yaliyojazwa kiotomatiki na vipakuliwa. Vichupo vyako havitafungwa.}}</translation>
+<translation id="2126108037660393668">Faili iliyopakuliwa imeshindwa kuthibitishwa.</translation>
+<translation id="2135919691573380097">Ripoti tovuti hii</translation>
+<translation id="2137162749895930932">Funga skrini ya kutafsiri</translation>
+<translation id="2147218225094845757">Ficha kidirisha cha pembeni</translation>
+<translation id="7963575734250491182">Palmium imezuia upakuaji huu kwa sababu tovuti haitumii muunganisho salama na huenda faili imeharibiwa</translation>
+<translation id="2170098639895543546">Chagua chochote kwenye ukurasa</translation>
+<translation id="4624697697132223527">Weka mipangilio ya Palmium upendavyo</translation>
+<translation id="2174917724755363426">Usakinishaji haujakamilika. Je, una uhakika unataka kughairi?</translation>
+<translation id="8107752888237638984">Palmium - Kuingia katika Akaunti ya Mtandao - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Hitilafu ya ukaguzi wa sasisho: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Unapotumia akaunti ile ile kwenye Palmium katika vifaa vyako vyote, unaweza kupata data yako zaidi na kuendelea ulikoachia.</translation>
+<translation id="3465266614541325031">Ondoa akaunti kwenye Palmium</translation>
+<translation id="2199625713624030299">Funga huduma ya Tafuta katika Chrome</translation>
+<translation id="3783315973609502830">Tenga Palmium dhidi ya programu nyingine</translation>
+<translation id="3872017341665317285">Imarisha usalama wako popote ulipo kwa kutumia Kipengele cha Kuvinjari Salama Kilichoboreshwa katika Palmium kwenye iOS</translation>
+<translation id="6653303899121853696">Tovuti hatari. Palmium imeondoa arifa.</translation>
+<translation id="2236949375853147973">Shughuli Zangu</translation>
+<translation id="3612059984618432760">Ingia kwenye Palmium ili upate anwani zako na vipengee vingine katika vifaa vyako vyote. Anwani hii itahifadhiwa kwenye Akaunti yako ya Google ukishaingia katika akaunti.</translation>
+<translation id="5473874153454040486">Ujuzi kwenye Palmium</translation>
+<translation id="2283803047247799269">Tafuta kichupo hiki ukitumia kipengele cha Kutafuta kwa Picha</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium inapendekeza usitishe kichupo kinachopunguza kasi ya kivinjari chako}other{Palmium inapendekeza usitishe vichupo vinavyopunguza kasi ya kivinjari chako}}</translation>
+<translation id="2307973900865360088">Weka katika sehemu ya Kupachika</translation>
+<translation id="8108987106557374138">Hukagua URL ili kuona iwapo zipo kwenye orodha ya tovuti zisizo salama zilizohifadhiwa katika Palmium. Ikiwa tovuti inajaribu kuiba nenosiri lako au unapopakua faili hatari, Palmium inaweza pia kutuma URL, ikiwa ni pamoja na sehemu za maudhui ya ukurasa, kwa kipengele cha Kuvinjari Salama.</translation>
+<translation id="2356070529366658676">Uliza</translation>
+<translation id="2359808026110333948">Endelea</translation>
+<translation id="2026834574071173464">Kiendelezi cha "<ph name="EXTENSION_NAME" />" kinakuhitaji uingie katika Palmium</translation>
+<translation id="5773971577583472002">Zima Palmium Inayotumika Chinichini kwenye Programu</translation>
+<translation id="5126136205991240824">Ili utumie kiendelezi hiki ukitumia <ph name="USER_EMAIL_ADDRESS" />, ingia katika Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Kiendelezi kimoja au zaidi cha Palmium kilikuwa kinafikia kifaa 1 cha HID}=1{Kiendelezi kimoja au zaidi cha Palmium kinafikia kifaa 1 cha HID}other{Kiendelezi kimoja au zaidi cha Palmium kinafikia vifaa # vya HID}}</translation>
+<translation id="8309019375005771575">Palmium inahitaji ruhusa ya kufikia kamera na maikrofoni kwa ajili ya tovuti hii</translation>
+<translation id="2403703063067034158">Hitilafu ya kuwasha: tukio jingine la uwekaji mipangilio linaendelea kwa sasa, tafadhali jaribu tena baadaye.</translation>
+<translation id="2239179777400912011">Pata usalama wa Palmium popote ulipo ukitumia programu ya Palmium kwenye <ph name="DEVICE_TYPE" /></translation>
+<translation id="4349028442332566577">Fungua viungo katika Palmium kwenye programu yoyote na ufanye kivinjari kiweze kufikiwa kwenye upauzana wako</translation>
+<translation id="5475772761858088798">Ruhusu Gemini kwenye Palmium ifikie hati hii kwa kubofya kitufe cha Andaa muhtasari ili upate muhtasari wa haraka na uulize maswali ya nyongeza</translation>
+<translation id="8091331066662672906">Kwa kutumia <ph name="BEGIN_LINK" />zana kutoka Palmium<ph name="END_LINK" />, unaweza kuvinjari kwa usalama na kuwa na udhibiti</translation>
+<translation id="5309434951679919950">Tayari umeingia katika akaunti ya <ph name="EXISTING_USER" />. Ili utenganishe shughuli zako za kuvinjari, ingia katika akaunti ya Palmium kwenye wasifu wako binafsi ukitumia <ph name="USER_EMAIL_ADDRESS" />. Pia utapata manenosiri yako na zaidi kwenye vifaa vyako vyote.</translation>
+<translation id="7963719428526719510">Ili utumie manenosiri yako yaliyohifadhiwa kwenye vifaa mbalimbali, changanua msimbo wa QR ukitumia kamera ya simu yako uingie katika akaunti ya Palmium.</translation>
+<translation id="2451727308784734061">Tumia njia yako ya mkato ili ufikie Kidhibiti cha Manenosiri kwa haraka. Unaweza kuhamishia njia yako ya mkato kwenye skrini ya kwanza ya kompyuta yako au kifungua programu.</translation>
+<translation id="2388018132715599552">Palmium itafungwa hivi karibuni</translation>
+<translation id="6461397821597508176">Katika Palmium</translation>
+<translation id="2485422356828889247">Ondoa</translation>
+<translation id="2513154137948333830">Unahitaji kuwashwa tena: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">shirika lako</translation>
+<translation id="2542968102051442371">Chagua maandishi ukitumia kipengele cha Kutafuta kwa Picha</translation>
+<translation id="8157532219578165114">Palmium inajaribu kubadilisha manenosiri yaliyopo. Andika nenosiri lako la Windows ili uiruhusu.</translation>
+<translation id="3420073500580827974">Kisaidizi cha Palmium</translation>
+<translation id="2575822587468774919">Chagua hoja yoyote ya kutafuta ukitumia kipengele cha Kutafuta kwa Picha</translation>
+<translation id="1575348754368353723">Ili upate manenosiri yako na zaidi kwenye vifaa vyako vyote, ingia katika akaunti kwenye Palmium</translation>
+<translation id="5485505622354359202">Changanua msimbo wa QR ukitumia simu yako ili upakue Palmium kisha uingie katika Akaunti yako ya Google.</translation>
+<translation id="8957560572641711724">ili utafute ukitumia Palmium.</translation>
+<translation id="4972278293435418914">Endelea kutumia Palmium</translation>
+<translation id="259935314519650377">Imeshindwa kuweka akiba ya kisakinishaji kilichopakuliwa. Hitilafu: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Mfumo</translation>
+<translation id="7658863740940627836">Shirika lako linaweza kuona na kudhibiti data ya kuvinjari, kama vile alamisho, historia na manenosiri yako. Haliwezi kuona data ya kuvinjari katika wasifu mwingine kwenye Palmium</translation>
+<translation id="85141688877370772">Thibitisha kuwa ni wewe ili utumie na uhifadhi data ya Palmium katika akaunti yako, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Mipangilio ya Ulinzi wa Hali ya Juu huhitaji ufungue Palmium tena ili utumie sasisho}=1{Mipangilio ya Ulinzi wa Hali ya Juu huhitaji ufungue Palmium tena ili utumie sasisho. Dirisha lako la faraghani halitafunguka upya.}other{Mipangilio ya Ulinzi wa Hali ya Juu huhitaji ufungue Palmium tena ili utumie sasisho. Madirisha yako # ya faraghani hayatafunguka upya.}}</translation>
+<translation id="4552382086660332825">Anzisha Palmium</translation>
+<translation id="5000122221104477668">Hitilafu ya mfumo wa uendeshaji imetokea wakati wa usakinishaji. Tafadhali pakua Palmium tena.</translation>
+<translation id="8114423324939697181">Njia rahisi ya kufikia Gemini kwenye Palmium katika kifaa chako, hata wakati Palmium imepunguzwa.</translation>
+<translation id="7411319795955704904">Kichupo cha Palmium</translation>
+<translation id="5537563141121264002">Kwa usalama ulioongezwa, Palmium itasimba data yako kwa njia fiche.</translation>
+<translation id="1554844167207961418">Ili upate manenosiri yako, alamisho na zaidi kwenye vifaa vyako vyote, ingia katika Palmium</translation>
+<translation id="2738871930057338499">Imeshindwa kuunganisha kwenye Intaneti. HTTP 403 Hairuhusiwi. Tafadhali angalia mipangilio yako ya seva mbadala.</translation>
+<translation id="2753623023919742414">Bofya ili utafute</translation>
+<translation id="5938092773438774340">Weka Palmium iwe kitazamaji chako chaguomsingi cha PDF</translation>
+<translation id="2250543796943018473">Kiendelezi hiki kina programu hasidi na si salama. Kiondoe kwenye Palmium ili kisiweze tena kuona na kubadilisha data yako kwenye tovuti unazotembelea, ikiwa ni pamoja na taarifa zako binafsi.</translation>
+<translation id="2799223571221894425">Funga na ufungue</translation>
+<translation id="8048130832078713040">Palmium yako</translation>
+<translation id="2816462166102338036">Tafuta video hii ukitumia kipengele cha Kutafuta kwa Picha</translation>
+<translation id="2461825800316126802">Onyo: Palmium haiwezi kuzuia viendelezi kurekodi historia yako ya kuvinjari. Ili uzime kiendelezi hiki katika Hali iliyotengwa, ondoa alama ya kuteua chaguo hili.</translation>
+<translation id="2841525013647267359">Tafsiri kutoka</translation>
+<translation id="2846251086934905009">Hitilafu ya kusakinisha: Kisakinishaji hakikukamilisha mchakato. Usakinishaji umeghairiwa.</translation>
+<translation id="5961794935730389610">Hulinda usalama wako kwenye Palmium na inaweza kutumiwa kuboresha usalama wako kwenye programu nyingine za Google unapokuwa umeingia katika akaunti</translation>
+<translation id="2885378588091291677">Kidhibiti cha Shughuli</translation>
+<translation id="7563184616512765925">Kuhusu Palmium</translation>
+<translation id="2915996080311180594">Ifunge kisha Uifungue Baadaye</translation>
+<translation id="376476821935849894">Data yako imesimbwa kwa njia fiche kwa kutumia kauli yako ya siri. Iweke ili utumie na kuhifadhi data ya Palmium kwenye Akaunti yako ya Google.</translation>
+<translation id="2945997411976714835">Hitilafu ya kusakinisha: Mchakato wa kisakinishaji umeshindwa kuanza.</translation>
+<translation id="7437516810909560508">Ingia katika tovuti kwa haraka ukitumia manenosiri yaliyohifadhiwa katika Palmium kwenye iOS</translation>
+<translation id="2962881353230064314">Shirika lako linadhibiti Palmium</translation>
+<translation id="7830813792418009722">Palmium imesasishwa</translation>
+<translation id="7549285077705808153">Ikiwa tovuti inajaribu kuiba nenosiri lako au unapopakua faili hatari, Palmium inaweza pia kutuma URL, ikiwa ni pamoja na sehemu za maudhui ya ukurasa, kwenye kipengele cha Kuvinjari Salama</translation>
+<translation id="2336245069466860431">Ingia katika Palmium udumishe usalama wako mtandaoni ukitumia chaguo za mzazi wako</translation>
+<translation id="2550546239153425738">Hulinda hifadhi ya Palmium dhidi ya programu nyingine kwenye kompyuta yako.</translation>
+<translation id="3003694935412297923">Majukumu yote</translation>
+<translation id="5375047435208650017">{count,plural, =1{Palmium inahitaji kuthibitisha kuwa ni wewe kabla ya kuhifadhi baadhi ya data kwenye Akaunti yako ya Google na kuitumia kwenye vifaa vyako vyote. Ukiondoka kwenye akaunti sasa, data hii (kipengee 1) itafutwa.}other{Palmium inahitaji kuthibitisha kuwa ni wewe kabla ya kuhifadhi baadhi ya data kwenye Akaunti yako ya Google na kuitumia kwenye vifaa vyako vyote. Ukiondoka kwenye akaunti sasa, data hii (vipengee {count}) itafutwa.}}</translation>
+<translation id="4430432349883894505">Fungua <ph name="URL" /> kwenye kichupo kipya katika Palmium.</translation>
+<translation id="4296053400819857447">Ili upate viendelezi vyako na mengineyo kwenye vifaa vyako vyote, ingia katika Palmium</translation>
+<translation id="9069070985465476856">Inaongeza kwenye Palmium...</translation>
+<translation id="3038232873781883849">Inasubiri kusakinisha...</translation>
+<translation id="3045032126857188731">Lugha iliyotafsiriwa: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Funga kidirisha cha maoni</translation>
+<translation id="3762769592007797070">Tayari umeingia katika akaunti ya <ph name="EXISTING_USER" />. Ili utenganishe shughuli zako za kuvinjari, ingia katika akaunti kwenye Palmium katika wasifu wako binafsi ukitumia <ph name="USER_EMAIL_ADDRESS" />. Pia utapata orodha yako ya kusoma na zaidi kwenye <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Wasifu nyingine za Palmium</translation>
+<translation id="1242480846405860334">Viendelezi ni programu jalizi zinazokuwezesha uwekee Palmium mapendeleo. Iwe ni kupanga mambo yako au kurahisisha majukumu ya kila siku, viendelezi hukusaidia kubadilisha Palmium upendavyo.</translation>
+<translation id="7242944517223596276">Saidia kuboresha Palmium kwa kutuma ripoti za kuacha kufanya kazi na <ph name="UMA_LINK" /> kwenda Google</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Kiendelezi kimoja au zaidi cha Palmium kilikuwa kinafikia kifaa 1 cha USB}=1{Kiendelezi kimoja au zaidi cha Palmium kinafikia kifaa 1 cha USB}other{Kiendelezi kimoja au zaidi cha Palmium kinafikia vifaa # vya USB}}</translation>
+<translation id="5339430930115142959">Ili upate orodha yako ya kusoma na mengineyo kutoka <ph name="DEVICE" />, ingia katika Palmium</translation>
+<translation id="6889775533171696129">Historia kwenye Palmium</translation>
+<translation id="5187795071973219862">Kisakinishi kilishindwa kufinyuza kumbukumbu. Tafadhali pakua Palmium tena.</translation>
+<translation id="310459126943037700">Imeshindwa kukamilisha majukumu.</translation>
+<translation id="7399470163687276553">Hakikisha manenosiri, alamisho na historia yako imesawazishwa kikamilifu kwenye vifaa mbalimbali. Fikia kwa urahisi vipengele unavyovifahamu na kuvipenda kwa kusasisha kivinjari chako chaguomsingi kiwe Palmium.</translation>
+<translation id="4952429329034228513">Palmium inatumia maikrofoni yako.</translation>
+<translation id="3137969841538672700">Buruta ili utafute</translation>
+<translation id="2652050825147322636">Kichupo hiki kinatumia nyenzo za ziada. Ruhusu Palmium ikifanye kisitumike ili kuboresha utendaji wako.</translation>
+<translation id="1744320842253034005">Ili uonyeshe skrini yako, washa kinasa skrini katika Palmium kwenye Mipangilio ya Mfumo</translation>
+<translation id="906892221427279005">Zindua upya Palmium</translation>
+<translation id="3161522574479303604">Lugha zote</translation>
+<translation id="5684611147227632156">Fungua Kiungo katika Dirisha Fiche la Palmium</translation>
+<translation id="3183555099201190073">Fikia huduma ya Tafuta kwenye kichupo chochote</translation>
+<translation id="8211783566608406002">Weka wasifu wako mpya wa Palmium uwe upendavyo</translation>
+<translation id="4833788557244961824">Unaweza kuendelea kupiga gumzo na Modi ya AI bila kubadilisha vichupo. Ili uanze, ingia katika akaunti ya Palmium. Pia utapata manenosiri yako na zaidi kwenye vifaa vyako vyote.</translation>
+<translation id="9057708113965048623">Baadaye, Palmium inaweza kukuuliza ikiwa ungependa kutumia taarifa ulizohifadhi ili ijaze fomu kiotomatiki kwa niaba yako</translation>
+<translation id="1458607819314630043">Palmium haiwezi kusoma na kuandika kwenye saraka yake ya data:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Ili upate viendelezi vyako na mengineyo kutoka <ph name="DEVICE" />, ingia katika Palmium</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Sasisho jipya la Palmium linapatikana na litaanza kutumika pindi utakapofungua tena. Dirisha lako Huru halitafunguka upya.}other{Sasisho jipya la Palmium linapatikana na litaanza kutumika pindi utakapofungua tena. Madirisha yako # Huru hayatafunguka upya.}}</translation>
+<translation id="3286538390144397061">Zima na uwashe sasa</translation>
+<translation id="5689560907966713625">Funguo za Google API zinakosekana. Utendaji fulani wa Palmium utazimwa.</translation>
+<translation id="8045706734604709639">Endelea kuendesha programu za mandharinyuma wakati Palmium imefungwa</translation>
+<translation id="5708482748810004241">Palmium itakutahadharisha kabla ya kupakia tovuti yoyote kwa kutumia muunganisho usio salama</translation>
+<translation id="3352986031709923790">kona ya juu kulia ya eneo la utafutaji: kulia asilimia <ph name="RIGHT" />, juu asilimia <ph name="TOP" /></translation>
+<translation id="8371249343834135171">Data ya Palmium kwenye akaunti yako</translation>
+<translation id="4683147183249363260">Kutumia manenosiri yako kwenye Palmium katika simu yako</translation>
+<translation id="3387527074123400161">Mfumo wa uendeshaji wa Palmium</translation>
+<translation id="4844651274121304647">Ungependa kutumia wasifu uliopo wa Palmium?</translation>
+<translation id="3412460710772753638">Katika Kidhibiti cha Manenosiri kwenye kifaa hiki</translation>
+<translation id="1333095197731121321">Ili upate alamisho zako na mengineyo kutoka <ph name="DEVICE" />, ingia katika Palmium</translation>
+<translation id="3438772217992559640">Tafuta Kichupo Hiki ukitumia kipengele cha Kutafuta kwa Picha</translation>
+<translation id="2918910015954873935">Panua idhini ya kutumia Kipengele cha Kuvinjari Salama Kilichoboreshwa ukitumia Palmium kwenye simu yako</translation>
+<translation id="1022416759872968143">Inabadilisha Palmium upendavyo...</translation>
+<translation id="6122835720162939453">Hatua hii itafuta vipengee <ph name="ITEMS_COUNT" /> kwenye kifaa hiki. Ili urejeshe data yako baadaye, ingia katika Palmium ukitumia <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699">Unaweza kubonyeza <ph name="SHORTCUT" /> ili ubadilishe kati ya wasifu mmoja wa Palmium na mwingine</translation>
+<translation id="2189224521941278934">Tafadhali funga madirisha yote ya Palmium na ujaribu tena.</translation>
+<translation id="6366485004461902914">Ili uonyeshe dirisha lako, washa kinasa skrini katika Palmium kwenye Mipangilio ya Mfumo</translation>
+<translation id="8677051342198911413">Tayari umeingia katika akaunti ya <ph name="EXISTING_USER" />.  Ili utenganishe shughuli zako za kuvinjari, ingia katika akaunti kwenye Palmium katika wasifu wako binafsi ukitumia <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">Msimbo wa QR wa kupakua kivinjari cha Palmium kwenye vifaa vya mkononi</translation>
+<translation id="1475955140266922866">Ili uonyeshe skrini yako, washa kinasa skrini katika Palmium kwenye Mipangilio ya Mfumo.</translation>
+<translation id="3597003331831379823">Imeshindwa kuweka mipangilio ikitumia ufikiaji maalum. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Ingia katika Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Uanachama.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Sasisho jipya la Palmium linapatikana na litaanza kutumika pindi utakapofungua tena.}=1{Sasisho jipya la Palmium linapatikana na litaanza kutumika pindi utakapofungua tena. Haitafungua upya dirisha fiche.}other{Sasisho jipya la Palmium linapatikana na litaanza kutumika pindi utakapofungua tena. Haitafungua upya madirisha # fiche.}}</translation>
+<translation id="3667616615096815454">Imeshindwa kusakinisha, seva haitambui programu hii.</translation>
+<translation id="2592631185022220603">Tumia <ph name="BEGIN_LINK" />kauli yako ya siri<ph name="END_LINK" /> ili usimbe data yote ya Palmium kwa njia fiche katika Akaunti yako ya Google. Njia za kulipa na anwani katika Google Pay hazitasimbwa kwa njia fiche. Historia ya kuvinjari kwenye Palmium haitasawazishwa.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Msimamizi wako anataka ufungue Palmium tena ili utumie sasisho hili}=1{Msimamizi wako anataka ufungue Palmium tena ili utumie sasisho hili. Haitafungua upya dirisha fiche.}other{Msimamizi wako anataka ufungue Palmium tena ili utumie sasisho hili. Haitafungua upya madirisha # fiche.}}</translation>
+<translation id="9105329835194926078">Fungua kiungo katika kichupo kipya cha Palmium</translation>
+<translation id="1069386781518580628">Unganisha Palmium na huduma nyingine za Google ili upate mapendeleo na madhumuni mengine</translation>
+<translation id="3729187154190517324">Boresha utafutaji wako kwa kuweka vichupo, faili na zana nyingi ukitumia kitufe cha "Weka kichupo na zaidi".</translation>
+<translation id="3751920144677881410">Kwenye kitufe cha "Kidirisha cha pembeni cha huduma ya Tafuta" katika upau wa vidhibiti, unaweza kufungua tena kidirisha cha pembeni cha huduma ya Tafuta ili uulize maswali unapovinjari</translation>
+<translation id="7325647638910334224">Dhibiti Wasifu wa Palmium</translation>
+<translation id="7070318679549502902">Fahamu kwa nini Palmium huzuia baadhi ya vipakuliwa</translation>
+<translation id="4243883931158755970">Hutumia hifadhi ya kifaa. Palmium huondoa mifumo ya AI isiyotumika baada ya siku 45 au nafasi ya hifadhi inapopungua</translation>
+<translation id="6183691849931238734">Palmium itakufahamisha ikiwa kuna chochote kinachohitaji ukague</translation>
+<translation id="1007177658746978651">Palmium hupakia mapema kurasa unazoweza kutembelea, ili zipakiwe kwa haraka zaidi unapozitembelea</translation>
+<translation id="3810973564298564668">Dhibiti</translation>
+<translation id="3350959600560316525">Ili utumie manenosiri yako yaliyohifadhiwa, fuata msimbo wa QR, pakua Palmium inayotumika kwenye iOS kisha uingie katika Akaunti yako ya Google</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">Ili upate alamisho zako na mengineyo kwenye vifaa vyako vyote, ingia katika Palmium</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Msimamizi wako anataka ufungue Palmium tena ili utumie sasisho hili. Dirisha lako Huru halitafunguka upya.}other{Msimamizi wako anataka ufungue Palmium tena ili utumie sasisho hili. Madirisha yako # Huru hayatafunguka upya.}}</translation>
+<translation id="3885770153807205175">Kiteua lugha</translation>
+<translation id="5438641917123119957">Dhibiti na uweke mapendeleo kwenye Palmium. Unahitaji kushughulikia jambo fulani. Bofya ili upate maelezo.</translation>
+<translation id="3892148308691398805">Nakili maandishi</translation>
+<translation id="7597124231375932832">Kiendelezi hiki kinakiuka sera ya Duka la Chrome kwenye Wavuti na huenda kisiwe salama. Kiondoe kwenye Palmium ili kisiweze tena kuona na kubadilisha data yako kwenye tovuti unazotembelea, ikiwa ni pamoja na taarifa zako binafsi.</translation>
+<translation id="3909954316701345612">Aikoni mpya, njia ile ile ya mkato: Bofya ili uulize maswali unapovinjari ukitumia kidirisha cha huduma ya Tafuta.</translation>
+<translation id="3941890832296813527">Hitilafu ya kusakinisha: Jina la faili ya kisakinishaji si sahihi au haliwezi kutumika.</translation>
+<translation id="6934998570581940167">Palmium inajaribu kunakili manenosiri. Andika nenosiri lako la Windows ili uiruhusu.</translation>
+<translation id="6841685446500667235">Ili upate taarifa ulizohifadhi na mengineyo kwenye vifaa vyako vyote, ingia katika Palmium</translation>
+<translation id="4756732825496694392">Kivinjari hiki kinachodhibitiwa kinaweza kutumia Gemini iliyowekewa mipangilio ya kazini na <ph name="DOMAIN" />. Kinaweza kupata maelezo na kutoa majibu yanayoyakinishwa na faili na huduma za shirika. Unahitaji kufungua Palmium tena ili ubadili.</translation>
+<translation id="395904275706073188">Huwezi kusoma kurasa zinazolindwa. Jaribu ukurasa tofauti.</translation>
+<translation id="50522737614405408">Pata maelezo ya jinsi ya Palmium inavyokufanya inavyohakikisha usalama wako</translation>
+<translation id="3967822245660637423">Imemaliza kupakua</translation>
+<translation id="4041943699064589987">Unapoandika kwenye sehemu ya anwani au katika kisanduku cha kutafutia, Palmium hutuma unachokiandika kwenye zana za utafutaji zinazotumiwa na shirika lako, za mifumo tekelezi na za AI ili kupata mapendekezo.</translation>
+<translation id="3975724895399328945">Kuhusu &amp;Google Chrome ya Majaribio</translation>
+<translation id="399788104667917863">Bandika kwenye upau wa vidhibiti</translation>
+<translation id="4016217212818346953">Kuwa salama ukitumia Kidhibiti cha Manenosiri</translation>
+<translation id="4022972681110646219">Tafsiri skrini</translation>
+<translation id="4023601594785368013">Lugha chanzo: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Fungua viungo kwenye Palmium ukitumia programu yoyote. Pia, itabandikwa katika upauzana wako ili ufikie kwa urahisi.</translation>
+<translation id="2199137660439493979">Saidia kuboresha Palmium kwa kuripoti kuhusu <ph name="BEGIN_LINK" />mipangilio ya sasa<ph name="END_LINK" /></translation>
+<translation id="4055805654398742145">Kidhibiti cha Nenosiri</translation>
+<translation id="4062925381179797083">Kitufe cha "Kidirisha cha huduma ya Tafuta" kwenye upau wa vidhibiti kina aikoni mpya. Ibofye ili uulize maswali unapovinjari ukitumia kidirisha cha huduma ya Tafuta.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Shirika lako hufunga Palmium kiotomatiki isipotumika kwa dakika 1. Data ya kuvinjari hufutwa. Data hii inaweza kujumuisha historia, maelezo yaliyojazwa kiotomatiki na vipakuliwa.}other{Shirika lako hufunga Palmium kiotomatiki isipotumika kwa dakika #. Data ya kuvinjari hufutwa. Data hii inaweza kujumuisha historia, maelezo yaliyojazwa kiotomatiki na vipakuliwa.}}</translation>
+<translation id="2641961338888505895">Hali fiche kwenye Palmium</translation>
+<translation id="8716902718265206914">Nenda kwenye ukurasa wa Kuhusu Palmium</translation>
+<translation id="3554572761023068435">Badilisha Palmium upendavyo ili ukipe kivinjari chako mwonekano mpya</translation>
+<translation id="6941190101307085482">Badilisha Palmium upendavyo</translation>
+<translation id="4148957013307229264">Inasakinisha...</translation>
+<translation id="217893966900810684">Sasisha Palmium ili udumishe usalama</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - Kuingia katika Akaunt ya Mtandao - Palmium</translation>
+<translation id="2582270770185719026">Tayari umeingia katika akaunti ya <ph name="EXISTING_USER" />. Ili utenganishe shughuli zako za kuvinjari, ingia katika akaunti kwenye Palmium katika wasifu wako binafsi ukitumia <ph name="USER_EMAIL_ADDRESS" />. Pia utapata orodha yako ya kusoma na zaidi kwenye vifaa vyako vyote.</translation>
+<translation id="3059853877264695647">Gundua programu, michezo, viendelezi na mandhari bora ya Palmium.</translation>
+<translation id="8686751416993226147">Ili upate kiendelezi hiki na zaidi kwenye kompyuta zako zote, ingia katika Palmium</translation>
+<translation id="3665214559474788589">Ili uendelee kulinda usalama wako mtandaoni kwa kutumia chaguo za mzazi wako, nenda kwenye wasifu wako wa Palmium ambapo tayari umeingia katika akaunti ukitumia <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Inaghairi...</translation>
+<translation id="4224210481850767180">Mchakato wa kuweka kwenye kifaa umekatishwa.</translation>
+<translation id="227632721731765680">Hukutahadharisha kuhusu tovuti hatari, hata zile ambazo hazikutambuliwa na Google hapo awali, kwa kuchambua data zaidi kutoka kwenye tovuti kuliko ulinzi wa kawaida. Unaweza kuchagua kuruka tahadhari za Palmium.</translation>
+<translation id="3586460993310254111">Ondoka kwenye Palmium</translation>
+<translation id="7774309839910581890">Pata usaidizi wa kutumia Palmium</translation>
+<translation id="4275788652681621337">Funga kidirisha cha pembeni</translation>
+<translation id="4281844954008187215">Sheria na Masharti</translation>
+<translation id="4943279465965632256">Usanidi umeshindwa kwa sababu ya hitilafu isiyojulikana. Ikiwa Palmium inaendesha sasa, tafadhali ifunge na ujaribu tena.</translation>
+<translation id="8931885680059909919">Hamisha Manenosiri Kutoka Palmium</translation>
+<translation id="4304713468139749426">Kidhibiti cha Manenosiri</translation>
+<translation id="4334241893986177674">Tafuta picha hii ya skrini</translation>
+<translation id="2051286056370035389">Fungua Palmium unapowasha Windows</translation>
+<translation id="4400772909124543403">Hakuna sasisho linalopatikana</translation>
+<translation id="4091009494289408250">Ungependa kufunga Palmium?</translation>
+<translation id="4413205837991854510">Onyesha Njia Mkato ya Kutafuta kwa Picha kila Wakati</translation>
+<translation id="5300829196783627106">Ruhusu Palmium itumike Chinichini</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium inapendekeza ukiondoe. <ph name="BEGIN_LINK" />Pata maelezo zaidi kuhusu viendelezi vinavyotumika<ph name="END_LINK" />}other{Palmium inapendekeza uviondoe. <ph name="BEGIN_LINK" />Pata maelezo zaidi kuhusu viendelezi vinavyotumika<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Dhibiti na ugeuze Palmium ikufae</translation>
+<translation id="4427306783828095590">Kipengele cha ulinzi wa hali ya juu hufanya mengi zaidi ili kuzuia programu hasidi na wizi wa data binafsi</translation>
+<translation id="4434353761996769206">Hitilafu ya kisakinishaji: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> inadhibiti Palmium</translation>
+<translation id="6032272551790004249">Weka wasifu wa Palmium</translation>
+<translation id="4447409407328223819">Kuhusu Chrome ya Majaribio</translation>
+<translation id="7874088410016171551">Ili utumie na uhifadhi data ya Palmium katika Akaunti yako ya Google, weka kauli yako ya siri</translation>
+<translation id="4493028449971051158">Hitilafu ya kuwasha: tafadhali washa kisakinishaji kama msimamizi.</translation>
+<translation id="4501471624619070934">Imeshindwa kusakinisha kwa sababu ufikiaji umedhibitiwa katika nchi hii.</translation>
+<translation id="731053094999079895">Kiendelezi hiki hakijachapisha desturi za faragha, kama vile jinsi kinavyokusanya na kutumia data. Palmium inapendekeza ukiondoe.</translation>
+<translation id="8482300576768671898">Karibu kwenye Palmium; dirisha jipya la kivinjari limefunguliwa</translation>
+<translation id="657143840785194846">Palmium inahitaji ruhusa ili kuweka ramani ya mazingira yako na kufuatilia mikono yako</translation>
+<translation id="7180717229705289927">Tayari umeingia katika akaunti ukitumia <ph name="USER_EMAIL_ADDRESS" /> katika wasifu mwingine wa Palmium</translation>
+<translation id="3376043311072692508">Palmium hupakia kurasa mapema, hali inayofanya shughuli za utafutaji na kuvinjari ziwe za haraka zaidi. <ph name="BEGIN_LINK" />Pata maelezo zaidi kuhusu kurasa zinazopakiwa mapema<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Imarisha usalama wa mtandaoni kwa kila mtu unaporipoti tovuti unayofikiri kuwa ni hatari.</translation>
+<translation id="4685167152901227508">Palmium imezuia upakuaji huu kwa sababu umezima kipengele cha Kuvinjari Salama na faili husika haiwezi kuthibitishwa</translation>
+<translation id="837046808146321306">Jaribu Lenzi ya Google ukitumia Palmium kwenye simu yako</translation>
+<translation id="4594305310729380060">Kwenye Kidhibiti cha Manenosiri katika kifaa hiki</translation>
+<translation id="8531609781506152707">Programu za Palmium</translation>
+<translation id="4598116752460667024">Tafuta mchakato wowote kwenye orodha.</translation>
+<translation id="4602691126289526388">Uliza maswali kwa urahisi unapovinjari ukitumia huduma ya Tafuta</translation>
+<translation id="8883519958864278220">Inakaribia kukamilisha kusasishwa! Anzisha Palmium upya ili ukamilishe kusasisha.</translation>
+<translation id="2652654057922545981">Huongeza kasi ya tovuti kwa kutumia mtambo wa V8 wa Palmium lakini huifanya Palmium iwe na uwezo mdogo wa kustahimili mashambulio</translation>
+<translation id="5071634228547930914">Fungua kipengele cha Utafutaji ukitumia Palmium</translation>
+<translation id="3156921360899701787">Tuma picha ya skrini ya maudhui yaliyo nje ya Palmium, kama vile programu au faili nyingine</translation>
+<translation id="7265189865720829226">Wasifu wa Palmium</translation>
+<translation id="1506934227031967323">Onyo: Palmium haiwezi kuzuia viendelezi kurekodi historia yako ya kuvinjari. Ili uzime kiendelezi hiki katika hali fiche, usiteue chaguo hili.</translation>
+<translation id="5339020387324163558">Ikiwa pia unashiriki ripoti za matumizi ya Palmium, ripoti hizo zinajumuisha URL unazotembelea</translation>
+<translation id="4673710618874938871">Umeingia ukitumia akaunti ya <ph name="USER_NAME" />, uanachama. Fungua menyu ya akaunti</translation>
+<translation id="7086592261613625686">Wasifu unaonekana kuwa unatumika na mchakato mwingine wa Palmium (<ph name="PROCESS_ID" />) kwenye kompyuta nyingine (<ph name="HOST_NAME" />). Palmium imefunga wasifu huu ili usifisidiwe. Kama una uhakika hakuna michakato mingine inatumia wasifu huu, unaweza kufungua wasifu na uzindue tena Palmium.</translation>
+<translation id="4680828127924988555">Ghairi Usakinishaji</translation>
+<translation id="4897771579543566410">Baadhi ya data yako ya Palmium bado haijahifadhiwa kwenye Akaunti yako ya Google. Jaribu kusubiri kwa dakika chache kabla ya kuondoka kwenye akaunti. Ukiondoka kwenye akaunti sasa, data hii itafutwa.</translation>
+<translation id="6248586637307962933">Wakati umeingia katika akaunti, unaweza kutumia manenosiri yako na mengineyo kwenye Akaunti yako ya Google katika Palmium. <ph name="SHORTCUT" /> inaweza kubadilisha mipangilio yako ya huduma za Google.</translation>
+<translation id="4997289944109770229">Kuna mtu aliingia katika Palmium kwenye kompyuta hii akitumia <ph name="ACCOUNT_EMAIL_LAST" />. Tafadhali ongeza wasifu mpya wa Palmium ili utenganishe maelezo yako.</translation>
+<translation id="4724676981607797757">Imeshindwa kusakinisha kwa sababu ya hitilafu ya itifaki isiyotumika.</translation>
+<translation id="8938444507138936949">Ungependa kufunga Palmium?</translation>
+<translation id="1895086907945363627">Sasisho maalum la usalama wa Palmium limewekwa sasa hivi. Ifunge kisha uifungue na tutarejesha vichupo vyako.</translation>
+<translation id="5053385582857922150">Hujazitembelea hivi majuzi. Palmium imeondoa <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> na <ph name="COUNT" /> zaidi.</translation>
+<translation id="5757212851943526685">Pata maelezo zaidi uliyohifadhi ya Palmium</translation>
+<translation id="4328015424016809483">Iwapo Gemini kwenye Palmium imefunguliwa, kidirisha cha pembeni kitasalia wazi wakati unafungua vichupo vipya</translation>
+<translation id="479167709087336770">Huduma hii hutumia kikagua tahajia sawa na kinachotumika kwenye Huduma ya Tafuta na Google. Maandishi unayoandika kwenye kivinjari yanatumwa kwa Google. Unaweza kubadilisha hali hii katika mipangilio wakati wowote.</translation>
+<translation id="8298245384002091028">Tumia Palmium bila akaunti</translation>
+<translation id="8988254613395963981">Sheria ya ndani ya Palmium ili kuruhusu trafiki ya mDNS.</translation>
+<translation id="8437485778839007030">Fungua tena ili Usasishe &amp;Palmium</translation>
+<translation id="4918086044614829423">Kubali</translation>
+<translation id="4918844574251943176">Picha imenakiliwa</translation>
+<translation id="5833662412264369132">Ili upate orodha yako ya kusoma na mengineyo kwenye vifaa vyako vyote, ingia katika Palmium</translation>
+<translation id="710124261407378233">Palmium iko katika hali ya chini chini.</translation>
+<translation id="6934567985562009988">Bofya ili ufunge kidirisha cha kuingia katika Palmium</translation>
+<translation id="4722808109278964469">Ukitumia wasifu kwenye Palmium, unaweza kutenganisha vipengee vyako vyote vya Palmium. Unda wasifu wa marafiki na familia au utenganishe kazi na burudani.</translation>
+<translation id="786305628139259996">Akaunti yako katika Palmium</translation>
+<translation id="5088350632679445418">Anzisha Mazungumzo Mapya ukitumia huduma ya Tafuta</translation>
+<translation id="3969441003959538528">Palmium inahitaji ruhusa ya kufuatilia mijongeo ya mikono</translation>
+<translation id="3875192529481659055">Hujazitembelea hivi majuzi. Palmium imeondoa <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> na <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Ingia Katika Akaunti kwenye Palmium</translation>
+<translation id="5174969993834422967">Kawaida unazuia arifa. Ili uruhusu tovuti hii ikuarifu, bofya aikoni ya arifa kwenye kona ya kulia ya upau wa eneo uliko.</translation>
+<translation id="5174983315706567306">Nafasi ya hifadhi ya diski haitoshi.</translation>
+<translation id="5184662919967270437">Inasasisha kifaa chako</translation>
+<translation id="757144376348739809">Akaunti ya Palmium inahitaji kuthibitisha upya</translation>
+<translation id="5281702434122122863">Ondoka kwenye Palmium</translation>
+<translation id="5234764350956374838">Ondoa</translation>
+<translation id="5248765037108226189">Unaweza kufungua tena huduma ya Tafuta katika Chrome ili uulize maswali unapovinjari</translation>
+<translation id="6587936506145169787">Fungua kiungo katika dirisha la Faraghani la Palmium</translation>
+<translation id="5251599664870628153">Kitufe cha "Kidirisha cha pembeni cha huduma ya Tafuta" kwenye upau wa vidhibiti kina aikoni mpya. Ibofye ili uulize maswali unapovinjari ukitumia kidirisha cha pembeni cha huduma ya Tafuta.</translation>
+<translation id="5254294706894496832">Unaweza kubandika kidirisha cha huduma ya Tafuta ili uulize maswali unapovinjari</translation>
+<translation id="8697852987467208136">Ili utumie mabadiliko uliyofanya, fungua Palmium upya</translation>
+<translation id="5543923311628719254">Pakua programu ya Palmium</translation>
+<translation id="2435044898079596687">Unapovinjari katika hali fiche, Palmium itakutahadharisha kabla ya kupakia tovuti kwa kutumia muunganisho usio salama</translation>
+<translation id="5151684973545053425">Tafuta ukitumia Palmium</translation>
+<translation id="6339850892211393282">Huduma ya Ndani ya Kisasishaji cha Palmium</translation>
+<translation id="174692767520998286">Tumia ujuzi pamoja na vipengele vingine vya Gemini kwenye Palmium</translation>
+<translation id="5346389065299425353">Boresha utafutaji wako kwa kuweka vichupo, faili na zana nyingi</translation>
+<translation id="7550917462094337362">Palmium imepata baadhi ya mapendekezo ya usalama unayopaswa kukagua</translation>
+<translation id="9212387038391158351">Wasifu Nyingine za Palmium</translation>
+<translation id="5368118228313795342">Msimbo wa ziada: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Ili upate mapendeleo, jumuisha Palmium katika Historia ya Shughuli kwenye Wavuti na Programu</translation>
+<translation id="6869286830892088401">Fungua kipengele cha utafutaji ukitumia Palmium</translation>
+<translation id="7450109793569277856">Fahamu kwa nini Palmium huzuia baadhi ya faili</translation>
+<translation id="4957507339522639359">Inasasisha Palmium (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835">Tayari umeingia katika akaunti ya <ph name="EXISTING_USER" />. Ili utenganishe shughuli zako za kuvinjari, ingia katika akaunti kwenye Palmium katika wasifu wako binafsi ukitumia <ph name="USER_EMAIL_ADDRESS" />. Pia utapata viendelezi vyako na zaidi kwenye vifaa vyako vyote.</translation>
+<translation id="473075723386853953">Ruhusu kuingia katika akaunti ya Palmium</translation>
+<translation id="1860940193181666878">Ondoa kwenye Palmium</translation>
+<translation id="997828403528461908">Hupunguza utendaji lakini hufanya Palmium istahimili zaidi mashambulio</translation>
+<translation id="3935983898452616050">Weka Palmium kuwa kivinjari chako chaguomsingi</translation>
+<translation id="7677409128428576240">Onyesha utafutaji ukitumia Palmium katika upauzana wa Windows kisha uwashe mikato ya kibodi</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Beta ya Palmium</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium Inapendekeza Usitishe Kichupo Kinachopunguza Kasi ya Kivinjari Chako}other{Palmium Inapendekeza Usitishe Vichupo Vinavyopunguza Kasi ya Kivinjari Chako}}</translation>
+<translation id="705624258461821366">Huenda Palmium haitafanya kazi vizuri kwa sababu haitumiki tena kwenye toleo hili la Linux</translation>
+<translation id="7399509196779622548">Palmium imezuia upakuaji huu kwa sababu faili inaweza kuathiri akaunti zako binafsi na za mitandao ya kijamii</translation>
+<translation id="2362159680446094728">Palmium inajaribu kubadilisha manenosiri. Andika nenosiri lako la Windows ili uiruhusu.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Acha kuiruhusu huduma ya Tafuta ifikie kichupo}other{Acha kuiruhusu huduma ya Tafuta ifikie vichupo #}}</translation>
+<translation id="5524890928877629608">kona ya juu kushoto ya eneo la utafutaji: kushoto asilimia <ph name="LEFT" />, juu asilimia <ph name="TOP" /></translation>
+<translation id="5933740370146969032">Fungua PDF katika Palmium</translation>
+<translation id="5557035028197464376">Huduma ya Tafuta katika Chrome imebandikwa kwenye upau wa vidhibiti!</translation>
+<translation id="1045848378452297948">Palmium huzima kipengele cha uboreshaji wa JavaScript wakati unatembelea tovuti mara ya kwanza ili kudumisha usalama.
+
+Jaribu kuruhusu uboreshaji ikiwa ukurasa huu haufanyi kazi inavyotarajiwa.</translation>
+<translation id="1252311418781409204">Onyesha Gemini kwenye Palmium katika upau wa menyu wa Mac kisha uwashe mikato ya kibodi</translation>
+<translation id="2168480286083009370">Tayari umeingia katika akaunti ya <ph name="EXISTING_USER" />. Ili utenganishe shughuli zako za kuvinjari, ingia katika akaunti ya Palmium kwenye wasifu wako binafsi ukitumia <ph name="USER_EMAIL_ADDRESS" />. Pia utapata taarifa zako zilizohifadhiwa na zaidi kwenye <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Hitilafu ya kuwasha: tafadhali washa kisakinishaji kama mtumiaji wa kawaida, si kama msimamizi.</translation>
+<translation id="7392265148889706300">Kutumia Palmium kwa chaguomsingi na kuibandika</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Iruhusu huduma ya Tafuta ifikie Kichupo}other{Iruhusu huduma ya Tafuta ifikie Vichupo #}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Msimamizi wako anahitaji ufungue Palmium tena ili utumie sasisho. Dirisha lako Huru halitafunguka upya.}other{Msimamizi wako anahitaji ufungue Palmium tena ili utumie sasisho. Madirisha yako # Huru hayatafunguka upya.}}</translation>
+<translation id="5596627076506792578">Chaguo zaidi</translation>
+<translation id="5264296171710514730">Unapitiwa na vipengele vipya na marekebisho ya usalama. Ili usasishe Palmium, tumia kidhibiti chako cha kifurushi.</translation>
+<translation id="5608863008645990586">Badili utumie Gemini Enterprise inayodhibitiwa na <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866"><ph name="IMPORTANT_UPDATE" /> iko tayari. Unaweza kufungua tena sasa au uweke Palmium isasishe wakati mwingine ambapo skrini yako itasalia imewashwa na haitumiki kwa <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Sasisho la Palmium linapatikana}=1{Sasisho la Palmium linapatikana}other{Sasisho la Palmium limekuwepo kwa siku #}}</translation>
+<translation id="6275953940135035004">Futa data ya tovuti kila wakati kwenye kifaa chako unapofunga Palmium</translation>
+<translation id="4306508601727269448">Tafadhali zima kisha uwashe Palmium sasa</translation>
+<translation id="7238541526204041837">Ili upate masasisho ya Palmium ya siku zijazo, utahitaji toleo la Windows 10 la 1809 au matoleo mapya zaidi. Kompyuta hii inatumia toleo la zamani la Windows 10.</translation>
+<translation id="5669863904928111203">Toleo hili la ChromeOS limepitwa na wakati</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Onyesha Palmium katika lugha hii</translation>
+<translation id="569897634095159764">Imeshindwa kuunganisha kwenye Intaneti. Seva mbadala inahitaji uthibitishaji.</translation>
+<translation id="2043740853217512299">Tovuti na Palmium zinaweza kutumia AI inayotekeleza moja kwa moja kwenye kifaa chako kwa vipengele kama vile mihtasari, usahihishaji, manukuu na mengineyo. Hii ni tofauti na Gemini kwenye Palmium. <ph name="BEGIN_LINK" />Pata maelezo zaidi kuhusu AI kwenye kifaa<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Kwenye kitufe cha "Kidirisha cha huduma ya Tafuta" katika upau wa vidhibiti, unaweza kufungua tena kidirisha cha huduma ya Tafuta ili uulize maswali unapovinjari</translation>
+<translation id="3856838563509735913">Palmium hurejesha hifadhi iliyopo kwenye vichupo visivyotumika. Hii hufanya vichupo vinavyotumika na programu nyinginezo ziwe na nyenzo zaidi za kompyuta na hufanya Palmium iwe na kasi ya utendaji. Vichupo ambavyo hutumii vitaanza kutumika tena kiotomatiki utakaporudi kwenye vichupo hivyo. <ph name="BEGIN_LINK" />Pata maelezo zaidi kuhusu Kiokoa Hifadhi<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Ikiwa ulisahau kauli yako ya siri au ungependa kubadilisha mipangilio hii, <ph name="SETTINGS_LINK" /> data ya Palmium kwenye akaunti yako</translation>
+<translation id="8663488237959884890">Hakikisha kuwa manenosiri, alamisho na historia yako vimesawazishwa kikamilifu kwenye vifaa mbalimbali kwa kuweka Palmium iwe kivinjari chako chaguomsingi.</translation>
+<translation id="5809516625706423866">Imeshindwa kuunganisha kwenye Intaneti. HTTP 401 Haijaidhinishwa. Tafadhali angalia mipangilio yako ya seva mbadala.</translation>
+<translation id="7944597049356281904">Huongeza kasi ya tovuti kwa kutumia mtambo wa V8 wa Palmium lakini hufanya Palmium isistahimili kwa muda murefu mashambulio. Mipangilio hii imezimwa.</translation>
+<translation id="4019890053075867702">Ili utumie na uhifadhi data ya Palmium kwenye Akaunti ya Google, sasisha Palmium</translation>
+<translation id="5824893331272123205">Imeshindwa kupakia kidirisha hiki, jaribu tena</translation>
+<translation id="5840880340010374616">Funga kidirisha cha huduma ya Tafuta</translation>
+<translation id="3852711243735797625">Karibu kwenye Palmium</translation>
+<translation id="5871205389137001634">Bofya ili uondoke kwenye kipengele cha Kutafuta kwa Picha</translation>
+<translation id="8643680963487546153">Palmium imegundua kwamba vipengee hivi vina programu hasidi:</translation>
+<translation id="7098299033940389725">Palmium hukagua mara kwa mara ili kuhakikisha kuwa kivinjari chako kina mipangilio salama zaidi. Tutakufahamisha ikiwa kuna chochote kinachohitaji ukague.</translation>
+<translation id="5895138241574237353">Zima na uwashe</translation>
+<translation id="7691803537092338912">Gemini Enterprise kwenye Palmium</translation>
+<translation id="2323169954492044898">Ili kuwezesha vipengele kama vile utambuzi wa ulaghai, Palmium inaweza kutumia mifumo ya AI inayotekelezwa moja kwa moja kwenye kifaa chako. Ukizima mipangilio hii, huenda vipengele hivi visifanye kazi. <ph name="BEGIN_LINK" />Pata maelezo zaidi kuhusu AI kwenye kifaa<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - Kuingia katika Akaunti ya Mtandao</translation>
+<translation id="5906655207909574370">Inakaribia kukamilisha kusasishwa! Zima na uwashe kifaa chako ili ukamilishe kusasisha.</translation>
+<translation id="5924017743176219022">Inaunganisha kwenye Intaneti...</translation>
+<translation id="5941711191222866238">Punguza</translation>
+<translation id="7651370407280893439">Fanya Palmium Ikufae</translation>
+<translation id="6277931832968299466">Unaweza kudhibiti akaunti yako kwenye Palmium kila wakati katika menyu hii.</translation>
+<translation id="5960071705175224773">Mipangilio yako ilibadilishwa na programu isiyojulikana</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Shirika lako hufunga Palmium kiotomatiki isipotumika kwa dakika 1.}other{Shirika lako hufunga Palmium kiotomatiki isipotumika kwa dakika #.}}</translation>
+<translation id="5990360079535151574">Kupitia kitufe cha "Majukumu ya Kimuktadha" kwenye upau wa vidhibiti, unaweza kufungua tena Majukumu ya Kimuktadha ili uulize maswali unapovinjari</translation>
+<translation id="5996342273201332056">Unaweza kubandika kidirisha cha pembeni cha huduma ya Tafuta ili uulize maswali unapovinjari</translation>
+<translation id="6009821354356307391">Uliza swali la nyongeza</translation>
+<translation id="6040143037577758943">Funga</translation>
+<translation id="4172029727358238119">Ili kulinda data yako, ruhusu Palmium iondoe ruhusa kwenye tovuti ambazo hujazitembelea hivi karibuni. Hali hii haikomeshi arifa.</translation>
+<translation id="4375273321505146083">Fungua katika Palmium</translation>
+<translation id="6069027071882229820">Nakili ikiwa picha</translation>
+<translation id="8693673068248119706"><ph name="EXTENSION_NAME" /> imeongezwa kwenye Palmium</translation>
+<translation id="6076631285161795690">Kwenye kitufe cha "Huduma ya Tafuta katika Chrome" kwenye upau wa vidhibiti, unaweza kufungua tena huduma ya Tafuta katika Chrome ili uulize maswali unapovinjari</translation>
+<translation id="6090632163254655665">Fungua tena kidirisha cha pembeni cha huduma ya Tafuta</translation>
+<translation id="7545551634133705370">Weka mapendeleo na udhibiti Palmium. Sasisho linapatikana.</translation>
+<translation id="1164436487951295754">Kimewashwa • Palmium haiwezi kuthibitisha sehemu kinapotoka kiendelezi hiki</translation>
+<translation id="3426052592268723901">Akaunti yako katika Palmium</translation>
+<translation id="6114975763361458436">Funga huduma ya Tafuta katika kidirisha cha pembeni</translation>
+<translation id="2262449475839034873">Ruhusu kiendelezi kionyeshe maombi ya ufikiaji katika upau wa vidhibiti wa Palmium</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> ni hatari, kwa hivyo Palmium imeizuia.</translation>
+<translation id="4796456269204917087">Palmium itafungwa na kufuta data hivi karibuni</translation>
+<translation id="4360021047686515788">Unaweza kubadilisha kati ya wasifu mmoja wa Palmium na mwingine hapa</translation>
+<translation id="7357257660446028722">Ukiruhusu vidakuzi, huenda Palmium ikavitumia wakati wa kupakia mapema</translation>
+<translation id="6165508094623778733">Pata maelezo zaidi</translation>
+<translation id="4170442367982750000">Futa data ya Palmium kwenye akaunti yako</translation>
+<translation id="599392126206868214">Huenda faili hii ni hatari<ph name="LINE_BREAK" />Palmium inaweza kukagua kipakuliwa hiki kwa niaba yako ikiwa utaweka nenosiri. Maelezo kuhusu faili hutumwa katika Kipengele cha Kuvinjari Salama na Google, lakini maudhui ya faili na nenosiri husalia kwenye kifaa chako.</translation>
+<translation id="6182736845697986886">Imeshindwa kusakinisha kwa sababu ya hitilafu ya ndani ya seva ya usasishaji.</translation>
+<translation id="5426985200647333671">Hakikisha kwamba umeingia katika akaunti kwenye Palmium kwa kutumia <ph name="TARGET_DEVICE_NAME" /> yako kisha ujaribu kutuma tena.</translation>
+<translation id="5021896125801501824">Tafuta na uulize maswali mahali popote, hata wakati kidirisha cha Palmium kimepunguzwa. Huruhusu Palmium itumike chinichini.</translation>
+<translation id="6210269448287455102">Fungua upya huduma ya Tafuta katika kidirisha cha pembeni</translation>
+<translation id="5148842560021953932">Kompyuta hii tayari ina toleo la hivi punde la Palmium. Ikiwa programu haifanyikazi, tafadhali ondoa Palmium kisha ujaribu tena.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium itafunguka upya hivi sasa}=1{Palmium itafunguka upya ndani ya sekunde 1}other{Palmium itafunguka upya ndani ya sekunde #}}</translation>
+<translation id="7128297303619644849">Palmium itasasishwa wakati hutumii skrini yako</translation>
+<translation id="5964827785551827365">Hukagua URL ili kuona iwapo zipo kwenye orodha ya tovuti zisizo salama zilizohifadhiwa katika Palmium</translation>
+<translation id="1856068737357069473">Fanya Palmium kuwa kivinjari chaguomsingi</translation>
+<translation id="6248988683584659830">Mipangilio ya utafutaji</translation>
+<translation id="3189253672808684335">Palmium hupakua na kusasisha mifumo hii ya AI kiotomatiki</translation>
+<translation id="6869647767229086056">Ungependa kuondoka kwenye Palmium?</translation>
+<translation id="4307506800840801355">Vichupo hivi vinatumia nyenzo za ziada. Ili kuboresha utendaji wako, ruhusu Palmium ivifanye visitumike.</translation>
+<translation id="5461251569339895355">Weka mapendeleo ya wasifu wako kwenye Palmium</translation>
+<translation id="8433301445908135191">Upe wasifu wako wa Palmium jina</translation>
+<translation id="2336777918528015984">Kiendelezi kinakuhitaji uingie katika akaunti kwenye Palmium</translation>
+<translation id="6347784541005925125">Huenda <ph name="FILE_NAME" /> ni hatari, kwa hivyo Palmium imeizuia.</translation>
+<translation id="1104191532580568101">Palmium inatumia kamera yako.</translation>
+<translation id="3223158023596286565">Shughuli nyingine zinaendelea kwenye Palmium. Tafadhali jaribu tena baadaye.</translation>
+<translation id="5255193928036766466">Weka Palmium iwe kivinjari chako chaguomsingi ili upate uwezo wa kufikia kwa urahisi vipengele unavyovifahamu, unavyopenda na unavyoamini.</translation>
+<translation id="4040111786670456030">Njia ya Mkato ya Palmium</translation>
+<translation id="3292861845055998933">Palmium imezuia upakuaji huu kwa sababu faili hii kwa kawaida haipakuliwi na huenda si salama</translation>
+<translation id="4501417169847314923">Je, una hakika unataka kusanidua Palmium?</translation>
+<translation id="6375219077595103062">Weka njia ya mkato kwenye Kidhibiti cha Manenosiri</translation>
+<translation id="9107266137951955898">Ili uendelee, ingia kwenye Palmium ukitumia <ph name="EMAIL" />. Kufanya hivyo huhakikisha kuwa unafuata sera za shirika lako.</translation>
+<translation id="2439884965056228673">Nembo ya Palmium ndani ya skrini ya kompyuta.</translation>
+<translation id="4815198138119043408">Palmium ni kivinjari cha wavuti kinachoendesha kurasa za wavuti na programu kwa kasi ya umeme. Ni ya haraka, imara, na rahisi kutumia. Vinjari wavuti kwa usalama zaidi dhidi ya hadaa na programu hasidi ukiwa na ulinzi uliojengwa ndani ya Palmium.</translation>
+<translation id="8350094170552990309">Palmium hufanya kazi haraka zaidi na vipengele vinavyotumia JavaScript vinapaswa kufanya kazi kama vilivyokusudiwa</translation>
+<translation id="6434631832954028336">Fungua tena kidirisha cha huduma ya Tafuta</translation>
+<translation id="6436260184216827876">Kipengele cha Kutafuta kwa Picha hakipatikani. Jaribu tena baadaye.</translation>
+<translation id="6436991218539695041">Aikoni mpya, njia ile ile ya mkato: Bofya ili uulize maswali unapovinjari ukitumia huduma ya Tafuta katika Chrome.</translation>
+<translation id="6442900851116057561">Zima kisha uwashe Mfumo wa Uendeshaji wa Palmium</translation>
+<translation id="999136507359686556">Palmium hupakia mapema kurasa nyingi zaidi ambazo huenda ukatembelea, ili zipakiwe kwa haraka zaidi unapozitembelea</translation>
+<translation id="1096906674970488582">Pakua Palmium kwenye simu yako ili ufuatilie bei na upate arifa bei inaposhuka kwenye tovuti yoyote</translation>
+<translation id="4884043838149206873">Kimezimwa • Palmium haiwezi kuthibitisha sehemu kinapotoka kiendelezi hiki</translation>
+<translation id="5804611920841974363">Karibu kwenye kipengele cha wasifu kwenye Palmium</translation>
+<translation id="8311636502080627437">Utakapofungua Palmium tena kwenye <ph name="DEVICE_TYPE" /> yako, utaona kidokezo cha kutumia vikundi vya vichupo.</translation>
+<translation id="5283866842436025690">Ondoa Akaunti kwenye Palmium</translation>
+<translation id="6475125381371849386">Anzisha mazungumzo mapya ukitumia huduma ya Tafuta</translation>
+<translation id="6685272175842769866">Pia inadhibiti ukurasa unaoonyeshwa unapoanzisha Palmium.</translation>
+<translation id="6738012355078948648">Ondoa Palmium</translation>
+<translation id="7046644336157404926">Njia za mkato hufunguka kwenye Palmium</translation>
+<translation id="6534946732446042463">Unaweza kufungua tena kidirisha cha pembeni cha huduma ya Tafuta ili uulize maswali unapovinjari</translation>
+<translation id="2342325774552117926">Shirika lako hufunga Palmium isipotumika kwa <ph name="TIMEOUT_DURATION" />. Data ya kuvinjari ilifutwa. Data hii inaweza kujumuisha historia, maelezo yaliyojazwa kiotomatiki na vipakuliwa.</translation>
+<translation id="6556755379298048869">Tafuta ukitumia mikato ya kibodi.</translation>
+<translation id="4246132858597079796">Pata maelezo zaidi kuhusu <ph name="BEGIN_LINK" />jinsi Palmium inavyoweka data yako kuwa ya faragha<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Mabadiliko kwenye mipangilio hii yataanza kutekelezwa baada ya Palmium kuzima kisha kuwaka.</translation>
+<translation id="3644830890733282605">Dhibiti viendelezi vyako kwa kubofya Viendelezi kwenye menyu kuu ya Palmium.</translation>
+<translation id="7072553514713704499">Unaweza kubadilisha ili uone manenosiri kwenye wasifu mwingine wa Palmium</translation>
+<translation id="6152883885608030170">Ili kurekebisha makosa ya tahajia, Palmium hutuma maandishi unayoandika kwenye sehemu za maandishi kwa Google</translation>
+<translation id="2970920454314043018">Nenda kwenye mipangilio ya arifa ya Palmium</translation>
+<translation id="6600016381025017075">Tafuta chochote kwenye ukurasa huu</translation>
+<translation id="2918186562541064499">Mabadiliko yako yataanza kufanya kazi wakati ujao utakapozindua upya Palmium.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Iruhusu huduma ya Tafuta ifikie kichupo}other{Iruhusu huduma ya Tafuta ifikie vichupo #}}</translation>
+<translation id="564746517175975729">Utakapofungua Palmium tena kwenye <ph name="DEVICE_TYPE" /> yako, utaona kidokezo cha kupata vipengele bora zaidi vya usalama vya Palmium.</translation>
+<translation id="2136789135984234672">Sasa Palmium hufunguka unapowasha Windows ili uanze kuvinjari papo hapo. Unaweza kuzima hii katika Mipangilio.</translation>
+<translation id="6644846457769259194">Inasasisha kifaa chako <ph name="PROGRESS_PERCENT" /></translation>
+<translation id="5214087306400055081">Palmium inahitaji ruhusa ya kufikia kamera ili iunde ramani ya 3D ya mazingira yako</translation>
+<translation id="2675031341604170225">Iwapo pia unahifadhi alamisho kwenye Akaunti yako ya Google, unaweza kufuatilia bei za bidhaa katika Palmium na upokee arifa bei inapopunguzwa</translation>
+<translation id="6676384891291319759">Fikia wavuti</translation>
+<translation id="3264020891225803735">Ondoa data ya programu hii kwenye Palmium</translation>
+<translation id="5461911209461389707">Palmium inahitaji ruhusa ya kufikia maikrofoni kwa ajili ya tovuti hii</translation>
+<translation id="6712881677154121168">Hitilafu wakati wa kupakua: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Wasifu wako hauwezi kutumiwa kwa sababu umetoka katika toleo jipya la Palmium.
+
+Baadhi ya vipengele huenda visipatikane. Tafadhali bainisha saraka tofauti ya wasifu au utumie toleo jipya la Palmium.</translation>
+<translation id="5975433119549248358">Ili upate mapendeleo na vipengele vingine, jumuisha Palmium katika Historia ya Shughuli kwenye Wavuti na Programu pamoja na huduma za Google zilizounganishwa</translation>
+<translation id="1180857353545743870">Tayari Palmium imesakinishwa kwa watumiaji wote kwenye kompyuta yako.</translation>
+<translation id="6737759643107005803">Rejea kwenye Gemini isiyodhibitiwa na <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">Ili upate alamisho zako na mengineyo kwenye vifaa vyako vyote, ingia katika Palmium. Alamisho hii itahifadhiwa kwenye Akaunti yako ya Google ukishaingia katika akaunti.</translation>
+<translation id="674891594898436429">Ondoa utafutaji unaoendelea kwenye kichupo hiki</translation>
+<translation id="8114651479569997652">Huongeza kasi ya tovuti kwa kutumia mtambo wa V8 wa Palmium lakini hufanya Palmium isistahimili kwa muda murefu mashambulio. Mipangilio hii imewashwa.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Baadhi ya data yako ya Palmium bado haijahifadhiwa kwenye Akaunti yako ya Google. Jaribu kusubiri kwa dakika chache kabla ya kuondoka kwenye akaunti. Ukiondoka kwenye akaunti sasa, data hii (kipengee 1) itafutwa.}other{Baadhi ya data yako ya Palmium bado haijahifadhiwa kwenye Akaunti yako ya Google. Jaribu kusubiri kwa dakika chache kabla ya kuondoka kwenye akaunti. Ukiondoka kwenye akaunti sasa, data hii (vipengee {count}) itafutwa.}}</translation>
+<translation id="6804256634866838775">Ondoa utafutaji unaoendelea</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Uanachama.</translation>
+<translation id="6831043979455480757">Tafsiri</translation>
+<translation id="684888714667046800">Imeshindwa kuunganisha kwenye Intaneti. Iwapo unatumia kinga mtandao, tafadhali hakikisha <ph name="PRODUCT_EXE_NAME" /> iko kwenye orodha ya zilizoruhusiwa.</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Tumia kichupo ili uendelee</translation>
+<translation id="6862030660799253820">Tafuta picha hii ukitumia kipengele cha Kutafuta kwa Picha</translation>
+<translation id="6869568587896659271">Uwezo wa kufikia tovuti zilizo chini ya sehemu ya anwani kwa urahisi</translation>
+<translation id="1946907811751136785">Palmium imegundua kwamba "<ph name="EXTENSION_NAME" />" ina programu hasidi</translation>
+<translation id="6877155553248388166">kona ya chini kulia ya eneo la utafutaji: kulia asilimia <ph name="RIGHT" />, chini asilimia <ph name="BOTTOM" /></translation>
+<translation id="6896758677409633944">Nakili</translation>
+<translation id="6898028264630240901">Unaweza kubandika Majukumu ya Kimuktadha ili uweze kuuliza maswali unapovinjari</translation>
+<translation id="9102322220158797274">Weka Palmium iwe kivinjari chako chaguomsingi kisha uibandike kwenye upauzana wako</translation>
+<translation id="5608135499596741793">&amp;Dhibiti wasifu wa Palmium</translation>
+<translation id="1457881726409764318">Kitendo hiki:
+          <ph name="LINE_BREAKS" />
+            • Kitaweka upya ukurasa unaoanza, ukurasa wa kichupo kipya, mtambo wa kutafuta na vichupo vyako vilivyobandikwa
+            <ph name="LINE_BREAK" />
+            • Kitazima viendelezi
+            <ph name="LINE_BREAK" />
+            • Kitafuta vidakuzi na data nyingine ya tovuti ya muda
+            <ph name="LINE_BREAK" />
+            • Kitaweka upya njia za mkato za Palmium
+            <ph name="LINE_BREAKS" />
+            Alamisho, historia na manenosiri uliyohifadhi hayataathiriwa.</translation>
+<translation id="6399091052567910179">Umefikia kikomo cha Palmium cha alamisho <ph name="BOOKMARK_LIMIT" />, kwa hivyo baadhi ya alamisho zako bado hazijahifadhiwa kwenye Akaunti yako ya Google.
+
+Huwezi kuhifadhi alamisho mpya kwenye akaunti yako hadi ufute baadhi ya alamisho. Ukiondoka kwenye akaunti sasa, alamisho ambazo hazijahifadhiwa zitafutwa.</translation>
+<translation id="3936186492393401632">Fungua kiungo katika dirisha fiche la Palmium</translation>
+<translation id="6965382102122355670">Sawa</translation>
+<translation id="3038140799900171787">Weka kauli yako ya siri ili utumie na uhifadhi data ya Palmium katika akaunti yako, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="7011190694940573312">Imeshindwa kusakinisha kwa sababu toleo hili la mfumo wa uendeshaji halitumiki.</translation>
+<translation id="7024536598735240744">Hitilafu ya kutekeleza kiendelezi cha ndani: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Mipangilio ya Ulinzi wa Hali ya Juu huhitaji ufungue Palmium tena ili utumie sasisho. Dirisha lako Huru halitafunguka upya.}other{Mipangilio ya Ulinzi wa Hali ya Juu huhitaji ufungue Palmium tena ili utumie sasisho. Madirisha yako # Huru hayatafunguka upya.}}</translation>
+<translation id="286544598618473130">Weka Mipangilio ya Palmium Upendavyo</translation>
+<translation id="7047386856539490735">Je, matokeo haya yanakufaa?</translation>
+<translation id="7056949952597412593">Kwenye kitufe cha "Huduma ya Tafuta katika kidirisha cha pembeni" kwenye upau wa vidhibiti, unaweza kufungua tena huduma ya Tafuta katika kidirisha cha pembeni ili uulize maswali unapovinjari</translation>
+<translation id="2406823738168803522">Sasisha Palmium</translation>
+<translation id="9215841637163999238">Ikiwa picha haina ufafanuzi muhimu, Palmium itajaribu kukuwekea. Ili kuweka ufafanuzi, tutatuma picha kwa Google.</translation>
+<translation id="7141270731789036260">Weka mapendeleo kwenye Chrome ya Majaribio</translation>
+<translation id="5986153100782225340">Unaweza kutumia Palmium wakati wowote unapobofya viungo kwenye ujumbe, hati na programu nyingine</translation>
+<translation id="7230944915342005178">Ondoa <ph name="EXTENSION_NAME" /> kwenye Palmium</translation>
+<translation id="3495782167951821428">Shirika lako hufuta data ya Palmium isipotumika kwa <ph name="TIMEOUT_DURATION" />. Data hii inaweza kujumuisha historia, maelezo yaliyojazwa kiotomatiki na vipakuliwa.</translation>
+<translation id="2527605795710606511">Palmium inahitaji ruhusa ya kufikia kamera kwa ajili ya tovuti hii</translation>
+<translation id="734193633904114621">Imeshindwa kuanzisha Palmium. Jaribu tena.</translation>
+<translation id="6147147319904114789">Uliza chochote, popote ulipo, ukitumia Gemini kwenye Palmium</translation>
+<translation id="8942857356951103327">Weka Palmium katika sehemu yako ya Kupachika ili uifikie haraka wakati wowote</translation>
+<translation id="6605188800836262628">Tumia Palmium wakati wowote unabofya viungo kwenye ujumbe, hati na programu nyinginezo</translation>
+<translation id="7216228761061470870">Unapotumia kipengele cha Kutafuta kwa Picha katika kompyuta ya mezani, jina la ukurasa, URL na maudhui, ikiwa ni pamoja na PDF hutumwa kwenye seva</translation>
+<translation id="3417088917117379270">Kidhibiti cha Shughuli - Palmium</translation>
+<translation id="3120814476060922521">Tayari umeingia katika akaunti ya <ph name="EXISTING_USER" />. Ili utenganishe shughuli zako za kuvinjari, ingia katika akaunti ya Palmium kwenye wasifu wako binafsi ukitumia <ph name="USER_EMAIL_ADDRESS" />. Pia utapata taarifa zako zilizohifadhiwa na zaidi kwenye vifaa vyako vyote.</translation>
+<translation id="2190205855137977443">Anza kuvinjari papo hapo: Sasa Palmium inaweza kufunguka unapowasha Windows.</translation>
+<translation id="7274695763216404502">Kimebandikwa! Tumia kipengele cha Kutafuta kwa Picha tena katika upau wa vidhibiti</translation>
+<translation id="7288567540154601580">Vichupo na viendelezi</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium inapendekeza ukiondoe}other{Palmium inapendekeza uviondoe}}</translation>
+<translation id="1655492945336029856">Ili utume sauti ya mfumo, fungua Mipangilio ya Mfumo kisha uruhusu 'Kurekodi Sauti ya Mfumo Pekee' kwenye Palmium. Utahitaji kuzima kisha uwashe Palmium.</translation>
+<translation id="7299899569525778554">Kutafuta kwenye kompyuta ya mezani</translation>
+<translation id="7747338438560604638">Inasasisha Palmium</translation>
+<translation id="6506095677350297935">Faili yako ya mapendeleo imeharibika au ni batili. 
+
+Palmium haiwezi kufufua mipangilio yako.</translation>
+<translation id="7324051657739063017">Unaweza kufungua tena Majukumu ya Kimuktadha ili uulize maswali unapovinjari</translation>
+<translation id="8869199280922037906">Mtu aliye na kauli yako ya siri ndiye tu anayeweza kusoma data yako iliyosimbwa kwa njia fiche. Kauli ya siri haitumwi kwa wala kuhifadhiwa na Google. Ukisahau kauli yako ya siri au ikiwa ungependa kubadilisha mipangilio hii, utahitaji <ph name="BEGIN_LINK" />kufuta data ya Palmium kwenye akaunti yako<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Msimamizi wa mfumo unaotumia ameweka mipangilio ya Palmium ifungue <ph name="ALTERNATIVE_BROWSER_NAME" /> ili kufikia <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">Hitilafu fulani imetokea</translation>
+<translation id="9036028031492470677">Utahitaji toleo la macOS 13 au matoleo mapya zaidi ili upate masasisho ya Palmium ya siku zijazo. Kompyuta hii inatumia toleo la macOS 12.</translation>
+<translation id="7845859396844826566">Hujazitembelea hivi majuzi. Palmium imeonda <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Fungua Duka la Chrome kwenye Wavuti</translation>
+<translation id="6885886824944526229">Onyesha Gemini kwenye Palmium katika ubao wa aikoni</translation>
+<translation id="7401687852903179959">Tafuta Video Hii ukitumia kipengele cha Kutafuta kwa Picha</translation>
+<translation id="11844896663604401">Sasa Palmium ni kivinjari chako chaguomsingi</translation>
+<translation id="4462051100596722389">Endelea ulikoachia: Palmium hurejesha vichupo vyako kila wakati unapoianzisha upya. Ili uzime, nenda kwenye</translation>
+<translation id="5001708458823944412">Pakia Manenosiri Kwenye Palmium</translation>
+<translation id="1656708950845133734">1. Bofya <ph name="BUTTON_LABEL" /> hapa chini
+2. Bofya <ph name="BUTTON_2" /> katika mipangilio yako ya Windows
+3. Bofya <ph name="BUTTON_3" /> kwenye arifa ya Windows ili ubandike Palmium kwenye upauzana wako ili uifikie kwa haraka</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium ya Wasanidi Programu</translation>
+<translation id="7450541714075000668">Maandishi yamenakiliwa</translation>
+<translation id="1147541248444547710">Ili utumie maikrofoni yako, ruhusu Palmium ifikie <ph name="BEGIN_LINK" />mipangilio ya mfumo<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Ili upate masasisho yajayo ya Palmium, utahitaji kutumia toleo la Windows 10 au toleo jipya zaidi. Kompyuta hii inatumia toleo la Windows 7.</translation>
+<translation id="9047554974848937088">Ungependa kufungua Palmium tena?</translation>
+<translation id="8031652644903219045">Haiwezi kusakinisha toleo sawia la Palmium ambalo linaendeshwa hivi sasa. Tafadhali funga Palmium na ujaribu tena.</translation>
+<translation id="941953408202738693">Huenda tovuti zitafanya kazi kama inavyotarajiwa. Utaondolewa kwenye tovuti nyingi ukifunga madirisha yote ya Palmium, isipokuwa katika Akaunti yako ya Google ikiwa umeingia katika Palmium.</translation>
+<translation id="7527373353833064142">Unaweza kufungua tena kidirisha cha huduma ya Tafuta ili uulize maswali unapovinjari</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium itafunguka upya ndani ya dakika 1}other{Palmium itafunguka upya ndani ya dakika #}}</translation>
+<translation id="8150098122755216466">Ili kulinda data yako, ruhusu Palmium iondoe ruhusa kwenye tovuti ambazo hujatembelea hivi karibuni.</translation>
+<translation id="7582826101081069259">Fungua tena huduma ya Tafuta katika Chrome</translation>
+<translation id="6882688304003395967">Fungua Palmium kiotomatiki ili uanze kuvinjari papo hapo.</translation>
+<translation id="7583399374488819119">Kisakinishaji cha <ph name="COMPANY_NAME" /></translation>
+<translation id="7583487342282700781">Aikoni mpya, njia ile ile ya mkato: Bofya ili uulize maswali unapovinjari ukitumia kidirisha cha pembeni cha huduma ya Tafuta.</translation>
+<translation id="7603292664535326725">Umemaliza! Sasa unaweza kuuliza maswali kwa urahisi unapovinjari ukitumia kidirisha cha pembeni cha huduma ya Tafuta</translation>
+<translation id="6124704637939804381">Palmium inatumia kamera na maikrofoni yako.</translation>
+<translation id="4321504047429774438">Sasa una vipengele zaidi vinavyopatikana katika Palmium</translation>
+<translation id="7624307931717240213">Tunatumia maelezo kuboresha huduma hii. Angalia Sera ya Faragha na Sheria na Masharti.</translation>
+<translation id="7649070708921625228">Usaidizi</translation>
+<translation id="6395761762418797020">Pakua Programu ya Palmium</translation>
+<translation id="7658239707568436148">Ghairi</translation>
+<translation id="325855049525176834">Palmium si kivinjari chako chaguomsingi</translation>
+<translation id="7092883459014437785">Sawazisha na uweke mapendeleo kwenye Palmium katika vifaa vyako vyote</translation>
+<translation id="6450215060345577738">Sasisho la Palmium</translation>
+<translation id="4530258745022841229">Kulinda kazi yako kwenye Palmium</translation>
+<translation id="7716950018788545737">Majukumu yamekamilika.</translation>
+<translation id="77283119132245232">Hutoa huduma za ufuatiliaji wa mfumo kwa <ph name="BROWSER_NAME" />. Ikiwa huduma hii itazimwa, shughuli za ufuatiliaji wa utendaji zilizobuniwa na kivinjari hazitajumuisha matukio ya mfumo mzima kama vile kubadilisha muktadha na matukio yaliyopo ya mazungumzo.</translation>
+<translation id="6710277899425955001">Hatua hii itafuta data yako ya kuvinjari kwenye kifaa hiki. Ili urejeshe data yako baadaye, ingia katika Palmium ukitumia <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Kisakinishi hakikuweza kuunda saraka la muda. Tafadhali chunguza nafasi iliyo wazi kwenye diski na ruhusa ya kusakinisha programu.</translation>
+<translation id="6006818591831122987">Badilisha utumie Palmium kwa Chaguomsingi</translation>
+<translation id="5100326468841712286">Ili kulinda kazi yako kwenye Palmium, shirika lako litaweza kuona au kudhibiti maelezo fulani unapoingia katika akaunti ya Palmium.</translation>
+<translation id="2508707910604173603">Weka Palmium iwe chaguomsingi kisha uibandike kwenye upauzana</translation>
+<translation id="5388421040624610363">Ifanye Palmium iwe na kasi</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Toleo la Jaribio la Palmium</translation>
+<translation id="2575186814117627039">Fanya iwe vigumu watu wanaoweza kufikia shughuli yako kwenye intaneti kuona tovuti unazotembelea. Palmium hutumia muunganisho salama kutafuta anwani ya IP ya tovuti katika DNS (Mfumo wa Majina ya Vikoa).</translation>
+<translation id="7810005234485217901">Unaweza kubandika kipengele cha Kutafuta kwa Picha ili uweze kukifikia kwa urahisi</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Sasisho jipya la Palmium linapatikana na litaanza kutumika pindi utakapofungua tena. Kuna dirisha Huru au la Faraghani lililofunguliwa. Ukifungua tena, halitafunguka upya.}other{Sasisho jipya la Palmium linapatikana na litaanza kutumika pindi utakapofungua tena. Kuna madirisha # Huru na ya Faraghani yaliyofunguliwa kwenye wasifu mbalimbali. Ukifungua tena programu, hayatafunguka upya.}}</translation>
+<translation id="306615031947363982">Chagua unachoruhusu Palmium ifikie</translation>
+<translation id="6763536503146961867">Tayari kuna wasifu kwenye Palmium unaotumia akaunti hii katika kifaa hiki</translation>
+<translation id="7845233973568007926">Asante kwa kusakinisha. Ni lazima uzime kisha uwashe tena kompyuta yako kabla ya kutumia <ph name="BUNDLE_NAME" />.</translation>
+<translation id="5177003232695934371">Mtambo wako wa kutafuta umebadilishiwa nje ya Palmium. Ili kukulinda, Palmium imeubadilisha kuwa mtambo chaguomsingi halisi. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Badilisha Palmium upendavyo ili uipe mwonekano mpya</translation>
+<translation id="4485096745123412951">Unapoandika kwenye sehemu ya anwani au kisanduku cha kutafutia, Palmium hutuma unachokiandika kwenye mtambo wako chaguomsingi wa kutafuta ili upate mapendekezo bora. Kipengele hiki huwa kimezimwa katika Hali fiche.</translation>
+<translation id="9113305324930002859">Palmium imeshindwa kusasisha toleo jipya, kwa hivyo hutapata masasisho ya usalama na vipengele vipya.</translation>
+<translation id="7080496186229737402">Ikiwa umesahau kauli yako ya siri au ungependa kubadilisha mipangilio hii, <ph name="BEGIN_LINK" />futa data ya Palmium kwenye akaunti yako<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">Fungua Gemini kwa haraka kwenye Palmium wakati unaihitaji</translation>
+<translation id="8987148478038659602">Palmium husasisha kiotomatiki miunganisho isiyo salama kuwa HTTPS inapowezekana</translation>
+<translation id="3524904970962670834">Uliingia kwenye Palmium kama <ph name="USER_EMAIL_ADDRESS" />. Tafadhali tumia akaunti hiyo hiyo kuingia tena.</translation>
+<translation id="193293044336142700">Tayari umeingia katika akaunti ya <ph name="EXISTING_USER" />. Ili utenganishe shughuli zako za kuvinjari, ingia katika akaunti ya Palmium kwenye wasifu wako binafsi ukitumia <ph name="USER_EMAIL_ADDRESS" />. Pia utapata alamisho zako na zaidi kwenye vifaa vyako vyote.</translation>
+<translation id="7947655529129620297">Unaweza kubandika huduma ya Tafuta kwenye kidirisha cha pembeni ili uulize maswali unapovinjari</translation>
+<translation id="3385743281462714709">Huu ni usakinishaji wa pili wa Palmium, na haiwezi kufanywa kuwa kivinjari chako chaguomsingi.</translation>
+<translation id="6424896781661393954">Viendelezi, programu na mandhari kutoka kwenye vyanzo visivyojulikana vinaweza kuathiri kifaa chako. Palmium inapendekeza usakinishaji kutoka <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /> tu</translation>
+<translation id="8004582292198964060">Kivinjari</translation>
+<translation id="8008233848513969696">Funga kidirisha cha pembeni cha huduma ya Tafuta</translation>
+<translation id="4060785981053476752">Palmium itakapopata idhini, tovuti zitaweza kukuomba idhini ya kufikia.</translation>
+<translation id="8014387184082426885">Umemaliza! Sasa unaweza kuuliza maswali kwa urahisi unapovinjari ukitumia kidirisha cha huduma ya Tafuta</translation>
+<translation id="8194972480256291557">Bandika Palmium kwenye upauzana wako ili uifikie kwa haraka wakati wowote</translation>
+<translation id="80471789339884597">Asante kwa kusakinisha. Ni lazima uzime kisha uwashe tena vivinjari vyako kabla ya kutumia <ph name="BUNDLE_NAME" />.</translation>
+<translation id="8054112667659782652">Onyesha njia mkato ya Kutafuta kwa Picha kila wakati</translation>
+<translation id="6450005762681017061">Zima Palmium inayotumika chinichini kwenye programu</translation>
+<translation id="80790299200510644">Kutafuta kwa Picha</translation>
+<translation id="8086881907087796310">Imeshindwa kusakinisha kwa sababu kompyuta yako haitimizi masharti ya chini yanayohitajika ya maunzi.</translation>
+<translation id="8095439028686936591">ChromeOS imesasishwa</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome ya Kujaribia</translation>
+<translation id="33502160916260248">Palmium inahitaji ruhusa ya kufikia maelezo ya mahali kwa ajili ya tovuti hii</translation>
+<translation id="3884066561243940133">Utakapofungua Palmium tena kwenye <ph name="DEVICE_TYPE" /> yako, utaona kidokezo cha kuwasha arifa za ufuatiliaji wa bei.</translation>
+<translation id="8118331347066725040">Tuma maoni ya kutafuta ukitumia Lenzi</translation>
+<translation id="5497210688611368026">Tumia Palmium inavyokufaa</translation>
+<translation id="813913629614996137">Inaanzisha…</translation>
+<translation id="8158143604667288086">Unaweza kubandika huduma ya Tafuta katika Chrome ili uulize maswali unapovinjari</translation>
+<translation id="2094668033289052069">Tumia mikato ya kibodi kufungua Gemini kwenye Palmium.</translation>
+<translation id="8632911735094327442">Sheria na Masharti ya Ziada ya Palmium</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Msimamizi wako anahitaji ufungue Palmium tena ili utumie sasisho. Kuna dirisha Huru au la Faraghani lililofunguliwa. Ukifungua tena, halitafunguka upya.}other{Msimamizi wako anahitaji ufungue Palmium tena ili utumie sasisho. Kuna madirisha # Huru na ya Faraghani yaliyofunguliwa kwenye wasifu mbalimbali. Ukifungua tena programu, hayatafunguka upya.}}</translation>
+<translation id="4658474365904969853">Faili hii ni hatari, kwa hivyo Palmium imeizuia.</translation>
+<translation id="8177472873527554730">Imeshindwa kupata maudhui kwenye ukurasa</translation>
+<translation id="5484505586165211562">Weka kauli yako ya siri ili utumie na uhifadhi data ya Palmium katika akaunti yako, <ph name="USER_EMAIL" /></translation>
+<translation id="820759916613250543">Tafuta Picha Hii ukitumia kipengele cha Kutafuta kwa Picha</translation>
+<translation id="8221491193165283816">Huwa unazuia arifa. Ili uruhusu tovuti hii ikuarifu, bofya hapa.</translation>
+<translation id="4063013401578121302">Ili utumie kamera yako, ruhusu Palmium ifikie <ph name="BEGIN_LINK" />mipangilio ya mfumo<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">Palmium haiwezi kuthibitisha chanzo cha kiendelezi hiki na huenda si salama. Kiondoe kwenye Palmium ili kisiweze tena kuona na kubadilisha data yako kwenye tovuti unazotembelea, ikiwa ni pamoja na taarifa zako binafsi.</translation>
+<translation id="9116008463278067715">Ikiwa picha haina ufafanuzi muhimu, Palmium itajaribu kukuwekea. Ili kuweka ufafanuzi, tutatuma picha kwa Google. Unaweza kuzima mipangilio hii wakati wowote.</translation>
+<translation id="2634281200242673564">Ungependa kuingia katika akaunti kwenye Palmium ukitumia wasifu mpya?</translation>
+<translation id="3142503539315053582">Tayari umeingia katika akaunti ya <ph name="EXISTING_USER" />. Ili utenganishe shughuli zako za kuvinjari, ingia katika akaunti ya Palmium kwenye wasifu wako binafsi ukitumia <ph name="USER_EMAIL_ADDRESS" />. Pia utapata manenosiri yako na zaidi kwenye <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Onyesha Gemini kwenye Palmium katika ubao wa aikoni kisha uwashe mikato ya kibodi</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Palmium inakuonya<ph name="END_LINK" /> kuhusu tovuti na vipakuliwa ambavyo si salama</translation>
+<translation id="6080118495041811514">Hujazitembelea hivi majuzi. Palmium imeondoa <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Nunua, tafsiri na utambue unachokiona ukitumia kamera yako katika programu ya Palmium inayotumika kwenye iOS</translation>
+<translation id="7832982059260682929">Msimbo wa QR wa kuingia katika Palmium ukitumia <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Hitilafu ya kuwasha: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Shirika lako hufunga Palmium isipotumika kwa <ph name="TIMEOUT_DURATION" />.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> ilikuwa ikitumia Palmium awali</translation>
+<translation id="4276863832506443737">Washa kipengele cha Ujuzi kwenye Palmium</translation>
+<translation id="6888006510771994722">Sasisha Palmium ili iendelee kutumia data ya Palmium katika Akaunti yako ya Google, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="3672229950015641955">Ili upate masasisho yajayo ya Palmium, utahitaji kutumia toleo la Windows 10 au toleo jipya zaidi. Kompyuta hii inatumia toleo la Windows 8.</translation>
+<translation id="8362914115861174987">Tafsiri kwa</translation>
+<translation id="8370517070665726704">Hakimiliki <ph name="YEAR" /> Google LLC. Haki zote zimehifadhiwa.</translation>
+<translation id="8321143991757396514">Ili upate manenosiri yako na zaidi kwenye vifaa vyako vyote, ingia katika akaunti kwenye Palmium. Ukishaingia katika akaunti, nenosiri hili litahifadhiwa kwenye Akaunti yako ya Google.</translation>
+<translation id="6808783695842417224">Na utahitaji kuzima kisha uwashe Palmium.</translation>
+<translation id="4323483622495858135">Palmium inapendekeza ukiondoe. <ph name="BEGIN_LINK" />Pata maelezo zaidi kuhusu viendelezi vinavyotumika<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">Uchapishaji wa kiendelezi hiki ulibatilishwa na msanidi programu na huenda kisiwe salama. Kiondoe kwenye Palmium ili kisiweze tena kuona na kubadilisha data yako kwenye tovuti unazotembelea, ikiwa ni pamoja na taarifa zako binafsi.</translation>
+<translation id="7630231338255126729">Palmium inahitaji kuthibitisha kuwa ni wewe kabla ya kuhifadhi baadhi ya data kwenye Akaunti yako ya Google na kuitumia kwenye vifaa vyako vyote. Ukiondoka kwenye akaunti sasa, data hii itafutwa.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Fungua Palmium upya ndani ya siku moja}other{Fungua Palmium upya ndani ya siku #}}</translation>
+<translation id="8438543370129609977">Unapotumia kipengele cha Kutafuta kwa Picha, jina la ukurasa, URL na maudhui, ikiwa ni pamoja na PDF hutumwa kwenye seva. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Pata maelezo zaidi kuhusu kutafuta ukitumia kipengele cha Kutafuta kwa Picha kwenye Palmium</translation>
+<translation id="5516617604849689653">Kumbukumbu ya kisakinishi imeharibika au ni batili. Tafadhali pakua Palmium tena.</translation>
+<translation id="3386233691435729932">Ili utumie na uhifadhi data ya Palmium katika Akaunti yako ya Google, thibitisha kuwa ni wewe</translation>
+<translation id="3435896282098175010">Huonyesha vidokezo vya kuingia katika Palmium</translation>
+<translation id="8453092983182409025">Palmium Imepitwa na Wakati</translation>
+<translation id="8444773607735186206">Asante kwa kuchagua Palmium iwe kivinjari chako chaguomsingi!</translation>
+<translation id="796271389415847698">Palmium inaweza kukagua manenosiri yako unapoyahifadhi</translation>
+<translation id="8525579356836940628">Uwekaji Umesimamishwa</translation>
+<translation id="8555465886620020932">Hitilafu ya huduma: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Baadhi ya vipengele na viendelezi vya Palmium vinajumuisha njia za mkato. Unaweza kuchagua kuviwasha tena.</translation>
+<translation id="8556420416730706394">Unaweza kubandika kipengele cha Kutafuta kwa Picha ili uweze kukifikia kwa urahisi; bofya kitufe cha Bandika katika sehemu ya juu ya kidirisha cha pembeni</translation>
+<translation id="856656450041460113">Tafuta orodha ya lugha</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Acha Kuiruhusu huduma ya Tafuta ifikie Kichupo}other{Acha Kuiruhusu huduma ya Tafuta ifikie Vichupo #}}</translation>
+<translation id="7226244058000744270">Mashirika mengi yanadhibiti Palmium</translation>
+<translation id="4504998224608851642">Hakimiliki <ph name="YEAR" /> Wasanidi wa Palmium. Haki zote zimehifadhiwa.</translation>
+<translation id="3463340428823828233">Inaanzisha Palmium...</translation>
+<translation id="8624541899164515475">Mipangilio, hufunguka katika kichupo kipya.</translation>
+<translation id="8647316383949836607">Umemaliza! Sasa unaweza kuuliza maswali kwa urahisi unapovinjari ukitumia huduma ya Tafuta kwenye kidirisha cha pembeni</translation>
+<translation id="8648201657708811153">Huwezi kufanya Google Chrome ya Majaribio iwe kivinjari chako chaguomsingi.</translation>
+<translation id="9187461114829553968">Tafuta ukitumia Palmium popote ulipo</translation>
+<translation id="6651461791506678925">Pia inadhibiti ukurasa unaoonyeshwa unapoanzisha Palmium au unapotafuta kutoka Sanduku Kuu.</translation>
+<translation id="8111170194247160453">Ili utume kichupo hiki kwenye kifaa kingine, ingia katika Palmium kwenye kifaa hicho</translation>
+<translation id="8712637175834984815">Nimeelewa</translation>
+<translation id="3522691147191055069">Ungependa kuingia kwenye Palmium?</translation>
+<translation id="8747073452963259673">kona ya chini kushoto ya eneo la utafutaji: kushoto asilimia <ph name="LEFT" />, chini asilimia <ph name="BOTTOM" /></translation>
+<translation id="878572486461146056">Hitilafu ya kisakinishaji: Msimamizi wa mtandao wako ameweka Sera ya Jumla inayozuia usakinishaji: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Nikumbushe baadaye</translation>
+<translation id="140326903541506178">Ruhusu Gemini ifikie hati hii kwenye Palmium ili upate muhtasari wa haraka na uulize maswali ya nyongeza</translation>
+<translation id="2315160957161499899">Ungependa kuingia katika akaunti kwenye Palmium?</translation>
+<translation id="8826492472752484139">Bofya “Kidhibiti cha Manenosiri”</translation>
+<translation id="6110922425759985730">Lugha hii hutumika kuonyesha menyu, mipangilio, arifa na maandishi mengine katika Palmium</translation>
+<translation id="8862326446509486874">Huna haki zifaazo ili kufanya usakinishaji wa kiwango cha mfumo. Jaribu kutumia kisakinishi kama msimamiaji kompyuta.</translation>
+<translation id="459697287046455122">Weka Wasifu wa Palmium</translation>
+<translation id="8877356488331771056">Shirika lako linataka uingie katika akaunti ya Palmium</translation>
+<translation id="1260155842005522312">Palmium inahitaji Windows 10 toleo la 1809 au toleo jipya zaidi.</translation>
+<translation id="3062316551843994384">Palmium inajaribu kuonyesha manenosiri. Chapa nenosiri lako la Windows ili uruhusu hili.</translation>
+<translation id="8910309838319708610">Umemaliza! Sasa unaweza kuuliza maswali kwa urahisi unapovinjari ukitumia Modi ya AI katika huduma ya Tafuta</translation>
+<translation id="7305798420253638380">Palmium haitumiki tena kama kivinjari chako chaguomsingi. Ungependa kuifanya Palmium kuwa kivinjari chaguomsingi?</translation>
+<translation id="1160803317511087087">Pata vipengele bora zaidi vya usalama vya Palmium popote ulipo ukitumia Palmium</translation>
+<translation id="6538232599498082671">Imeshindwa kusasisha Palmium</translation>
+<translation id="8944232836376404813">Kitendo hiki:
+          <ph name="LINE_BREAKS" />
+            • Kitaweka upya ukurasa unaoanza, ukurasa wa kichupo kipya, mtambo wa kutafuta na vichupo vilivyobandikwa
+            <ph name="LINE_BREAK" />
+            • Kitazima viendelezi
+            <ph name="LINE_BREAK" />
+            • Kitafuta vidakuzi na data nyingine ya tovuti ya muda
+            <ph name="LINE_BREAKS" />
+            Alamisho, historia na manenosiri uliyoyahifadhi hayataathiriwa.</translation>
+<translation id="5860722776805881787">Onyesha njia za mkato za tovuti ya Palmium</translation>
+<translation id="7758321269794959630">Nembo ya Palmium Enterprise</translation>
+<translation id="8131576766982600760">Imeshindwa kuwasha Palmium kwa sababu hitilafu fulani imetokea wakati wa kufungua wasifu wako. Jaribu kuzima kisha uwashe Palmium.</translation>
+<translation id="1972660498221404619">ili utafute ukitumia Palmium au uweke mapendeleo katika <ph name="BEGIN_LINK" />Mipangilio<ph name="END_LINK" /></translation>
+<translation id="3714014884132476326">Dhibiti wasifu wa Palmium</translation>
+<translation id="6941856280007952447">Tumia kibodi yako kusogeza kati ya Gemini kwenye Palmium na kichupo ulichofungua.</translation>
+<translation id="8604418696101213069">Palmium itaondoa mifumo ya AI kwenye kifaa hiki. Huenda baadhi ya tovuti na vipengele vya Palmium visifanye kazi.</translation>
+<translation id="9018218886431812662">Imemaliza kusakinisha</translation>
+<translation id="4300413597523191664">Ingia kwenye Palmium</translation>
+<translation id="324191384463093711">Onyesha huduma ya kutafuta ukitumia Palmium katika upau wa menyu wa Mac kisha uwashe mikato ya kibodi</translation>
+<translation id="4291394931808183649">Palmium imezuia upakuaji huu kwa sababu faili iliyo kwenye kumbukumbu inajumuisha faili nyingine ambazo huenda zimeficha programu hasidi</translation>
+<translation id="7429268694491198187">Hakikisha manenosiri, alamisho na historia yako imesawazishwa kikamilifu kwenye vifaa mbalimbali. Fikia kwa urahisi vipengele unavyovifahamu na kuvipenda kwa kusasisha kivinjari chako chaguomsingi kiwe Palmium. Palmium itabandikwa kwenye upauzana wako ili uifikie kwa haraka.</translation>
+<translation id="5797466852857490868">Ili upate manenosiri yako na mengineyo kutoka <ph name="DEVICE" />, ingia katika Palmium</translation>
+<translation id="4124039689795095170">Ingia katika akaunti kwenye Palmium unapoingia katika akaunti za huduma nyingine za Google</translation>
+<translation id="7828666643859957442">Palmium ilifungwa kiotomatiki</translation>
+<translation id="8923506168840037038">Palmium imepitwa na wakati</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium itafunguka upya ndani ya saa moja}other{Palmium itafunguka upya ndani ya saa #}}</translation>
+<translation id="9106236359747881194">Chagua maandishi ya kutafuta</translation>
+<translation id="9167015158464985126">Ili upate masasisho yajayo ya Palmium, utahitaji kutumia toleo la Windows 10 au toleo jipya zaidi. Kompyuta hii inatumia toleo Windows 8.1.</translation>
+<translation id="4033425932095792193">Fungua Kiungo katika kichupo kipya cha Palmium</translation>
+<translation id="911206726377975832">Futa historia yako ya kuvinjari pia?</translation>
+<translation id="9118146721060781133">Kitufe cha "Majukumu ya Kimuktadha" kwenye upau wa vidhibiti kina aikoni mpya. Kibofye ili uulize maswali unapovinjari ukitumia Majukumu ya Kimuktadha.</translation>
+<translation id="9148058034647219655">Ondoka</translation>
+<translation id="4226949492302910588">Endelea ulikoachia: Palmium inaweza kurejesha vichupo vyako kila wakati unapoianzisha upya. Ili uwashe, nenda kwenye</translation>
+<translation id="4195536753490395096">Msimamizi wa mfumo unaotumia ameweka mipangilio ya Palmium ifungue kivinjari mbadala ili ufikie<ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Umemaliza! Sasa unaweza kuuliza maswali kwa urahisi unapovinjari ukitumia huduma ya Tafuta katika Chrome</translation>
+<translation id="6734802041322504213">Fungua tena ili usasishe &amp;Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Badilisha Palmium upendavyo</translation>
+<translation id="3259964120711196643">Huenda Palmium isifanye kazi vizuri kwa sababu haitumiki tena kwenye Windows XP au Windows Vista</translation>
+<translation id="945522503751344254">Tuma maoni</translation>
+<translation id="7823791019608736074">Ni nani anayetumia Palmium?</translation>
+<translation id="1410512419599674994">Pata usalama thabiti zaidi kutoka Palmium</translation>
+<translation id="983803489796659991">Imeshindwa kusakinisha kwa sababu seva ya usasishaji haina data ya kupunguza urefu ya programu.</translation>
+<translation id="8109881444633318057">Tumia Palmium Bila Akaunti</translation>
+<translation id="536045169224023982">Waandishi wa Palmium</translation>
+<translation id="989970834842471429">Chagua maandishi au picha yoyote ya kutafuta ukitumia kipengele cha Kutafuta kwa Picha</translation>
+<translation id="6338927611600340594">Ili utumie maelezo ya mahali uliko, ruhusu Palmium ifikie <ph name="BEGIN_LINK" />mipangilio ya mfumo<ph name="END_LINK" /></translation>
+</translationbundle>

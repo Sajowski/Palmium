@@ -1,0 +1,821 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="id">
+<translation id="1006344083777662909">Anda membagikan tab ini ke Penelusuran</translation>
+<translation id="1026101648481255140">Lanjutkan Penginstalan</translation>
+<translation id="1029669172902658969">Luncurkan kembali untuk mengupdate &amp;ChromiumOS</translation>
+<translation id="1212342684164393946">Palmium merekomendasikan Anda untuk meninjau ekstensi ini</translation>
+<translation id="30572319798677473">Saat sebuah situs meminta untuk melakukan pramuat link yang ada di halamannya secara pribadi, Palmium akan menggunakan server Google. Hal ini akan menyembunyikan identitas Anda dari situs yang dipramuat, tetapi Google akan mempelajari situs apa yang dipramuat.</translation>
+<translation id="1065672644894730302">Preferensi Anda tidak dapat dibaca. Beberapa fitur mungkin tidak tersedia dan perubahan pada preferensi tidak akan disimpan.</translation>
+<translation id="8862444232193894917">Orang tuamu telah menonaktifkan "Izin untuk situs, aplikasi, dan ekstensi" untuk Palmium</translation>
+<translation id="3335204906557594186">Palmium memerlukan akses ke jaringan lokal Anda untuk menemukan dan menggunakan perangkat di sekitar</translation>
+<translation id="2244894202325270176">Untuk menelusuri fitur atau ekstensi Palmium tertentu, ketik pintasannya di kolom URL diikuti tombol keyboard pilihan Anda</translation>
+<translation id="5861852787073550258">Tampilkan penelusuran dengan Palmium di area notifikasi dan aktifkan pintasan keyboard</translation>
+<translation id="3862332126513602992">Palmium ingin mengekspor sandi. Ketik sandi Windows Anda untuk mengizinkannya.</translation>
+<translation id="112640046208448578">Identifikasi berbagai hal atau tempat, serta salin atau terjemahkan teks. Saat Anda menggunakan Penelusuran Gambar, screenshot halaman akan dikirim ke server. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Untuk memeriksa apakah sandi Anda aman dari pelanggaran data dan masalah keamanan lainnya, <ph name="BEGIN_LINK" />login ke Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Administrator meminta Anda meluncurkan kembali Palmium untuk menerapkan update ini. Ada jendela Samaran atau Terisolasi yang terbuka. Jendela tersebut tidak akan dibuka lagi setelah browser diluncurkan kembali.}other{Administrator meminta Anda meluncurkan kembali Palmium untuk menerapkan update ini. Ada # jendela Samaran dan Terisolasi yang terbuka di seluruh profil. Jendela tersebut tidak akan dibuka lagi setelah browser diluncurkan kembali.}}</translation>
+<translation id="730909258670031082">Klik menu Palmium</translation>
+<translation id="1157985233335035034">Bahasa yang baru-baru ini digunakan</translation>
+<translation id="1184145431117212167">Penginstalan gagal karena versi Windows Anda tidak didukung.</translation>
+<translation id="1049718968647108359">Tentang Palmium</translation>
+<translation id="798942346149724070">Dapatkan notifikasi pemantauan harga dengan Palmium di ponsel Anda</translation>
+<translation id="1203500561924088507">Terima kasih telah menginstal. Anda harus memulai ulang browser sebelum menggunakan <ph name="BUNDLE_NAME" />.</translation>
+<translation id="1208896746806402915">Ikon baru, pintasan tetap sama: Klik untuk mengajukan pertanyaan saat menjelajah dengan Penelusuran di panel samping.</translation>
+<translation id="1232234696885483911">Saat Anda membuka Penelusuran Gambar, judul halaman, URL, dan konten, termasuk PDF, akan otomatis dikirim ke server. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Saat Anda login, Anda dapat menggunakan sandi Anda dan info lainnya dari Akun Google Anda di Palmium. Untuk mengubahnya, buka “Akun Anda di Palmium”.</translation>
+<translation id="8666847504472159798">Tampilkan Gemini di Palmium di panel menu Mac</translation>
+<translation id="7436873351472871881">Gunakan pintasan keyboard untuk memilih bagian tertentu dari layar di Gemini di Palmium.</translation>
+<translation id="4750865994508677323">Saat tab ini tidak aktif, memori akan dikosongkan agar Palmium tetap cepat. Anda dapat memilih untuk selalu mengecualikan situs ini agar tetap aktif.</translation>
+<translation id="7653218612663713903">Palmium memblokir download ini karena file tersebut berbahaya</translation>
+<translation id="6962919913588330171">Saat login ke layanan Google seperti Gmail atau YouTube dengan <ph name="USER_EMAIL" />, Anda dapat login otomatis ke Palmium dengan akun yang sama</translation>
+<translation id="1290883685122687410">Kesalahan saat penyiapan: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Tombol "Penelusuran di Chrome" di toolbar kini memiliki ikon baru. Klik untuk mengajukan pertanyaan saat Anda menjelajah dengan Penelusuran di Chrome.</translation>
+<translation id="4146240425133989113">Siapkan profil Palmium baru Anda</translation>
+<translation id="7984507288819656954">Coba dengan Gemini di Palmium</translation>
+<translation id="3168013029572869169">Palmium memerlukan akses Bluetooth untuk menjelajah 
+ perangkat Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Login ke Palmium di ponsel Anda</translation>
+<translation id="1330562121671411446">Deteksi bahasa</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Perlindungan Lanjutan mengharuskan Anda meluncurkan kembali Palmium untuk menerapkan update. Ada jendela Samaran atau Terisolasi yang terbuka. Jendela tersebut tidak akan dibuka lagi setelah browser diluncurkan kembali.}other{Perlindungan Lanjutan mengharuskan Anda meluncurkan kembali Palmium untuk menerapkan update. Ada # jendela Samaran dan Terisolasi yang terbuka di seluruh profil. Jendela tersebut tidak akan dibuka lagi setelah browser diluncurkan kembali.}}</translation>
+<translation id="1345251407431278948">Disematkan. Anda dapat mengakses Penelusuran Gambar lagi dari tombol baru di toolbar</translation>
+<translation id="1383876407941801731">Telusuri</translation>
+<translation id="141901961143729572">Sampaikan pendapat Anda</translation>
+<translation id="5839584811397946618">Untuk membagikan jendela Anda, izinkan perekaman layar untuk Palmium di Setelan Sistem.</translation>
+<translation id="1478370723027452770">Dapatkan bantuan untuk Chrome for Testing</translation>
+<translation id="3152048277597403385">Untuk mendapatkan info tersimpan dan data lainnya dari <ph name="DEVICE" />, login ke Palmium</translation>
+<translation id="1497802159252041924">Error saat penginstalan: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Halaman ini dilindungi</translation>
+<translation id="8432550259098780043">Bagikan tab Palmium</translation>
+<translation id="9156870081198575192">Login ke Palmium</translation>
+<translation id="1547469039832541117">Mengakhiri tugas yang dipilih.</translation>
+<translation id="5948154267086811356">Sematkan Palmium</translation>
+<translation id="1572572333538561328">Buka kembali Mode AI Penelusuran</translation>
+<translation id="2731484147516183917">Alat keamanan Palmium</translation>
+<translation id="7163305647199462649">Palmium ingin menghapus data Pengelola Sandi Anda. Ketik sandi Windows Anda untuk mengizinkannya.</translation>
+<translation id="4772778110901011756">Jika dinonaktifkan, Palmium akan menghapus model AI di perangkat dan tidak akan mendownloadnya lagi. Beberapa situs dan fitur Palmium mungkin tidak berfungsi.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Administrator mewajibkan Anda meluncurkan kembali Palmium untuk menerapkan update}=1{Administrator mewajibkan Anda meluncurkan kembali Palmium untuk menerapkan update. Jendela Samaran Anda tidak akan dibuka kembali.}other{Administrator mewajibkan Anda meluncurkan kembali Palmium untuk menerapkan update. # jendela Samaran Anda tidak akan dibuka kembali.}}</translation>
+<translation id="7688435517613930121">Meninjau kontrol privasi dan keamanan utama di Palmium</translation>
+<translation id="1640672724030957280">Mengunduh...</translation>
+<translation id="1648201623125974721">Ikon baru, pintasan tetap sama: Klik untuk mengajukan pertanyaan saat menjelajah dengan Tugas Kontekstual.</translation>
+<translation id="1665602916345474427">Login sebagai <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, langganan. Buka menu akun</translation>
+<translation id="5183984802863888534">Anda dapat menggunakan Palmium kapan saja dengan mengklik link di pesan, dokumen, dan aplikasi lainnya. Palmium juga akan disematkan ke taskbar Anda.</translation>
+<translation id="1709772298389099340">Memberikan hak istimewa yang ditingkatkan untuk <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">Tindakan ini akan memungkinkan Anda memilih dari perangkat yang tersedia dan menampilkan konten di perangkat tersebut.</translation>
+<translation id="8266804678239545063">Palmium akan segera menghapus data penjelajahan</translation>
+<translation id="4554501844800217359">Palmium akan mencoba mengupgrade navigasi ke HTTPS</translation>
+<translation id="453292708136003964">Data Palmium dihapus</translation>
+<translation id="4730990582465834381">Palmium akan dimulai ulang dalam <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Jika HTTPS tidak tersedia, Palmium akan menggunakan koneksi yang tidak aman tanpa memperingatkan Anda</translation>
+<translation id="4989543864136317270">Jalankan Palmium di latar belakang</translation>
+<translation id="553361173306834566">Anda dapat menghapusnya kapan saja. Palmium dapat otomatis mendownloadnya lagi saat situs atau fitur membutuhkannya.</translation>
+<translation id="7655694775332965131">Klik <ph name="BEGIN_BOLD" />Ya<ph name="END_BOLD" /> di notifikasi Windows untuk menyematkan Palmium ke taskbar agar dapat diakses dengan cepat.</translation>
+<translation id="1961403768954973674">Instal ulang Palmium</translation>
+<translation id="3853505549439010128">Dapatkan fitur keamanan terbaik Palmium kapan saja di mana saja, dengan aplikasi Palmium di ponsel Anda</translation>
+<translation id="5335819824434191622">Palmium sedang mencoba <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> sudah login. Agar penjelajahan Anda tetap terpisah, login ke Palmium di profil Anda sendiri sebagai <ph name="USER_EMAIL_ADDRESS" />. Anda juga akan mendapatkan ekstensi dan data lainnya dari <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">Saat Anda membuka Palmium di <ph name="DEVICE_TYPE" />, Anda akan melihat perintah untuk menggunakan Pengelola Sandi Google.</translation>
+<translation id="8357731539021632185">Agar selalu dapat mengakses kembali situs yang telah Anda bookmark, pindai kode QR dengan kamera ponsel untuk login ke Palmium.</translation>
+<translation id="1838374766361614909">Hapus penelusuran</translation>
+<translation id="7597825297141495181">Untuk menghapus data penjelajahan hanya dari perangkat ini dan tetap menyimpannya di Akun Google Anda, <ph name="BEGIN_LINK" />logout dari Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Download Palmium di ponsel untuk membuka atau membuat grup tab baru kapan saja di mana saja</translation>
+<translation id="1858576284142106424">Tutup Mode AI Penelusuran</translation>
+<translation id="1862852878885210965">Telusuri dengan Penelusuran Gambar</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> sudah login. Agar penjelajahan Anda tetap terpisah, login ke Palmium di profil Anda sendiri sebagai <ph name="USER_EMAIL_ADDRESS" />. Anda juga akan mendapatkan bookmark dan data lainnya dari <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731"><ph name="DEVICE_TYPE" /> Anda adalah versi terbaru</translation>
+<translation id="1880495786739455486">Anda dapat membuka kembali Penelusuran di panel samping untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="1880677175115548835">Pilih teks</translation>
+<translation id="188102464690227119">Tombol "Penelusuran di panel samping" di toolbar kini memiliki ikon baru. Klik ikon tersebut untuk mengajukan pertanyaan saat menjelajah dengan Penelusuran di panel samping.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - Anda membagikan tab ini ke Penelusuran</translation>
+<translation id="45725385048793062">Palmium akan menghemat daya baterai dengan membatasi aktivitas latar belakang dan efek visual, seperti scroll yang lancar dan kecepatan frame video. <ph name="BEGIN_LINK" />Pelajari lebih lanjut Penghemat Energi<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Layanan Palmium Updater</translation>
+<translation id="8461448267830941433">Palmium tidak merespons. Luncurkan ulang sekarang?</translation>
+<translation id="5238378406175795666">Organisasi Anda, <ph name="MANAGER" />, mengharuskan Anda login ke Palmium</translation>
+<translation id="193439633299369377">ChromiumOS harus dimulai ulang untuk menerapkan update.</translation>
+<translation id="4090789713002558959">Palmium memblokir download ini karena jenis file tersebut tidak biasa didownload dan mungkin berbahaya</translation>
+<translation id="992271353824719123">Palmium tidak dapat menentukan atau menyetel browser default</translation>
+<translation id="197326043290947695">Jelajahi lebih cerdas dengan Penelusuran Gambar</translation>
+<translation id="616294648674050398">Pelajari alasan Palmium memblokir beberapa file, terbuka di tab baru</translation>
+<translation id="7438164279072543094">Menjaga software Google Anda tetap update. Jika layanan ini dinonaktifkan atau dihentikan, software Palmium Anda tidak akan terus diupdate, yang berarti kerentanan keamanan yang mungkin terjadi tidak dapat diperbaiki dan fitur mungkin tidak berfungsi. Layanan ini akan otomatis di-uninstal jika tidak ada software Palmium yang menggunakannya.</translation>
+<translation id="2896659996514315043">Tindakan ini akan menghapus 1 item dari perangkat. Untuk mengambil data nanti, login ke Palmium sebagai <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Gagal menginstal. Coba lagi.</translation>
+<translation id="2039417478970545937">Setelan.</translation>
+<translation id="6690587196086001987">Pilih apakah akan menyertakan histori Palmium untuk mendapatkan pengalaman yang lebih dipersonalisasi di layanan Google</translation>
+<translation id="908844380438849716">Diintegrasikan dalam Palmium untuk membantu Anda membuat, menyimpan, dan mengisi otomatis sandi kuat. Tambahkan pintasan untuk memudahkan akses.</translation>
+<translation id="7185146601191758335">Klik tombol Sesuaikan Palmium di Halaman Tab Baru untuk memberikan tampilan baru pada Palmium</translation>
+<translation id="6299294193216325644">Palmium memblokir download ini karena file tersebut tidak jujur dan dapat menyebabkan perubahan tidak terduga di perangkat Anda</translation>
+<translation id="4675706238844233962">Anda akan melihat perintah untuk mencoba <ph name="FEATURE_NAME" /> saat berikutnya Anda membuka Palmium iOS.</translation>
+<translation id="568391022148719943">Sandi dan data Palmium Anda lainnya yang disimpan di Akun Google Anda akan dihapus dari perangkat ini. Untuk menggunakannya lagi di Palmium, login kembali.</translation>
+<translation id="2043426085014798530">Anda dapat beralih ke Gemini yang awalnya dikaitkan dengan Akun Google Anda dan tidak dikelola oleh <ph name="DOMAIN" />. Beralih memerlukan peluncuran kembali Palmium.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Organisasi akan otomatis menghapus data penjelajahan jika Palmium tidak digunakan selama 1 menit. Data ini dapat mencakup histori, isi otomatis, dan download. Tab Anda akan tetap terbuka.}other{Organisasi akan otomatis menghapus data penjelajahan jika Palmium tidak digunakan selama # menit. Data ini dapat mencakup histori, isi otomatis, dan download. Tab Anda akan tetap terbuka.}}</translation>
+<translation id="2126108037660393668">Verifikasi file yang didownload gagal.</translation>
+<translation id="2135919691573380097">Laporkan situs ini</translation>
+<translation id="2137162749895930932">Tutup layar terjemahan</translation>
+<translation id="2147218225094845757">Sembunyikan panel samping</translation>
+<translation id="7963575734250491182">Palmium memblokir download ini karena situs tidak menggunakan koneksi yang aman dan file mungkin telah dimodifikasi</translation>
+<translation id="2170098639895543546">Pilih apa pun di halaman</translation>
+<translation id="4624697697132223527">Sesuaikan Palmium</translation>
+<translation id="2174917724755363426">Penginstalan tidak selesai. Yakin ingin membatalkan?</translation>
+<translation id="8107752888237638984">Palmium - Login Jaringan - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Error pemeriksaan update: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Jika menggunakan akun yang sama di Palmium di semua perangkat, Anda dapat mengakses lebih banyak data dan melanjutkan aktivitas yang terakhir dikerjakan.</translation>
+<translation id="3465266614541325031">Hapus akun dari Palmium</translation>
+<translation id="2199625713624030299">Tutup Penelusuran di Chrome</translation>
+<translation id="3783315973609502830">Isolasi Palmium dari aplikasi lain</translation>
+<translation id="3872017341665317285">Tetap aman kapan saja di mana saja dengan Safe Browsing yang Disempurnakan di Palmium untuk iOS</translation>
+<translation id="6653303899121853696">Situs berbahaya. Palmium menghapus izin notifikasi.</translation>
+<translation id="2236949375853147973">Aktivitas Saya</translation>
+<translation id="3612059984618432760">Untuk mendapatkan alamat dan info Anda yang lain di semua perangkat Anda, login ke Palmium. Alamat ini akan disimpan di Akun Google Anda setelah Anda login.</translation>
+<translation id="5473874153454040486">Keahlian di Palmium</translation>
+<translation id="2283803047247799269">Telusuri tab ini dengan Penelusuran Gambar</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium merekomendasikan untuk menjeda tab yang memperlambat browser Anda}other{Palmium merekomendasikan untuk menjeda tab yang memperlambat browser Anda}}</translation>
+<translation id="2307973900865360088">Simpan di Dok</translation>
+<translation id="8108987106557374138">Memeriksa kesesuaian URL dengan daftar situs tidak aman yang disimpan di Palmium. Jika situs berusaha mencuri sandi Anda, atau jika Anda mendownload file berbahaya, Palmium mungkin juga mengirim URL, termasuk bit konten halaman, ke Safe Browsing.</translation>
+<translation id="2356070529366658676">Tanya</translation>
+<translation id="2359808026110333948">Lanjutkan</translation>
+<translation id="2026834574071173464">Ekstensi "<ph name="EXTENSION_NAME" />" ingin Anda login ke Palmium</translation>
+<translation id="5773971577583472002">Nonaktifkan Palmium agar Tidak Menjalankan Aplikasi di Latar Belakang</translation>
+<translation id="5126136205991240824">Untuk menggunakan ekstensi ini sebagai <ph name="USER_EMAIL_ADDRESS" />, login ke Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Tidak ada perangkat HID yang diakses oleh ekstensi Palmium}=1{1 perangkat HID sedang diakses oleh satu atau beberapa ekstensi Palmium}other{# perangkat HID sedang diakses oleh satu atau beberapa ekstensi Palmium}}</translation>
+<translation id="8309019375005771575">Palmium memerlukan izin mikrofon dan kamera untuk situs ini</translation>
+<translation id="2403703063067034158">Error saat sistem dimulai: instance penyiapan lain sedang berjalan, coba lagi nanti.</translation>
+<translation id="2239179777400912011">Dapatkan keamanan Palmium kapan saja di mana saja dengan aplikasi Palmium di <ph name="DEVICE_TYPE" /> Anda</translation>
+<translation id="4349028442332566577">Buka link di Palmium dari aplikasi apa pun dan buat browser tetap dapat diakses di taskbar Anda</translation>
+<translation id="5475772761858088798">Klik tombol Ringkas untuk membagikan dokumen ini ke Gemini di Palmium guna mendapatkan ringkasan cepat dan mengajukan pertanyaan lanjutan</translation>
+<translation id="8091331066662672906">Dengan <ph name="BEGIN_LINK" />alat dari Palmium<ph name="END_LINK" />, Anda dapat menjelajah dengan aman dan tetap memegang kendali</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> sudah login. Agar penjelajahan Anda tetap terpisah, login ke Palmium di profil Anda sendiri sebagai <ph name="USER_EMAIL_ADDRESS" />. Anda juga akan mendapatkan sandi dan data lainnya semua perangkat Anda.</translation>
+<translation id="7963719428526719510">Untuk menggunakan sandi tersimpan Anda di berbagai perangkat, pindai kode QR dengan kamera ponsel untuk login ke Palmium.</translation>
+<translation id="2451727308784734061">Gunakan pintasan Anda untuk mengakses Pengelola Sandi dengan cepat. Anda dapat memindahkan pintasan ke layar utama atau peluncur aplikasi di komputer.</translation>
+<translation id="2388018132715599552">Palmium akan segera ditutup</translation>
+<translation id="6461397821597508176">Di Palmium</translation>
+<translation id="2485422356828889247">Uninstal</translation>
+<translation id="2513154137948333830">Perlu memulai ulang: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">organisasi Anda</translation>
+<translation id="2542968102051442371">Pilih teks dengan Penelusuran Gambar</translation>
+<translation id="8157532219578165114">Palmium mencoba mengganti sandi yang ada. Ketik sandi Windows Anda untuk mengizinkannya.</translation>
+<translation id="3420073500580827974">Pembantu Palmium</translation>
+<translation id="2575822587468774919">Pilih item untuk ditelusuri dengan Penelusuran Gambar</translation>
+<translation id="1575348754368353723">Untuk mendapatkan sandi dan info Anda yang lain di semua perangkat Anda, login ke Palmium</translation>
+<translation id="5485505622354359202">Pindai kode QR dengan ponsel Anda untuk mendownload Palmium dan login ke Akun Google Anda.</translation>
+<translation id="8957560572641711724">untuk menelusuri dengan Palmium.</translation>
+<translation id="4972278293435418914">Terus gunakan Palmium</translation>
+<translation id="259935314519650377">Gagal menyimpan cache penginstal yang didownload. Error: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Sistem</translation>
+<translation id="7658863740940627836">Organisasi Anda dapat melihat dan mengelola data penjelajahan, seperti bookmark, histori, dan sandi. Organisasi Anda tidak dapat melihat data penjelajahan di profil Palmium lain</translation>
+<translation id="85141688877370772">Verifikasi diri Anda untuk menggunakan dan menyimpan data Palmium di akun Anda, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Perlindungan Lanjutan mewajibkan Anda meluncurkan kembali Palmium untuk menerapkan update}=1{Perlindungan Lanjutan mewajibkan Anda meluncurkan kembali Palmium untuk menerapkan update. Jendela Samaran tidak akan dibuka kembali.}other{Perlindungan Lanjutan mewajibkan Anda meluncurkan kembali Palmium untuk menerapkan update. # jendela Samaran tidak akan dibuka kembali.}}</translation>
+<translation id="4552382086660332825">Mulai Palmium</translation>
+<translation id="5000122221104477668">Terjadi error pada sistem operasi saat pemasangan berlangsung. Download Palmium lagi.</translation>
+<translation id="8114423324939697181">Akses mudah untuk menggunakan Gemini di Palmium di berbagai perangkat Anda, bahkan saat Palmium diperkecil.</translation>
+<translation id="7411319795955704904">Tab Palmium</translation>
+<translation id="5537563141121264002">Untuk keamanan tambahan, Palmium akan mengenkripsi data Anda.</translation>
+<translation id="1554844167207961418">Untuk mendapatkan sandi, bookmark, dan info Anda yang lain di semua perangkat Anda, login ke Palmium</translation>
+<translation id="2738871930057338499">Tidak dapat terhubung ke internet. HTTP 403 Terlarang. Periksa konfigurasi proxy Anda.</translation>
+<translation id="2753623023919742414">Klik untuk menelusuri</translation>
+<translation id="5938092773438774340">Setel Palmium sebagai penampil PDF default Anda</translation>
+<translation id="2250543796943018473">Ekstensi ini berisi malware dan tidak aman. Hapus dari Palmium agar ekstensi ini tidak dapat lagi melihat dan mengubah data Anda di situs yang Anda kunjungi, termasuk info pribadi Anda.</translation>
+<translation id="2799223571221894425">Luncurkan Ulang</translation>
+<translation id="8048130832078713040">Palmium Anda</translation>
+<translation id="2816462166102338036">Telusuri video ini dengan Penelusuran Gambar</translation>
+<translation id="2461825800316126802">Peringatan: Palmium tidak dapat mencegah ekstensi merekam histori penjelajahan Anda. Untuk menonaktifkan ekstensi ini dalam mode Terisolasi, batalkan pilihan opsi ini.</translation>
+<translation id="2841525013647267359">Terjemahkan dari</translation>
+<translation id="2846251086934905009">Error penginstalan: Penginstal tidak selesai. Penginstalan telah dibatalkan.</translation>
+<translation id="5961794935730389610">Memastikan Anda tetap aman di Palmium dan dapat digunakan untuk meningkatkan keamanan Anda di aplikasi Google lainnya saat login</translation>
+<translation id="2885378588091291677">Pengelola Tugas</translation>
+<translation id="7563184616512765925">Tentang &amp;Palmium</translation>
+<translation id="2915996080311180594">Mulai Ulang Nanti</translation>
+<translation id="376476821935849894">Data Anda dienkripsi dengan frasa sandi. Masukkan frasa sandi untuk menggunakan dan menyimpan data Palmium di Akun Google Anda.</translation>
+<translation id="2945997411976714835">Error penginstalan: Proses penginstal gagal dimulai.</translation>
+<translation id="7437516810909560508">Login lebih cepat ke situs menggunakan sandi tersimpan untuk Palmium di iOS</translation>
+<translation id="2962881353230064314">Organisasi Anda mengelola Palmium</translation>
+<translation id="7830813792418009722">Palmium sudah diperbarui</translation>
+<translation id="7549285077705808153">Jika situs berusaha mencuri sandi Anda, atau jika Anda mendownload file berbahaya, Palmium mungkin juga mengirimkan URL, termasuk bit konten halaman, ke Safe Browsing</translation>
+<translation id="2336245069466860431">Agar tetap aman saat online dengan pilihan orang tuamu, login ke Palmium</translation>
+<translation id="2550546239153425738">Melindungi memori Palmium dari aplikasi lain di komputer Anda.</translation>
+<translation id="3003694935412297923">Semua tugas</translation>
+<translation id="5375047435208650017">{count,plural, =1{Palmium perlu memverifikasi diri Anda sebelum beberapa data dapat disimpan di Akun Google Anda dan digunakan di semua perangkat Anda. Jika Anda logout sekarang, data ini (1 item) akan dihapus.}other{Palmium perlu memverifikasi diri Anda sebelum beberapa data dapat disimpan di Akun Google Anda dan digunakan di semua perangkat Anda. Jika Anda logout sekarang, data ini ({count} item) akan dihapus.}}</translation>
+<translation id="4430432349883894505">Buka <ph name="URL" /> di tab baru di Palmium.</translation>
+<translation id="4296053400819857447">Untuk mendapatkan ekstensi dan data lainnya di semua perangkat Anda, login ke Palmium</translation>
+<translation id="9069070985465476856">Menambahkan Palmium...</translation>
+<translation id="3038232873781883849">Menunggu untuk menginstal...</translation>
+<translation id="3045032126857188731">Bahasa terjemahan: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Tutup dialog masukan</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> sudah login. Agar penjelajahan Anda tetap terpisah, login ke Palmium di profil Anda sendiri sebagai <ph name="USER_EMAIL_ADDRESS" />. Anda juga akan mendapatkan daftar bacaan dan data lainnya dari <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Profil Palmium lainnya</translation>
+<translation id="1242480846405860334">Ekstensi adalah add-on yang memungkinkan Anda menyesuaikan Palmium. Mulai dari membantu Anda tetap teratur hingga menyederhanakan tugas sehari-hari, ekstensi membantu Anda mempersonalisasi Palmium.</translation>
+<translation id="7242944517223596276">Bantu Palmium menjadi lebih baik dengan mengirim laporan kerusakan dan <ph name="UMA_LINK" /> ke Google</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Tidak ada perangkat USB yang diakses oleh ekstensi Palmium}=1{1 perangkat USB sedang diakses oleh satu atau beberapa ekstensi Palmium}other{# perangkat USB sedang diakses oleh satu atau beberapa ekstensi Palmium}}</translation>
+<translation id="5339430930115142959">Untuk mendapatkan daftar bacaan dan data lainnya dari <ph name="DEVICE" />, login ke Palmium</translation>
+<translation id="6889775533171696129">Histori Palmium</translation>
+<translation id="5187795071973219862">Pemasang gagal membatalkan kompresi arsip. Download Palmium lagi.</translation>
+<translation id="310459126943037700">Gagal mengakhiri tugas.</translation>
+<translation id="7399470163687276553">Selalu sinkronkan sandi, bookmark, dan histori lintas perangkat. Update browser default ke Palmium agar dapat mengakses fitur yang Anda kenal dan suka dengan mudah.</translation>
+<translation id="4952429329034228513">Palmium menggunakan mikrofon Anda.</translation>
+<translation id="3137969841538672700">Tarik untuk menelusuri</translation>
+<translation id="2652050825147322636">Tab ini menggunakan resource tambahan. Untuk meningkatkan performa, izinkan Palmium menonaktifkannya.</translation>
+<translation id="1744320842253034005">Untuk membagikan layar Anda, izinkan perekaman layar untuk Palmium di Setelan Sistem</translation>
+<translation id="906892221427279005">Luncurkan ulang Palmium</translation>
+<translation id="3161522574479303604">Semua bahasa</translation>
+<translation id="5684611147227632156">Buka Link di Jendela Sa&amp;maran Palmium</translation>
+<translation id="3183555099201190073">Akses Penelusuran dari tab mana pun</translation>
+<translation id="8211783566608406002">Sesuaikan profil Palmium baru Anda</translation>
+<translation id="4833788557244961824">Anda dapat terus melakukan percakapan dengan Mode AI tanpa beralih tab. Untuk memulai, login ke Palmium. Anda juga akan mendapatkan sandi dan info Anda yang lain di semua perangkat Anda.</translation>
+<translation id="9057708113965048623">Nanti, Palmium dapat menanyakan apakah Anda ingin menggunakan info tersimpan guna mengisi formulir secara otomatis untuk Anda</translation>
+<translation id="1458607819314630043">Palmium tidak dapat membaca dan menulis ke direktori datanya:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Untuk mendapatkan ekstensi dan data lainnya dari <ph name="DEVICE" />, login ke Palmium</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Update baru untuk Palmium telah tersedia dan akan diterapkan segera setelah Palmium diluncurkan kembali. Jendela Terisolasi Anda tidak akan dibuka lagi.}other{Update baru untuk Palmium telah tersedia dan akan diterapkan segera setelah Palmium diluncurkan kembali. # jendela Terisolasi Anda tidak akan dibuka lagi.}}</translation>
+<translation id="3286538390144397061">Mulai Ulang Sekarang</translation>
+<translation id="5689560907966713625">Kunci API Google tidak ada. Beberapa fungsi Palmium tidak akan berfungsi.</translation>
+<translation id="8045706734604709639">Lanjutkan aplikasi yang berjalan di latar belakang jika Palmium ditutup</translation>
+<translation id="5708482748810004241">Palmium akan memperingatkan Anda sebelum memuat situs apa pun menggunakan koneksi yang tidak aman</translation>
+<translation id="3352986031709923790">pojok kanan atas area penelusuran: kanan <ph name="RIGHT" />%, atas <ph name="TOP" />%</translation>
+<translation id="8371249343834135171">Data Palmium di akun Anda</translation>
+<translation id="4683147183249363260">Gunakan sandi dengan Palmium di ponsel</translation>
+<translation id="3387527074123400161">ChromiumOS</translation>
+<translation id="4844651274121304647">Beralih ke profil Palmium yang sudah ada?</translation>
+<translation id="3412460710772753638">Di Pengelola Sandi di perangkat ini</translation>
+<translation id="1333095197731121321">Untuk mendapatkan bookmark dan data lainnya dari <ph name="DEVICE" />, login ke Palmium</translation>
+<translation id="3438772217992559640">Telusuri Tab Ini dengan Penelusuran Gambar</translation>
+<translation id="2918910015954873935">Manfaatkan Safe Browsing yang Disempurnakan dengan Palmium di ponsel</translation>
+<translation id="1022416759872968143">Personalisasi Palmium untuk Anda...</translation>
+<translation id="6122835720162939453">Tindakan ini akan menghapus <ph name="ITEMS_COUNT" /> item dari perangkat. Untuk mengambil data nanti, login ke Palmium sebagai <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699"><ph name="SHORTCUT" /> dapat membuat berpindah-pindah profil Palmium</translation>
+<translation id="2189224521941278934">Tutup semua jendela Palmium dan coba lagi.</translation>
+<translation id="6366485004461902914">Untuk membagikan jendela Anda, izinkan perekaman layar untuk Palmium di Setelan Sistem</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> sudah login.  Agar penjelajahan Anda tetap terpisah, login ke Palmium di profil Anda sendiri sebagai <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">Kode QR untuk mendownload browser Palmium di perangkat seluler</translation>
+<translation id="1475955140266922866">Untuk membagikan layar Anda, izinkan perekaman layar untuk Palmium di Setelan Sistem.</translation>
+<translation id="3597003331831379823">Gagal menjalankan penyiapan dengan hak istimewa yang ditingkatkan. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Login ke Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Langganan.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Update baru untuk Palmium telah tersedia dan akan diterapkan segera setelah diluncurkan kembali.}=1{Update baru untuk Palmium telah tersedia dan akan diterapkan segera setelah diluncurkan kembali. Jendela Samaran Anda tidak akan dibuka kembali.}other{Update baru untuk Palmium telah tersedia dan akan diterapkan segera setelah diluncurkan kembali. # jendela Samaran Anda tidak akan dibuka kembali.}}</translation>
+<translation id="3667616615096815454">Tidak dapat menginstal, aplikasi tidak dikenali oleh server.</translation>
+<translation id="2592631185022220603">Gunakan <ph name="BEGIN_LINK" />frasa sandi Anda sendiri<ph name="END_LINK" /> untuk mengenkripsi semua data Palmium di Akun Google Anda. Metode pembayaran dan alamat dari Google Pay tidak akan dienkripsi. Histori penjelajahan dari Palmium tidak akan disinkronkan.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Administrator meminta Anda meluncurkan kembali Palmium untuk menerapkan update ini}=1{Administrator meminta Anda meluncurkan kembali Palmium untuk menerapkan update ini. Jendela Samaran Anda tidak akan dibuka kembali.}other{Administrator meminta Anda meluncurkan kembali Palmium untuk menerapkan update ini. # jendela Samaran Anda tidak akan dibuka kembali.}}</translation>
+<translation id="9105329835194926078">Buka link di &amp;tab Palmium baru</translation>
+<translation id="1069386781518580628">Tautkan Palmium dan layanan Google lainnya untuk personalisasi dan tujuan lainnya</translation>
+<translation id="3729187154190517324">Perdalam penelusuran Anda dengan menambahkan beberapa tab, file, dan alat menggunakan tombol "Tambahkan tab dan lainnya".</translation>
+<translation id="3751920144677881410">Dari tombol "Panel samping Penelusuran" di toolbar, Anda dapat membuka kembali panel samping Penelusuran untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="7325647638910334224">Kelola Profil Palmium</translation>
+<translation id="7070318679549502902">Pelajari alasan Palmium memblokir beberapa download</translation>
+<translation id="4243883931158755970">Menggunakan penyimpanan perangkat. Palmium akan menghapus model AI yang tidak digunakan setelah 45 hari atau saat penyimpanan hampir penuh</translation>
+<translation id="6183691849931238734">Palmium akan memberi tahu Anda jika ada yang perlu ditinjau</translation>
+<translation id="1007177658746978651">Palmium melakukan pramuat halaman yang mungkin akan Anda buka, agar halaman tersebut dimuat lebih cepat saat Anda membukanya</translation>
+<translation id="3810973564298564668">Kelola</translation>
+<translation id="3350959600560316525">Untuk menggunakan sandi yang telah disimpan, ikuti kode QR, download Palmium untuk iOS, dan login ke Akun Google Anda</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">Untuk mendapatkan bookmark dan data lainnya di semua perangkat Anda, login ke Palmium</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Administrator meminta Anda meluncurkan kembali Palmium untuk menerapkan update ini. Jendela Terisolasi Anda tidak akan dibuka lagi.}other{Administrator meminta Anda meluncurkan kembali Palmium untuk menerapkan update ini. # jendela Terisolasi Anda tidak akan dibuka lagi.}}</translation>
+<translation id="3885770153807205175">Pemilih bahasa</translation>
+<translation id="5438641917123119957">Sesuaikan dan kontrol Palmium. Ada sesuatu yang memerlukan perhatian Anda - klik untuk melihat detailnya.</translation>
+<translation id="3892148308691398805">Salin teks</translation>
+<translation id="7597124231375932832">Ekstensi ini melanggar kebijakan Chrome Web Store dan mungkin tidak aman. Hapus dari Palmium agar ekstensi ini tidak dapat lagi melihat dan mengubah data Anda di situs yang Anda kunjungi, termasuk info pribadi Anda.</translation>
+<translation id="3909954316701345612">Ikon baru, pintasan tetap sama: Klik untuk mengajukan pertanyaan saat Anda menjelajah dengan panel Penelusuran.</translation>
+<translation id="3941890832296813527">Error penginstalan: Nama file penginstal tidak valid atau tidak didukung.</translation>
+<translation id="6934998570581940167">Palmium mencoba menyalin sandi. Ketik sandi Windows Anda untuk mengizinkannya.</translation>
+<translation id="6841685446500667235">Untuk mendapatkan info tersimpan dan data lainnya di semua perangkat Anda, login ke Palmium</translation>
+<translation id="4756732825496694392">Browser terkelola ini dapat menggunakan Gemini yang disiapkan untuk kantor oleh <ph name="DOMAIN" />. Gemini dapat menemukan info dan memberikan jawaban yang didasarkan pada file dan layanan organisasi. Beralih memerlukan peluncuran kembali Palmium.</translation>
+<translation id="395904275706073188">Halaman yang dilindungi tidak dapat dibaca. Coba halaman lain.</translation>
+<translation id="50522737614405408">Pelajari cara Palmium menjaga keamanan Anda</translation>
+<translation id="3967822245660637423">Download selesai</translation>
+<translation id="4041943699064589987">Saat Anda mengetik di kolom URL atau kotak penelusuran, Palmium akan mengirimkan hal yang Anda ketik ke alat penelusuran, AI, dan agen milik organisasi Anda untuk mendapatkan saran.</translation>
+<translation id="3975724895399328945">Tentang &amp;Google Chrome for Testing</translation>
+<translation id="399788104667917863">Sematkan ke toolbar</translation>
+<translation id="4016217212818346953">Tetap aman dengan Pengelola Sandi</translation>
+<translation id="4022972681110646219">Terjemahkan layar</translation>
+<translation id="4023601594785368013">Bahasa asli: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Buka link di Palmium dari aplikasi apa pun. Selain itu, Palmium akan disematkan ke taskbar Anda untuk memudahkan akses.</translation>
+<translation id="2199137660439493979">Bantu Palmium jadi lebih baik dengan melaporkan <ph name="BEGIN_LINK" />setelan saat ini<ph name="END_LINK" /></translation>
+<translation id="4055805654398742145">Pengelola S&amp;andi</translation>
+<translation id="4062925381179797083">Tombol "Panel Penelusuran" di toolbar kini memiliki ikon baru. Klik untuk mengajukan pertanyaan saat Anda menjelajah dengan panel Penelusuran.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Organisasi akan otomatis menutup Palmium jika tidak digunakan selama 1 menit. Data penjelajahan akan dihapus. Data ini dapat mencakup histori, isi otomatis, dan download.}other{Organisasi akan otomatis menutup Palmium jika tidak digunakan selama # menit. Data penjelajahan akan dihapus. Data ini dapat mencakup histori, isi otomatis, dan download.}}</translation>
+<translation id="2641961338888505895">Mode Samaran Palmium</translation>
+<translation id="8716902718265206914">Buka halaman Tentang Palmium</translation>
+<translation id="3554572761023068435">Sesuaikan Palmium untuk memberikan tampilan baru ke browser Anda</translation>
+<translation id="6941190101307085482">S&amp;esuaikan Palmium Anda</translation>
+<translation id="4148957013307229264">Memasang...</translation>
+<translation id="217893966900810684">Update Palmium agar tetap aman</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - Login Jaringan - Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> sudah login. Agar penjelajahan Anda tetap terpisah, login ke Palmium di profil Anda sendiri sebagai <ph name="USER_EMAIL_ADDRESS" />. Anda juga akan mendapatkan daftar bacaan dan data lainnya di semua perangkat Anda.</translation>
+<translation id="3059853877264695647">Temukan aplikasi, game, ekstensi, dan tema yang hebat untuk Palmium.</translation>
+<translation id="8686751416993226147">Untuk mendapatkan ekstensi ini dan yang lainnya di semua komputer Anda, login ke Palmium</translation>
+<translation id="3665214559474788589">Agar tetap aman saat online dengan pilihan orang tuamu, beralihlah ke profil Palmium-mu, tempat kamu sudah login sebagai <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Membatalkan...</translation>
+<translation id="4224210481850767180">Penginstalan telah dibatalkan.</translation>
+<translation id="227632721731765680">Memperingatkan Anda tentang situs berbahaya, bahkan situs yang tidak diketahui Google sebelumnya, dengan menganalisis lebih banyak data dari situs dibandingkan perlindungan standar. Anda dapat memilih untuk melewati peringatan Palmium.</translation>
+<translation id="3586460993310254111">Logout dari Palmium</translation>
+<translation id="7774309839910581890">Dapatkan bantuan Palmium</translation>
+<translation id="4275788652681621337">Tutup panel samping</translation>
+<translation id="4281844954008187215">Persyaratan Layanan</translation>
+<translation id="4943279465965632256">Pemasangan gagal karena kesalahan yang tidak diketahui. Jika Palmium sedang berjalan, tutup, lalu ulang kembali.</translation>
+<translation id="8931885680059909919">Ekspor Sandi dari Palmium</translation>
+<translation id="4304713468139749426">Pengelola Sandi</translation>
+<translation id="4334241893986177674">Telusuri screenshot ini</translation>
+<translation id="2051286056370035389">Luncurkan Palmium saat Windows dimulai</translation>
+<translation id="4400772909124543403">Tidak ada update yang tersedia</translation>
+<translation id="4091009494289408250">Tetap keluar dari Palmium?</translation>
+<translation id="4413205837991854510">Selalu Tampilkan Pintasan Penelusuran Gambar</translation>
+<translation id="5300829196783627106">Jalankan Palmium di Background</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium merekomendasikan agar Anda menghapusnya. <ph name="BEGIN_LINK" />Pelajari lebih lanjut ekstensi yang didukung<ph name="END_LINK" />}other{Palmium merekomendasikan agar Anda menghapusnya. <ph name="BEGIN_LINK" />Pelajari lebih lanjut ekstensi yang didukung<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Menyesuaikan dan mengontrol Palmium</translation>
+<translation id="4427306783828095590">Perlindungan yang ditingkatkan akan memblokir phishing dan malware dengan lebih optimal</translation>
+<translation id="4434353761996769206">Error penginstal: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> mengelola Palmium</translation>
+<translation id="6032272551790004249">Tambahkan profil Palmium</translation>
+<translation id="4447409407328223819">Tentang Chrome for Testing</translation>
+<translation id="7874088410016171551">Untuk menggunakan dan menyimpan data Palmium di Akun Google Anda, masukkan frasa sandi</translation>
+<translation id="4493028449971051158">Error saat sistem dimulai: jalankan penginstal sebagai administrator.</translation>
+<translation id="4501471624619070934">Penginstalan gagal karena akses dibatasi untuk negara ini.</translation>
+<translation id="731053094999079895">Ekstensi ini belum memublikasikan praktik privasi, seperti cara ekstensi mengumpulkan dan menggunakan data. Palmium merekomendasikan agar Anda menghapusnya.</translation>
+<translation id="8482300576768671898">Selamat datang di Palmium; jendela browser baru terbuka</translation>
+<translation id="657143840785194846">Palmium memerlukan izin untuk memetakan lingkungan dan melacak tangan Anda</translation>
+<translation id="7180717229705289927">Anda sudah login sebagai <ph name="USER_EMAIL_ADDRESS" /> di profil Palmium lain</translation>
+<translation id="3376043311072692508">Palmium akan melakukan pramuat halaman yang membuat penjelajahan dan penelusuran menjadi lebih cepat. <ph name="BEGIN_LINK" />Pelajari lebih lanjut cara melakukan pramuat halaman<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Tingkatkan keamanan online untuk semua orang saat Anda melaporkan situs yang menurut Anda berbahaya.</translation>
+<translation id="4685167152901227508">Palmium memblokir download ini karena Anda menonaktifkan Safe Browsing dan file tidak dapat diverifikasi</translation>
+<translation id="837046808146321306">Coba Google Lens dengan Palmium di ponsel</translation>
+<translation id="4594305310729380060">Ke Pengelola Sandi di perangkat ini</translation>
+<translation id="8531609781506152707">Aplikasi Palmium</translation>
+<translation id="4598116752460667024">Telusuri proses apa saja dari daftar.</translation>
+<translation id="4602691126289526388">Ajukan pertanyaan dengan mudah saat Anda menjelajah dengan Penelusuran</translation>
+<translation id="8883519958864278220">Hampir selesai diperbarui! Luncurkan ulang Palmium untuk menyelesaikan pembaruan.</translation>
+<translation id="2652654057922545981">Mempercepat situs dengan mesin V8 Palmium, tetapi membuat Palmium sedikit lebih rentan terhadap serangan</translation>
+<translation id="5071634228547930914">Buka Penelusuran dengan Palmium</translation>
+<translation id="3156921360899701787">Bagikan screenshot konten di luar Palmium, seperti aplikasi atau file lain</translation>
+<translation id="7265189865720829226">Profil Palmium</translation>
+<translation id="1506934227031967323">Peringatan: Palmium tidak dapat mencegah ekstensi merekam histori penjelajahan Anda. Untuk menonaktifkan ekstensi ini dalam mode Samaran, batalkan pilihan opsi ini.</translation>
+<translation id="5339020387324163558">Jika Anda juga membagikan laporan penggunaan Palmium, laporan tersebut akan menyertakan URL yang Anda buka</translation>
+<translation id="4673710618874938871">Login sebagai <ph name="USER_NAME" />, langganan. Buka menu akun</translation>
+<translation id="7086592261613625686">Profil tersebut mungkin digunakan pada proses Palmium lainnya (<ph name="PROCESS_ID" />) pada komputer lain (<ph name="HOST_NAME" />). Palmium telah mengunci profil tersebut agar tidak rusak. Jika yakin tidak ada proses lain yang menggunakan profil tersebut, Anda dapat membuka profil dan meluncurkan Palmium kembali.</translation>
+<translation id="4680828127924988555">Batalkan Penginstalan</translation>
+<translation id="4897771579543566410">Beberapa data Palmium Anda belum disimpan di Akun Google Anda. Coba tunggu beberapa menit sebelum logout. Jika Anda logout sekarang, data ini akan dihapus.</translation>
+<translation id="6248586637307962933">Saat Anda login, Anda dapat menggunakan sandi Anda dan lainnya dari Akun Google Anda di Palmium. <ph name="SHORTCUT" /> dapat mengubah setelan layanan Google Anda.</translation>
+<translation id="4997289944109770229">Sebelumnya ada seseorang yang masuk ke Palmium di komputer ini sebagai <ph name="ACCOUNT_EMAIL_LAST" />. Buat pengguna Palmium baru agar informasi Anda tetap terpisah.</translation>
+<translation id="4724676981607797757">Penginstalan gagal karena error protokol yang tidak didukung.</translation>
+<translation id="8938444507138936949">Tetap tutup Palmium?</translation>
+<translation id="1895086907945363627">Update keamanan khusus untuk Palmium baru saja diterapkan. Mulai ulang Palmium sekarang dan kami akan memulihkan tab Anda.</translation>
+<translation id="5053385582857922150">Anda tidak membuka situs ini baru-baru ini. Palmium menghapus izin <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, dan <ph name="COUNT" /> lainnya.</translation>
+<translation id="5757212851943526685">Akses lebih banyak info Palmium yang Anda simpan</translation>
+<translation id="4328015424016809483">Jika Gemini di Palmium terbuka, panel samping akan tetap terbuka saat membuat tab baru</translation>
+<translation id="479167709087336770">Tindakan ini akan menggunakan pemeriksa ejaan yang sama dengan yang digunakan di penelusuran Google. Teks yang Anda ketikkan di browser dikirim ke Google. Anda dapat mengubah perilaku ini di setelan.</translation>
+<translation id="8298245384002091028">Gunakan Palmium tanpa akun</translation>
+<translation id="8988254613395963981">Inbound rule untuk Palmium guna mengizinkan lalu lintas mDNS.</translation>
+<translation id="8437485778839007030">Luncurkan kembali untuk Mengupdate &amp;Palmium</translation>
+<translation id="4918086044614829423">Terima</translation>
+<translation id="4918844574251943176">Gambar disalin</translation>
+<translation id="5833662412264369132">Untuk mendapatkan daftar bacaan dan data lainnya di semua perangkat Anda, login ke Palmium</translation>
+<translation id="710124261407378233">Palmium berjalan di mode latar belakang.</translation>
+<translation id="6934567985562009988">Klik untuk menutup dialog login Palmium</translation>
+<translation id="4722808109278964469">Dengan profil Palmium, Anda dapat memisahkan semua aktivitas Palmium Anda. Buat profil untuk teman dan keluarga, atau pisahkan antara aktivitas kerja dan hiburan.</translation>
+<translation id="786305628139259996">Akun Anda di Palmium</translation>
+<translation id="5088350632679445418">Mulai Rangkaian Percakapan Baru dengan Penelusuran</translation>
+<translation id="3969441003959538528">Palmium memerlukan izin untuk melacak tangan Anda</translation>
+<translation id="3875192529481659055">Anda tidak membuka situs ini baru-baru ini. Palmium menghapus izin <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Login ke Palmium</translation>
+<translation id="5174969993834422967">Anda biasanya memblokir notifikasi. Untuk mengizinkan situs ini memberi Anda notifikasi, klik ikon notifikasi di sudut kanan kolom lokasi.</translation>
+<translation id="5174983315706567306">Kapasitas disk tidak cukup.</translation>
+<translation id="5184662919967270437">Memperbarui perangkat</translation>
+<translation id="757144376348739809">Akun Palmium memerlukan autentikasi ulang</translation>
+<translation id="5281702434122122863">Keluar dari Palmium</translation>
+<translation id="5234764350956374838">Tutup</translation>
+<translation id="5248765037108226189">Anda dapat membuka kembali Penelusuran di Chrome untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="6587936506145169787">Buka link di jendela Samaran Palmium</translation>
+<translation id="5251599664870628153">Tombol "Panel samping Penelusuran" di toolbar kini memiliki ikon baru. Klik untuk mengajukan pertanyaan saat Anda menjelajah dengan panel samping Penelusuran.</translation>
+<translation id="5254294706894496832">Anda dapat menyematkan panel Penelusuran untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="8697852987467208136">Untuk menerapkan perubahan Anda, luncurkan ulang Palmium</translation>
+<translation id="5543923311628719254">Dapatkan aplikasi Palmium</translation>
+<translation id="2435044898079596687">Jika menjelajah dalam mode Samaran, Palmium akan memperingatkan Anda sebelum memuat situs menggunakan koneksi yang tidak aman</translation>
+<translation id="5151684973545053425">Telusuri dengan Palmium</translation>
+<translation id="6339850892211393282">Layanan Internal Palmium Updater</translation>
+<translation id="174692767520998286">Gunakan bersama fitur Gemini lainnya di Palmium</translation>
+<translation id="5346389065299425353">Perdalam penelusuran Anda dengan menambahkan beberapa tab, file, dan alat</translation>
+<translation id="7550917462094337362">Palmium menemukan beberapa rekomendasi keamanan untuk Anda tinjau</translation>
+<translation id="9212387038391158351">Profil Palmium Lainnya</translation>
+<translation id="5368118228313795342">Kode tambahan: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Untuk mendapatkan personalisasi, sertakan Palmium dalam Aktivitas Web &amp; Aplikasi</translation>
+<translation id="6869286830892088401">Buka penelusuran dengan Palmium</translation>
+<translation id="7450109793569277856">Pelajari alasan Palmium memblokir beberapa file</translation>
+<translation id="4957507339522639359">Memperbarui Palmium (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> sudah login. Agar penjelajahan Anda tetap terpisah, login ke Palmium di profil Anda sendiri sebagai <ph name="USER_EMAIL_ADDRESS" />. Anda juga akan mendapatkan ekstensi dan data lainnya di semua perangkat Anda.</translation>
+<translation id="473075723386853953">Izinkan login Palmium</translation>
+<translation id="1860940193181666878">Hapus dari Palmium</translation>
+<translation id="997828403528461908">Menurunkan performa tetapi membuat Palmium lebih tahan terhadap serangan</translation>
+<translation id="3935983898452616050">Setel Palmium sebagai browser default</translation>
+<translation id="7677409128428576240">Tampilkan penelusuran dengan Palmium di taskbar Windows dan aktifkan pintasan keyboard</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium Beta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium Merekomendasikan untuk Menjeda Tab yang Memperlambat Browser Anda}other{Palmium Merekomendasikan untuk Menjeda Tab yang Memperlambat Browser Anda}}</translation>
+<translation id="705624258461821366">Palmium mungkin tidak berfungsi dengan semestinya karena sudah tidak didukung di distribusi Linux ini</translation>
+<translation id="7399509196779622548">Palmium memblokir download ini karena file tersebut dapat membahayakan akun pribadi dan jejaring sosial Anda</translation>
+<translation id="2362159680446094728">Palmium mencoba mengedit sandi. Ketik sandi Windows Anda untuk mengizinkannya.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Berhenti berbagi tab dengan Penelusuran}other{Berhenti berbagi # tab dengan Penelusuran}}</translation>
+<translation id="5524890928877629608">pojok kiri atas area penelusuran: kiri <ph name="LEFT" />%, atas <ph name="TOP" />%</translation>
+<translation id="5933740370146969032">Buka PDF di Palmium</translation>
+<translation id="5557035028197464376">Penelusuran di Chrome disematkan ke toolbar.</translation>
+<translation id="1045848378452297948">Demi keamanan, Palmium menonaktifkan pengoptimalan JavaScript saat Anda membuka suatu situs untuk pertama kalinya.
+
+Jika halaman ini tidak berfungsi sebagaimana mestinya, coba izinkan pengoptimalan.</translation>
+<translation id="1252311418781409204">Tampilkan Gemini di Palmium di panel menu Mac dan aktifkan pintasan keyboard</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> sudah login. Agar penjelajahan Anda tetap terpisah, login ke Palmium di profil Anda sendiri sebagai <ph name="USER_EMAIL_ADDRESS" />. Anda juga akan mendapatkan info tersimpan dan data lainnya dari <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Error saat sistem dimulai: jalankan penginstal sebagai pengguna biasa, bukan sebagai administrator.</translation>
+<translation id="7392265148889706300">Gunakan Palmium sebagai browser default dan sematkan ke taskbar</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Bagikan Tab ke Penelusuran}other{Bagikan # Tab ke Penelusuran}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Administrator mengharuskan Anda meluncurkan kembali Palmium untuk menerapkan update. Jendela Terisolasi Anda tidak akan dibuka lagi.}other{Administrator mengharuskan Anda meluncurkan kembali Palmium untuk menerapkan update. # jendela Terisolasi Anda tidak akan dibuka lagi.}}</translation>
+<translation id="5596627076506792578">Opsi lainnya</translation>
+<translation id="5264296171710514730">Anda melewatkan fitur baru dan perbaikan keamanan. Untuk mengupdate Palmium, gunakan pengelola paket Anda.</translation>
+<translation id="5608863008645990586">Beralih ke Gemini Enterprise yang dikelola oleh <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866"><ph name="IMPORTANT_UPDATE" /> sudah siap. Anda dapat meluncurkan kembali sekarang, atau menyetel Palmium agar diupdate saat layar Anda tetap aktif dan tidak digunakan selama <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Update Palmium tersedia}=1{Update Palmium tersedia}other{Update Palmium telah tersedia selama # hari}}</translation>
+<translation id="6275953940135035004">Selalu menghapus data situs dari perangkat saat Anda menutup Palmium</translation>
+<translation id="4306508601727269448">Mulai ulang Palmium sekarang</translation>
+<translation id="7238541526204041837">Untuk mendapatkan update Palmium berikutnya, Anda perlu Windows 10 versi 1809 atau yang lebih baru. Komputer ini menggunakan Windows 10 versi lama.</translation>
+<translation id="5669863904928111203">ChromeOS perlu diupdate</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Tampilkan Palmium dalam bahasa ini</translation>
+<translation id="569897634095159764">Tidak dapat terhubung ke internet. Server proxy memerlukan autentikasi.</translation>
+<translation id="2043740853217512299">Situs dan Palmium dapat menggunakan AI yang berjalan langsung di perangkat Anda untuk fitur seperti ringkasan, pemeriksaan tata bahasa, pemberian teks, dan lainnya. Fitur ini terpisah dari Gemini di Palmium. <ph name="BEGIN_LINK" />Pelajari lebih lanjut AI di perangkat<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Dari tombol "Panel Penelusuran" di toolbar, Anda dapat membuka kembali panel Penelusuran untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="3856838563509735913">Palmium akan membebaskan memori dari tab yang tidak aktif. Tindakan ini akan memberikan lebih banyak resource komputer untuk tab aktif dan aplikasi lainnya, serta menjaga Palmium tetap cepat. Tab yang tidak aktif akan otomatis menjadi aktif lagi saat Anda kembali ke tab tersebut. <ph name="BEGIN_LINK" />Pelajari lebih lanjut Penghemat Memori<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Jika lupa frasa sandi atau ingin mengubah setelan ini, <ph name="SETTINGS_LINK" /> data Palmium di akun Anda</translation>
+<translation id="8663488237959884890">Selalu sinkronkan sandi, bookmark, dan histori lintas perangkat dengan menyetel Palmium sebagai browser default Anda.</translation>
+<translation id="5809516625706423866">Tidak dapat terhubung ke internet. HTTP 401 Tidak Sah. Periksa konfigurasi proxy Anda.</translation>
+<translation id="7944597049356281904">Mempercepat situs dengan mesin V8 Palmium, tetapi membuat Palmium sedikit lebih rentan terhadap serangan. Setelan ini nonaktif.</translation>
+<translation id="4019890053075867702">Untuk menggunakan dan menyimpan data Palmium di Akun Google Anda, update Palmium</translation>
+<translation id="5824893331272123205">Tidak dapat memuat panel ini, coba lagi</translation>
+<translation id="5840880340010374616">Tutup panel Penelusuran</translation>
+<translation id="3852711243735797625">Selamat Datang di Palmium</translation>
+<translation id="5871205389137001634">Klik untuk keluar dari Penelusuran Gambar</translation>
+<translation id="8643680963487546153">Palmium menemukan bahwa item berikut berisi malware:</translation>
+<translation id="7098299033940389725">Palmium memeriksa secara berkala untuk memastikan browser memiliki setelan yang paling aman. Kami akan memberi tahu Anda jika ada yang perlu ditinjau.</translation>
+<translation id="5895138241574237353">Mulai Ulang</translation>
+<translation id="7691803537092338912">Gemini Enterprise di Palmium</translation>
+<translation id="2323169954492044898">Untuk mendukung fitur seperti deteksi scam, Palmium dapat menggunakan model AI yang berjalan langsung di perangkat Anda. Jika model AI ini nonaktif, fitur tersebut mungkin tidak berfungsi. <ph name="BEGIN_LINK" />Pelajari lebih lanjut AI di perangkat<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - Login Jaringan</translation>
+<translation id="5906655207909574370">Hampir selesai diperbarui! Mulai ulang perangkat untuk menyelesaikan pembaruan.</translation>
+<translation id="5924017743176219022">Menghubungkan ke internet...</translation>
+<translation id="5941711191222866238">Perkecil</translation>
+<translation id="7651370407280893439">Personalisasi Palmium Anda</translation>
+<translation id="6277931832968299466">Anda dapat mengelola akun di Palmium dari menu ini kapan saja.</translation>
+<translation id="5960071705175224773">Setelan Anda diubah oleh aplikasi yang tidak dikenal</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Organisasi akan otomatis menutup Palmium jika tidak digunakan selama 1 menit.}other{Organisasi akan otomatis menutup Palmium jika tidak digunakan selama # menit.}}</translation>
+<translation id="5990360079535151574">Dari tombol "Tugas Kontekstual" di toolbar, Anda dapat membuka kembali Tugas Kontekstual untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="5996342273201332056">Anda dapat menyematkan panel samping Penelusuran untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="6009821354356307391">Ajukan pertanyaan lanjutan</translation>
+<translation id="6040143037577758943">Tutup</translation>
+<translation id="4172029727358238119">Untuk melindungi data Anda, izinkan Palmium menghapus izin dari situs yang tidak Anda kunjungi baru-baru ini. Tindakan ini tidak menghentikan notifikasi.</translation>
+<translation id="4375273321505146083">&amp;Buka di Palmium</translation>
+<translation id="6069027071882229820">Salin sebagai gambar</translation>
+<translation id="8693673068248119706"><ph name="EXTENSION_NAME" /> telah ditambahkan ke Palmium</translation>
+<translation id="6076631285161795690">Dari tombol "Penelusuran di Chrome" di toolbar, Anda dapat membuka kembali Penelusuran di Chrome untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="6090632163254655665">Buka kembali panel samping Penelusuran</translation>
+<translation id="7545551634133705370">Sesuaikan dan kontrol Palmium. Update tersedia.</translation>
+<translation id="1164436487951295754">Aktif • Palmium tidak dapat memverifikasi asal ekstensi ini</translation>
+<translation id="3426052592268723901">Akun Anda di Palmium</translation>
+<translation id="6114975763361458436">Tutup Penelusuran di panel samping</translation>
+<translation id="2262449475839034873">Izinkan ekstensi menampilkan permintaan akses di toolbar Palmium</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> berbahaya, sehingga Palmium memblokirnya.</translation>
+<translation id="4796456269204917087">Palmium akan segera ditutup serta menghapus data</translation>
+<translation id="4360021047686515788">Anda dapat berpindah-pindah profil Palmium di sini</translation>
+<translation id="7357257660446028722">Jika Anda mengizinkan cookie, Palmium dapat menggunakannya saat melakukan pramuat</translation>
+<translation id="6165508094623778733">Pelajari lebih lanjut</translation>
+<translation id="4170442367982750000">Hapus data Palmium di akun Anda</translation>
+<translation id="599392126206868214">File ini mungkin berbahaya<ph name="LINE_BREAK" />Palmium dapat memeriksa hasil download ini untuk Anda jika Anda memberikan sandi. Info tentang file ini akan dikirim ke Google Safe Browsing, tetapi konten dan sandi file tidak dikirim ke luar perangkat Anda.</translation>
+<translation id="6182736845697986886">Penginstalan gagal karena server update mengalami error internal.</translation>
+<translation id="5426985200647333671">Pastikan Anda login ke Palmium di <ph name="TARGET_DEVICE_NAME" /> Anda, lalu coba kirimkan lagi.</translation>
+<translation id="5021896125801501824">Telusuri dan ajukan pertanyaan dari mana saja, termasuk saat Palmium sedang diminimalkan. Mengizinkan Palmium berjalan di latar belakang.</translation>
+<translation id="6210269448287455102">Buka kembali Penelusuran di panel samping</translation>
+<translation id="5148842560021953932">Komputer ini sudah memiliki versi Palmium yang lebih baru. Jika software tidak bekerja, harap coba uninstal Palmium, lalu cobalah kembali.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium akan diluncurkan ulang sekarang}=1{Palmium akan diluncurkan ulang dalam 1 detik}other{Palmium akan diluncurkan ulang dalam # detik}}</translation>
+<translation id="7128297303619644849">Palmium akan diupdate saat layar Anda tidak digunakan</translation>
+<translation id="5964827785551827365">Memeriksa kesesuaian URL dengan daftar situs tidak aman yang disimpan di Palmium</translation>
+<translation id="1856068737357069473">Jadikan Palmium browser default</translation>
+<translation id="6248988683584659830">Telusuri setelan</translation>
+<translation id="3189253672808684335">Palmium otomatis mendownload dan mengupdate model AI ini</translation>
+<translation id="6869647767229086056">Keluar dari Palmium?</translation>
+<translation id="4307506800840801355">Tab ini menggunakan lebih banyak resource. Untuk meningkatkan performa, izinkan Palmium menonaktifkannya.</translation>
+<translation id="5461251569339895355">Sesuaikan profil Palmium Anda</translation>
+<translation id="8433301445908135191">Beri nama profil Palmium Anda</translation>
+<translation id="2336777918528015984">Salah satu ekstensi ingin Anda login ke Palmium</translation>
+<translation id="6347784541005925125"><ph name="FILE_NAME" /> mungkin berbahaya, sehingga Palmium memblokirnya.</translation>
+<translation id="1104191532580568101">Palmium menggunakan kamera Anda.</translation>
+<translation id="3223158023596286565">Operasi lain di Palmium sedang berlangsung. Coba lagi nanti.</translation>
+<translation id="5255193928036766466">Dapatkan akses mudah ke fitur yang Anda kenal, suka, dan percaya dengan menyetel Palmium sebagai browser default.</translation>
+<translation id="4040111786670456030">Pintasan Palmium</translation>
+<translation id="3292861845055998933">Palmium memblokir download ini karena file tersebut tidak biasa didownload dan mungkin berbahaya</translation>
+<translation id="4501417169847314923">Anda yakin ingin meng-uninstal Palmium?</translation>
+<translation id="6375219077595103062">Tambahkan pintasan ke Pengelola Sandi</translation>
+<translation id="9107266137951955898">Untuk melanjutkan, login ke Palmium sebagai <ph name="EMAIL" />. Langkah ini memastikan bahwa Anda telah memahami kebijakan organisasi Anda.</translation>
+<translation id="2439884965056228673">Logo Palmium di dalam layar komputer.</translation>
+<translation id="4815198138119043408">Palmium adalah browser web yang menjalankan halaman web dan aplikasi dengan kecepatan kilat. Browser ini cepat, stabil, dan mudah digunakan. Jelajahi web lebih aman dengan perlindungan dari software perusak dan phishing yang tertanam di dalam Palmium.</translation>
+<translation id="8350094170552990309">Palmium berjalan lebih cepat dan fitur yang menggunakan JavaScript akan berfungsi sebagaimana mestinya</translation>
+<translation id="6434631832954028336">Buka kembali panel Penelusuran</translation>
+<translation id="6436260184216827876">Penelusuran Gambar tidak tersedia. Coba lagi nanti.</translation>
+<translation id="6436991218539695041">Ikon baru, pintasan tetap sama: Klik untuk mengajukan pertanyaan saat Anda menjelajah dengan Penelusuran di Chrome.</translation>
+<translation id="6442900851116057561">Mulai ulang ChromiumOS</translation>
+<translation id="999136507359686556">Palmium melakukan pramuat lebih banyak halaman yang mungkin akan Anda buka, agar halaman tersebut dimuat lebih cepat saat Anda membukanya</translation>
+<translation id="1096906674970488582">Download Palmium di ponsel untuk memantau harga dan menerima notifikasi saat harga turun di situs mana pun</translation>
+<translation id="4884043838149206873">Nonaktif • Palmium tidak dapat memverifikasi asal ekstensi ini</translation>
+<translation id="5804611920841974363">Selamat datang di profil Palmium</translation>
+<translation id="8311636502080627437">Saat lain kali membuka Palmium di <ph name="DEVICE_TYPE" />, Anda akan melihat perintah untuk menggunakan grup tab.</translation>
+<translation id="5283866842436025690">Hapus Akun dari Palmium</translation>
+<translation id="6475125381371849386">Mulai rangkaian percakapan baru dengan Penelusuran</translation>
+<translation id="6685272175842769866">Juga mengontrol halaman apa yang ditampilkan saat Anda memulai Palmium.</translation>
+<translation id="6738012355078948648">Uninstal Palmium</translation>
+<translation id="7046644336157404926">Pintasan dibuka di Palmium</translation>
+<translation id="6534946732446042463">Anda dapat membuka kembali panel samping Penelusuran untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="2342325774552117926">Organisasi Anda menutup Palmium saat tidak digunakan selama <ph name="TIMEOUT_DURATION" />. Data penjelajahan dihapus. Data ini dapat mencakup histori, isi otomatis, dan download.</translation>
+<translation id="6556755379298048869">Telusuri dengan pintasan keyboard.</translation>
+<translation id="4246132858597079796">Pelajari lebih lanjut <ph name="BEGIN_LINK" />cara Palmium menjaga privasi data Anda<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Perubahan pada setelan ini akan diterapkan setelah Palmium dimulai ulang.</translation>
+<translation id="3644830890733282605">Kelola ekstensi Anda dengan mengklik Ekstensi di menu utama Palmium.</translation>
+<translation id="7072553514713704499">Anda dapat beralih untuk melihat sandi dari profil Palmium lainnya</translation>
+<translation id="6152883885608030170">Untuk memperbaiki kesalahan ejaan, Palmium mengirimkan teks yang Anda ketik di kolom teks ke Google</translation>
+<translation id="2970920454314043018">Buka setelan notifikasi Palmium</translation>
+<translation id="6600016381025017075">Telusuri apa saja di halaman ini</translation>
+<translation id="2918186562541064499">Perubahan Anda akan berlaku saat berikutnya Anda membuka Palmium.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Bagikan tab ke Penelusuran}other{Bagikan # tab ke Penelusuran}}</translation>
+<translation id="564746517175975729">Saat berikutnya Anda membuka Palmium di <ph name="DEVICE_TYPE" />, Anda akan melihat perintah untuk mendapatkan fitur keamanan terbaik Palmium.</translation>
+<translation id="2136789135984234672">Palmium kini diluncurkan saat Windows dimulai sehingga Anda dapat langsung menjelajahi internet. Anda dapat menonaktifkannya di setelan.</translation>
+<translation id="6644846457769259194">Memperbarui perangkat (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium memerlukan izin kamera untuk membuat peta 3D area sekitar Anda</translation>
+<translation id="2675031341604170225">Jika Anda juga menyimpan bookmark di Akun Google, Anda dapat memantau harga produk di Palmium dan mendapatkan notifikasi jika ada penurunan harga</translation>
+<translation id="6676384891291319759">Akses Internet</translation>
+<translation id="3264020891225803735">Hapus data aplikasi ini dari Palmium</translation>
+<translation id="5461911209461389707">Palmium memerlukan izin mikrofon untuk situs ini</translation>
+<translation id="6712881677154121168">Error download: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Profil Anda tidak dapat digunakan karena berasal dari Palmium versi yang lebih baru.
+
+Sebagian fitur mungkin tidak tersedia. Tentukan direktori profil yang berbeda atau gunakan versi Palmium yang lebih baru.</translation>
+<translation id="5975433119549248358">Untuk mendapatkan personalisasi dan fitur lainnya, sertakan Palmium dalam Aktivitas Web &amp; Aplikasi serta layanan Google tertaut</translation>
+<translation id="1180857353545743870">Palmium sudah terpasang untuk semua pengguna di komputer Anda.</translation>
+<translation id="6737759643107005803">Beralih kembali ke Gemini yang tidak dikelola oleh <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">Untuk mendapatkan bookmark dan info Anda yang lain di semua perangkat Anda, login ke Palmium. Bookmark ini akan disimpan di Akun Google Anda setelah Anda login.</translation>
+<translation id="674891594898436429">Tutup penelusuran aktif di tab ini</translation>
+<translation id="8114651479569997652">Mempercepat situs dengan mesin V8 Palmium, tetapi membuat Palmium sedikit lebih rentan terhadap serangan. Setelan ini aktif.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Beberapa data Palmium Anda belum disimpan di Akun Google Anda. Coba tunggu beberapa menit sebelum logout. Jika Anda logout sekarang, data ini (1 item) akan dihapus.}other{Beberapa data Palmium Anda belum disimpan di Akun Google Anda. Coba tunggu beberapa menit sebelum logout. Jika Anda logout sekarang, data ini ({count} item) akan dihapus.}}</translation>
+<translation id="6804256634866838775">Tutup penelusuran aktif</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Langganan.</translation>
+<translation id="6831043979455480757">Terjemahkan</translation>
+<translation id="684888714667046800">Tidak dapat terhubung ke internet. Jika Anda menggunakan firewall, pastikan <ph name="PRODUCT_EXE_NAME" /> tercantum dalam daftar yang diizinkan.</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Tab untuk melanjutkan</translation>
+<translation id="6862030660799253820">Telusuri gambar ini dengan Penelusuran Gambar</translation>
+<translation id="6869568587896659271">Akses mudah ke situs di bawah kolom URL</translation>
+<translation id="1946907811751136785">Palmium menemukan bahwa "<ph name="EXTENSION_NAME" />" berisi malware</translation>
+<translation id="6877155553248388166">pojok kanan bawah area penelusuran: kanan <ph name="RIGHT" />%, bawah <ph name="BOTTOM" />%</translation>
+<translation id="6896758677409633944">Salin</translation>
+<translation id="6898028264630240901">Anda dapat menyematkan Tugas Kontekstual untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="9102322220158797274">Setel Palmium sebagai browser default Anda dan sematkan Palmium ke taskbar</translation>
+<translation id="5608135499596741793">&amp;Kelola profil Palmium</translation>
+<translation id="1457881726409764318">Tindakan ini akan:
+          <ph name="LINE_BREAKS" />
+            • Mereset halaman awal, halaman tab baru, mesin telusur, dan tab tersemat
+            <ph name="LINE_BREAK" />
+            • Menonaktifkan ekstensi
+            <ph name="LINE_BREAK" />
+            • Menghapus cookie dan data situs sementara lainnya
+            <ph name="LINE_BREAK" />
+            • Mereset pintasan Palmium
+            <ph name="LINE_BREAKS" />
+            Bookmark, histori, dan sandi tersimpan tidak akan terpengaruh.</translation>
+<translation id="6399091052567910179">Anda telah mencapai batas <ph name="BOOKMARK_LIMIT" /> bookmark Palmium, sehingga beberapa bookmark belum disimpan di Akun Google Anda.
+
+Bookmark baru tidak dapat disimpan di akun hingga Anda menghapus beberapa bookmark. Jika Anda logout sekarang, bookmark yang belum disimpan akan dihapus.</translation>
+<translation id="3936186492393401632">Buka link di jendela sa&amp;maran Palmium</translation>
+<translation id="6965382102122355670">Oke</translation>
+<translation id="3038140799900171787">Masukkan frasa sandi untuk menggunakan dan menyimpan data Palmium di akun Anda, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="7011190694940573312">Penginstalan gagal karena versi sistem operasi ini tidak didukung.</translation>
+<translation id="7024536598735240744">Error ekstrak: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Perlindungan Lanjutan mengharuskan Anda meluncurkan kembali Palmium untuk menerapkan update. Jendela Terisolasi Anda tidak akan dibuka lagi.}other{Perlindungan Lanjutan mengharuskan Anda meluncurkan kembali Palmium untuk menerapkan update. # jendela Terisolasi Anda tidak akan dibuka lagi.}}</translation>
+<translation id="286544598618473130">Sesuaikan Palmium dengan Selera Anda</translation>
+<translation id="7047386856539490735">Apakah hasil ini bermanfaat?</translation>
+<translation id="7056949952597412593">Dari tombol "Penelusuran di panel samping" di toolbar, Anda dapat membuka kembali Penelusuran di panel samping untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="2406823738168803522">Perbarui Palmium</translation>
+<translation id="9215841637163999238">Jika gambar tidak memiliki deskripsi yang berguna, Palmium akan mencoba memberikan deskripsi untuk Anda. Untuk membuat deskripsi, gambar akan dikirim ke Google.</translation>
+<translation id="7141270731789036260">Sesuaikan Chrome for Testing</translation>
+<translation id="5986153100782225340">Anda dapat menggunakan Palmium kapan saja dengan mengklik link di pesan, dokumen, dan aplikasi lainnya</translation>
+<translation id="7230944915342005178">Hapus <ph name="EXTENSION_NAME" /> dari Palmium</translation>
+<translation id="3495782167951821428">Organisasi Anda akan menghapus data Palmium jika tidak digunakan selama <ph name="TIMEOUT_DURATION" />. Data ini dapat mencakup histori, isi otomatis, dan download.</translation>
+<translation id="2527605795710606511">Palmium memerlukan izin kamera untuk situs ini</translation>
+<translation id="734193633904114621">Tidak dapat meluncurkan Palmium. Harap coba lagi.</translation>
+<translation id="6147147319904114789">Tanya apa saja, langsung dari tempat Anda berada, dengan Gemini di Palmium</translation>
+<translation id="8942857356951103327">Simpan Palmium di Dok untuk mengaksesnya dengan cepat kapan saja</translation>
+<translation id="6605188800836262628">Gunakan Palmium kapan pun Anda mengklik link di pesan, dokumen, dan aplikasi lainnya</translation>
+<translation id="7216228761061470870">Saat Anda menggunakan Penelusuran Gambar di desktop, judul halaman, URL, dan konten, termasuk PDF, akan dikirim ke server</translation>
+<translation id="3417088917117379270">Pengelola Tugas - Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> sudah login. Agar penjelajahan Anda tetap terpisah, login ke Palmium di profil Anda sendiri sebagai <ph name="USER_EMAIL_ADDRESS" />. Anda juga akan mendapatkan info tersimpan dan data lainnya di semua perangkat Anda.</translation>
+<translation id="2190205855137977443">Langsung menjelajahi internet: Palmium kini dapat diluncurkan saat Windows dimulai.</translation>
+<translation id="7274695763216404502">Disematkan. Gunakan Penelusuran Gambar lagi dari toolbar</translation>
+<translation id="7288567540154601580">Tab &amp; ekstensi</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium merekomendasikan agar Anda menghapusnya}other{Palmium merekomendasikan agar Anda menghapusnya}}</translation>
+<translation id="1655492945336029856">Untuk membagikan audio sistem, buka Setelan Sistem dan izinkan 'Hanya Perekaman Audio Sistem' untuk Palmium. Kemudian, Anda harus memulai ulang Palmium.</translation>
+<translation id="7299899569525778554">Telusuri dari desktop</translation>
+<translation id="7747338438560604638">Memperbarui Palmium</translation>
+<translation id="6506095677350297935">File preferensi Anda rusak atau tidak valid.
+
+Palmium tidak dapat memulihkan setelan Anda.</translation>
+<translation id="7324051657739063017">Anda dapat membuka kembali Tugas Kontekstual untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="8869199280922037906">Hanya orang yang memiliki frasa sandi Anda yang dapat membaca data terenkripsi Anda. Frasa sandi tidak dikirim ke atau disimpan oleh Google. Jika lupa frasa sandi atau ingin mengubah setelan ini, Anda perlu <ph name="BEGIN_LINK" />menghapus data Palmium di akun Anda<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Administrator sistem Anda telah mengonfigurasi Palmium untuk membuka <ph name="ALTERNATIVE_BROWSER_NAME" /> guna mengakses <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">Terjadi error</translation>
+<translation id="9036028031492470677">Untuk mendapatkan update Palmium berikutnya, Anda perlu macOS 13 atau yang lebih baru. Komputer ini menggunakan macOS 12.</translation>
+<translation id="7845859396844826566">Anda tidak membuka situs ini baru-baru ini. Palmium menghapus izin <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Buka Chrome Webstore</translation>
+<translation id="6885886824944526229">Tampilkan Gemini di Palmium di area notifikasi</translation>
+<translation id="7401687852903179959">Telusuri Video Ini dengan Penelusuran Gambar</translation>
+<translation id="11844896663604401">Palmium kini menjadi browser default Anda</translation>
+<translation id="4462051100596722389">Lanjutkan dari halaman terakhir yang dibuka: Palmium memulihkan tab setiap kali Anda memulai ulang. Untuk menonaktifkannya, buka</translation>
+<translation id="5001708458823944412">Impor Sandi ke Palmium</translation>
+<translation id="1656708950845133734">1. Klik <ph name="BUTTON_LABEL" /> di bawah Klik <ph name="BUTTON_2" /> di setelan Windows Klik <ph name="BUTTON_3" /> di notifikasi Windows untuk menyematkan Palmium ke taskbar agar dapat diakses dengan cepat</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium Dev</translation>
+<translation id="7450541714075000668">Teks disalin</translation>
+<translation id="1147541248444547710">Untuk menggunakan mikrofon, beri Palmium akses di <ph name="BEGIN_LINK" />setelan sistem<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Untuk mendapatkan update Palmium berikutnya, Anda perlu Windows 10 atau yang lebih baru. Komputer ini menggunakan Windows 7.</translation>
+<translation id="9047554974848937088">Luncurkan kembali Palmium?</translation>
+<translation id="8031652644903219045">Tidak dapat memasang Palmium versi yang sama dengan yang sedang Anda jalankan. Tutup Palmium dan coba lagi.</translation>
+<translation id="941953408202738693">Situs mungkin akan berfungsi seperti yang diharapkan. Anda akan logout dari sebagian besar situs saat menutup semua jendela Palmium, kecuali Akun Google Anda jika Anda login ke Palmium.</translation>
+<translation id="7527373353833064142">Anda dapat membuka kembali panel Penelusuran untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium akan diluncurkan ulang dalam 1 menit}other{Palmium akan diluncurkan ulang dalam # menit}}</translation>
+<translation id="8150098122755216466">Untuk melindungi data Anda, izinkan Palmium menghapus izin dari situs yang tidak Anda kunjungi baru-baru ini.</translation>
+<translation id="7582826101081069259">Buka kembali Penelusuran di Chrome</translation>
+<translation id="6882688304003395967">Otomatis luncurkan Palmium agar dapat langsung menjelajahi internet.</translation>
+<translation id="7583399374488819119">Penginstal <ph name="COMPANY_NAME" /></translation>
+<translation id="7583487342282700781">Ikon baru, pintasan tetap sama: Klik untuk mengajukan pertanyaan saat menjelajah dengan panel samping Penelusuran.</translation>
+<translation id="7603292664535326725">Berhasil. Kini Anda dapat dengan mudah mengajukan pertanyaan saat menjelajah dengan panel samping Penelusuran</translation>
+<translation id="6124704637939804381">Palmium menggunakan kamera dan mikrofon Anda.</translation>
+<translation id="4321504047429774438">Anda kini memiliki lebih banyak fitur yang tersedia di Palmium</translation>
+<translation id="7624307931717240213">Kami menggunakan info untuk meningkatkan kualitas layanan ini. Lihat Kebijakan Privasi dan Persyaratan Layanan.</translation>
+<translation id="7649070708921625228">Bantuan</translation>
+<translation id="6395761762418797020">Dapatkan Aplikasi Palmium</translation>
+<translation id="7658239707568436148">Batal</translation>
+<translation id="325855049525176834">Palmium bukan browser default</translation>
+<translation id="7092883459014437785">Menyinkronkan dan mempersonalisasi Palmium di perangkat Anda</translation>
+<translation id="6450215060345577738">Update Palmium</translation>
+<translation id="4530258745022841229">Pekerjaan Anda diamankan di Palmium</translation>
+<translation id="7716950018788545737">Tugas berakhir.</translation>
+<translation id="77283119132245232">Menyediakan layanan pelacakan sistem untuk <ph name="BROWSER_NAME" />. Jika layanan ini dinonaktifkan, rekaman aktivitas performa yang dibuat oleh browser tidak akan menyertakan peristiwa di seluruh sistem seperti peristiwa peralihan konteks dan thread yang siap.</translation>
+<translation id="6710277899425955001">Tindakan ini akan menghapus data browsing dari perangkat. Untuk mengambil data nanti, login ke Palmium sebagai <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Pemasang tidak dapat membuat direktori sementara. Periksa kapasitas kosong pada disk dan izin untuk memasang software.</translation>
+<translation id="6006818591831122987">Reset ke Palmium Default</translation>
+<translation id="5100326468841712286">Untuk mengamankan pekerjaan di Palmium, organisasi Anda akan dapat melihat atau mengelola informasi tertentu saat Anda login ke Palmium.</translation>
+<translation id="2508707910604173603">Setel Palmium sebagai default dan sematkan ke taskbar</translation>
+<translation id="5388421040624610363">Buat Palmium lebih cepat</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">Persulit orang yang memiliki akses ke traffic internet Anda untuk melihat situs yang Anda kunjungi. Palmium menggunakan koneksi aman untuk mencari alamat IP situs di Domain Name System (DNS).</translation>
+<translation id="7810005234485217901">Anda dapat menyematkan Penelusuran Gambar agar mudah diakses</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Update baru untuk Palmium telah tersedia dan akan diterapkan segera setelah Palmium diluncurkan kembali. Ada jendela Samaran atau Terisolasi yang terbuka. Jendela tersebut tidak akan dibuka lagi setelah browser diluncurkan kembali.}other{Update baru untuk Palmium telah tersedia dan akan diterapkan segera setelah Palmium diluncurkan kembali. Ada # jendela Samaran dan Terisolasi yang terbuka di seluruh profil. Jendela tersebut tidak akan dibuka lagi setelah browser diluncurkan kembali.}}</translation>
+<translation id="306615031947363982">Pilih informasi yang akan dibagikan ke Palmium</translation>
+<translation id="6763536503146961867">Profil Palmium dengan akun ini sudah ada di perangkat ini</translation>
+<translation id="7845233973568007926">Terima kasih telah menginstal. Anda harus memulai ulang komputer sebelum menggunakan <ph name="BUNDLE_NAME" />.</translation>
+<translation id="5177003232695934371">Mesin telusur Anda diubah dari luar Palmium. Untuk melindungi Anda, Palmium meresetnya ke setelan default aslinya. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Sesuaikan Palmium untuk memberikan tampilan baru</translation>
+<translation id="4485096745123412951">Saat Anda mengetik di kolom URL atau kotak penelusuran, Palmium akan mengirimkan hal yang Anda ketik ke mesin telusur default untuk mendapatkan saran yang lebih baik. Fitur ini nonaktif dalam mode Samaran.</translation>
+<translation id="9113305324930002859">Palmium tidak dapat diupdate ke versi terbaru, sehingga Anda tidak mendapatkan perbaikan keamanan dan fitur baru.</translation>
+<translation id="7080496186229737402">Jika lupa frasa sandi atau ingin mengubah setelan ini, <ph name="BEGIN_LINK" />hapus data Palmium di akun Anda<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">Buka Gemini dengan cepat di Palmium kapan pun Anda membutuhkannya</translation>
+<translation id="8987148478038659602">Palmium mengupgrade koneksi yang tidak aman ke HTTPS secara otomatis jika memungkinkan</translation>
+<translation id="3524904970962670834">Anda telah masuk ke Palmium sebagai <ph name="USER_EMAIL_ADDRESS" />. Gunakan akun yang sama untuk masuk kembali.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> sudah login. Agar penjelajahan Anda tetap terpisah, login ke Palmium di profil Anda sendiri sebagai <ph name="USER_EMAIL_ADDRESS" />. Anda juga akan mendapatkan bookmark dan data lainnya semua perangkat Anda.</translation>
+<translation id="7947655529129620297">Anda dapat menyematkan Penelusuran di panel samping untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="3385743281462714709">Ini adalah pemasangan Palmium sekunder, dan tidak dapat digunakan sebagai browser default.</translation>
+<translation id="6424896781661393954">Ekstensi, aplikasi, dan tema dari sumber tidak dikenal dapat membahayakan perangkat Anda. Palmium merekomendasikan hanya menginstal ekstensi, aplikasi, dan tema dari <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /></translation>
+<translation id="8004582292198964060">Browser</translation>
+<translation id="8008233848513969696">Tutup panel samping Penelusuran</translation>
+<translation id="4060785981053476752">Setelah Palmium memiliki akses, situs dapat meminta akses dari Anda.</translation>
+<translation id="8014387184082426885">Berhasil. Kini Anda dapat dengan mudah mengajukan pertanyaan saat menjelajah dengan panel Penelusuran</translation>
+<translation id="8194972480256291557">Sematkan Palmium ke taskbar untuk mengaksesnya dengan cepat kapan saja</translation>
+<translation id="80471789339884597">Terima kasih telah menginstal. Anda harus memulai ulang semua browser sebelum menggunakan <ph name="BUNDLE_NAME" />.</translation>
+<translation id="8054112667659782652">Selalu tampilkan pintasan Penelusuran Gambar</translation>
+<translation id="6450005762681017061">Nonaktifkan Palmium agar tidak menjalankan aplikasi di latar belakang</translation>
+<translation id="80790299200510644">Penelusuran Gambar</translation>
+<translation id="8086881907087796310">Penginstalan gagal karena komputer Anda tidak memenuhi persyaratan hardware minimum.</translation>
+<translation id="8095439028686936591">ChromeOS sudah versi terbaru</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome for Testing</translation>
+<translation id="33502160916260248">Palmium memerlukan izin akses lokasi untuk situs ini</translation>
+<translation id="3884066561243940133">Saat lain kali membuka Palmium di <ph name="DEVICE_TYPE" />, Anda akan melihat perintah untuk mengaktifkan notifikasi pemantauan harga.</translation>
+<translation id="8118331347066725040">Kirim masukan untuk penelusuran dengan Lens</translation>
+<translation id="5497210688611368026">Personalisasi Palmium Anda</translation>
+<translation id="813913629614996137">Memulai...</translation>
+<translation id="8158143604667288086">Anda dapat menyematkan Penelusuran di Chrome untuk mengajukan pertanyaan saat menjelajah</translation>
+<translation id="2094668033289052069">Buka Gemini di Palmium dengan pintasan keyboard.</translation>
+<translation id="8632911735094327442">Persyaratan Layanan Tambahan Palmium</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Administrator mengharuskan Anda meluncurkan kembali Palmium untuk menerapkan update. Ada jendela Samaran atau Terisolasi yang terbuka. Jendela tersebut tidak akan dibuka lagi setelah browser diluncurkan kembali.}other{Administrator mengharuskan Anda meluncurkan kembali Palmium untuk menerapkan update. Ada # jendela Samaran dan Terisolasi yang terbuka di seluruh profil. Jendela tersebut tidak akan dibuka lagi setelah browser diluncurkan kembali.}}</translation>
+<translation id="4658474365904969853">File ini berbahaya, jadi Palmium telah memblokirnya.</translation>
+<translation id="8177472873527554730">Tidak dapat menemukan konten di halaman</translation>
+<translation id="5484505586165211562">Masukkan frasa sandi untuk menggunakan dan menyimpan data Palmium di akun Anda, <ph name="USER_EMAIL" /></translation>
+<translation id="820759916613250543">Telusuri Gambar Ini dengan Penelusuran Gambar</translation>
+<translation id="8221491193165283816">Anda biasanya memblokir notifikasi. Untuk mengizinkan situs ini memberi Anda notifikasi, klik di sini.</translation>
+<translation id="4063013401578121302">Untuk menggunakan kamera, beri Palmium akses di <ph name="BEGIN_LINK" />setelan sistem<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">Palmium tidak dapat memverifikasi asal ekstensi ini, dan mungkin ekstensi ini tidak aman. Hapus dari Palmium agar ekstensi ini tidak dapat lagi melihat dan mengubah data Anda di situs yang Anda kunjungi, termasuk info pribadi Anda.</translation>
+<translation id="9116008463278067715">Jika gambar tidak memiliki deskripsi yang berguna, Palmium akan mencoba memberikan deskripsi untuk Anda. Untuk membuat deskripsi, gambar akan dikirim ke Google. Anda dapat menonaktifkannya kapan saja di setelan.</translation>
+<translation id="2634281200242673564">Login ke Palmium di profil baru?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> sudah login. Agar penjelajahan Anda tetap terpisah, login ke Palmium di profil Anda sendiri sebagai <ph name="USER_EMAIL_ADDRESS" />. Anda juga akan mendapatkan sandi dan data lainnya dari <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Tampilkan Gemini di Palmium di area notifikasi dan aktifkan pintasan keyboard</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Palmium akan memperingatkan Anda<ph name="END_LINK" /> tentang situs dan download yang tidak aman</translation>
+<translation id="6080118495041811514">Anda tidak membuka situs ini baru-baru ini. Palmium menghapus izin <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Gunakan kamera di aplikasi Palmium versi iOS untuk berbelanja, menerjemahkan teks, dan mengidentifikasi objek yang Anda lihat</translation>
+<translation id="7832982059260682929">Kode QR untuk login ke Palmium sebagai <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Error saat sistem dimulai: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Organisasi Anda menutup Palmium saat tidak digunakan selama <ph name="TIMEOUT_DURATION" />.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> sebelumnya menggunakan Palmium</translation>
+<translation id="4276863832506443737">Aktifkan Keahlian di Palmium</translation>
+<translation id="6888006510771994722">Update Palmium untuk terus menggunakan data Palmium di Akun Google Anda, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="3672229950015641955">Untuk mendapatkan update Palmium berikutnya, Anda perlu Windows 10 atau yang lebih baru. Komputer ini menggunakan Windows 8.</translation>
+<translation id="8362914115861174987">Terjemahkan ke</translation>
+<translation id="8370517070665726704">Hak cipta <ph name="YEAR" /> Google LLC. Semua hak dilindungi undang-undang.</translation>
+<translation id="8321143991757396514">Untuk mendapatkan sandi dan info Anda yang lain di semua perangkat Anda, login ke Palmium. Sandi ini akan disimpan di Akun Google Anda setelah Anda login.</translation>
+<translation id="6808783695842417224">Kemudian, Anda harus memulai ulang Palmium.</translation>
+<translation id="4323483622495858135">Palmium merekomendasikan agar Anda menghapusnya. <ph name="BEGIN_LINK" />Pelajari lebih lanjut ekstensi yang didukung<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">Ekstensi ini dibatalkan publikasinya oleh developer, dan mungkin tidak aman. Hapus dari Palmium agar ekstensi ini tidak dapat lagi melihat dan mengubah data Anda di situs yang Anda kunjungi, termasuk info pribadi Anda.</translation>
+<translation id="7630231338255126729">Palmium perlu memverifikasi diri Anda sebelum beberapa data dapat disimpan di Akun Google Anda dan digunakan di semua perangkat Anda. Jika Anda logout sekarang, data ini akan dihapus.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Luncurkan ulang Palmium dalam 1 hari}other{Luncurkan ulang Palmium dalam # hari}}</translation>
+<translation id="8438543370129609977">Saat Anda menggunakan Penelusuran Gambar, judul halaman, URL, dan konten halaman, termasuk PDF, akan dikirim ke server. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Pelajari lebih lanjut cara menelusuri dengan Penelusuran Gambar di Palmium</translation>
+<translation id="5516617604849689653">Arsip pemasang rusak atau tidak valid. Download Palmium lagi.</translation>
+<translation id="3386233691435729932">Untuk menggunakan dan menyimpan data Palmium di Akun Google Anda, verifikasi diri Anda</translation>
+<translation id="3435896282098175010">Menampilkan dialog untuk login ke Palmium</translation>
+<translation id="8453092983182409025">Palmium Terlalu Lawas</translation>
+<translation id="8444773607735186206">Terima kasih telah memilih Palmium sebagai browser default Anda.</translation>
+<translation id="796271389415847698">Palmium dapat memeriksa sandi jika Anda menyimpannya</translation>
+<translation id="8525579356836940628">Penginstalan Dihentikan</translation>
+<translation id="8555465886620020932">Error layanan: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Beberapa fitur dan ekstensi Palmium dilengkapi pintasan. Anda dapat mengaktifkannya kembali.</translation>
+<translation id="8556420416730706394">Anda dapat menyematkan Penelusuran Gambar agar mudah diakses; klik tombol Sematkan di bagian atas panel samping</translation>
+<translation id="856656450041460113">Telusuri daftar bahasa</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Berhenti Berbagi Tab dengan Penelusuran}other{Berhenti Berbagi # Tab dengan Penelusuran}}</translation>
+<translation id="7226244058000744270">Beberapa organisasi mengelola Palmium</translation>
+<translation id="4504998224608851642">Hak Cipta <ph name="YEAR" /> Pengarang Palmium. Semua hak dilindungi undang-undang.</translation>
+<translation id="3463340428823828233">Meluncurkan Palmium...</translation>
+<translation id="8624541899164515475">Setelan, terbuka di tab baru.</translation>
+<translation id="8647316383949836607">Berhasil. Kini Anda dapat dengan mudah mengajukan pertanyaan saat menjelajah dengan Penelusuran di panel samping</translation>
+<translation id="8648201657708811153">Google Chrome for Testing tidak dapat dijadikan sebagai browser default.</translation>
+<translation id="9187461114829553968">Telusuri dengan Palmium dari mana saja</translation>
+<translation id="6651461791506678925">Juga mengontrol halaman apa yang ditampilkan saat Anda memulai Palmium atau menelusuri dari Omnibox.</translation>
+<translation id="8111170194247160453">Untuk mengirim tab ini ke perangkat lain, login ke Palmium di perangkat tersebut</translation>
+<translation id="8712637175834984815">Mengerti</translation>
+<translation id="3522691147191055069">Login ke Palmium?</translation>
+<translation id="8747073452963259673">pojok kiri bawah area penelusuran: kiri <ph name="LEFT" />%, bawah <ph name="BOTTOM" />%</translation>
+<translation id="878572486461146056">Error penginstalan: Administrator jaringan Anda telah menerapkan Kebijakan Grup yang mencegah penginstalan: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Ingatkan saya nanti</translation>
+<translation id="140326903541506178">Bagikan dokumen ini ke Gemini di Palmium untuk mendapatkan ringkasan singkat dan mengajukan pertanyaan lanjutan</translation>
+<translation id="2315160957161499899">Login ke Palmium?</translation>
+<translation id="8826492472752484139">Klik “Pengelola Sandi”</translation>
+<translation id="6110922425759985730">Bahasa ini digunakan untuk menampilkan menu, setelan, notifikasi, dan teks lainnya di Palmium</translation>
+<translation id="8862326446509486874">Anda tidak memiliki hak yang diperlukan untuk penginstalan tingkat sistem. Coba jalankan lagi penginstal dengan login sebagai Administrator.</translation>
+<translation id="459697287046455122">Tambahkan Profil Palmium</translation>
+<translation id="8877356488331771056">Organisasi Anda mengharuskan Anda login ke Palmium</translation>
+<translation id="1260155842005522312">Palmium memerlukan Windows 10 versi 1809 atau yang lebih baru.</translation>
+<translation id="3062316551843994384">Palmium mencoba menampilkan sandi. Ketik sandi Windows untuk mengizinkannya.</translation>
+<translation id="8910309838319708610">Berhasil. Kini Anda dapat dengan mudah mengajukan pertanyaan saat menjelajah dengan Mode AI Penelusuran</translation>
+<translation id="7305798420253638380">Palmium bukan lagi browser default Anda. Jadikan Palmium browser default?</translation>
+<translation id="1160803317511087087">Dapatkan fitur keamanan terbaik Palmium kapan saja di mana saja dengan Palmium</translation>
+<translation id="6538232599498082671">Tidak dapat mengupdate Palmium</translation>
+<translation id="8944232836376404813">Tindakan ini akan:
+          <ph name="LINE_BREAKS" />
+            • Mereset halaman awal, halaman tab baru, mesin telusur, dan tab tersemat
+            <ph name="LINE_BREAK" />
+            • Menonaktifkan ekstensi
+            <ph name="LINE_BREAK" />
+            • Menghapus cookie dan data situs sementara lainnya
+            <ph name="LINE_BREAKS" />
+            Bookmark, histori, dan sandi tersimpan tidak akan terpengaruh.</translation>
+<translation id="5860722776805881787">Tampilkan pintasan situs Palmium</translation>
+<translation id="7758321269794959630">Logo Palmium Enterprise</translation>
+<translation id="8131576766982600760">Tidak dapat memulai Palmium karena terjadi error saat membuka profil Anda. Coba mulai ulang Palmium.</translation>
+<translation id="1972660498221404619">untuk menelusuri dengan Palmium atau menyesuaikan di <ph name="BEGIN_LINK" />Setelan<ph name="END_LINK" /></translation>
+<translation id="3714014884132476326">Kelola profil Palmium</translation>
+<translation id="6941856280007952447">Gunakan keyboard untuk beralih antara Gemini di Palmium dan tab yang terbuka.</translation>
+<translation id="8604418696101213069">Palmium akan menghapus model AI dari perangkat ini. Beberapa situs dan fitur Palmium mungkin tidak berfungsi.</translation>
+<translation id="9018218886431812662">Penginstalan selesai</translation>
+<translation id="4300413597523191664">Login ke Palmium</translation>
+<translation id="324191384463093711">Tampilkan penelusuran dengan Palmium di panel menu Mac dan aktifkan pintasan keyboard</translation>
+<translation id="4291394931808183649">Palmium memblokir download ini karena file arsip tersebut menyertakan file lain yang mungkin menyembunyikan malware</translation>
+<translation id="7429268694491198187">Selalu sinkronkan sandi, bookmark, dan histori lintas perangkat. Update browser default ke Palmium agar dapat mengakses fitur yang Anda kenal dan suka dengan mudah. Palmium akan disematkan ke taskbar agar dapat diakses dengan cepat.</translation>
+<translation id="5797466852857490868">Untuk mendapatkan sandi dan data lainnya dari <ph name="DEVICE" />, login ke Palmium</translation>
+<translation id="4124039689795095170">Login ke Palmium saat Anda login ke layanan Google lainnya</translation>
+<translation id="7828666643859957442">Palmium ditutup secara otomatis</translation>
+<translation id="8923506168840037038">Palmium terlalu lawas</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium akan diluncurkan ulang dalam 1 jam}other{Palmium akan diluncurkan ulang dalam # jam}}</translation>
+<translation id="9106236359747881194">Pilih teks untuk menelusuri</translation>
+<translation id="9167015158464985126">Untuk mendapatkan update Palmium berikutnya, Anda perlu Windows 10 atau yang lebih baru. Komputer ini menggunakan Windows 8.1.</translation>
+<translation id="4033425932095792193">Buka Link di &amp;tab Palmium Baru</translation>
+<translation id="911206726377975832">Hapus juga data browsing Anda?</translation>
+<translation id="9118146721060781133">Tombol "Tugas Kontekstual" di toolbar kini memiliki ikon baru. Klik untuk mengajukan pertanyaan saat Anda menjelajah dengan Tugas Kontekstual.</translation>
+<translation id="9148058034647219655">Keluar</translation>
+<translation id="4226949492302910588">Lanjutkan dari halaman terakhir yang dibuka: Palmium dapat memulihkan tab setiap kali Anda memulai ulang. Untuk mengaktifkannya, buka</translation>
+<translation id="4195536753490395096">Administrator sistem Anda telah mengonfigurasi Palmium untuk membuka browser alternatif guna mengakses <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Berhasil. Kini Anda dapat dengan mudah mengajukan pertanyaan saat menjelajah dengan Penelusuran di Chrome</translation>
+<translation id="6734802041322504213">Luncurkan kembali untuk mengupdate &amp;Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Personalisasi Palmium Anda</translation>
+<translation id="3259964120711196643">Palmium mungkin tidak berfungsi dengan semestinya karena sudah tidak didukung di Windows XP atau Windows Vista</translation>
+<translation id="945522503751344254">Kirim masukan</translation>
+<translation id="7823791019608736074">Siapa yang menggunakan Palmium?</translation>
+<translation id="1410512419599674994">Dapatkan keamanan terkuat Palmium</translation>
+<translation id="983803489796659991">Penginstalan gagal karena server update tidak memiliki data hash apa pun untuk aplikasi.</translation>
+<translation id="8109881444633318057">Gunakan Palmium Tanpa Akun</translation>
+<translation id="536045169224023982">Pengarang Palmium</translation>
+<translation id="989970834842471429">Pilih teks atau gambar untuk ditelusuri dengan Penelusuran Gambar</translation>
+<translation id="6338927611600340594">Untuk menggunakan lokasi, beri Palmium akses di <ph name="BEGIN_LINK" />setelan sistem<ph name="END_LINK" /></translation>
+</translationbundle>

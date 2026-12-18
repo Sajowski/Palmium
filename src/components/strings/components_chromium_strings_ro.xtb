@@ -1,0 +1,55 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="ro">
+<translation id="130631256467250065">Modificările dvs. se vor aplica următoarea dată când reporniți dispozitivul.</translation>
+<translation id="5866853865299794537">Sfat pentru Palmium: salvează parolele</translation>
+<translation id="8728644861134493146">Accesează
+          meniul Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          și asigură-te că ai setat pentru configurație valoarea Fără proxy sau Directă.</translation>
+<translation id="5090471771983986661">Raportarea blocărilor nu este disponibilă în Palmium.</translation>
+<translation id="6433641439080871078">Se afișează o pagină Palmium securizată</translation>
+<translation id="3411556616828698986">Palmium încearcă să modifice setările pentru completarea metodelor de plată.</translation>
+<translation id="5691779683018644365">Sigla Palmium</translation>
+<translation id="5338717964701147409">Sfat pentru Palmium: Navigarea sigură îmbunătățită</translation>
+<translation id="8288191178049265036">Palmium încearcă să modifice metodele de plată.</translation>
+<translation id="3949281740780501811">Palmium există mulțumită proiectului open source <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> și a altor <ph name="BEGIN_LINK_OSS" />produse software open source<ph name="END_LINK_OSS" />.</translation>
+<translation id="6335021983138186734">Pagina a fost blocată de Palmium</translation>
+<translation id="9108320486734883830">Din setările pentru firewall sau antivirus, permite browserului Palmium să acceseze
+          rețeaua.</translation>
+<translation id="4949828774841497663">Accesează Aplicații &gt; Setări de sistem &gt; Rețea, selectează rețeaua
+          activă, dă clic pe butonul Detalii... și debifează orice proxy
+          care ar fi fost selectat.</translation>
+<translation id="7711700899042200193">Memento: cele mai bune funcții de siguranță de la Palmium la îndemână</translation>
+<translation id="4824964725235646846">Accesează
+          meniul Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          Rețea și internet &gt; Proxy
+          și debifează opțiunea Detectează automat setările.</translation>
+<translation id="6266202460376462729">Aceste pagini sunt destinate utilizării de către dezvoltatorii Palmium și este posibil să nu fie întreținute sau testate în mod activ. Pentru a le activa, accesează <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, dă clic pe butonul pentru a activa paginile de remediere a erorilor, apoi accesează din nou această pagină.</translation>
+<translation id="682387559912217736">Palmium acceptă și alte opțiuni de <ph name="BEGIN_LINK_OSS" />software open source<ph name="END_LINK_OSS" />.</translation>
+<translation id="2918186562541064499">Modificările dvs. vor intra în vigoare următoarea dată când reporniți Palmium.</translation>
+<translation id="3296050609057494916">Palmium are nevoie de acces la Bluetooth pentru a continua conectarea. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Folosește aplicația Palmium pentru a profita de siguranța oferită de Palmium din mers</translation>
+<translation id="4112527199693317738">Palmium există datorită proiectului open source <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" />.</translation>
+<translation id="1958474597699735452">Accesează
+          meniul Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="ADVANCED_TITLE" />
+          și debifează „<ph name="NO_PREFETCH_DESCRIPTION" />”.
+          Dacă această acțiune nu rezolvă problema, îți recomandăm să selectezi din nou
+          această opțiune pentru performanță îmbunătățită.</translation>
+<translation id="8597726643333341451">Se afișează o pagină Chrome for Testing</translation>
+<translation id="2236459624890609252">Palmium nu s-a închis corect.</translation>
+<translation id="504289644307469760">Sfat pentru Palmium: caută cu Lens</translation>
+</translationbundle>

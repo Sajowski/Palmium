@@ -1,0 +1,825 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="lt">
+<translation id="1006344083777662909">Bendrinate šį skirtuką su Paieška</translation>
+<translation id="1026101648481255140">Tęsti diegimą</translation>
+<translation id="1029669172902658969">Paleisti iš naujo ir atnaujinti „&amp;Palmium“ OS</translation>
+<translation id="1212342684164393946">„Palmium“ rekomenduoja peržiūrėti šį plėtinį</translation>
+<translation id="30572319798677473">Kai svetainė paprašo privačiai iš anksto įkelti nuorodas savo puslapyje, „Palmium“ naudoja „Google“ serverius. Taip slepiama jūsų tapatybė nuo iš anksto įkeltos svetainės, bet „Google“ sužino, kokios svetainės įkeliamos iš anksto.</translation>
+<translation id="1065672644894730302">Jūsų nuostatų negalima nuskaityti.
+
+Kai kurios funkcijos gali būti nepasiekiamos ir nuostatų pakeitimai nebus išsaugoti.</translation>
+<translation id="8862444232193894917">Vienas iš tėvų išjungė svetainių, programų ir plėtinių leidimus sistemoje „Palmium“</translation>
+<translation id="3335204906557594186">„Palmium“ reikalinga prieiga prie vietinio tinklo, kad būtų galima aptikti ir naudoti netoliese esančius įrenginius</translation>
+<translation id="2244894202325270176">Jei norite ieškoti konkrečios „Palmium“ funkcijos ar plėtinio, įveskite šaukinį adreso juostoje ir paspauskite pasirinktą klaviatūros klavišą</translation>
+<translation id="5861852787073550258">Rodyti paiešką naudojant „Palmium“ sistemos juostelėje ir įjungti spartųjį klavišą</translation>
+<translation id="3862332126513602992">„Palmium“ nori eksportuoti jūsų slaptažodžius. Įveskite „Windows“ slaptažodį, kad tai leistumėte.</translation>
+<translation id="112640046208448578">Nustatykite daiktus ar vietas ir kopijuokite arba verskite tekstą. Kai naudojate vaizdų paiešką, puslapio ekrano kopija siunčiama į serverį. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Jei norite patikrinti, ar slaptažodžiai apsaugoti nuo duomenų saugos pažeidimų bei kitų saugos problemų, <ph name="BEGIN_LINK" />prisijunkite prie „Palmium“<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. Atidarytas inkognito arba izoliuotas langas. Paleidus iš naujo jis nebus atidarytas iš naujo}one{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. Profiliuose atidarytas # inkognito ir izoliuotas langas. Paleidus iš naujo jie nebus atidaryti iš naujo.}few{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. Profiliuose atidaryti # inkognito ir izoliuoti langai. Paleidus iš naujo jie nebus atidaryti iš naujo.}many{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. Profiliuose atidaryta # inkognito ir izoliuoto lango. Paleidus iš naujo jie nebus atidaryti iš naujo.}other{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. Profiliuose atidaryta # inkognito ir izoliuotų langų. Paleidus iš naujo jie nebus atidaryti iš naujo.}}</translation>
+<translation id="730909258670031082">Spustelėkite „Palmium“ meniu</translation>
+<translation id="1157985233335035034">Naujausios kalbos</translation>
+<translation id="1184145431117212167">Įdiegti nepavyko, nes jūsų „Windows“ versija nepalaikoma.</translation>
+<translation id="1049718968647108359">Apie „Palmium“</translation>
+<translation id="798942346149724070">Gaukite kainų stebėjimo įspėjimus naudodami „Palmium“ telefone</translation>
+<translation id="1203500561924088507">Dėkojame už diegimą. Turite iš naujo paleisti naršyklę, prieš naudodami „<ph name="BUNDLE_NAME" />“.</translation>
+<translation id="1208896746806402915">Nauja piktograma, tas pats spartusis klavišas: spustelėkite, kad naršydami galėtumėte užduoti klausimų naudodami Paiešką šoniniame skydelyje.</translation>
+<translation id="1232234696885483911">Kai atidarysite vaizdų paiešką, puslapio pavadinimas, URL ir turinys, įskaitant PDF failus, bus automatiškai siunčiami į serverį. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Prisijungus galima naudoti slaptažodžius ir daugiau iš „Google“ paskyros „Palmium“ įrenginyje. Jei norite tai pakeisti, eikite į skiltį „Jūsų paskyra sistemoje „Palmium“.</translation>
+<translation id="8666847504472159798">Rodyti „Gemini“ naršyklėje „Palmium“ kompiuterio „Mac“ meniu juostoje</translation>
+<translation id="7436873351472871881">Jei norite pasirinkti ekrano dalį sistemoje „Gemini“ naršyklėje „Palmium“, naudokite sparčiuosius klavišus.</translation>
+<translation id="4750865994508677323">Kol šis skirtukas buvo neaktyvus, atmintis buvo atlaisvinta, kad „Palmium“ veiktų sparčiai. Galite pasirinkti visada išskirti šią svetainę, kad būtų aktyvi.</translation>
+<translation id="7653218612663713903">„Palmium“ užblokavo šį atsisiuntimą, nes failas pavojingas</translation>
+<translation id="6962919913588330171">Prisijungdami prie „Google“ paslaugų, pvz., „Gmail“ ar „YouTube“, naudodami <ph name="USER_EMAIL" />, galite automatiškai prisijungti prie „Palmium“ naudodami tą pačią paskyrą</translation>
+<translation id="1290883685122687410">Sąrankos klaida: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Yra nauja įrankių juostos mygtuko „Paieška naršyklėje „Chrome“ piktograma. Spustelėkite, kad naršydami galėtumėte užduoti klausimų naudodami Paiešką naršyklėje „Chrome“.</translation>
+<translation id="4146240425133989113">Nustatykite naują „Palmium“ profilį</translation>
+<translation id="7984507288819656954">Išbandyti naudojant „Gemini“ naršyklėje „Palmium“</translation>
+<translation id="3168013029572869169">„Palmium“ reikalinga „Bluetooth“ prieiga, kad galėtų naršyti 
+ „Bluetooth“ įrenginius. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Prisijunkite prie „Palmium“ telefone</translation>
+<translation id="1330562121671411446">Aptikti kalbą</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Atidarytas inkognito arba izoliuotas langas. Paleidus iš naujo jis nebus atidarytas iš naujo}one{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Profiliuose atidarytas # inkognito ir izoliuotas langas. Paleidus iš naujo jie nebus atidaryti iš naujo.}few{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Profiliuose atidaryti # inkognito ir izoliuoti langai. Paleidus iš naujo jie nebus atidaryti iš naujo.}many{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Profiliuose atidaryta # inkognito ir izoliuoto lango. Paleidus iš naujo jie nebus atidaryti iš naujo.}other{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Profiliuose atidaryta # inkognito ir izoliuotų langų. Paleidus iš naujo jie nebus atidaryti iš naujo.}}</translation>
+<translation id="1345251407431278948">Prisegta! Galite vėl pasiekti vaizdų paiešką naudodami naują įrankių juostos mygtuką</translation>
+<translation id="1383876407941801731">Ieškoti</translation>
+<translation id="141901961143729572">Pasidalykite mintimis</translation>
+<translation id="5839584811397946618">Jei norite bendrinti langą, sistemos nustatymuose leiskite įrašyti „Palmium“ ekrano vaizdą.</translation>
+<translation id="1478370723027452770">Gauti pagalbos dėl „Chrome for Testing“</translation>
+<translation id="3152048277597403385">Jei norite gauti išsaugotą informaciją ir kt. iš <ph name="DEVICE" />, prisijunkite prie „Palmium“</translation>
+<translation id="1497802159252041924">Diegimo klaida: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Šis puslapis apsaugotas</translation>
+<translation id="8432550259098780043">„Palmium“ skirtuko bendrinimas</translation>
+<translation id="9156870081198575192">Prisijungti prie „Palmium“</translation>
+<translation id="1547469039832541117">Baigiama paryškinta užduotis.</translation>
+<translation id="5948154267086811356">Prisegti „Palmium“</translation>
+<translation id="1572572333538561328">Iš naujo atidaryti Paieškos DI režimą</translation>
+<translation id="2731484147516183917">„Palmium“ saugos įrankiai</translation>
+<translation id="7163305647199462649">„Palmium“ nori ištrinti jūsų Slaptažodžių tvarkyklės duomenis. Įveskite „Windows“ slaptažodį, kad tai leistumėte.</translation>
+<translation id="4772778110901011756">Kai išjungta, „Palmium“ pašalina įrenginyje veikiančius DI modelius ir jų nebeatsisiunčia. Kai kurios svetainės ir „Palmium“ funkcijos gali neveikti.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį}=1{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Inkognito langas nebus atidarytas iš naujo.}one{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # inkognito langas nebus atidarytas iš naujo.}few{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # inkognito langai nebus atidaryti iš naujo.}many{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # inkognito lango nebus atidaryta iš naujo.}other{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # inkognito langų nebus atidaryta iš naujo.}}</translation>
+<translation id="7688435517613930121">Peržiūrėkite pagrindinius privatumo ir saugos valdiklius naršyklėje „Palmium“</translation>
+<translation id="1640672724030957280">Atsisiunčiama...</translation>
+<translation id="1648201623125974721">Nauja piktograma, tas pats spartusis klavišas: spustelėkite, kad naršydami galėtumėte užduoti klausimų naudodami kontekstines užduotis.</translation>
+<translation id="1665602916345474427">Prisijungta kaip <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, narystė. Atidaryti paskyros meniu</translation>
+<translation id="5183984802863888534">Galite naudoti „Palmium“ bet kada spustelėję nuorodas pranešimuose, dokumentuose ir kitose programose. Ji taip pat bus prisegta prie užduočių juostos.</translation>
+<translation id="1709772298389099340">Suteikia „<ph name="BROWSER_NAME" />“ aukštesnio lygio privilegijas.</translation>
+<translation id="1722488837206509557">Galėsite pasirinkti iš pasiekiamų įrenginių ir pateikti turinį juose.</translation>
+<translation id="8266804678239545063">„Palmium“ netrukus ištrins naršymo duomenis</translation>
+<translation id="4554501844800217359">„Palmium“ bandys naujovinti naršymą į HTTPS</translation>
+<translation id="453292708136003964">Išvalyti „Palmium“ duomenys</translation>
+<translation id="4730990582465834381">„Palmium“ bus paleista iš naujo po <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Kai HTTPS nepasiekiamas, „Palmium“ naudos nesaugų ryšį be perspėjimo</translation>
+<translation id="4989543864136317270">Paleisti „Palmium“ fone</translation>
+<translation id="553361173306834566">Galite bet kada juos pašalinti. „Palmium“ gali automatiškai atsisiųsti juos dar kartą, kai svetainei ar funkcijai jų reikia.</translation>
+<translation id="7655694775332965131">Spustelėkite mygtuką <ph name="BEGIN_BOLD" />Taip<ph name="END_BOLD" /> „Windows“ pranešime, kad prisegtumėte „Palmium“ prie užduočių juostos ir galėtumėte sparčiai ją pasiekti.</translation>
+<translation id="1961403768954973674">Iš naujo įdiegti „Palmium“</translation>
+<translation id="3853505549439010128">Gaukite geriausias „Palmium“ saugos funkcijas keliaudami su „Palmium“ programą telefone</translation>
+<translation id="5335819824434191622">„Palmium“ bando <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> jau prisijungė. Jei norite atskirti naršymą, prisijunkite prie „Palmium“ savo profilyje kaip <ph name="USER_EMAIL_ADDRESS" />. Be to, plėtinius ir kitus duomenis pasieksite <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">Kitą kartą atidarius „Palmium“ įrenginyje „<ph name="DEVICE_TYPE" />“, bus pateiktas raginimas naudoti „Google“ slaptažodžių tvarkyklę.</translation>
+<translation id="8357731539021632185">Jei norite visada grįžti į svetaines, kurias pažymėjote, nuskaitykite QR kodą telefono fotoaparatu, kad prisijungtumėte prie „Palmium“.</translation>
+<translation id="1838374766361614909">Išvalyti paiešką</translation>
+<translation id="7597825297141495181">Norėdami ištrinti naršymo duomenis tik iš šio įrenginio ir palikti juos „Google“ paskyroje, <ph name="BEGIN_LINK" />atsijunkite nuo „Palmium“<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Atsisiųskite „Palmium“ į telefoną, kad galėtumėte atidaryti arba kurti naujas skirtukų grupes keliaudami.</translation>
+<translation id="1858576284142106424">Uždaryti Paieškos DI režimą</translation>
+<translation id="1862852878885210965">Paieška naudojant vaizdų paiešką</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> jau prisijungė. Jei norite atskirti naršymą, prisijunkite prie „Palmium“ savo profilyje kaip <ph name="USER_EMAIL_ADDRESS" />. Be to, žymes ir kitus duomenis pasieksite <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731">„<ph name="DEVICE_TYPE" />“ atnaujintas</translation>
+<translation id="1880495786739455486">Galite iš naujo atidaryti Paiešką šoniniame skydelyje, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="1880677175115548835">Pasirinkti tekstą</translation>
+<translation id="188102464690227119">Yra nauja įrankių juostos mygtuko „Paieška šoniniame skydelyje“ piktograma. Spustelėkite, kad naršydami galėtumėte užduoti klausimų naudodami Paiešką šoniniame skydelyje.</translation>
+<translation id="1888946382735994145">„<ph name="WINDOW_TITLE" />“ – bendrinate šį skirtuką su Paieška</translation>
+<translation id="45725385048793062">„Palmium“ taupo akumuliatoriaus energiją, apribodama veiklą fone ir vaizdo efektus, pvz., tolygų slinkimą ir vaizdo įrašų kadrų dažnį. <ph name="BEGIN_LINK" />Sužinokite daugiau apie Energijos taupymo priemonę<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">„Palmium“ naujinimo priemonės paslauga</translation>
+<translation id="8461448267830941433">„Palmium“ neatsako. Paleisti iš naujo dabar?</translation>
+<translation id="5238378406175795666">Jūsų organizacija (<ph name="MANAGER" />) reikalauja prisijungti prie „Palmium“</translation>
+<translation id="193439633299369377">Kad būtų galima pritaikyti naujinį, „Palmium“ OS reikia paleisti iš naujo.</translation>
+<translation id="4090789713002558959">„Palmium“ užblokavo šį atsisiuntimą, nes šio tipo failas nėra dažnai atsisiunčiamas ir jis gali būti pavojingas</translation>
+<translation id="992271353824719123">„Palmium“ nepavyko aptikti arba nustatyti numatytosios naršyklės</translation>
+<translation id="197326043290947695">Naršykite išmaniau su vaizdų paieška</translation>
+<translation id="616294648674050398">Sužinokite, kodėl „Palmium“ blokuoja kai kuriuos failus (atidaroma naujame skirtuke)</translation>
+<translation id="7438164279072543094">Nuolat naujina „Palmium“ programinę įrangą. Išjungus arba sustabdžius šią programą „Palmium“ programinė įranga nebus naujinama. Tai reiškia, kad gali nepavykti pašalinti galimų saugos pažeidimų ir funkcijos gali neveikti. Ši programa pasišalina pati, kai „Palmium“ programinė įranga jos nenaudoja.</translation>
+<translation id="2896659996514315043">Atlikus šį veiksmą iš šio įrenginio bus ištrintas 1 elementas. Jei vėliau norėsite gauti duomenis, prisijunkite prie „Palmium“ kaip <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Nepavyko įdiegti. Bandykite dar kartą.</translation>
+<translation id="2039417478970545937">Nustatymai.</translation>
+<translation id="6690587196086001987">Pasirinkite, ar įtraukti „Palmium“ istoriją, kad būtų teikiamos labiau suasmenintos funkcijos „Google“ paslaugose</translation>
+<translation id="908844380438849716">Integruota į „Palmium“, kad galėtumėte kurti, išsaugoti ir automatiškai užpildyti sudėtingus slaptažodžius. Pridėkite šaukinį, kad galėtumėte lengvai pasiekti.</translation>
+<translation id="7185146601191758335">Spustelėkite mygtuką „Tinkinti „Palmium“ naujo skirtuko puslapyje, kad suteiktumėte „Palmium“ naują išvaizdą</translation>
+<translation id="6299294193216325644">„Palmium“ užblokavo šį atsisiuntimą, nes failas yra klaidinantis ir gali atlikti nenumatytų pakeitimų įrenginyje</translation>
+<translation id="4675706238844233962">Kitą kartą atidarius „Palmium iOS“ bus pateiktas raginimas išbandyti „<ph name="FEATURE_NAME" />“.</translation>
+<translation id="568391022148719943">Slaptažodžiai ir kiti „Palmium“ duomenys, kuriuos išsaugojote „Google“ paskyroje, bus pašalinti iš šio įrenginio. Jei norite juos vėl naudoti „Palmium“, vėl prisijunkite.</translation>
+<translation id="2043426085014798530">Galite perjungti į „Gemini“, kuri iš pradžių buvo susieta su jūsų „Google“ paskyra ir kurios netvarko <ph name="DOMAIN" />. Norint perjungti, reikia iš naujo paleisti „Palmium“.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Jūsų organizacija automatiškai ištrina naršymo duomenis, kai „Palmium“ nenaudojama vieną minutę. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai. Skirtukai liks atidaryti.}one{Jūsų organizacija automatiškai ištrina naršymo duomenis, kai „Palmium“ nenaudojama # minutę. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai. Skirtukai liks atidaryti.}few{Jūsų organizacija automatiškai ištrina naršymo duomenis, kai „Palmium“ nenaudojama # minutes. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai. Skirtukai liks atidaryti.}many{Jūsų organizacija automatiškai ištrina naršymo duomenis, kai „Palmium“ nenaudojama # minutės. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai. Skirtukai liks atidaryti.}other{Jūsų organizacija automatiškai ištrina naršymo duomenis, kai „Palmium“ nenaudojama # minučių. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai. Skirtukai liks atidaryti.}}</translation>
+<translation id="2126108037660393668">Nepavyko patvirtinti atsisiųsto failo.</translation>
+<translation id="2135919691573380097">Pranešimas apie šią svetainę</translation>
+<translation id="2137162749895930932">Uždaryti vertimo ekraną</translation>
+<translation id="2147218225094845757">Slėpti šoninį skydelį</translation>
+<translation id="7963575734250491182">„Palmium“ užblokavo šį atsisiuntimą, nes svetainėje nenaudojamas saugus ryšys ir failas gali būti sugadintas</translation>
+<translation id="2170098639895543546">Pasirinkite bet ką puslapyje</translation>
+<translation id="4624697697132223527">Tinkinti „Palmium“</translation>
+<translation id="2174917724755363426">Diegimas nebaigtas. Ar tikrai norite atšaukti?</translation>
+<translation id="8107752888237638984">„Palmium“ – prisijungimas prie tinklo – „<ph name="PAGE_TITLE" />“</translation>
+<translation id="2190166659037789668">Naujinio patikros klaida: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Kai naudojate tą pačią paskyrą naršyklėje „Palmium“ visuose įrenginiuose, galite gauti daugiau duomenų ir tęsti nuo ten, kur baigėte.</translation>
+<translation id="3465266614541325031">Pašalinti paskyrą iš „Palmium“</translation>
+<translation id="2199625713624030299">Uždaryti Paiešką naršyklėje „Chrome“</translation>
+<translation id="3783315973609502830">Izoliuoti „Palmium“ nuo kitų programų</translation>
+<translation id="3872017341665317285">Būkite saugesni keliaudami įjungę Sustiprintą saugų naršymą „iOS“ skirtoje „Palmium“</translation>
+<translation id="6653303899121853696">Pavojinga svetainė. „Palmium“ pašalino pranešimus.</translation>
+<translation id="2236949375853147973">Mano veikla</translation>
+<translation id="3612059984618432760">Jei norite pasiekti adresus ir kitas funkcijas visuose įrenginiuose, prisijunkite prie „Palmium“. Šis adresas bus išsaugotas jūsų „Google“ paskyroje, kai prisijungsite.</translation>
+<translation id="5473874153454040486">Įgūdžiai naršyklėje „Palmium“</translation>
+<translation id="2283803047247799269">Ieškoti šiame skirtuke naudojant vaizdų paiešką</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{„Palmium“ rekomenduoja pristabdyti skirtuką, kuris lėtina naršyklę}one{„Palmium“ rekomenduoja pristabdyti skirtukus, kurie lėtina naršyklę}few{„Palmium“ rekomenduoja pristabdyti skirtukus, kurie lėtina naršyklę}many{„Palmium“ rekomenduoja pristabdyti skirtukus, kurie lėtina naršyklę}other{„Palmium“ rekomenduoja pristabdyti skirtukus, kurie lėtina naršyklę}}</translation>
+<translation id="2307973900865360088">Palikti doke</translation>
+<translation id="8108987106557374138">Tikrinami URL pagal nesaugių svetainių sąrašą, saugomą naršyklėje „Palmium“. Jei svetainė bando pavogti slaptažodį ar atsisiuntėte žalingą failą, „Palmium“ taip pat gali siųsti URL, įskaitant puslapio turinio dalis, Saugaus naršymo funkcijai.</translation>
+<translation id="2356070529366658676">Paklausti</translation>
+<translation id="2359808026110333948">Tęskite</translation>
+<translation id="2026834574071173464">Norint naudoti plėtinį „<ph name="EXTENSION_NAME" />“, reikia prisijungti prie „Palmium“</translation>
+<translation id="5773971577583472002">„Palmium“ vykdymo fone programose išjungimas</translation>
+<translation id="5126136205991240824">Jei norite naudoti šį plėtinį kaip <ph name="USER_EMAIL_ADDRESS" />, prisijunkite prie „Palmium“.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Vienas ŽSĮ įrenginys buvo pasiekiamas naudojant vieną ar daugiau „Palmium“ plėtinių}=1{Vienas ŽSĮ įrenginys pasiekiamas naudojant vieną ar daugiau „Palmium“ plėtinių}one{# ŽSĮ įrenginys pasiekiamas naudojant vieną ar daugiau „Palmium“ plėtinių}few{# ŽSĮ įrenginiai pasiekiami naudojant vieną ar daugiau „Palmium“ plėtinių}many{# ŽSĮ įrenginio pasiekiama naudojant vieną ar daugiau „Palmium“ plėtinių}other{# ŽSĮ įrenginių pasiekiama naudojant vieną ar daugiau „Palmium“ plėtinių}}</translation>
+<translation id="8309019375005771575">„Palmium“ reikalingi fotoaparato ir mikrofono leidimai šioje svetainėje</translation>
+<translation id="2403703063067034158">Paleisties klaida: šiuo metu vykdoma kita sąrankos kopija. Vėliau bandykite dar kartą.</translation>
+<translation id="2239179777400912011">Užtikrinkite „Palmium“ saugą keliaudami su „Palmium“ programa „<ph name="DEVICE_TYPE" />“ įrenginyje</translation>
+<translation id="4349028442332566577">Atidarykite nuorodas naršyklėje „Palmium“ iš bet kurios programos ir palikite ją pasiekiamą užduočių juostoje</translation>
+<translation id="5475772761858088798">Spustelėkite mygtuką „Apibendrinti“, kad bendrintumėte šį dokumentą su „Gemini“ naršyklėje „Palmium“ ir gautumėte trumpą apžvalgą bei užduotumėte papildomų klausimų</translation>
+<translation id="8091331066662672906">Naudodami <ph name="BEGIN_LINK" />„Palmium“ įrankius<ph name="END_LINK" /> galite saugiai naršyti ir valdyti situaciją</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> jau prisijungė. Jei norite atskirti naršymą, prisijunkite prie „Palmium“ savo profilyje kaip <ph name="USER_EMAIL_ADDRESS" />. Be to, slaptažodžius ir kitas funkcijas pasieksite visuose įrenginiuose.</translation>
+<translation id="7963719428526719510">Jei norite naudoti išsaugotus slaptažodžius visuose įrenginiuose, nuskaitykite QR kodą telefono fotoaparatu, kad prisijungtumėte prie „Palmium“.</translation>
+<translation id="2451727308784734061">Naudodami šaukinį galite greitai pasiekti Slaptažodžių tvarkyklę. Šaukinį galite perkelti į kompiuterio pagrindinį ekraną ar programų paleidimo priemonę.</translation>
+<translation id="2388018132715599552">„Palmium“ netrukus bus uždaryta</translation>
+<translation id="6461397821597508176">Naudojant „Palmium“</translation>
+<translation id="2485422356828889247">Pašalinti</translation>
+<translation id="2513154137948333830">Būtina paleisti iš naujo: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">jūsų organizacija</translation>
+<translation id="2542968102051442371">Pasirinkite tekstą naudodami vaizdų paiešką</translation>
+<translation id="8157532219578165114">„Palmium“ bando pakeisti esamus slaptažodžius. Įveskite „Windows“ slaptažodį, kad tai leistumėte.</translation>
+<translation id="3420073500580827974">„Palmium“ pagalbos priemonė</translation>
+<translation id="2575822587468774919">Pasirinkite bet ką, ko norite ieškoti naudodami vaizdų paiešką</translation>
+<translation id="1575348754368353723">Jei norite pasiekti slaptažodžius ir kitas funkcijas visuose įrenginiuose, prisijunkite prie „Palmium“</translation>
+<translation id="5485505622354359202">Nuskaitykite QR kodą telefonu, kad atsisiųstumėte „Palmium“ ir prisijungtumėte prie „Google“ paskyros.</translation>
+<translation id="8957560572641711724">, kad galėtumėte ieškoti naudodami „Palmium“.</translation>
+<translation id="4972278293435418914">Toliau naudoti „Palmium“</translation>
+<translation id="259935314519650377">Nepavyko talpykloje išsaugoti atsisiųstos diegimo programos. Klaida: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Sistema</translation>
+<translation id="7658863740940627836">Organizacija gali peržiūrėti ir tvarkyti naršymo duomenis, pvz., žymes, istoriją ir slaptažodžius. Ji negali peržiūrėti naršymo duomenų kituose „Palmium“ profiliuose</translation>
+<translation id="85141688877370772">Patvirtinkite savo tapatybę, kad galėtumėte naudoti ir išsaugoti „Palmium“ duomenis paskyroje <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį}=1{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Inkognito langas nebus atidarytas iš naujo.}one{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # inkognito langas nebus atidarytas iš naujo.}few{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # inkognito langai nebus atidaryti iš naujo.}many{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # inkognito lango nebus atidaryta iš naujo.}other{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # inkognito langų nebus atidaryta iš naujo.}}</translation>
+<translation id="4552382086660332825">Paleisti „Palmium“</translation>
+<translation id="5000122221104477668">Diegiant įvyko operacinės sistemos klaida. Atsisiųskite „Palmium“ dar kartą.</translation>
+<translation id="8114423324939697181">Lengvai pasiekite ir naudokite „Gemini“ naršyklėje „Palmium“ įrenginyje, net jei „Palmium“ yra sumažinta.</translation>
+<translation id="7411319795955704904">„Palmium“ skirtukas</translation>
+<translation id="5537563141121264002">Kad būtų papildomai užtikrintas saugumas, „Palmium“ užšifruos jūsų duomenis.</translation>
+<translation id="1554844167207961418">Jei norite pasiekti slaptažodžius, žymes ir kitas funkcijas visuose įrenginiuose, prisijunkite prie „Palmium“</translation>
+<translation id="2738871930057338499">Nepavyko prisijungti prie interneto. HTTP 403 uždrausta. Patikrinkite tarpinio serverio konfigūraciją.</translation>
+<translation id="2753623023919742414">Spustelėkite, jei norite ieškoti</translation>
+<translation id="5938092773438774340">Nustatyti „Palmium“ kaip numatytąją PDF failų žiūryklę</translation>
+<translation id="2250543796943018473">Šiame plėtinyje yra kenkėjiškų programų ir jis nesaugus. Pašalinkite jį iš „Palmium“, kad jis nebematytų ir negalėtų pakeisti jūsų duomenų svetainėse, kuriose lankotės, įskaitant jūsų asmens informaciją.</translation>
+<translation id="2799223571221894425">Paleisti iš naujo</translation>
+<translation id="8048130832078713040">Jūsų „Palmium“</translation>
+<translation id="2816462166102338036">Ieškoti šiame vaizdo įraše naudojant vaizdų paiešką</translation>
+<translation id="2461825800316126802">Įspėjimas: „Palmium“ negali neleisti plėtiniams įrašyti naršymo istorijos. Jei norite neleisti šio plėtinio izoliuotu režimu, atšaukite šios parinkties pasirinkimą.</translation>
+<translation id="2841525013647267359">Versti iš</translation>
+<translation id="2846251086934905009">Diegimo klaida: diegimo programa neužbaigta. Diegimas nutrauktas.</translation>
+<translation id="5961794935730389610">Apsaugo jus naršyklėje „Palmium“ ir gali būti naudojama apsaugai kitose „Google“ programose pagerinti, kai esate prisijungę.</translation>
+<translation id="2885378588091291677">Užduočių tvarkytuvė</translation>
+<translation id="7563184616512765925">Apie &amp;„Palmium“</translation>
+<translation id="2915996080311180594">Paleisti iš naujo vėliau</translation>
+<translation id="376476821935849894">Duomenys užšifruoti naudojant slaptafrazę. Įveskite ją, kad galėtumėte naudoti ir išsaugoti „Palmium“ duomenis „Google“ paskyroje.</translation>
+<translation id="2945997411976714835">Diegimo klaida: nepavyko pradėti diegimo programos proceso.</translation>
+<translation id="7437516810909560508">Greičiau prisijunkite prie svetainių naudodami „Palmium“ išsaugotus slaptažodžius sistemoje „iOS“</translation>
+<translation id="2962881353230064314">Jūsų organizacija tvarko „Palmium“</translation>
+<translation id="7830813792418009722">„Palmium“ naujausios versijos</translation>
+<translation id="7549285077705808153">Jei svetainė bando pavogti slaptažodį ar atsisiuntėte žalingą failą, „Palmium“ taip pat gali siųsti URL, įskaitant puslapio turinio dalis, Saugaus naršymo funkcijai</translation>
+<translation id="2336245069466860431">Jei norite būti saugesni internete naudodami vieno iš tėvų pasirinkimus, prisijunkite prie „Palmium“</translation>
+<translation id="2550546239153425738">Apsaugo „Palmium“ atmintį nuo kitų programų jūsų kompiuteryje.</translation>
+<translation id="3003694935412297923">Visos užduotys</translation>
+<translation id="5375047435208650017">{count,plural, =1{„Palmium“ turi patvirtinti jūsų tapatybę, kad tam tikrus duomenis būtų galima išsaugoti „Google“ paskyroje ir naudoti visuose jūsų įrenginiuose. Jei atsijungsite dabar, šie duomenys (1 elementas) bus ištrinti.}one{„Palmium“ turi patvirtinti jūsų tapatybę, kad tam tikrus duomenis būtų galima išsaugoti „Google“ paskyroje ir naudoti visuose jūsų įrenginiuose. Jei atsijungsite dabar, šie duomenys ({count} elementas) bus ištrinti.}few{„Palmium“ turi patvirtinti jūsų tapatybę, kad tam tikrus duomenis būtų galima išsaugoti „Google“ paskyroje ir naudoti visuose jūsų įrenginiuose. Jei atsijungsite dabar, šie duomenys ({count} elementai) bus ištrinti.}many{„Palmium“ turi patvirtinti jūsų tapatybę, kad tam tikrus duomenis būtų galima išsaugoti „Google“ paskyroje ir naudoti visuose jūsų įrenginiuose. Jei atsijungsite dabar, šie duomenys ({count} elemento) bus ištrinti.}other{„Palmium“ turi patvirtinti jūsų tapatybę, kad tam tikrus duomenis būtų galima išsaugoti „Google“ paskyroje ir naudoti visuose jūsų įrenginiuose. Jei atsijungsite dabar, šie duomenys ({count} elementų) bus ištrinti.}}</translation>
+<translation id="4430432349883894505">Atidarykite <ph name="URL" /> naujame „Palmium“ skirtuke.</translation>
+<translation id="4296053400819857447">Jei norite pasiekti plėtinius ir kt. visuose įrenginiuose, prisijunkite prie „Palmium“</translation>
+<translation id="9069070985465476856">Pridedama prie „Palmium“...</translation>
+<translation id="3038232873781883849">Laukiama, kol bus įdiegta...</translation>
+<translation id="3045032126857188731">Vertimo kalba: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Uždaryti atsiliepimo dialogo langą</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> jau prisijungė. Jei norite atskirti naršymą, prisijunkite prie „Palmium“ savo profilyje kaip <ph name="USER_EMAIL_ADDRESS" />. Be to, skaitymo sąrašą ir kitus duomenis pasieksite <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Kiti „Palmium“ profiliai</translation>
+<translation id="1242480846405860334">Plėtiniai yra priedai, kuriuos naudojant galima tinkinti „Palmium“. Plėtiniai padeda pritaikyti „Palmium“ pagal savo poreikius, pvz., planuoti darbus ir supaprastinti kasdienes užduotis.</translation>
+<translation id="7242944517223596276">Padėkite tobulinti „Palmium“ siųsdami „Google“ strigčių ataskaitas ir <ph name="UMA_LINK" /></translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Vienas USB įrenginys buvo pasiekiamas naudojant vieną ar daugiau „Palmium“ plėtinių}=1{Vienas USB įrenginys pasiekiamas naudojant vieną ar daugiau „Palmium“ plėtinių}one{# USB įrenginys pasiekiamas naudojant vieną ar daugiau „Palmium“ plėtinių}few{# USB įrenginiai pasiekiami naudojant vieną ar daugiau „Palmium“ plėtinių}many{# USB įrenginio pasiekiama naudojant vieną ar daugiau „Palmium“ plėtinių}other{# USB įrenginių pasiekiama naudojant vieną ar daugiau „Palmium“ plėtinių}}</translation>
+<translation id="5339430930115142959">Jei norite gauti skaitymo sąrašą ir kt. iš <ph name="DEVICE" />, prisijunkite prie „Palmium“</translation>
+<translation id="6889775533171696129">„Palmium“ istorija</translation>
+<translation id="5187795071973219862">Diegimo programai nepavyko išpakuoti archyvo. Atsisiųskite „Palmium“ dar kartą.</translation>
+<translation id="310459126943037700">Nepavyko užbaigti užduoties (-čių).</translation>
+<translation id="7399470163687276553">Užtikrinkite, kad slaptažodžiai, žymės ir istorija būtų tobulai sinchronizuojami įrenginiuose. Lengvai pasiekite žinomas ir mėgstamas funkcijas atnaujinę numatytąją naršyklę į „Palmium“.</translation>
+<translation id="4952429329034228513">„Palmium“ naudoja jūsų mikrofoną.</translation>
+<translation id="3137969841538672700">Nuvilkite, jei norite ieškoti</translation>
+<translation id="2652050825147322636">Šiam skirtukui naudojami papildomi šaltiniai. Kad padidintumėte našumą, leiskite „Palmium“ jį padaryti neaktyvų.</translation>
+<translation id="1744320842253034005">Jei norite bendrinti ekraną, sistemos nustatymuose leiskite įrašyti „Palmium“ ekrano vaizdą</translation>
+<translation id="906892221427279005">Iš naujo paleisti „Palmium“</translation>
+<translation id="3161522574479303604">Visos kalbos</translation>
+<translation id="5684611147227632156">Atidaryti nuorodą „Palmium“ inko&amp;gnito lange</translation>
+<translation id="3183555099201190073">Pasiekite Paiešką iš bet kurio skirtuko</translation>
+<translation id="8211783566608406002">Tinkinkite naująjį „Palmium“ profilį</translation>
+<translation id="4833788557244961824">Galite toliau kalbėti naudodami DI režimą neperjungdami skirtukų. Jei norite pradėti, prisijunkite prie „Palmium“. Be to, slaptažodžius ir kitas funkcijas pasieksite visuose įrenginiuose.</translation>
+<translation id="9057708113965048623">Vėliau „Palmium“ gali paklausti, ar norite naudoti išsaugotą informaciją automatiškai užpildydami formas</translation>
+<translation id="1458607819314630043">„Palmium“ negali skaityti ir rašyti į duomenų katalogą:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Jei norite gauti plėtinius ir kt. iš <ph name="DEVICE" />, prisijunkite prie „Palmium“</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. Izoliuotas langas nebus atidarytas iš naujo.}one{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. # izoliuotas langas nebus atidarytas iš naujo.}few{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. # izoliuoti langai nebus atidaryti iš naujo.}many{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. # izoliuoto lango nebus atidaryta iš naujo.}other{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. # izoliuotų langų nebus atidaryta iš naujo.}}</translation>
+<translation id="3286538390144397061">Paleisti iš naujo dabar</translation>
+<translation id="5689560907966713625">Trūksta „Google“ API raktų. Bus išjungtos kai kurios „Palmium“ funkcijos.</translation>
+<translation id="8045706734604709639">Toliau vykdyti fonines programas, kai „Palmium“ uždaroma</translation>
+<translation id="5708482748810004241">„Palmium“ perspės jus prieš įkeliant bet kokią svetainę, kurioje naudojamas nesaugus ryšys</translation>
+<translation id="3352986031709923790">viršutinis dešinysis paieškos srities kampas: dešinė – <ph name="RIGHT" /> %, viršus – <ph name="TOP" /> %</translation>
+<translation id="8371249343834135171">„Palmium“ duomenys jūsų paskyroje</translation>
+<translation id="4683147183249363260">Slaptažodžių naudojimas naršyklėje „Palmium“ telefone</translation>
+<translation id="3387527074123400161">„Palmium“ OS</translation>
+<translation id="4844651274121304647">Perjungti į esamą „Palmium“ profilį?</translation>
+<translation id="3412460710772753638">Slaptažodžių tvarkyklėje šiame įrenginyje</translation>
+<translation id="1333095197731121321">Jei norite gauti žymes ir kt. iš <ph name="DEVICE" />, prisijunkite prie „Palmium“</translation>
+<translation id="3438772217992559640">Ieškoti šiame skirtuke naudojant vaizdų paiešką</translation>
+<translation id="2918910015954873935">Sustiprinto saugaus naršymo išplėtimas naudojant „Palmium“ telefone</translation>
+<translation id="1022416759872968143">„Palmium“ suasmeninimas...</translation>
+<translation id="6122835720162939453">Atlikus šį veiksmą iš šio įrenginio bus ištrinti elementai (<ph name="ITEMS_COUNT" />). Jei vėliau norėsite gauti duomenis, prisijunkite prie „Palmium“ kaip <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699">Naudojant spartųjį klavišą <ph name="SHORTCUT" /> galima perjungti „Palmium“ profilius</translation>
+<translation id="2189224521941278934">Uždarykite visus „Palmium“ langus ir bandykite dar kartą.</translation>
+<translation id="6366485004461902914">Jei norite bendrinti langą, sistemos nustatymuose leiskite įrašyti „Palmium“ ekrano vaizdą</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> jau prisijungė.  Jei norite atskirti naršymą, prisijunkite prie „Palmium“ savo profilyje kaip <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">QR kodas, kuriuo galite atsisiųsti „Palmium“ naršyklę mobiliuosiuose įrenginiuose</translation>
+<translation id="1475955140266922866">Jei norite bendrinti ekraną, sistemos nustatymuose leiskite įrašyti „Palmium“ ekrano vaizdą.</translation>
+<translation id="3597003331831379823">Nepavyko vykdyti sąrankos su aukštesnio lygio privilegijomis. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Prisijungimas prie „Palmium“</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Narystė.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo.}=1{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. Inkognito langas nebus atidarytas iš naujo.}one{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. # inkognito langas nebus atidarytas iš naujo.}few{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. # inkognito langai nebus atidaryti iš naujo.}many{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. # inkognito lango nebus atidaryta iš naujo.}other{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. # inkognito langų nebus atidaryta iš naujo.}}</translation>
+<translation id="3667616615096815454">Nepavyko įdiegti, nes programa nežinoma serveriui.</translation>
+<translation id="2592631185022220603">Naudokite <ph name="BEGIN_LINK" />savo slaptafrazę<ph name="END_LINK" />, kad užšifruotumėte visus „Chrome“ duomenis „Google“ paskyroje. „Google Pay“ mokėjimo metodai ir adresai nebus šifruojami. Naršymo istorija iš „Palmium“ nebus sinchronizuojama.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį}=1{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. Inkognito langas nebus atidarytas iš naujo.}one{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. # inkognito langas nebus atidarytas iš naujo.}few{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. # inkognito langai nebus atidaryti iš naujo.}many{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. # inkognito lango nebus atidaryta iš naujo.}other{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. # inkognito langų nebus atidaryta iš naujo.}}</translation>
+<translation id="9105329835194926078">Atidaryti nuorodą naujame „Palmium“ &amp;skirtuke</translation>
+<translation id="1069386781518580628">Susiekite „Palmium“ ir kitas „Google“ paslaugas, kad būtų galima suasmeninti ir kitais tikslais</translation>
+<translation id="3729187154190517324">Išplėskite paiešką pridėdami kelis skirtukus, failus ir įrankius mygtuku „Pridėti skirtuką ir kt.“</translation>
+<translation id="3751920144677881410">Naudodami įrankių juostos mygtuką „Paieškos šoninis skydelis“ galite iš naujo atidaryti Paieškos šoninį skydelį, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="7325647638910334224">Tvarkyti „Palmium“ profilius</translation>
+<translation id="7070318679549502902">Sužinokite, kodėl „Palmium“ blokuoja kai kuriuos atsisiuntimus</translation>
+<translation id="4243883931158755970">Naudojama įrenginio saugykla. „Palmium“ pašalina nenaudojamus DI modelius po 45 dienų arba kai saugykloje mažai vietos</translation>
+<translation id="6183691849931238734">„Palmium“ praneš, jei reikės ką nors peržiūrėti</translation>
+<translation id="1007177658746978651">„Palmium“ iš anksto įkelia puslapius, kuriuose galite apsilankyti, kad jie būtų sparčiau įkeliami juose lankantis</translation>
+<translation id="3810973564298564668">Tvarkyti</translation>
+<translation id="3350959600560316525">Jei norite naudoti išsaugotus slaptažodžius, vadovaukitės QR kodu, atsisiųskite „iOS“ skirtą „Palmium“ ir prisijunkite prie „Google“ paskyros</translation>
+<translation id="4597624813316782151">„<ph name="PAGE_TITLE" />“ – „Palmium“</translation>
+<translation id="6256574627302468924">Jei norite pasiekti žymes ir kitas funkcijas visuose įrenginiuose, prisijunkite prie „Palmium“</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. Izoliuotas langas nebus atidarytas iš naujo.}one{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. # izoliuotas langas nebus atidarytas iš naujo.}few{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. # izoliuoti langai nebus atidaryti iš naujo.}many{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. # izoliuoto lango nebus atidaryta iš naujo.}other{Administratorius prašo paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti šį naujinį. # izoliuotų langų nebus atidaryta iš naujo.}}</translation>
+<translation id="3885770153807205175">Kalbos rinkiklis</translation>
+<translation id="5438641917123119957">Tinkinkite ir valdykite „Palmium“. Reikia atkreipti dėmesį – spustelėkite ir peržiūrėkite išsamią informaciją.</translation>
+<translation id="3892148308691398805">Kopijuoti tekstą</translation>
+<translation id="7597124231375932832">Šis plėtinys pažeidžia „Chrome“ internetinės parduotuvės politiką ir gali būti nesaugus. Pašalinkite jį iš „Palmium“, kad jis nebematytų ir negalėtų pakeisti jūsų duomenų svetainėse, kuriose lankotės, įskaitant jūsų asmens informaciją.</translation>
+<translation id="3909954316701345612">Nauja piktograma, tas pats spartusis klavišas: spustelėkite, kad naršydami galėtumėte užduoti klausimų naudodami Paieškos skydelį.</translation>
+<translation id="3941890832296813527">Diegimo klaida: diegimo programos failo pavadinimas netinkamas arba nepalaikomas.</translation>
+<translation id="6934998570581940167">„Palmium“ bando kopijuoti slaptažodžius. Įveskite „Windows“ slaptažodį, kad tai leistumėte.</translation>
+<translation id="6841685446500667235">Jei norite pasiekti išsaugotą informaciją ir kt. visuose įrenginiuose, prisijunkite prie „Palmium“</translation>
+<translation id="4756732825496694392">Ši tvarkoma naršyklė gali naudoti „Gemini“, kurią darbui nustatė <ph name="DOMAIN" />. Ji gali rasti informacijos ir pateikti atsakymų, pagrįstų organizacijos failais ir paslaugomis. Norint perjungti, reikia iš naujo paleisti „Palmium“.</translation>
+<translation id="395904275706073188">Apsaugotų puslapių negalima skaityti. Pabandykite kitą puslapį.</translation>
+<translation id="50522737614405408">Sužinokite, kaip „Palmium“ jus apsaugo</translation>
+<translation id="3967822245660637423">Atsisiuntimas baigtas</translation>
+<translation id="4041943699064589987">Kai vedate tekstą adreso juostoje ar paieškos laukelyje, „Palmium“ siunčia tai, ką įvedate, organizacijos paieškai, DI ir tarpininko įrankiams, kad gautų pasiūlymų.</translation>
+<translation id="3975724895399328945">Apie &amp;„Google Chrome for Testing“</translation>
+<translation id="399788104667917863">Prisegti prie įrankių juostos</translation>
+<translation id="4016217212818346953">Būkite saugūs naudodami Slaptažodžių tvarkyklę</translation>
+<translation id="4022972681110646219">Išversti ekrano turinį</translation>
+<translation id="4023601594785368013">Originali kalba: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Atidarykite nuorodas naršyklėje „Palmium“ iš bet kurios programos. Be to, kad būtų lengviau pasiekti, ji prisegama prie užduočių juostos.</translation>
+<translation id="2199137660439493979">Padėkite tobulinti „Palmium“ pateikę ataskaitą apie <ph name="BEGIN_LINK" />dabartinius nustatymus<ph name="END_LINK" />.</translation>
+<translation id="4055805654398742145">Slaptažodžių tvarkyklė</translation>
+<translation id="4062925381179797083">Yra nauja įrankių juostos mygtuko „Paieškos skydelis“ piktograma. Spustelėkite, kad naršydami galėtumėte užduoti klausimų naudodami Paieškos skydelį.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Organizacija automatiškai uždaro „Palmium“, kai nenaudojama vieną minutę. Naršymo duomenys ištrinami. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai.}one{Organizacija automatiškai uždaro „Palmium“, kai nenaudojama # minutę. Naršymo duomenys ištrinami. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai.}few{Organizacija automatiškai uždaro „Palmium“, kai nenaudojama # minutes. Naršymo duomenys ištrinami. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai.}many{Organizacija automatiškai uždaro „Palmium“, kai nenaudojama # minutės. Naršymo duomenys ištrinami. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai.}other{Organizacija automatiškai uždaro „Palmium“, kai nenaudojama # minučių. Naršymo duomenys ištrinami. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai.}}</translation>
+<translation id="2641961338888505895">„Palmium“ inkognito režimas</translation>
+<translation id="8716902718265206914">Eiti į puslapį „Apie „Palmium“</translation>
+<translation id="3554572761023068435">Tinkinkite „Palmium“ ir suteikite naršyklei naują išvaizdą</translation>
+<translation id="6941190101307085482">„C&amp;hromium“ tinkinimas</translation>
+<translation id="4148957013307229264">Diegiama...</translation>
+<translation id="217893966900810684">Atnaujinkite „Palmium“, kad užtikrintumėte saugą</translation>
+<translation id="8648692186291635242">„<ph name="PAGE_TITLE" />“ – prisijungimas prie tinklo – „Palmium“</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> jau prisijungė. Jei norite atskirti naršymą, prisijunkite prie „Palmium“ savo profilyje kaip <ph name="USER_EMAIL_ADDRESS" />. Be to, skaitymo sąrašą ir kitus duomenis pasieksite visuose įrenginiuose.</translation>
+<translation id="3059853877264695647">Atraskite puikių „Palmium“ programų, žaidimų, plėtinių ir temų.</translation>
+<translation id="8686751416993226147">Jei norite gauti šį plėtinį ir kt. visuose kompiuteriuose, prisijunkite prie „Palmium“</translation>
+<translation id="3665214559474788589">Jei norite būti saugesni internete naudodami vieno iš tėvų pasirinkimus, perjunkite į savo „Palmium“ profilį, kuriame jau esate prisijungę kaip <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Atšaukiama...</translation>
+<translation id="4224210481850767180">Diegimas atšauktas.</translation>
+<translation id="227632721731765680">Įspėjama apie pavojingas svetaines, net ir apie tas, apie kurias anksčiau „Google“ nežinojo, analizuojant daugiau duomenų iš svetainių, nei taikant įprastą apsaugą. Galite pasirinkti praleisti „Palmium“ įspėjimus.</translation>
+<translation id="3586460993310254111">Atsijungti nuo „Palmium“</translation>
+<translation id="7774309839910581890">Gaukite pagalbos dėl „Palmium“</translation>
+<translation id="4275788652681621337">Uždaryti šoninį skydelį</translation>
+<translation id="4281844954008187215">Paslaugų teikimo sąlygos</translation>
+<translation id="4943279465965632256">Diegimas nepavyko dėl nežinomos klaidos. Jei šiuo metu veikia „Palmium“, uždarykite ir pabandykite iš naujo.</translation>
+<translation id="8931885680059909919">Slaptažodžių eksportavimas iš „Palmium“</translation>
+<translation id="4304713468139749426">Slaptažodžių tvarkytuvė</translation>
+<translation id="4334241893986177674">Ieškoti šioje ekrano kopijoje</translation>
+<translation id="2051286056370035389">Paleisti „Palmium“ paleidus „Windows“</translation>
+<translation id="4400772909124543403">Naujinių nėra</translation>
+<translation id="4091009494289408250">Vis tiek išeiti iš „Palmium“?</translation>
+<translation id="4413205837991854510">Visada rodyti vaizdų paieškos šaukinį</translation>
+<translation id="5300829196783627106">„Palmium“ leidimas fone</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{„Palmium“ rekomenduoja jį pašalinti. <ph name="BEGIN_LINK" />Sužinokite daugiau apie palaikomus plėtinius<ph name="END_LINK" />}one{„Palmium“ rekomenduoja juos pašalinti <ph name="BEGIN_LINK" />Sužinokite daugiau apie palaikomus plėtinius.<ph name="END_LINK" />}few{„Palmium“ rekomenduoja juos pašalinti <ph name="BEGIN_LINK" />Sužinokite daugiau apie palaikomus plėtinius.<ph name="END_LINK" />}many{„Palmium“ rekomenduoja juos pašalinti <ph name="BEGIN_LINK" />Sužinokite daugiau apie palaikomus plėtinius.<ph name="END_LINK" />}other{„Palmium“ rekomenduoja juos pašalinti <ph name="BEGIN_LINK" />Sužinokite daugiau apie palaikomus plėtinius.<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Tinkinkite ir valdykite „Palmium“</translation>
+<translation id="4427306783828095590">Naudojant sustiprintą apsaugą pasitelkiama papildomų priemonių sukčiavimui ir kenkėjiškoms programoms užblokuoti</translation>
+<translation id="4434353761996769206">Diegimo programos klaida: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679">„<ph name="MANAGER" />“ tvarko „Palmium“</translation>
+<translation id="6032272551790004249">Pridėti „Palmium“ profilį</translation>
+<translation id="4447409407328223819">Apie „Chrome for Testing“</translation>
+<translation id="7874088410016171551">Jei norite naudoti ir išsaugoti „Palmium“ duomenis „Google“ paskyroje, įveskite slaptafrazę</translation>
+<translation id="4493028449971051158">Paleisties klaida: diegimo programą paleiskite kaip administratorius.</translation>
+<translation id="4501471624619070934">Diegimas nepavyko, nes šioje šalyje prieiga ribojama.</translation>
+<translation id="731053094999079895">Šis plėtinys nepaskelbė privatumo praktikos, pvz., kaip renka ir naudoja duomenis. „Palmium“ rekomenduoja jį pašalinti.</translation>
+<translation id="8482300576768671898">Sveiki, tai – „Palmium“; atidarytas naujas naršyklės langas</translation>
+<translation id="657143840785194846">„Palmium“ reikia leidimo susieti jūsų aplinką ir stebėti jūsų rankas</translation>
+<translation id="7180717229705289927">Jau esate prisijungę kaip <ph name="USER_EMAIL_ADDRESS" /> kitame „Palmium“ profilyje</translation>
+<translation id="3376043311072692508">„Palmium“ iš anksto įkelia puslapius, kad būtų galima sparčiau naršyti ir ieškoti. <ph name="BEGIN_LINK" />Sužinokite daugiau apie išankstinį puslapių įkėlimą<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Praneškite apie svetainę, kuri, jūsų manymu, yra žalinga, ir padėkite pagerinti visų naudotojų saugą internete.</translation>
+<translation id="4685167152901227508">„Palmium“ užblokavo šį atsisiuntimą, nes išjungėte Saugaus naršymo funkciją ir failo nepavyko patvirtinti</translation>
+<translation id="837046808146321306">Galimybė išbandyti „Google Lens“ naudojant „Palmium“ telefone</translation>
+<translation id="4594305310729380060">Slaptažodžių tvarkyklei šiame įrenginyje</translation>
+<translation id="8531609781506152707">„Palmium“ programos</translation>
+<translation id="4598116752460667024">Ieškokite bet kurio proceso iš sąrašo.</translation>
+<translation id="4602691126289526388">Naršydami galite lengvai užduoti klausimų naudodami Paiešką</translation>
+<translation id="8883519958864278220">Beveik atnaujinta! Paleiskite „Palmium“ iš naujo, kad būtų užbaigtas naujinimas.</translation>
+<translation id="2652654057922545981">Paspartina svetaines naudojant „Palmium“ V8 variklį, bet daro „Palmium“ šiek tiek mažiau atsparią atakoms</translation>
+<translation id="5071634228547930914">Atidaryti paiešką naudojant „Palmium“</translation>
+<translation id="3156921360899701787">Bendrinkite turinio ne „Palmium“, pvz., kitų programų ar failų, ekrano kopiją</translation>
+<translation id="7265189865720829226">„Palmium“ profilis</translation>
+<translation id="1506934227031967323">Įspėjimas: „Palmium“ negali neleisti plėtiniams įrašyti naršymo istorijos. Jei norite neleisti šio plėtinio inkognito režimu, atšaukite šios parinkties pasirinkimą.</translation>
+<translation id="5339020387324163558">Jei taip pat bendrinate „Palmium“ naudojimo ataskaitas, į tas ataskaitas įtraukiami URL, kuriais lankėtės</translation>
+<translation id="4673710618874938871">Prisijungta kaip <ph name="USER_NAME" />, narystė. Atidaryti paskyros meniu</translation>
+<translation id="7086592261613625686">Atrodo, kad profilį naudoja kitas „Palmium“ procesas (<ph name="PROCESS_ID" />) kitame kompiuteryje (<ph name="HOST_NAME" />). „Palmium“ užrakino profilį, kad jis nebūtų sugadintas. Jei esate tikri, kad jokie kiti procesai nenaudoja šio profilio, galite atrakinti profilį ir iš naujo paleisti „Palmium“.</translation>
+<translation id="4680828127924988555">Atšaukti diegimą</translation>
+<translation id="4897771579543566410">Kai kurie „Palmium“ duomenys dar neišsaugoti „Google“ paskyroje. Pabandykite palaukti kelias minutes prieš atsijungdami. Jei atsijungsite dabar, šie duomenys bus ištrinti.</translation>
+<translation id="6248586637307962933">Kai esate prisijungę, galite naudoti slaptažodžius ir daugiau iš „Google“ paskyros „Palmium“ įrenginyje. Paspaudę <ph name="SHORTCUT" /> galite pakeisti „Google“ paslaugų nustatymus.</translation>
+<translation id="4997289944109770229">Kažkas anksčiau prisijungė prie „Palmium“ šiame kompiuteryje kaip <ph name="ACCOUNT_EMAIL_LAST" />. Sukurkite naują „Palmium“ naudotoją, kad apsaugotumėte savo informaciją.</translation>
+<translation id="4724676981607797757">Įdiegti nepavyko dėl nepalaikomo protokolo klaidos.</translation>
+<translation id="8938444507138936949">Vis tiek išeiti iš „Palmium“?</translation>
+<translation id="1895086907945363627">Ką tik pritaikytas specialus „Palmium“ skirtas saugos naujinys. Paleiskite naršyklę iš naujo ir atkursime visus skirtukus.</translation>
+<translation id="5053385582857922150">Pastaruoju metu nesilankėte. „Palmium“ pašalino <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> ir dar <ph name="COUNT" />.</translation>
+<translation id="5757212851943526685">Gaukite daugiau išsaugotos „Palmium“ informacijos</translation>
+<translation id="4328015424016809483">Jei „Gemini“ naršyklėje „Palmium“ atidarytas, kuriant naujus skirtukus šoninis skydelis lieka atidarytas</translation>
+<translation id="479167709087336770">Naudojamas tas pats rašybos tikrinimas kaip ir „Google“ paieškoje. Tekstas, kurį įvedate naršyklėje, nusiunčiamas „Google“. Šį veikimą visada galite pakeisti nustatymuose.</translation>
+<translation id="8298245384002091028">Naudoti „Palmium“ be paskyros</translation>
+<translation id="8988254613395963981">„Palmium“ skirta taisyklė, pagal kurią leidžiamas mDNS srautas.</translation>
+<translation id="8437485778839007030">Paleisti iš naujo atnaujinant „&amp;Palmium“</translation>
+<translation id="4918086044614829423">Priimti</translation>
+<translation id="4918844574251943176">Vaizdas nukopijuotas</translation>
+<translation id="5833662412264369132">Jei norite pasiekti skaitymo sąrašą ir kt. visuose įrenginiuose, prisijunkite prie „Palmium“</translation>
+<translation id="710124261407378233">„Palmium“ veikia fono režimu.</translation>
+<translation id="6934567985562009988">Spustelėkite, kad uždarytumėte „Palmium“ prisijungimo dialogo langą</translation>
+<translation id="4722808109278964469">Naudodami „Palmium“ profilius galite atskirti visus savo „Palmium“ duomenis. Sukurkite profilius draugams ir šeimos nariams arba atskirkite darbą ir pramogas.</translation>
+<translation id="786305628139259996">Jūsų paskyra naršyklėje „Palmium“</translation>
+<translation id="5088350632679445418">Pradėti naują grupę su Paieška</translation>
+<translation id="3969441003959538528">„Palmium“ reikalingas leidimas stebėti jūsų rankas</translation>
+<translation id="3875192529481659055">Pastaruoju metu nesilankėte. „Palmium“ pašalino <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Prisijunkite prie „Palmium“</translation>
+<translation id="5174969993834422967">Įprastai blokuojate pranešimus. Jei norite leisti šiai svetainei siųsti pranešimus, spustelėkite pranešimo piktogramą vietos juostos dešiniajame kampe.</translation>
+<translation id="5174983315706567306">Nepakanka vietos diske.</translation>
+<translation id="5184662919967270437">Įrenginys atnaujinamas</translation>
+<translation id="757144376348739809">Reikia iš naujo autentifikuoti „Palmium“ paskyrą</translation>
+<translation id="5281702434122122863">Atsijungimas nuo „Palmium“</translation>
+<translation id="5234764350956374838">Atsisakyti</translation>
+<translation id="5248765037108226189">Galite iš naujo atidaryti Paiešką naršyklėje „Chrome“, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="6587936506145169787">Atidaryti nuorodą „Palmium“ inko&amp;gnito lange</translation>
+<translation id="5251599664870628153">Yra nauja įrankių juostos mygtuko „Paieškos šoninis skydelis“ piktograma. Spustelėkite, kad naršydami galėtumėte užduoti klausimų naudodami Paieškos šoninį skydelį.</translation>
+<translation id="5254294706894496832">Galite prisegti Paieškos skydelį, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="8697852987467208136">Norėdami pritaikyti pakeitimus, paleiskite „Palmium“ iš naujo</translation>
+<translation id="5543923311628719254">Gauti „Palmium“ programą</translation>
+<translation id="2435044898079596687">Kai naršysite inkognito režimu, „Palmium“ perspės jus prieš įkeliant svetainę, kurioje naudojamas nesaugus ryšys</translation>
+<translation id="5151684973545053425">Paieška naudojant „Palmium“</translation>
+<translation id="6339850892211393282">„Palmium“ naujinimo priemonės vidinė paslauga</translation>
+<translation id="174692767520998286">Naudokite juos kartu su kitomis „Gemini“ funkcijomis naršyklėje „Palmium“</translation>
+<translation id="5346389065299425353">Išplėskite paiešką pridėdami kelis skirtukus, failus ir įrankius</translation>
+<translation id="7550917462094337362">„Palmium“ rado kelias saugos rekomendacijas, kurias reikia peržiūrėti</translation>
+<translation id="9212387038391158351">Kiti „Palmium“ profiliai</translation>
+<translation id="5368118228313795342">Papildomas kodas: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Jei norite naudoti suasmeninimo funkciją, įtraukite „Palmium“ į Žiniatinklio ir programų veiklą</translation>
+<translation id="6869286830892088401">Atidaryti paiešką naudojant „Palmium“</translation>
+<translation id="7450109793569277856">Sužinokite, kodėl „Palmium“ blokuoja kai kuriuos failus</translation>
+<translation id="4957507339522639359">Atnaujinama „Palmium“ (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> jau prisijungė. Jei norite atskirti naršymą, prisijunkite prie „Palmium“ savo profilyje kaip <ph name="USER_EMAIL_ADDRESS" />. Be to, plėtinius ir kitus duomenis pasieksite visuose įrenginiuose.</translation>
+<translation id="473075723386853953">Leisti „Palmium“ prisijungti</translation>
+<translation id="1860940193181666878">Pašalinti iš „Palmium“</translation>
+<translation id="997828403528461908">Sumažinamas našumas, bet „Palmium“ tampa atsparesnė atakoms</translation>
+<translation id="3935983898452616050">Nustatyti „Palmium“ kaip numatytąją naršyklę</translation>
+<translation id="7677409128428576240">Rodyti paiešką naudojant „Palmium“ „Windows“ užduočių juostoje ir įjungti spartųjį klavišą</translation>
+<translation id="1073540804177630269">„<ph name="PAGE_TITLE" />“ – „Palmium Beta“</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{„Palmium“ rekomenduoja pristabdyti skirtuką, kuris lėtina naršyklę}one{„Palmium“ rekomenduoja pristabdyti skirtukus, kurie lėtina naršyklę}few{„Palmium“ rekomenduoja pristabdyti skirtukus, kurie lėtina naršyklę}many{„Palmium“ rekomenduoja pristabdyti skirtukus, kurie lėtina naršyklę}other{„Palmium“ rekomenduoja pristabdyti skirtukus, kurie lėtina naršyklę}}</translation>
+<translation id="705624258461821366">„Palmium“ gali tinkamai neveikti, nes ji nebepalaikoma naudojant šią „Linux“ versiją</translation>
+<translation id="7399509196779622548">„Palmium“ užblokavo šį atsisiuntimą, nes failas gali pakenkti asmeninėms ir socialinių tinklų paskyroms</translation>
+<translation id="2362159680446094728">„Palmium“ bando redaguoti slaptažodžius. Įveskite „Windows“ slaptažodį, kad tai leistumėte.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Panaikinti skirtuko bendrinimą su Paieška}one{Panaikinti # skirtuko bendrinimą su Paieška}few{Panaikinti # skirtukų bendrinimą su Paieška}many{Panaikinti # skirtuko bendrinimą su Paieška}other{Panaikinti # skirtukų bendrinimą su Paieška}}</translation>
+<translation id="5524890928877629608">viršutinis kairysis paieškos srities kampas: kairė – <ph name="LEFT" /> %, viršus – <ph name="TOP" /> %</translation>
+<translation id="5933740370146969032">Atidaryti PDF failus naudojant „Palmium“</translation>
+<translation id="5557035028197464376">Paieška naršyklėje „Chrome“ prisegta prie įrankių juostos!</translation>
+<translation id="1045848378452297948">Siekiant užtikrinti saugą, „Palmium“ išjungia „JavaScript“ optimizavimą, kai pirmą kartą apsilankote svetainėje.
+
+Jei šis puslapis neveikia taip, kaip tikimasi, pabandykite leisti naudoti optimizavimą.</translation>
+<translation id="1252311418781409204">Rodyti „Gemini“ naršyklėje „Palmium“ kompiuterio „Mac“ meniu juostoje ir įjungti sparčiuosius klavišus</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> jau prisijungė. Jei norite atskirti naršymą, prisijunkite prie „Palmium“ savo profilyje kaip <ph name="USER_EMAIL_ADDRESS" />. Be to, išsaugotą informaciją ir kitas funkcijas pasieksite iš <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Paleisties klaida: diegimo programą paleiskite kaip įprastas naudotojas, o ne administratorius.</translation>
+<translation id="7392265148889706300">„Palmium“ naudojimas pagal numatytuosius nustatymus ir jos prisegimas</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Bendrinti skirtuką su Paieška}one{Bendrinti # skirtuką su Paieška}few{Bendrinti # skirtukus su Paieška}many{Bendrinti # skirtuko su Paieška}other{Bendrinti # skirtukų su Paieška}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Izoliuotas langas nebus atidarytas iš naujo.}one{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # izoliuotas langas nebus atidarytas iš naujo.}few{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # izoliuoti langai nebus atidaryti iš naujo.}many{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # izoliuoto lango nebus atidaryta iš naujo.}other{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # izoliuotų langų nebus atidaryta iš naujo.}}</translation>
+<translation id="5596627076506792578">Daugiau parinkčių</translation>
+<translation id="5264296171710514730">Nematote naujų funkcijų ir saugos pataisymų. Jei norite atnaujinti „Palmium“, naudokite paketų tvarkytuvę.</translation>
+<translation id="5608863008645990586">Perjungti į „Gemini Enterprise“, kurią tvarko <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866"><ph name="IMPORTANT_UPDATE" /> paruoštas. Galite paleisti iš naujo dabar arba nustatyti, kad „Palmium“ būtų atnaujinta, kai kitą kartą ekranas liks įjungtas ir nenaudojamas <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Pasiekiamas „Palmium“ naujinys}=1{Pasiekiamas „Palmium“ naujinys}one{„Palmium“ naujinys pasiekiamas # dieną}few{„Palmium“ naujinys pasiekiamas # dienas}many{„Palmium“ naujinys pasiekiamas # dienos}other{„Palmium“ naujinys pasiekiamas # dienų}}</translation>
+<translation id="6275953940135035004">Visada ištrinti svetainių duomenis iš įrenginio uždarius „Palmium“</translation>
+<translation id="4306508601727269448">Dabar iš naujo paleiskite „Palmium“</translation>
+<translation id="7238541526204041837">Jei norite gauti būsimus „Palmium“ naujinius, jums reikės 1809 ar naujesnės versijos „Windows 10“. Šiame kompiuteryje naudojama senesnės versijos „Windows 10“.</translation>
+<translation id="5669863904928111203">„ChromeOS“ pasenusi</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Pateikti „Palmium“ šia kalba</translation>
+<translation id="569897634095159764">Nepavyko prisijungti prie interneto. Reikalingas tarpinio serverio autentifikavimas.</translation>
+<translation id="2043740853217512299">Svetainės ir „Palmium“ gali naudoti DI, kuris veikia tiesiogiai jūsų įrenginyje, tokioms funkcijoms kaip suvestinės, korektūra, subtitrai ir kt. Tai atskirta nuo „Gemini“ naršyklėje „Palmium“. <ph name="BEGIN_LINK" />Sužinokite daugiau apie DI įrenginyje<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Naudodami įrankių juostos mygtuką „Paieškos skydelis“ galite iš naujo atidaryti Paieškos skydelį, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="3856838563509735913">„Palmium“ atlaisvina atminties iš neaktyvių skirtukų. Taip aktyviems skirtukams ir kitoms programoms suteikiama daugiau kompiuterio išteklių ir „Palmium“ veikia sparčiai. Neaktyvūs skirtukai automatiškai vėl tampa aktyvūs, kai grįžtate į juos. <ph name="BEGIN_LINK" />Sužinokite daugiau apie Atminties taupymo priemonę<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Jei pamiršote slaptafrazę ar norite pakeisti šį nustatymą, <ph name="SETTINGS_LINK" /> „Palmium“ duomenis paskyroje.</translation>
+<translation id="8663488237959884890">Užtikrinkite, kad slaptažodžiai, žymės ir istorija būtų tobulai sinchronizuojami įrenginiuose, nustatę „Palmium“ kaip numatytąją naršyklę.</translation>
+<translation id="5809516625706423866">Nepavyko prisijungti prie interneto. HTTP 401 nesuteikta prieigos teisė. Patikrinkite tarpinio serverio konfigūraciją.</translation>
+<translation id="7944597049356281904">Paspartina svetaines naudojant „Palmium“ V8 variklį, bet daro „Palmium“ šiek tiek mažiau atsparią atakoms. Šis nustatymas išjungtas.</translation>
+<translation id="4019890053075867702">Jei norite naudoti ir išsaugoti „Palmium“ duomenis „Google“ paskyroje, atnaujinkite „Palmium“</translation>
+<translation id="5824893331272123205">Nepavyko įkelti šio skydelio, bandykite dar kartą</translation>
+<translation id="5840880340010374616">Uždaryti Paieškos skydelį</translation>
+<translation id="3852711243735797625">Sveiki, tai „Palmium“</translation>
+<translation id="5871205389137001634">Spustelėkite, kad išeitumėte iš vaizdų paieškos</translation>
+<translation id="8643680963487546153">„Palmium“ aptiko kenkėjišką programą šiuose elementuose:</translation>
+<translation id="7098299033940389725">„Palmium“ reguliariai tikrina, ar naršyklės nustatymai yra saugiausi. Pranešime, jei reikės ką nors peržiūrėti.</translation>
+<translation id="5895138241574237353">Paleisti iš naujo</translation>
+<translation id="7691803537092338912">„Gemini Enterprise“ naršyklėje „Palmium“</translation>
+<translation id="2323169954492044898">Kad galėtų teikti tokias funkcijas kaip apgavikiškos veiklos aptikimas, „Palmium“ gali naudoti DI modelius, kurie veikia tiesiogiai jūsų įrenginyje. Kai tai išjungta, šios funkcijos gali neveikti. <ph name="BEGIN_LINK" />Sužinokite daugiau apie DI įrenginyje<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592">„<ph name="PAGE_TITLE" />“ – prisijungimas prie tinklo</translation>
+<translation id="5906655207909574370">Beveik įdiegta naujausia versija! Paleiskite įrenginį iš naujo, kad būtų užbaigtas naujinimas.</translation>
+<translation id="5924017743176219022">Prisijungiama prie interneto...</translation>
+<translation id="5941711191222866238">Sumažinti</translation>
+<translation id="7651370407280893439">„Palmium“ suasmeninimas</translation>
+<translation id="6277931832968299466">Paskyrą naršyklėje „Palmium“ visada galite tvarkyti šiame meniu.</translation>
+<translation id="5960071705175224773">Nustatymus pakeitė nežinoma programa</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Organizacija automatiškai uždaro „Palmium“, kai nenaudojama vieną minutę.}one{Organizacija automatiškai uždaro „Palmium“, kai nenaudojama # minutę.}few{Organizacija automatiškai uždaro „Palmium“, kai nenaudojama # minutes.}many{Organizacija automatiškai uždaro „Palmium“, kai nenaudojama # minutės.}other{Organizacija automatiškai uždaro „Palmium“, kai nenaudojama # minučių.}}</translation>
+<translation id="5990360079535151574">Naudodami įrankių juostos mygtuką „Kontekstinės užduotys“ galite iš naujo atidaryti kontekstines užduotis, kad galėtumėte užduoti klausimų, kol naršote</translation>
+<translation id="5996342273201332056">Galite prisegti Paieškos šoninį skydelį, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="6009821354356307391">Pateikti papildomą paieškos užklausą</translation>
+<translation id="6040143037577758943">Uždaryti</translation>
+<translation id="4172029727358238119">Kad apsaugotumėte duomenis, leiskite „Palmium“ pašalinti svetainių, kuriose pastaruoju metu nesilankėte, leidimus. Pranešimai nesustabdomi.</translation>
+<translation id="4375273321505146083">&amp;Atidaryti naudojant „Palmium“</translation>
+<translation id="6069027071882229820">Kopijuoti kaip vaizdą</translation>
+<translation id="8693673068248119706">„<ph name="EXTENSION_NAME" />“ pridėtas prie „Palmium“</translation>
+<translation id="6076631285161795690">Naudodami įrankių juostos mygtuką „Paieška naršyklėje „Chrome“ galite iš naujo atidaryti Paiešką naršyklėje „Chrome“, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="6090632163254655665">Iš naujo atidaryti Paieškos šoninį skydelį</translation>
+<translation id="7545551634133705370">Tinkinkite ir valdykite „Palmium“. Pasiekiamas naujinys.</translation>
+<translation id="1164436487951295754">Įjungta • „Palmium“ nepavyko patvirtinti, iš kur gaunamas šis plėtinys</translation>
+<translation id="3426052592268723901">Jūsų paskyra naršyklėje „Palmium“</translation>
+<translation id="6114975763361458436">Uždaryti paiešką šoniniame skydelyje</translation>
+<translation id="2262449475839034873">Leisti plėtiniui rodyti prieigos užklausas „Palmium“ įrankių juostoje</translation>
+<translation id="4731754711455144646">Failas „<ph name="FILE_NAME" />“ pavojingas, todėl „Palmium“ jį užblokavo.</translation>
+<translation id="4796456269204917087">„Palmium“ netrukus bus uždaryta ir ištrins duomenis</translation>
+<translation id="4360021047686515788">Čia galite perjungti „Palmium“ profilius</translation>
+<translation id="7357257660446028722">Jei leisite slapukus, „Palmium“ gali naudoti juos iš anksto įkeldama puslapius</translation>
+<translation id="6165508094623778733">Sužinokite daugiau</translation>
+<translation id="4170442367982750000">Išvalyti „Palmium“ duomenis paskyroje</translation>
+<translation id="599392126206868214">Šis failas gali būti pavojingas<ph name="LINE_BREAK" />„Palmium“ gali patikrinti šį atsisiuntimą už jus, jei pateiksite slaptažodį. Informacija apie failą siunčiama „Google“ saugaus naršymo paslaugai, bet failo turinys ir slaptažodis lieka įrenginyje.</translation>
+<translation id="6182736845697986886">Įdiegti nepavyko dėl vidinės atnaujinimo serverio klaidos.</translation>
+<translation id="5426985200647333671">Įsitikinkite, kad esate prisijungę prie „Palmium“ naudodami „<ph name="TARGET_DEVICE_NAME" />“, ir bandykite siųsti iš naujo.</translation>
+<translation id="5021896125801501824">Ieškokite ir užduokite klausimų iš bet kur, net kai „Palmium“ sumažinta. Leidžiama vykdyti „Palmium“ fone.</translation>
+<translation id="6210269448287455102">Iš naujo atidaryti paiešką šoniniame skydelyje</translation>
+<translation id="5148842560021953932">Šiame kompiuteryje jau yra naujesnės versijos „Palmium“. Jei programinė įranga neveikia, pašalinkite „Palmium“ ir bandykite dar kartą.</translation>
+<translation id="7416838900257341625">{0,plural, =0{„Palmium“ bus paleista iš naujo dabar}=1{„Palmium“ bus paleista iš naujo po 1 sekundės}one{„Palmium“ bus paleista iš naujo po # sekundės}few{„Palmium“ bus paleista iš naujo po # sekundžių}many{„Palmium“ bus paleista iš naujo po # sekundės}other{„Palmium“ bus paleista iš naujo po # sekundžių}}</translation>
+<translation id="7128297303619644849">„Palmium“ bus atnaujinta, kai ekranas nebus naudojamas</translation>
+<translation id="5964827785551827365">Tikrinami URL pagal nesaugių svetainių sąrašą, saugomą naršyklėje „Palmium“</translation>
+<translation id="1856068737357069473">Padaryti „Palmium“ numatytąja naršykle</translation>
+<translation id="6248988683584659830">Ieškoti nustatymų</translation>
+<translation id="3189253672808684335">„Palmium“ automatiškai atsisiunčia ir atnaujina šiuos DI modelius</translation>
+<translation id="6869647767229086056">Atsijungti nuo „Palmium“?</translation>
+<translation id="4307506800840801355">Šie skirtukai naudoja papildomus šaltinius. Kad padidintumėte našumą, leiskite „Palmium“ juos padaryti neaktyvius.</translation>
+<translation id="5461251569339895355">Tinkinti „Palmium“ profilį</translation>
+<translation id="8433301445908135191">Pavadinkite „Palmium“ profilį</translation>
+<translation id="2336777918528015984">Norint naudoti plėtinį, reikia prisijungti prie „Palmium“</translation>
+<translation id="6347784541005925125">Failas „<ph name="FILE_NAME" />“ gali būti pavojingas, todėl „Palmium“ jį užblokavo.</translation>
+<translation id="1104191532580568101">„Palmium“ naudoja jūsų fotoaparatą.</translation>
+<translation id="3223158023596286565">Vykdoma kita „Palmium“ operacija. Vėliau bandykite dar kartą.</translation>
+<translation id="5255193928036766466">Lengvai pasiekite žinomas, mėgstamas ir patikimas funkcijas nustatę „Palmium“ kaip numatytąją naršyklę.</translation>
+<translation id="4040111786670456030">„Palmium“ spartusis klavišas</translation>
+<translation id="3292861845055998933">„Palmium“ užblokavo šį atsisiuntimą, nes failas nėra dažnai atsisiunčiamas ir jis gali būti pavojingas</translation>
+<translation id="4501417169847314923">Ar tikrai norite pašalinti „Palmium"?</translation>
+<translation id="6375219077595103062">Šaukinio pridėjimas prie Slaptažodžių tvarkyklės</translation>
+<translation id="9107266137951955898">Jei norite tęsti, prisijunkite prie „Palmium“ kaip <ph name="EMAIL" />. Taip užtikrinama, kad būtų laikomasi organizacijos politikos.</translation>
+<translation id="2439884965056228673">„Palmium“ logotipas kompiuterio ekrane.</translation>
+<translation id="4815198138119043408">„Palmium“ – tai žiniatinklio naršyklė, kurią naudojant akimirksniu paleidžiami tinklalapiai ir programos. Ji greita, stabili ir lengvai naudojama. Saugiau naršykite žiniatinklį naudodami į „Palmium“ integruotą apsaugą nuo kenkėjiškų programų ir sukčiavimo.</translation>
+<translation id="8350094170552990309">„Chrome“ veikia sparčiau, o „JavaScript“ naudojančios funkcijos turėtų veikti, kaip numatyta (rekomenduojama)</translation>
+<translation id="6434631832954028336">Iš naujo atidaryti Paieškos skydelį</translation>
+<translation id="6436260184216827876">Vaizdų paieška nepasiekiama. Bandykite dar kartą vėliau.</translation>
+<translation id="6436991218539695041">Nauja piktograma, tas pats spartusis klavišas: spustelėkite, kad naršydami galėtumėte užduoti klausimų naudodami Paiešką naršyklėje „Chrome“.</translation>
+<translation id="6442900851116057561">„Palmium“ OS paleidimas iš naujo</translation>
+<translation id="999136507359686556">„Palmium“ iš anksto įkelia dar daugiau puslapių, kuriuose galite apsilankyti, kad jie būtų sparčiau įkeliami juose lankantis</translation>
+<translation id="1096906674970488582">Atsisiųskite „Palmium“ į telefoną, kad galėtumėte stebėti kainas ir gauti įspėjimus, kai kaina sumažės bet kurioje svetainėje</translation>
+<translation id="4884043838149206873">Išjungta • „Palmium“ nepavyko patvirtinti, iš kur gaunamas šis plėtinys</translation>
+<translation id="5804611920841974363">Sveiki, tai – „Palmium“ profiliai</translation>
+<translation id="8311636502080627437">Kitą kartą atidarius „Palmium“ įrenginyje „<ph name="DEVICE_TYPE" />“, bus pateiktas raginimas naudoti skirtukų grupes.</translation>
+<translation id="5283866842436025690">Pašalinti paskyrą iš „Palmium“</translation>
+<translation id="6475125381371849386">Pradėti naują pokalbį su Paieška</translation>
+<translation id="6685272175842769866">Ji taip pat kontroliuoja, koks puslapis rodomas, kai paleidžiate „Palmium“.</translation>
+<translation id="6738012355078948648">Pašalinti „Palmium“</translation>
+<translation id="7046644336157404926">Spartieji klavišai atidaromi naršyklėje „Palmium“</translation>
+<translation id="6534946732446042463">Galite iš naujo atidaryti Paieškos šoninį skydelį, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="2342325774552117926">Organizacija uždaro „Palmium“, kai ji nenaudojama <ph name="TIMEOUT_DURATION" />. Naršymo duomenys ištrinti. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai.</translation>
+<translation id="6556755379298048869">Ieškokite naudodami spartųjį klavišą.</translation>
+<translation id="4246132858597079796">Sužinokite daugiau, <ph name="BEGIN_LINK" />kaip „Palmium“ užtikrina jūsų duomenų privatumą<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Šio nustatymo pakeitimai bus pritaikyti iš naujo paleidus „Palmium“.</translation>
+<translation id="3644830890733282605">Tvarkykite plėtinius „Palmium“ pagrindiniame meniu spustelėję „Plėtiniai“.</translation>
+<translation id="7072553514713704499">Galite perjungti, kad matytumėte slaptažodžius iš kito „Palmium“ profilio</translation>
+<translation id="6152883885608030170">Kad ištaisytų rašybos klaidas, „Palmium“ siunčia „Google“ tekstą, kurį įvedate teksto laukuose</translation>
+<translation id="2970920454314043018">Eiti į „Palmium“ pranešimų nustatymus</translation>
+<translation id="6600016381025017075">Ieškokite bet ko šiame puslapyje</translation>
+<translation id="2918186562541064499">Pakeitimai įsigalios kitą kartą iš naujo paleidus „Palmium“.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Bendrinti skirtuką su Paieška}one{Bendrinti # skirtuką su Paieška}few{Bendrinti # skirtukus su Paieška}many{Bendrinti # skirtuko su Paieška}other{Bendrinti # skirtukų su Paieška}}</translation>
+<translation id="564746517175975729">Kai kitą kartą atidarysite „Palmium“ įrenginyje „<ph name="DEVICE_TYPE" />“, bus pateiktas raginimas įjungti geriausias „Palmium“ saugos funkcijas.</translation>
+<translation id="2136789135984234672">„Palmium“ dabar paleidžiama paleidus „Windows“, kad galėtumėte iš karto pradėti naršyti. Šią parinktį bet kada galite išjungti skiltyje „Nustatymai“.</translation>
+<translation id="6644846457769259194">Atnaujinamas įrenginys (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">„Palmium“ reikalingas fotoaparato leidimas, kad būtų galima sukurti trimatį aplinkos žemėlapį</translation>
+<translation id="2675031341604170225">Jei taip pat išsaugosite žymes „Google“ paskyroje, galėsite stebėti produktų kainas naršyklėje „Palmium“ ir gauti pranešimą, kai kaina sumažės</translation>
+<translation id="6676384891291319759">Interneto prieiga</translation>
+<translation id="3264020891225803735">Pašalinti šios programos duomenis iš „Palmium“</translation>
+<translation id="5461911209461389707">„Palmium“ reikalingas mikrofono leidimas šioje svetainėje</translation>
+<translation id="6712881677154121168">Atsisiuntimo klaida: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Jūsų profilis nenaudojamas, nes jis iš naujesnės versijos „Palmium“.
+
+Kai kurios funkcijos gali būti nepasiekiamos. Nurodykite kitą profilio katalogą arba naudokite naujesnės versijos „Palmium“.</translation>
+<translation id="5975433119549248358">Jei norite naudoti suasmeninimo ir kitas funkcijas, įtraukite „Palmium“ į Žiniatinklio ir programų veiklą bei susietas „Google“ paslaugas</translation>
+<translation id="1180857353545743870">„Palmium“ jau įdiegta visiems kompiuterio naudotojams.</translation>
+<translation id="6737759643107005803">Perjungti atgal į „Gemini“, kurios nevaldo <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">Jei norite pasiekti žymes ir kitas funkcijas visuose įrenginiuose, prisijunkite prie „Palmium“. Ši žymė bus išsaugota jūsų „Google“ paskyroje, kai prisijungsite.</translation>
+<translation id="674891594898436429">Uždaryti aktyvią paiešką šiame skirtuke</translation>
+<translation id="8114651479569997652">Paspartina svetaines naudojant „Palmium“ V8 variklį, bet daro „Palmium“ šiek tiek mažiau atsparią atakoms. Šis nustatymas įjungtas.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Kai kurie „Palmium“ duomenys dar neišsaugoti „Google“ paskyroje. Pabandykite palaukti kelias minutes prieš atsijungdami. Jei atsijungsite dabar, šie duomenys (1 elementas) bus ištrinti.}one{Kai kurie „Palmium“ duomenys dar neišsaugoti „Google“ paskyroje. Pabandykite palaukti kelias minutes prieš atsijungdami. Jei atsijungsite dabar, šie duomenys ({count} elementas) bus ištrinti.}few{Kai kurie „Palmium“ duomenys dar neišsaugoti „Google“ paskyroje. Pabandykite palaukti kelias minutes prieš atsijungdami. Jei atsijungsite dabar, šie duomenys ({count} elementai) bus ištrinti.}many{Kai kurie „Palmium“ duomenys dar neišsaugoti „Google“ paskyroje. Pabandykite palaukti kelias minutes prieš atsijungdami. Jei atsijungsite dabar, šie duomenys ({count} elemento) bus ištrinti.}other{Kai kurie „Palmium“ duomenys dar neišsaugoti „Google“ paskyroje. Pabandykite palaukti kelias minutes prieš atsijungdami. Jei atsijungsite dabar, šie duomenys ({count} elementų) bus ištrinti.}}</translation>
+<translation id="6804256634866838775">Uždaryti aktyvią paiešką</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Narystė.</translation>
+<translation id="6831043979455480757">Vertėjas</translation>
+<translation id="684888714667046800">Nepavyksta prisijungti prie interneto. Jei naudojate užkardą, įsitikinkite, kad „<ph name="PRODUCT_EXE_NAME" />“ yra leidžiamųjų sąraše.</translation>
+<translation id="3907197399650119456">„Palmium“ – „<ph name="PAGE_TITLE" />“</translation>
+<translation id="6859580922007887573">Jei norite tęsti, paspauskite tabuliavimo klavišą</translation>
+<translation id="6862030660799253820">Ieškoti šio vaizdo naudojant vaizdų paiešką</translation>
+<translation id="6869568587896659271">Lengvai pasiekite svetaines po adreso juosta</translation>
+<translation id="1946907811751136785">„Palmium“ aptiko kenkėjišką programą plėtinyje „<ph name="EXTENSION_NAME" />“</translation>
+<translation id="6877155553248388166">apatinis dešinysis paieškos srities kampas: dešinė – <ph name="RIGHT" /> %, apačia – <ph name="BOTTOM" /> %</translation>
+<translation id="6896758677409633944">Kopijuoti</translation>
+<translation id="6898028264630240901">Galite prisegti kontekstines užduotis, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="9102322220158797274">Nustatykite „Palmium“ kaip numatytąją naršyklę ir prisekite ją prie užduočių juostos</translation>
+<translation id="5608135499596741793">&amp;Tvarkyti „Palmium“ profilius</translation>
+<translation id="1457881726409764318">Atlikus šį veiksmą bus:
+          <ph name="LINE_BREAKS" />
+            • iš naujo nustatyti paleidimo puslapis, naujo skirtuko puslapis, paieškos variklis ir prisegti skirtukai;
+            <ph name="LINE_BREAK" />
+            • išjungti plėtiniai;
+            <ph name="LINE_BREAK" />
+            • ištrinti slapukai ir kiti laikini svetainės duomenys;
+            <ph name="LINE_BREAK" />
+            • iš naujo nustatyti „Palmium“ spartieji klavišai.
+            <ph name="LINE_BREAKS" />
+            Tai neturės įtakos žymėms, istorijai ir išsaugotiems slaptažodžiams.</translation>
+<translation id="6399091052567910179">Pasiekėte „Palmium“ žymių apribojimą (<ph name="BOOKMARK_LIMIT" />), todėl kai kurios žymės dar neišsaugotos „Google“ paskyroje.
+
+Naujų žymių negalima išsaugoti paskyroje, kol ištrinsite kai kurias žymes. Jei atsijungsite dabar, neišsaugotos žymės bus ištrintos.</translation>
+<translation id="3936186492393401632">Atidaryti nuorodą „Palmium“ inko&amp;gnito lange</translation>
+<translation id="6965382102122355670">Gerai</translation>
+<translation id="3038140799900171787">Įveskite slaptafrazę, kad galėtumėte naudoti ir išsaugoti „Palmium“ duomenis paskyroje <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="7011190694940573312">Įdiegti nepavyko, nes ši operacinės sistemos versija nepalaikoma.</translation>
+<translation id="7024536598735240744">Išpakavimo klaida: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Izoliuotas langas nebus atidarytas iš naujo.}one{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # izoliuotas langas nebus atidarytas iš naujo.}few{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # izoliuoti langai nebus atidaryti iš naujo.}many{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # izoliuoto lango nebus atidaryta iš naujo.}other{Naudojant Papildomą apsaugą reikia paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. # izoliuotų langų nebus atidaryta iš naujo.}}</translation>
+<translation id="286544598618473130">Suasmeninkite „Palmium“</translation>
+<translation id="7047386856539490735">Ar šie rezultatai naudingi?</translation>
+<translation id="7056949952597412593">Naudodami įrankių juostos mygtuką „Paieška šoniniame skydelyje“ galite iš naujo atidaryti Paiešką šoniniame skydelyje, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="2406823738168803522">Atnaujinti „Palmium“</translation>
+<translation id="9215841637163999238">Jei nebus naudingo vaizdo aprašo, „Palmium“ bandys jums jį pateikti. Kad būtų galima kurti aprašus, vaizdai siunčiami į sistemą „Google“.</translation>
+<translation id="7141270731789036260">Tinkinti „Chrome for Testing“</translation>
+<translation id="5986153100782225340">Galite naudoti „Palmium“ bet kada spustelėję nuorodas pranešimuose, dokumentuose ir kitose programose</translation>
+<translation id="7230944915342005178">Pašalinti „<ph name="EXTENSION_NAME" />“ iš „Palmium“</translation>
+<translation id="3495782167951821428">Organizacija ištrina „Palmium“ duomenis, kai jie nenaudojami <ph name="TIMEOUT_DURATION" />. Tai gali būti istorija, automatinis pildymas ir atsisiuntimai.</translation>
+<translation id="2527605795710606511">„Palmium“ reikalingas fotoaparato leidimas šioje svetainėje</translation>
+<translation id="734193633904114621">Nepavyko paleisti „Palmium“. Bandykite dar kartą.</translation>
+<translation id="6147147319904114789">Klauskite bet ko, kad ir kur būtumėte, naudodami „Gemini“ naršyklėje „Palmium“</translation>
+<translation id="8942857356951103327">Palikite „Palmium“ doke, kad bet kada galėtumėte greitai ją pasiekti</translation>
+<translation id="6605188800836262628">Naudokite „Palmium“ bet kada spustelėję nuorodas pranešimuose, dokumentuose ir kitose programose</translation>
+<translation id="7216228761061470870">Kai naudojate vaizdų paiešką staliniame kompiuteryje, puslapio pavadinimas, URL ir turinys, įskaitant PDF failus, siunčiami į serverį</translation>
+<translation id="3417088917117379270">Užduočių tvarkytuvė – „Palmium“</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> jau prisijungė. Jei norite atskirti naršymą, prisijunkite prie „Palmium“ savo profilyje kaip <ph name="USER_EMAIL_ADDRESS" />. Be to, išsaugotą informaciją ir kitas funkcijas pasieksite visuose įrenginiuose.</translation>
+<translation id="2190205855137977443">Pradėkite naršyti akimirksniu: „Palmium“ dabar galima paleisti paleidus „Windows“.</translation>
+<translation id="7274695763216404502">Prisegta! Vėl naudokite vaizdų paiešką iš įrankių juostos</translation>
+<translation id="7288567540154601580">Skirtukai ir plėtiniai</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{„Palmium“ rekomenduoja tai pašalinti}one{„Palmium“ rekomenduoja tai pašalinti}few{„Palmium“ rekomenduoja tai pašalinti}many{„Palmium“ rekomenduoja tai pašalinti}other{„Palmium“ rekomenduoja tai pašalinti}}</translation>
+<translation id="1655492945336029856">Jei norite bendrinti sistemos garsą, atidarykite sistemos nustatymus ir leiskite „Palmium“ įrašyti tik sistemos garsą. Tada turėsite iš naujo paleisti „Palmium“.</translation>
+<translation id="7299899569525778554">Paieška iš darbalaukio</translation>
+<translation id="7747338438560604638">Atnaujinama „Palmium“</translation>
+<translation id="6506095677350297935">Nuostatų failas sugadintas ar netinkamas.
+
+„Palmium“ negali atkurti nustatymų.</translation>
+<translation id="7324051657739063017">Galite iš naujo atidaryti kontekstines užduotis, kad galėtumėte užduoti klausimų, kol naršote</translation>
+<translation id="8869199280922037906">Tik jūsų slaptafrazę turintis asmuo galės perskaityti šifruotus duomenis. Slaptafrazė nesiunčiama ir nesaugoma „Google“. Jei pamiršite slaptafrazę ar norėsite pakeisti šį nustatymą, turėsite <ph name="BEGIN_LINK" />ištrinti „Palmium“ duomenis paskyroje<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Sistemos administratorius sukonfigūravo „Palmium“ atidaryti naršyklę „<ph name="ALTERNATIVE_BROWSER_NAME" />“, norint pasiekti <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">Kažkas negerai</translation>
+<translation id="9036028031492470677">Jei norite gauti būsimus „Palmium“ naujinius, jums reikės 13 ar naujesnės „macOS“ versijos. Šiame kompiuteryje naudojama 12 versijos „macOS“.</translation>
+<translation id="7845859396844826566">Pastaruoju metu nesilankėte. „Palmium“ pašalino <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Atidarykite „Chrome“ internetinę parduotuvę</translation>
+<translation id="6885886824944526229">Rodyti „Gemini“ naršyklėje „Palmium“ sistemos juostelėje</translation>
+<translation id="7401687852903179959">Ieškoti šiame vaizdo įraše naudojant vaizdų paiešką</translation>
+<translation id="11844896663604401">„Palmium“ dabar yra numatytoji naršyklė</translation>
+<translation id="4462051100596722389">Tęskite nuo ten, kur baigėte: „Palmium“ atkuria skirtukus kiekvieną kartą, kai paleidžiate iš naujo. Jei norite tai išjungti, eikite į</translation>
+<translation id="5001708458823944412">Slaptažodžių importavimas į „Palmium“</translation>
+<translation id="1656708950845133734">1. Spustelėkite toliau pateiktą mygtuką „<ph name="BUTTON_LABEL" />“.
+2. Spustelėkite „<ph name="BUTTON_2" />“ „Windows“ nustatymuose.
+3. Spustelėkite mygtuką „<ph name="BUTTON_3" />“ „Windows“ pranešime, kad prisegtumėte „Palmium“ prie užduočių juostos ir galėtumėte sparčiai ją pasiekti.</translation>
+<translation id="4175221207555765256">„<ph name="PAGE_TITLE" />“ – „Palmium Dev“</translation>
+<translation id="7450541714075000668">Tekstas nukopijuotas</translation>
+<translation id="1147541248444547710">Jei norite naudoti mikrofoną, suteikite „Palmium“ prieigą <ph name="BEGIN_LINK" />sistemos nustatymuose<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Jei norite gauti būsimus „Palmium“ naujinius, jums reikės 10 ar naujesnės versijos „Windows“. Šiame kompiuteryje naudojama 7 versijos „Windows“.</translation>
+<translation id="9047554974848937088">Iš naujo paleisti „Palmium“?</translation>
+<translation id="8031652644903219045">Negalima įdiegti tos pačios „Palmium“ versijos, kuri šiuo metu paleista. Uždarykite „Palmium“ ir bandykite dar kartą.</translation>
+<translation id="941953408202738693">Svetainės tikriausiai veiks kaip numatyta. Būsite atjungti nuo daugelio svetainių, kai uždarysite visus „Palmium“ langus, išskyrus „Google“ paskyrą, jei esate prisijungę prie „Palmium“.</translation>
+<translation id="7527373353833064142">Galite iš naujo atidaryti Paieškos skydelį, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="3844440667855128425">{0,plural, =1{„Palmium“ bus paleista iš naujo po 1 minutės}one{„Palmium“ bus paleista iš naujo po # minutės}few{„Palmium“ bus paleista iš naujo po # minučių}many{„Palmium“ bus paleista iš naujo po # minutės}other{„Palmium“ bus paleista iš naujo po # minučių}}</translation>
+<translation id="8150098122755216466">Kad apsaugotumėte duomenis, leiskite „Palmium“ pašalinti svetainių, kuriose pastaruoju metu nesilankėte, leidimus.</translation>
+<translation id="7582826101081069259">Iš naujo atidaryti Paiešką naršyklėje „Chrome“</translation>
+<translation id="6882688304003395967">Paleiskite „Palmium“ automatiškai, kad galėtumėte iš karto pradėti naršyti.</translation>
+<translation id="7583399374488819119">„<ph name="COMPANY_NAME" />“ diegimo programa</translation>
+<translation id="7583487342282700781">Nauja piktograma, tas pats spartusis klavišas: spustelėkite, kad naršydami galėtumėte užduoti klausimų naudodami Paieškos šoninį skydelį.</translation>
+<translation id="7603292664535326725">Pavyko! Dabar naršydami galite lengvai užduoti klausimų naudodami Paieškos šoninį skydelį</translation>
+<translation id="6124704637939804381">„Palmium“ naudoja jūsų fotoaparatą ir mikrofoną.</translation>
+<translation id="4321504047429774438">Dabar „Palmium“ pasiekiama daugiau funkcijų</translation>
+<translation id="7624307931717240213">Informaciją naudojame siekdami patobulinti šią paslaugą. Žr. privatumo politiką ir paslaugų teikimo sąlygas.</translation>
+<translation id="7649070708921625228">Pagalba</translation>
+<translation id="6395761762418797020">Gauti „Palmium“ programą</translation>
+<translation id="7658239707568436148">Atšaukti</translation>
+<translation id="325855049525176834">„Palmium“ nėra numatytoji naršyklė</translation>
+<translation id="7092883459014437785">Sinchronizuokite ir suasmeninkite „Palmium“ skirtinguose įrenginiuose</translation>
+<translation id="6450215060345577738">„Palmium“ naujinys</translation>
+<translation id="4530258745022841229">Jūsų darbas apsaugotas sistemoje „Palmium“</translation>
+<translation id="7716950018788545737">Užduotis (-ys) baigėsi.</translation>
+<translation id="77283119132245232">Naršyklei „<ph name="BROWSER_NAME" />“ teikiamos sistemos stebėjimo paslaugos. Jei ši paslauga išjungta, sistemos lygio įvykiai, pvz., konteksto perjungimai ir grupių parengties įvykiai, neįtraukiami naršyklės sugeneruotus našumo stebėjimo duomenis.</translation>
+<translation id="6710277899425955001">Atlikus šį veiksmą iš šio įrenginio bus ištrinti naršymo duomenys. Jei vėliau norėsite gauti duomenis, prisijunkite prie „Palmium“ kaip <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Diegimo programai nepavyko sukurti laikino katalogo. Patikrinkite, ar yra laisvos vietos diske ir, ar leidžiama įdiegti programinę įrangą.</translation>
+<translation id="6006818591831122987">Iš naujo nustatyti numatytąją „Palmium“ temą</translation>
+<translation id="5100326468841712286">Kad apsaugotų jūsų darbą sistemoje „Palmium“, jūsų organizacija galės peržiūrėti arba tvarkyti tam tikrą informaciją, kai būsite prisijungę prie „Palmium“.</translation>
+<translation id="2508707910604173603">Nustatykite „Palmium“ kaip numatytąją naršyklę ir prisekite ją prie užduočių juostos</translation>
+<translation id="5388421040624610363">Paspartinkite „Palmium“</translation>
+<translation id="3612197374263692667">„<ph name="PAGE_TITLE" />“ – „Palmium Canary“</translation>
+<translation id="2575186814117627039">Neleiskite srautą internete galintiems pasiekti žmonėms matyti svetainių, kuriose lankotės. „Palmium“ naudoja saugų ryšį ieškodama svetainės IP adreso DNS (domenų pavadinimų sistemoje).</translation>
+<translation id="7810005234485217901">Galite prisegti vaizdų paiešką, kad lengvai ją pasiektumėte</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. Atidarytas inkognito arba izoliuotas langas. Paleidus iš naujo jis nebus atidarytas iš naujo}one{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. Profiliuose atidarytas # inkognito ir izoliuotas langas. Paleidus iš naujo jie nebus atidaryti iš naujo.}few{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. Profiliuose atidaryti # inkognito ir izoliuoti langai. Paleidus iš naujo jie nebus atidaryti iš naujo.}many{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. Profiliuose atidaryta # inkognito ir izoliuoto lango. Paleidus iš naujo jie nebus atidaryti iš naujo.}other{Pasiekiamas naujas „Palmium“ naujinys. Jis bus pritaikytas, kai paleisite „Palmium“ iš naujo. Profiliuose atidaryta # inkognito ir izoliuotų langų. Paleidus iš naujo jie nebus atidaryti iš naujo.}}</translation>
+<translation id="306615031947363982">Pasirinkite, ką norite bendrinti su „Palmium“</translation>
+<translation id="6763536503146961867">Šios paskyros „Palmium“ profilis jau yra šiame įrenginyje</translation>
+<translation id="7845233973568007926">Dėkojame už diegimą. Turite iš naujo paleisti kompiuterį, prieš naudodami „<ph name="BUNDLE_NAME" />“.</translation>
+<translation id="5177003232695934371">Paieškos variklis buvo pakeistas ne naršyklėje „Palmium“. Kad apsaugotų jus, „Palmium“ jį nustatė iš naujo į pradinį numatytąjį nustatymą. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Tinkinkite „Palmium“ ir suteikite jai naują išvaizdą</translation>
+<translation id="4485096745123412951">Kai įvedate tekstą adreso juostoje ar paieškos laukelyje, „Palmium“ siunčia tai, ką įvedate, į numatytąjį paieškos variklį, kad gautų geresnių pasiūlymų. Ši funkcija inkognito režimu išjungta.</translation>
+<translation id="9113305324930002859">Nepavyko atnaujinti „Palmium“ į naujausią versiją, todėl nebus pasiekiamos naujos funkcijos ir saugos pataisos.</translation>
+<translation id="7080496186229737402">Jei pamiršote slaptafrazę ar norite pakeisti šį nustatymą, <ph name="BEGIN_LINK" />ištrinkite „Palmium“ duomenis paskyroje<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">Greitai atidaryti „Gemini“ naršyklėje „Palmium“, kai tik jo prireikia</translation>
+<translation id="8987148478038659602">„Palmium“ automatiškai naujovina nesaugius ryšius į HTTPS, kai tai įmanoma</translation>
+<translation id="3524904970962670834">Buvote prisijungę prie „Palmium“ kaip <ph name="USER_EMAIL_ADDRESS" />. Prisijungdami vėl naudokite tą pačią paskyrą.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> jau prisijungė. Jei norite atskirti naršymą, prisijunkite prie „Palmium“ savo profilyje kaip <ph name="USER_EMAIL_ADDRESS" />. Be to, žymes ir kitas funkcijas pasieksite visuose įrenginiuose.</translation>
+<translation id="7947655529129620297">Galite prisegti Paiešką šoniniame skydelyje, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="3385743281462714709">Tai yra antrinis „Palmium“ diegimas, todėl ji negali būti nustatyta kaip numatytoji naršyklė.</translation>
+<translation id="6424896781661393954">Plėtiniai, programos ir temos iš nežinomų šaltinių gali pakenkti jūsų įrenginiui. „Palmium“ rekomenduoja įdiegti tik iš čia: <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /></translation>
+<translation id="8004582292198964060">Naršyklė</translation>
+<translation id="8008233848513969696">Uždaryti Paieškos šoninį skydelį</translation>
+<translation id="4060785981053476752">Kai „Palmium“ galės pasiekti duomenis, svetainės taip pat galės prašyti suteikti leidimą juos pasiekti.</translation>
+<translation id="8014387184082426885">Pavyko! Dabar naršydami galite lengvai užduoti klausimų naudodami Paieškos skydelį</translation>
+<translation id="8194972480256291557">Prisekite „Palmium“ prie užduočių juostos, kad bet kada galėtumėte greitai ją pasiekti</translation>
+<translation id="80471789339884597">Dėkojame už diegimą. Turite iš naujo paleisti visas naršykles, prieš naudodami „<ph name="BUNDLE_NAME" />“.</translation>
+<translation id="8054112667659782652">Visada rodyti vaizdų paieškos šaukinį</translation>
+<translation id="6450005762681017061">Išjungti „Palmium“ vykdymą fone programose</translation>
+<translation id="80790299200510644">Vaizdų paieška</translation>
+<translation id="8086881907087796310">Įdiegti nepavyko, nes kompiuteris neatitinka minimalių aparatinės įrangos reikalavimų.</translation>
+<translation id="8095439028686936591">„ChromeOS“ naujausios versijos</translation>
+<translation id="8096472344908884505">„<ph name="PAGE_TITLE" />“ – „Google Chrome for Testing“</translation>
+<translation id="33502160916260248">„Palmium“ reikalingas leidimas pasiekti vietovės duomenis šioje svetainėje</translation>
+<translation id="3884066561243940133">Kitą kartą atidarius „Palmium“ įrenginyje „<ph name="DEVICE_TYPE" />“, bus pateiktas raginimas įgalinti kainų stebėjimo įspėjimus.</translation>
+<translation id="8118331347066725040">Atsiliepimų apie paiešką siuntimas naudojant „Lens“</translation>
+<translation id="5497210688611368026">„Palmium“ suasmeninimas</translation>
+<translation id="813913629614996137">Inicijuojama...</translation>
+<translation id="8158143604667288086">Galite prisegti Paiešką naršyklėje „Chrome“, kad naršydami galėtumėte užduoti klausimų</translation>
+<translation id="2094668033289052069">Atidarykite „Gemini“ naršyklėje „Palmium“ naudodami sparčiuosius klavišus.</translation>
+<translation id="8632911735094327442">„Palmium“ papildomos paslaugų teikimo sąlygos</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Atidarytas inkognito arba izoliuotas langas. Paleidus iš naujo jis nebus atidarytas iš naujo}one{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Profiliuose atidarytas # inkognito ir izoliuotas langas. Paleidus iš naujo jie nebus atidaryti iš naujo.}few{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Profiliuose atidaryti # inkognito ir izoliuoti langai. Paleidus iš naujo jie nebus atidaryti iš naujo.}many{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Profiliuose atidaryta # inkognito ir izoliuoto lango. Paleidus iš naujo jie nebus atidaryti iš naujo.}other{Administratorius reikalauja paleisti „Palmium“ iš naujo, kad būtų galima pritaikyti naujinį. Profiliuose atidaryta # inkognito ir izoliuotų langų. Paleidus iš naujo jie nebus atidaryti iš naujo.}}</translation>
+<translation id="4658474365904969853">Šis failas pavojingas, todėl „Palmium“ jį užblokavo.</translation>
+<translation id="8177472873527554730">Nepavyko rasti puslapio turinio</translation>
+<translation id="5484505586165211562">Įveskite slaptafrazę, kad galėtumėte naudoti ir išsaugoti „Palmium“ duomenis paskyroje <ph name="USER_EMAIL" /></translation>
+<translation id="820759916613250543">Ieškoti šiame vaizde naudojant vaizdų paiešką</translation>
+<translation id="8221491193165283816">Įprastai blokuojate pranešimus. Jei norite leisti šiai svetainei siųsti pranešimus, spustelėkite čia.</translation>
+<translation id="4063013401578121302">Jei norite naudoti vaizdo kamerą, suteikite „Palmium“ prieigą <ph name="BEGIN_LINK" />sistemos nustatymuose<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">„Palmium“ negali patvirtinti, iš kur gaunamas šis plėtinys, ir jis gali būti nesaugus. Pašalinkite jį iš „Palmium“, kad jis nebematytų ir negalėtų pakeisti jūsų duomenų svetainėse, kuriose lankotės, įskaitant jūsų asmens informaciją.</translation>
+<translation id="9116008463278067715">Jei nebus naudingo vaizdo aprašo, „Palmium“ bandys jums jį pateikti. Kad būtų galima kurti aprašus, vaizdai siunčiami į sistemą „Google“. Šią parinktį galite bet kada išjungti skiltyje „Nustatymai“.</translation>
+<translation id="2634281200242673564">Prisijungti prie „Palmium“ naujame profilyje?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> jau prisijungė. Jei norite atskirti naršymą, prisijunkite prie „Palmium“ savo profilyje kaip <ph name="USER_EMAIL_ADDRESS" />. Be to, slaptažodžius ir kitas funkcijas pasieksite <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Rodyti „Gemini“ naršyklėje „Palmium“ sistemos juostelėje ir įjungti sparčiuosius klavišus</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />„Palmium“ jus įspėja<ph name="END_LINK" /> apie nesaugias svetaines ir atsisiuntimus</translation>
+<translation id="6080118495041811514">Pastaruoju metu nesilankėte. „Palmium“ pašalino <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Apsipirkite, verskite ir nustatykite, ką matote, naudodami fotoaparatą „Palmium“ „iOS“ programoje</translation>
+<translation id="7832982059260682929">QR kodas, skirtas prisijungti prie „Palmium“ kaip <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Paleisties klaida: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Organizacija uždaro „Palmium“, kai ji nenaudojama <ph name="TIMEOUT_DURATION" />.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> anksčiau naudojo „Palmium“</translation>
+<translation id="4276863832506443737">Įgalinti įgūdžius naršyklėje „Palmium“</translation>
+<translation id="6888006510771994722">Atnaujinkite „Palmium“, kad galėtumėte toliau naudoti „Palmium“ duomenis „Google“ paskyroje <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="3672229950015641955">Jei norite gauti būsimus „Palmium“ naujinius, jums reikės 10 ar naujesnės versijos „Windows“. Šiame kompiuteryje naudojama 8 versijos „Windows“.</translation>
+<translation id="8362914115861174987">Versti į</translation>
+<translation id="8370517070665726704">Autorių teisės „Google LLC.“, <ph name="YEAR" /> m. Visos teisės saugomos.</translation>
+<translation id="8321143991757396514">Jei norite pasiekti slaptažodžius ir kitas funkcijas visuose įrenginiuose, prisijunkite prie „Palmium“. Šis slaptažodis bus išsaugotas jūsų „Google“ paskyroje, kai prisijungsite.</translation>
+<translation id="6808783695842417224">Tada turėsite iš naujo paleisti „Palmium“.</translation>
+<translation id="4323483622495858135">„Palmium“ rekomenduoja jį pašalinti. <ph name="BEGIN_LINK" />Sužinokite daugiau apie palaikomus plėtinius<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">Kūrėjas anuliavo šio plėtinio paskelbimą ir gali būti nesaugus. Pašalinkite jį iš „Palmium“, kad jis nebematytų ir negalėtų pakeisti jūsų duomenų svetainėse, kuriose lankotės, įskaitant jūsų asmens informaciją.</translation>
+<translation id="7630231338255126729">„Palmium“ turi patvirtinti jūsų tapatybę, kad tam tikrus duomenis būtų galima išsaugoti „Google“ paskyroje ir naudoti visuose jūsų įrenginiuose. Jei dabar atsijungsite, šie duomenys bus ištrinti.</translation>
+<translation id="7429446263582423848">{0,plural, =1{„Palmium“ paleidimas iš naujo po dienos}one{„Palmium“ paleidimas iš naujo po # dienos}few{„Palmium“ paleidimas iš naujo po # dienų}many{„Palmium“ paleidimas iš naujo po # dienos}other{„Palmium“ paleidimas iš naujo po # dienų}}</translation>
+<translation id="8438543370129609977">Kai naudojate vaizdų paiešką, puslapio pavadinimas, URL ir turinys, įskaitant PDF failus, siunčiami į serverį. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Sužinokite daugiau apie paiešką naudojant vaizdų paiešką naršyklėje „Palmium“</translation>
+<translation id="5516617604849689653">Diegimo programos archyvas sugadintas arba negalioja. Atsisiųskite „Palmium“ dar kartą.</translation>
+<translation id="3386233691435729932">Jei norite naudoti ir išsaugoti „Palmium“ duomenis „Google“ paskyroje, patvirtinkite savo tapatybę</translation>
+<translation id="3435896282098175010">Rodomi raginimai prisijungti prie „Palmium“</translation>
+<translation id="8453092983182409025">„Palmium“ versija yra pasenusi</translation>
+<translation id="8444773607735186206">Dėkojame, kad pasirinkote „Palmium“ kaip numatytąją naršyklę!</translation>
+<translation id="796271389415847698">„Palmium“ gali tikrinti jūsų slaptažodžius, kai juos išsaugote</translation>
+<translation id="8525579356836940628">Diegimas sustabdytas</translation>
+<translation id="8555465886620020932">Paslaugos klaida: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Kai kurioms „Palmium“ funkcijoms ir plėtiniams priskirti šaukiniai. Galite pasirinkti vėl juos įjungti.</translation>
+<translation id="8556420416730706394">Galite prisegti vaizdų paiešką, kad lengvai ją pasiektumėte; spustelėkite mygtuką „Prisegti“ šoninio skydelio viršuje</translation>
+<translation id="856656450041460113">Ieškoti kalbų sąrašo</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Panaikinti skirtuko bendrinimą su Paieška}one{Panaikinti # skirtuko bendrinimą su Paieška}few{Panaikinti # skirtukų bendrinimą su Paieška}many{Panaikinti # skirtuko bendrinimą su Paieška}other{Panaikinti # skirtukų bendrinimą su Paieška}}</translation>
+<translation id="7226244058000744270">Kelios organizacijos tvarko „Palmium“</translation>
+<translation id="4504998224608851642">Autorių teisės priklauso „Palmium“ autoriams, <ph name="YEAR" /> m. Visos teisės saugomos.</translation>
+<translation id="3463340428823828233">Pristatoma „Palmium“...</translation>
+<translation id="8624541899164515475">Nustatymai, atidaroma naujame skirtuke.</translation>
+<translation id="8647316383949836607">Pavyko! Dabar naršydami galite lengvai užduoti klausimų naudodami Paiešką šoniniame skydelyje</translation>
+<translation id="8648201657708811153">„Google Chrome for Testing“ negali būti nustatyta kaip numatytoji naršyklė.</translation>
+<translation id="9187461114829553968">Ieškokite naudodami „Palmium“ iš bet kur</translation>
+<translation id="6651461791506678925">Ji taip pat kontroliuoja, koks puslapis rodomas, kai paleidžiate „Palmium“ arba ieškote „Omnibox“.</translation>
+<translation id="8111170194247160453">Jei norite siųsti šį skirtuką į kitą įrenginį, prisijunkite prie „Palmium“ čia</translation>
+<translation id="8712637175834984815">Supratau</translation>
+<translation id="3522691147191055069">Prisijungti prie „Palmium“?</translation>
+<translation id="8747073452963259673">apatinis kairysis paieškos srities kampas: kairė – <ph name="LEFT" /> %, apačia – <ph name="BOTTOM" /> %</translation>
+<translation id="878572486461146056">Diegimo klaida: tinklo administratorius taiko grupių politiką, pagal kurią neleidžiama įdiegti: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Priminti vėliau</translation>
+<translation id="140326903541506178">Bendrinkite šį dokumentą su „Gemini“ naršyklėje „Palmium“, kad gautumėte trumpą apžvalgą ir užduotumėte papildomų klausimų</translation>
+<translation id="2315160957161499899">Prisijungti prie „Palmium“?</translation>
+<translation id="8826492472752484139">Spustelėkite „Slaptažodžių tvarkyklė“</translation>
+<translation id="6110922425759985730">Ši kalba vartojama „Palmium“ meniu, nustatymams, įspėjimams ir kitam tekstui pateikti</translation>
+<translation id="8862326446509486874">Neturite reikiamų teisių sistemai įdiegti. Pamėginkite įdiegimo priemonę dar kartą paleisti kaip administratorius.</translation>
+<translation id="459697287046455122">Pridėti „Palmium“ profilį</translation>
+<translation id="8877356488331771056">Jūsų organizacija reikalauja prisijungti prie „Palmium“</translation>
+<translation id="1260155842005522312">Kad būtų galima naudoti „Palmium“, reikalinga 1809 ar naujesnės versijos „Windows 10“.</translation>
+<translation id="3062316551843994384">„Palmium“ bando rodyti slaptažodžius. Įveskite „Windows“ slaptažodį, kad tai leistumėte.</translation>
+<translation id="8910309838319708610">Pavyko! Dabar naršydami galite lengvai užduoti klausimų, naudodami Paieškos DI režimą</translation>
+<translation id="7305798420253638380">„Palmium“ nebėra numatytoji naršyklė. Padaryti „Palmium“ numatytąja naršykle?</translation>
+<translation id="1160803317511087087">Gaukite geriausias „Palmium“ saugos funkcijas keliaudami su „Palmium“</translation>
+<translation id="6538232599498082671">Nepavyko atnaujinti „Palmium“</translation>
+<translation id="8944232836376404813">Atlikus šį veiksmą bus:
+          <ph name="LINE_BREAKS" />
+            • iš naujo nustatyti paleidimo puslapis, naujo skirtuko puslapis, paieškos variklis ir prisegti skirtukai;
+            <ph name="LINE_BREAK" />
+            • išjungti plėtiniai;
+            <ph name="LINE_BREAK" />
+            • ištrinti slapukai ir kiti laikini svetainės duomenys.
+            <ph name="LINE_BREAKS" />
+            Tai neturės įtakos žymėms, istorijai ir išsaugotiems slaptažodžiams.</translation>
+<translation id="5860722776805881787">Rodyti „Palmium“ svetainių sparčiuosius klavišus</translation>
+<translation id="7758321269794959630">„Palmium Enterprise“ logotipas</translation>
+<translation id="8131576766982600760">Negalima paleisti „Palmium“, nes atidarant jūsų profilį įvyko klaida. Pabandykite paleisti „Palmium“ iš naujo.</translation>
+<translation id="1972660498221404619">kad galėtumėte ieškoti naudodami „Palmium“ arba tinkinti skiltyje <ph name="BEGIN_LINK" />„Nustatymai“<ph name="END_LINK" /></translation>
+<translation id="3714014884132476326">Tvarkyti „Palmium“ profilius</translation>
+<translation id="6941856280007952447">Naudodami klaviatūrą naršykite „Gemini“ naršyklėje „Palmium“ ir atidarytą skirtuką.</translation>
+<translation id="8604418696101213069">„Palmium“ pašalins DI modelius iš šio įrenginio. Kai kurios svetainės ir „Palmium“ funkcijos gali neveikti.</translation>
+<translation id="9018218886431812662">Diegimas baigtas</translation>
+<translation id="4300413597523191664">Prisijungti prie „Palmium“</translation>
+<translation id="324191384463093711">Rodyti paiešką naudojant „Palmium“ kompiuterio „Mac“ meniu juostoje ir įjungti spartųjį klavišą</translation>
+<translation id="4291394931808183649">„Palmium“ užblokavo šį atsisiuntimą, nes archyvo faile yra kitų failų, kurie gali slėpti kenkėjiškas programas</translation>
+<translation id="7429268694491198187">Užtikrinkite, kad slaptažodžiai, žymės ir istorija būtų tobulai sinchronizuojami įrenginiuose. Lengvai pasiekite žinomas ir mėgstamas funkcijas naujovinę numatytąją naršyklę į „Palmium“. „Palmium“ bus prisegta prie užduočių juostos, kad galėtumėte greitai ją pasiekti.</translation>
+<translation id="5797466852857490868">Jei norite gauti slaptažodžius ir kt. iš <ph name="DEVICE" />, prisijunkite prie „Palmium“</translation>
+<translation id="4124039689795095170">Prisijunkite prie „Palmium“ prisijungdami prie kitų „Google“ paslaugų</translation>
+<translation id="7828666643859957442">„Palmium“ automatiškai uždaryta</translation>
+<translation id="8923506168840037038">„Palmium“ versija yra pasenusi</translation>
+<translation id="4991458826648605094">{0,plural, =1{„Palmium“ bus paleista iš naujo po valandos}one{„Palmium“ bus paleista iš naujo po # valandos}few{„Palmium“ bus paleista iš naujo po # valandų}many{„Palmium“ bus paleista iš naujo po # valandos}other{„Palmium“ bus paleista iš naujo po # valandų}}</translation>
+<translation id="9106236359747881194">Pasirinkite tekstą, pagal kurį norite ieškoti</translation>
+<translation id="9167015158464985126">Jei norite gauti būsimus „Palmium“ naujinius, jums reikės 10 ar naujesnės versijos „Windows“. Šiame kompiuteryje naudojama 8.1 versijos „Windows“.</translation>
+<translation id="4033425932095792193">Atidaryti nuorodą naujame „Palmium“ &amp;skirtuke</translation>
+<translation id="911206726377975832">Ar ištrinti naršymo duomenis?</translation>
+<translation id="9118146721060781133">Įrankių juostos mygtukas „Kontekstinės užduotys“ turi naują piktogramą. Spustelėkite, kad naršydami galėtumėte užduoti klausimų naudodami kontekstines užduotis.</translation>
+<translation id="9148058034647219655">Išeiti</translation>
+<translation id="4226949492302910588">Tęskite nuo ten, kur baigėte: „Palmium“ gali atkurti skirtukus kiekvieną kartą, kai paleidžiate iš naujo. Jei norite tai įjungti, eikite į</translation>
+<translation id="4195536753490395096">Sistemos administratorius sukonfigūravo „Palmium“ atidaryti alternatyvią naršyklę, kad būtų galima pasiekti <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Pavyko! Dabar naršydami galite lengvai užduoti klausimų naudodami Paiešką naršyklėje „Chrome“</translation>
+<translation id="6734802041322504213">Paleisti iš naujo atnaujinant „&amp;Palmium“</translation>
+<translation id="4543936956728180270">„Palmium“ (mDNS-In)</translation>
+<translation id="3937073970260633980">Suasmeninkite „Palmium“</translation>
+<translation id="3259964120711196643">„Palmium“ gali tinkamai neveikti, nes ji nebepalaikoma naudojant „Windows XP“ arba „Windows Vista“</translation>
+<translation id="945522503751344254">Siųsti atsiliepimą</translation>
+<translation id="7823791019608736074">Kas naudoja „Palmium“?</translation>
+<translation id="1410512419599674994">Patikimiausios „Palmium“ saugos užtikrinimas</translation>
+<translation id="983803489796659991">Įdiegti nepavyko, nes atnaujinimo serveryje nėra jokių programos maišos duomenų.</translation>
+<translation id="8109881444633318057">Naudoti „Palmium“ be paskyros</translation>
+<translation id="536045169224023982">„Palmium“ autoriai</translation>
+<translation id="989970834842471429">Pasirinkite bet kokį tekstą ar vaizdą, kad galėtumėte ieškoti naudodami vaizdų paiešką</translation>
+<translation id="6338927611600340594">Kad būtų galima naudoti jūsų vietovės informaciją, suteikite „Palmium“ prieigą <ph name="BEGIN_LINK" />sistemos nustatymuose<ph name="END_LINK" /></translation>
+</translationbundle>

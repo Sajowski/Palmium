@@ -1,0 +1,824 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="cs">
+<translation id="1006344083777662909">Tuto kartu sdílíte s Vyhledáváním</translation>
+<translation id="1026101648481255140">Pokračovat v instalaci</translation>
+<translation id="1029669172902658969">Znovu spustit a aktualizovat &amp;ChromiumOS</translation>
+<translation id="1212342684164393946">Palmium doporučuje toto rozšíření zkontrolovat</translation>
+<translation id="30572319798677473">Když web požádá o soukromé předběžné načtení odkazů na stránce, použije Palmium servery Google. To před předběžně načítaným webem skryje vaši identitu, ale Google se dozví, které weby se předběžně načítají.</translation>
+<translation id="1065672644894730302">Nelze číst vaše nastavení.
+
+Některé funkce možná nebudou k dispozici a změny nastavení se neuloží.</translation>
+<translation id="8862444232193894917">Tvůj rodič pro prohlížeč Palmium vypnul možnost Oprávnění pro weby, aplikace a rozšíření</translation>
+<translation id="3335204906557594186">Prohlížeč Palmium potřebuje přístup k vaší místní síti, aby mohl objevovat a používat zařízení v okolí</translation>
+<translation id="2244894202325270176">Pokud chcete při vyhledávání použít konkrétní funkci nebo rozšíření prohlížeče Palmium, zadejte do adresního řádku jejich zkratku a poté stiskněte vybranou klávesu</translation>
+<translation id="5861852787073550258">Zobrazovat Vyhledávání v Chromiu na hlavním panelu systému a zapnout klávesovou zkratku</translation>
+<translation id="3862332126513602992">Palmium chce exportovat vaše hesla. Tato akce vyžaduje zadání hesla systému Windows.</translation>
+<translation id="112640046208448578">Identifikujte věci nebo místa a kopírujte nebo překládejte text. Když použijete Vyhledávání obrázků, odešle se na server snímek obrazovky stránky. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Chcete-li zkontrolovat, zda jsou hesla v bezpečí před porušením zabezpečení údajů a ostatními bezpečnostními hrozbami, <ph name="BEGIN_LINK" />přihlaste se do prohlížeče Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Váš administrátor vás žádá, ať kvůli použití této aktualizace Palmium spustíte znovu. Je otevřeno anonymní nebo izolované okno. Po opětovném spuštění se znovu neotevře.}few{Váš administrátor vás žádá, ať kvůli použití této aktualizace Palmium spustíte znovu. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}many{Váš administrátor vás žádá, ať kvůli použití této aktualizace Palmium spustíte znovu. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}other{Váš administrátor vás žádá, ať kvůli použití této aktualizace Palmium spustíte znovu. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}}</translation>
+<translation id="730909258670031082">Klikněte na nabídku Palmium</translation>
+<translation id="1157985233335035034">Poslední jazyky</translation>
+<translation id="1184145431117212167">Instalace se nezdařila, protože vaše verze systému Windows není podporována.</translation>
+<translation id="1049718968647108359">O prohlížeči Palmium</translation>
+<translation id="798942346149724070">Nechte si s prohlížečem Palmium na telefon posílat upozornění na ceny</translation>
+<translation id="1203500561924088507">Děkujeme za instalaci aplikace <ph name="BUNDLE_NAME" />. Před jejím použitím je potřeba restartovat prohlížeč.</translation>
+<translation id="1208896746806402915">Nová ikona, stejná zkratka: Kliknutím můžete při procházení pokládat otázky pomocí Vyhledávání na bočním panelu.</translation>
+<translation id="1232234696885483911">Když otevřete Vyhledávání obrázků, název stránky, adresa URL a obsah, včetně souborů PDF, se automaticky odešlou na server. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Když jste přihlášeni, můžete v prohlížeči Palmium používat hesla a další položky ze svého účtu Google. Pokud to chcete změnit, přejděte do sekce Váš účet v prohlížeči Palmium.</translation>
+<translation id="8666847504472159798">Zobrazovat Gemini v Chromiu na liště s nabídkou na Macu</translation>
+<translation id="7436873351472871881">Klávesová zkratka pro výběr části obrazovky v Gemini v Chromiu.</translation>
+<translation id="4750865994508677323">Když tato karta nebyla aktivní, byla uvolněna paměť, aby byl prohlížeč Palmium rychlý. Můžete zvolit, že tento web nikdy nemá být považován za neaktivní.</translation>
+<translation id="7653218612663713903">Prohlížeč Palmium toto stahování zablokoval, protože soubor je nebezpečný</translation>
+<translation id="6962919913588330171">Když se pomocí účtu <ph name="USER_EMAIL" /> přihlásíte do služeb Google, jako je Gmail nebo YouTube, můžete se pomocí něj automaticky přihlásit i do prohlížeče Palmium</translation>
+<translation id="1290883685122687410">Chyba nastavení: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Tlačítko Vyhledávání v Chromu na liště má novou ikonu. Kliknutím na něj můžete při procházení v Chromu pokládat otázky pomocí Vyhledávání.</translation>
+<translation id="4146240425133989113">Nastavení nového profilu Palmium</translation>
+<translation id="7984507288819656954">Vyzkoušet s Gemini v Chromiu</translation>
+<translation id="3168013029572869169">K prozkoumání zařízení Bluetooth potřebuje Palmium přístup k rozhraní Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Přihlaste se do prohlížeče Palmium na telefonu</translation>
+<translation id="1330562121671411446">Rozpoznat jazyk</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Pokročilá ochrana vyžaduje opětovné spuštění prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. Je otevřeno anonymní nebo izolované okno. Po opětovném spuštění se znovu neotevře.}few{Pokročilá ochrana vyžaduje opětovné spuštění prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}many{Pokročilá ochrana vyžaduje opětovné spuštění prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}other{Pokročilá ochrana vyžaduje opětovné spuštění prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}}</translation>
+<translation id="1345251407431278948">Připnuto! Vyhledávání obrázků můžete znovu otevřít pomocí nového tlačítka na panelu nástrojů</translation>
+<translation id="1383876407941801731">Vyhledávání</translation>
+<translation id="141901961143729572">Podělte se o svůj názor</translation>
+<translation id="5839584811397946618">Pokud chcete sdílet okno, v Nastavení systému povolte pro Palmium nahrávání obrazovky.</translation>
+<translation id="1478370723027452770">Nápověda k Chrome for Testing</translation>
+<translation id="3152048277597403385">Pokud chcete mít k dispozici své uložené informace a další položky ze zařízení <ph name="DEVICE" />, přihlaste se do prohlížeče Palmium</translation>
+<translation id="1497802159252041924">Chyba instalace: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Tahle stránka je chráněna</translation>
+<translation id="8432550259098780043">Sdílet kartu prohlížeče Palmium</translation>
+<translation id="9156870081198575192">Přihlásit se do Chromia</translation>
+<translation id="1547469039832541117">Ukončí zvýrazněnou úlohu</translation>
+<translation id="5948154267086811356">Připnout Palmium</translation>
+<translation id="1572572333538561328">Znovu otevřít režim AI ve Vyhledávání</translation>
+<translation id="2731484147516183917">Bezpečnostní nástroje prohlížeče Palmium</translation>
+<translation id="7163305647199462649">Palmium chce smazat vaše data Správce hesel. Tato akce vyžaduje zadání hesla systému Windows.</translation>
+<translation id="4772778110901011756">Když je toto nastavení vypnuté, Palmium odstraní AI modely v zařízení a už je nestáhne. Některé weby a funkce prohlížeče Palmium nemusí fungovat.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Váš administrátor vyžaduje, abyste kvůli použití této aktualizace Palmium restartovali}=1{Váš administrátor vyžaduje, abyste kvůli použití této aktualizace Palmium restartovali. Anonymní okno se neotevře znovu.}few{Váš administrátor vyžaduje, abyste kvůli použití této aktualizace Palmium restartovali. # anonymní okna se neotevřou znovu.}many{Váš administrátor vyžaduje, abyste kvůli použití této aktualizace Palmium restartovali. # anonymního okna se neotevře znovu.}other{Váš administrátor vyžaduje, abyste kvůli použití této aktualizace Palmium restartovali. # anonymních oken se neotevře znovu.}}</translation>
+<translation id="7688435517613930121">Zkontrolujte klíčové ovládací prvky ochrany soukromí a zabezpečení v prohlížeči Palmium</translation>
+<translation id="1640672724030957280">Stahování...</translation>
+<translation id="1648201623125974721">Nová ikona, stejná zkratka: Kliknutím můžete při prohlížení pokládat otázky pomocí kontextových úkolů.</translation>
+<translation id="1665602916345474427">Jste přihlášeni jako <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, máte členství. Otevřít nabídku účtu</translation>
+<translation id="5183984802863888534">Prohlížeč Palmium můžete použít pokaždé, když kliknete na odkazy ve zprávách, dokumentech a dalších aplikacích Bude také připnutý na hlavním panelu.</translation>
+<translation id="1709772298389099340">Poskytuje zvýšená oprávnění prohlížeči <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">Budete moci vybírat z dostupných zařízení a zobrazovat na nich obsah.</translation>
+<translation id="8266804678239545063">Palmium brzy smaže údaje o prohlížení</translation>
+<translation id="4554501844800217359">Palmium se při navigaci bude pokoušet použít protokol HTTPS</translation>
+<translation id="453292708136003964">Data prohlížeče Palmium byla vymazána</translation>
+<translation id="4730990582465834381">Palmium se restartuje za <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Když není k dispozici protokol HTTPS, použije prohlížeč Palmium nezabezpečené připojení, aniž by vás upozornil</translation>
+<translation id="4989543864136317270">Nechat prohlížeč Palmium spuštěný na pozadí</translation>
+<translation id="553361173306834566">Můžete je kdykoli odstranit. Když je bude nějaký web nebo funkce potřebovat, může je Palmium automaticky znovu stáhnout.</translation>
+<translation id="7655694775332965131">Kliknutím na <ph name="BEGIN_BOLD" />Ano<ph name="END_BOLD" /> v oznámení systému Windows připněte prohlížeč Palmium na hlavní panel, aby byl rychle k dispozici.</translation>
+<translation id="1961403768954973674">Přeinstalovat Palmium</translation>
+<translation id="3853505549439010128">Mějte ty nejlepší bezpečnostní funkce od Chromia k dispozici na cestách s aplikací Palmium na telefonu</translation>
+<translation id="5335819824434191622">Palmium se pokouší <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931">Už je přihlášen uživatel <ph name="EXISTING_USER" />. Pokud své procházení chcete oddělit, přihlaste se do prohlížeče Palmium ve svém vlastním profilu jako <ph name="USER_EMAIL_ADDRESS" />. Získáte také svá rozšíření a další položky z tohoto zařízení: <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">Až příště na zařízení <ph name="DEVICE_TYPE" /> otevřete Palmium, zobrazí se výzva k použití Správce hesel Google.</translation>
+<translation id="8357731539021632185">Pokud chcete mít své weby v záložkách vždy po ruce, naskenujte fotoaparátem telefonu tenhle QR kód a přihlaste se tak do Chromia.</translation>
+<translation id="1838374766361614909">Vymazat vyhledávání</translation>
+<translation id="7597825297141495181">Pokud chcete údaje o prohlížení vymazat jen z tohoto zařízení, ale v účtu Google je ponechat, <ph name="BEGIN_LINK" />odhlaste se z prohlížeče Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Stáhněte si Palmium do telefonu, ať můžete otevírat nebo vytvářet nové skupiny karet na cestách.</translation>
+<translation id="1858576284142106424">Zavřít režim AI ve Vyhledávání</translation>
+<translation id="1862852878885210965">Vyhledávání pomocí vyhledávání obrázků</translation>
+<translation id="1313072889340615612">Už je přihlášen uživatel <ph name="EXISTING_USER" />. Pokud své procházení chcete oddělit, přihlaste se do Chromia ve svém vlastním profilu jako <ph name="USER_EMAIL_ADDRESS" />. Získáte také své záložky a další položky z tohoto zařízení: <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731">Vaše zařízení <ph name="DEVICE_TYPE" /> je aktuální</translation>
+<translation id="1880495786739455486">Vyhledávání můžete znovu otevřít na bočním panelu a pokládat otázky při prohlížení</translation>
+<translation id="1880677175115548835">Vybrat text</translation>
+<translation id="188102464690227119">Tlačítko Vyhledávání na bočním panelu na liště má novou ikonu. Kliknutím na něj můžete při procházení pokládat otázky pomocí Vyhledávání na bočním panelu.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> – Tuto kartu sdílíte s Vyhledáváním</translation>
+<translation id="45725385048793062">Palmium šetří baterii tím, že omezuje aktivitu na pozadí a vizuální efekty, jako jsou plynulé posouvání a snímková frekvence videí. <ph name="BEGIN_LINK" />Další informace o Spořiči energie<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Aktualizační služba prohlížeče Palmium</translation>
+<translation id="8461448267830941433">Prohlížeč Palmium neodpovídá. Chcete jej znovu načíst?</translation>
+<translation id="5238378406175795666">Vaše organizace, <ph name="MANAGER" />, vyžaduje, abyste se do prohlížeče Palmium přihlásili</translation>
+<translation id="193439633299369377">Aktualizace se použije po restartování systému ChromiumOS.</translation>
+<translation id="4090789713002558959">Prohlížeč Palmium toto stahování zablokoval, protože tento typ souboru se běžně nestahuje a může být nebezpečný</translation>
+<translation id="992271353824719123">Palmium nemůže určit ani nastavit výchozí prohlížeč</translation>
+<translation id="197326043290947695">Prohlížejte chytřeji s Vyhledáváním obrázků</translation>
+<translation id="616294648674050398">Proč Palmium některé soubory blokuje, otevře se na nové kartě</translation>
+<translation id="7438164279072543094">Udržuje software Palmium aktuální. V případě zakázání nebo zastavení té služby se software Palmium nebude aktualizovat, což znamená, že nebude možné opravit případné chyby zabezpečení a funkce nemusí fungovat. Pokud tuto službu žádný software Palmium nepoužívá, sama se odinstaluje.</translation>
+<translation id="2896659996514315043">Z tohoto zařízení bude smazána 1 položka. Budete-li chtít své údaje později načíst, přihlaste se do prohlížeče Palmium jako <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Instalace se nezdařila. Zkuste to znovu.</translation>
+<translation id="2039417478970545937">Nastavení.</translation>
+<translation id="6690587196086001987">Zvolte, zda pro lépe personalizované prostředí ve službách Google chcete zahrnout historii prohlížeče Palmium</translation>
+<translation id="908844380438849716">Integrovaný v prohlížeči Palmium pomáhá vytvářet, ukládat a automaticky vyplňovat silná hesla. Přidejte si zkratku pro snadný přístup.</translation>
+<translation id="7185146601191758335">Kliknutím na tlačítko Přizpůsobit Palmium na stránce Nová karta můžete dát prohlížeči Palmium nový vzhled</translation>
+<translation id="6299294193216325644">Prohlížeč Palmium toto stahování zablokoval, protože soubor je klamavý a může ve vašem zařízení provést neočekávané změny</translation>
+<translation id="4675706238844233962">Až příště otevřete Palmium pro iOS, zobrazí se výzva k vyzkoušení funkce <ph name="FEATURE_NAME" />.</translation>
+<translation id="568391022148719943">Vaše hesla a další data prohlížeče Palmium, která jste si uložili do účtu Google, budou z tohoto zařízení odstraněna. Pokud je budete chtít v prohlížeči Palmium zase použít, znovu se přihlaste.</translation>
+<translation id="2043426085014798530">Můžete přepnout na asistenta Gemini, který byl původně přidružen k vašemu účtu Google a není spravován organizací <ph name="DOMAIN" />. Přepnutí vyžaduje opětovné spuštění prohlížeče Palmium.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Když Palmium 1 minutu nebudete používat, vaše organizace automaticky vymaže údaje o prohlížení. Může to zahrnovat historii, automatické vyplňování a stažené soubory. Vaše karty zůstanou otevřené.}few{Když Palmium # minuty nebudete používat, vaše organizace automaticky vymaže údaje o prohlížení. Může to zahrnovat historii, automatické vyplňování a stažené soubory. Vaše karty zůstanou otevřené.}many{Když Palmium # minuty nebudete používat, vaše organizace automaticky vymaže údaje o prohlížení. Může to zahrnovat historii, automatické vyplňování a stažené soubory. Vaše karty zůstanou otevřené.}other{Když Palmium # minut nebudete používat, vaše organizace automaticky vymaže údaje o prohlížení. Může to zahrnovat historii, automatické vyplňování a stažené soubory. Vaše karty zůstanou otevřené.}}</translation>
+<translation id="2126108037660393668">Stažený soubor nelze ověřit.</translation>
+<translation id="2135919691573380097">Nahlásit tento web</translation>
+<translation id="2137162749895930932">Zavřít překladač obrazovky</translation>
+<translation id="2147218225094845757">Skrýt boční panel</translation>
+<translation id="7963575734250491182">Prohlížeč Palmium toto stahování zablokoval, protože web nepoužívá zabezpečené připojení a se souborem mohl někdo manipulovat</translation>
+<translation id="2170098639895543546">Vyberte cokoli na stránce</translation>
+<translation id="4624697697132223527">Přizpůsobit prohlížeč Palmium</translation>
+<translation id="2174917724755363426">Instalace není dokončena. Opravdu ji chcete zrušit?</translation>
+<translation id="8107752888237638984">Palmium – přihlášení k síti – <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Chyba kontroly aktualizace: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Když budete ve všech svých zařízeních používat v prohlížeči Palmium stejný účet, budete mít k dispozici více svých dat a budete moct plynule pokračovat v přerušené činnosti.</translation>
+<translation id="3465266614541325031">Odstranit účet z prohlížeče Palmium</translation>
+<translation id="2199625713624030299">Zavřít vyhledávání v Chromu</translation>
+<translation id="3783315973609502830">Izolovat Palmium od ostatních aplikací</translation>
+<translation id="3872017341665317285">Buďte na cestách v bezpečí s Vylepšeným Bezpečným prohlížením v Chromiu pro iOS</translation>
+<translation id="6653303899121853696">Nebezpečný web. Prohlížeč Palmium odebral oprávnění zobrazovat oznámení.</translation>
+<translation id="2236949375853147973">Moje aktivita</translation>
+<translation id="3612059984618432760">Pokud své adresy a další položky chcete mít na všech svých zařízeních, přihlaste se do prohlížeče Palmium Tato adresa se po přihlášení uloží do vašeho účtu Google.</translation>
+<translation id="5473874153454040486">Dovednosti v Chromiu</translation>
+<translation id="2283803047247799269">Vyhledat tuto kartu pomocí Vyhledávání obrázků</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium doporučuje pozastavit kartu, která ho zpomaluje}few{Palmium doporučuje pozastavit karty, které ho zpomalují}many{Palmium doporučuje pozastavit karty, které ho zpomalují}other{Palmium doporučuje pozastavit karty, které ho zpomalují}}</translation>
+<translation id="2307973900865360088">Přidat do Docku</translation>
+<translation id="8108987106557374138">Kontroluje adresy URL oproti seznamu nebezpečných webů uloženému v prohlížeči Palmium. Pokud se web pokusí odcizit vám heslo nebo když stáhnete škodlivý soubor, může Palmium Bezpečnému prohlížení odeslat také adresy URL, včetně částí obsahu stránky.</translation>
+<translation id="2356070529366658676">Zeptat se</translation>
+<translation id="2359808026110333948">Pokračovat</translation>
+<translation id="2026834574071173464">Rozšíření <ph name="EXTENSION_NAME" /> chce, abyste se do prohlížeče Palmium přihlásili</translation>
+<translation id="5773971577583472002">Zakázat Palmium na pozadí pro aplikace</translation>
+<translation id="5126136205991240824">Pokud toto rozšíření chcete používat jako <ph name="USER_EMAIL_ADDRESS" />, přihlaste se do prohlížeče Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{1 zařízení HID bylo používáno jedním nebo více rozšířeními prohlížeče Palmium}=1{1 zařízení HID je používáno jedním nebo více rozšířeními prohlížeče Palmium}few{# zařízení HID jsou používána jedním nebo více rozšířeními prohlížeče Palmium}many{# zařízení HID je používáno jedním nebo více rozšířeními prohlížeče Palmium}other{# zařízení HID je používáno jedním nebo více rozšířeními prohlížeče Palmium}}</translation>
+<translation id="8309019375005771575">Palmium pro tento web potřebuje přístup k fotoaparátu a mikrofonu</translation>
+<translation id="2403703063067034158">Chyba při spuštění: právě běží jiná instance instalace, zkuste to znovu později.</translation>
+<translation id="2239179777400912011">Mějte zabezpečení Chromia vždy po ruce s aplikací Palmium na zařízení <ph name="DEVICE_TYPE" /></translation>
+<translation id="4349028442332566577">Otevírejte v Chromiu odkazy ze všech aplikací a mějte ho k dispozici na hlavním panelu</translation>
+<translation id="5475772761858088798">Kliknutím na tlačítko Shrnout můžete tento dokument sdílet s Gemini v Chromiu a získat tak rychlý přehled a možnost klást doplňující otázky</translation>
+<translation id="8091331066662672906">S <ph name="BEGIN_LINK" />nástroji v prohlížeči Palmium<ph name="END_LINK" /> budete při procházení v bezpečí a budete mít vše pod kontrolou</translation>
+<translation id="5309434951679919950">Už je přihlášen uživatel <ph name="EXISTING_USER" />. Pokud své procházení chcete oddělit, přihlaste se do Chromia ve svém vlastním profilu jako <ph name="USER_EMAIL_ADDRESS" />. Navíc budete mít svá hesla a další informace k dispozici na všech svých zařízeních.</translation>
+<translation id="7963719428526719510">Pokud chcete svá uložená hesla používat na všech svých zařízeních, naskenujte fotoaparátem telefonu tenhle QR kód a přihlaste se tak do Chromia.</translation>
+<translation id="2451727308784734061">Pomocí zástupce se rychle dostanete do Správce hesel. Zástupce můžete přesunout na plochu počítače nebo do spouštěče aplikací.</translation>
+<translation id="2388018132715599552">Palmium se brzy zavře</translation>
+<translation id="6461397821597508176">V prohlížeči Palmium</translation>
+<translation id="2485422356828889247">Odinstalovat</translation>
+<translation id="2513154137948333830">Je vyžadován restart: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">vaše organizace</translation>
+<translation id="2542968102051442371">Vyberte text pomocí vyhledávání obrázků</translation>
+<translation id="8157532219578165114">Palmium se pokouší nahradit stávající hesla. Tato akce vyžaduje zadání hesla systému Windows.</translation>
+<translation id="3420073500580827974">Palmium Helper</translation>
+<translation id="2575822587468774919">Vyberte cokoli, co chcete vyhledat pomocí vyhledávání obrázků</translation>
+<translation id="1575348754368353723">Pokud svá hesla a další položky chcete mít na všech svých zařízeních, přihlaste se do prohlížeče Palmium</translation>
+<translation id="5485505622354359202">Naskenováním QR kódu si do telefonu stáhněte Palmium a přihlaste se ke svému účtu Google.</translation>
+<translation id="8957560572641711724">– aktivuje vyhledávání v Chromiu.</translation>
+<translation id="4972278293435418914">Pokračovat v používání prohlížeče Palmium</translation>
+<translation id="259935314519650377">Stažený instalační program se nepodařilo uložit do mezipaměti. Chyba: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Systém</translation>
+<translation id="7658863740940627836">Vaše organizace může zobrazit a spravovat údaje o prohlížení (například vaše záložky, historii a hesla). Údaje o prohlížení v ostatních profilech prohlížeče Palmium nevidí.</translation>
+<translation id="85141688877370772">Pokud chcete používat a ukládat data prohlížeče Palmium ve svém účtu <ph name="ACCOUNT_EMAIL" />, ověřte svou totožnost</translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Pokročilá ochrana vyžaduje restart prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci.}=1{Pokročilá ochrana vyžaduje restart prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. Anonymní okno se neotevře znovu.}few{Pokročilá ochrana vyžaduje restart prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. # anonymní okna se neotevřou znovu.}many{Pokročilá ochrana vyžaduje restart prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. # anonymního okna se neotevře znovu.}other{Pokročilá ochrana vyžaduje restart prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. # anonymních oken se neotevře znovu.}}</translation>
+<translation id="4552382086660332825">Spustit Palmium</translation>
+<translation id="5000122221104477668">Během instalace došlo k chybě operačního systému. Stáhněte prosím Palmium znovu.</translation>
+<translation id="8114423324939697181">Snadný přístup k používání Gemini v Chromiu na zařízení, i když je prohlížeč Palmium minimalizovaný.</translation>
+<translation id="7411319795955704904">Karta prohlížeče Palmium</translation>
+<translation id="5537563141121264002">V zájmu lepšího zabezpečení bude Palmium šifrovat vaše data.</translation>
+<translation id="1554844167207961418">Pokud svá hesla, záložky a další položky chcete mít na všech svých zařízeních, přihlaste se do prohlížeče Palmium</translation>
+<translation id="2738871930057338499">Nelze se připojit k internetu. HTTP 403 (Zakázáno). Zkontrolujte konfiguraci proxy.</translation>
+<translation id="2753623023919742414">Kliknutím spustíte hledání</translation>
+<translation id="5938092773438774340">Nastavte Palmium jako výchozí prohlížeč PDF</translation>
+<translation id="2250543796943018473">Toto rozšíření obsahuje malware a není bezpečné. Odstraňte ho z prohlížeče Palmium, aby již nemohlo číst a měnit data (včetně osobních údajů) na webech, které navštěvujete.</translation>
+<translation id="2799223571221894425">Restartovat</translation>
+<translation id="8048130832078713040">Váš prohlížeč Palmium</translation>
+<translation id="2816462166102338036">Vyhledat toto video pomocí Vyhledávání obrázků</translation>
+<translation id="2461825800316126802">Upozornění: Palmium nemůže rozšířením zabránit v zaznamenávání vaší historie prohlížení. Pokud chcete toto rozšíření v izolovaném režimu zakázat, zrušte výběr této možnosti.</translation>
+<translation id="2841525013647267359">Přeložit z jazyka</translation>
+<translation id="2846251086934905009">Chyba instalace: Instalační program nebyl dokončen. Instalace byla zrušena.</translation>
+<translation id="5961794935730389610">Zajišťuje vám bezpečí v prohlížeči Palmium a může zvýšit vaši bezpečnost v jiných aplikacích Google, když jste přihlášeni.</translation>
+<translation id="2885378588091291677">Správce úloh</translation>
+<translation id="7563184616512765925">O prohlížeči &amp;Palmium</translation>
+<translation id="2915996080311180594">Restartovat později</translation>
+<translation id="376476821935849894">Vaše data se šifrují heslovou frází. Pokud chcete používat a ukládat data prohlížeče Palmium ve svém účtu Google, zadejte ji.</translation>
+<translation id="2945997411976714835">Chyba instalace: Instalační proces se nepodařilo spustit.</translation>
+<translation id="7437516810909560508">Přihlašujte se na weby rychleji pomocí uložených hesel pro Palmium v systému iOS</translation>
+<translation id="2962881353230064314">Palmium spravuje vaše organizace</translation>
+<translation id="7830813792418009722">Palmium je aktuální</translation>
+<translation id="7549285077705808153">Pokud se web pokusí odcizit vám heslo nebo když stáhnete škodlivý soubor, může Palmium Bezpečnému prohlížení odeslat také adresy URL, včetně částí obsahu stránky</translation>
+<translation id="2336245069466860431">Pokud na internetu chceš být víc v bezpečí s nastavením od rodičů, přihlas se do Chromia</translation>
+<translation id="2550546239153425738">Chrání paměť prohlížeče Palmium před ostatními aplikacemi v počítači.</translation>
+<translation id="3003694935412297923">Všechny úkoly</translation>
+<translation id="5375047435208650017">{count,plural, =1{Před uložením některých dat do vašeho účtu Google k použití na všech vašich zařízeních potřebuje Palmium ověřit, že jste to vy. Pokud se teď odhlásíte, tato data (1 položka) se smažou.}few{Před uložením některých dat do vašeho účtu Google k použití na všech vašich zařízeních potřebuje Palmium ověřit, že jste to vy. Pokud se teď odhlásíte, tato data ({count} položky) se smažou.}many{Před uložením některých dat do vašeho účtu Google k použití na všech vašich zařízeních potřebuje Palmium ověřit, že jste to vy. Pokud se teď odhlásíte, tato data ({count} položky) se smažou.}other{Před uložením některých dat do vašeho účtu Google k použití na všech vašich zařízeních potřebuje Palmium ověřit, že jste to vy. Pokud se teď odhlásíte, tato data ({count} položek) se smažou.}}</translation>
+<translation id="4430432349883894505">Otevřít adresu <ph name="URL" /> na nové kartě prohlížeče Palmium.</translation>
+<translation id="4296053400819857447">Pokud svá rozšíření a další funkce chcete mít na všech zařízeních, přihlaste se do prohlížeče Palmium</translation>
+<translation id="9069070985465476856">Přidávání do prohlížeče Palmium...</translation>
+<translation id="3038232873781883849">Čekání na instalaci…</translation>
+<translation id="3045032126857188731">Přeložený jazyk: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Zavřít dialogové okno zpětné vazby</translation>
+<translation id="3762769592007797070">Už je přihlášen uživatel <ph name="EXISTING_USER" />. Pokud své procházení chcete oddělit, přihlaste se do prohlížeče Palmium ve svém vlastním profilu jako <ph name="USER_EMAIL_ADDRESS" />. Získáte také svůj seznam četby a další položky z tohoto zařízení: <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Ostatní profily Palmium</translation>
+<translation id="1242480846405860334">Rozšíření jsou doplňky, kterými si můžete Palmium přizpůsobit. Můžete si pomocí nich v Chromiu třeba uspořádat věci nebo zjednodušit každodenní úkoly.</translation>
+<translation id="7242944517223596276">Pomozte aplikaci Palmium zlepšovat tím, že budete společnosti Google zasílat zprávy o selhání a <ph name="UMA_LINK" />.</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{1 zařízení USB bylo používáno jedním nebo více rozšířeními prohlížeče Palmium}=1{1 zařízení USB je používáno jedním nebo více rozšířeními prohlížeče Palmium}few{# zařízení USB jsou používána jedním nebo více rozšířeními prohlížeče Palmium}many{# zařízení USB je používáno jedním nebo více rozšířeními prohlížeče Palmium}other{# zařízení USB je používáno jedním nebo více rozšířeními prohlížeče Palmium}}</translation>
+<translation id="5339430930115142959">Pokud chcete mít k dispozici svůj seznam četby a další položky ze zařízení <ph name="DEVICE" />, přihlaste se do prohlížeče Palmium</translation>
+<translation id="6889775533171696129">Historie prohlížeče Palmium</translation>
+<translation id="5187795071973219862">Instalačnímu programu se nepodařilo rozbalit archiv. Stáhněte prosím Palmium znovu.</translation>
+<translation id="310459126943037700">Úlohy se nepodařilo ukončit.</translation>
+<translation id="7399470163687276553">Mějte hesla, záložky a historii dokonale synchronizované mezi zařízeními. Aktualizujte svůj výchozí prohlížeč na Palmium. Budete tak mít snadno přístup k funkcím, které znáte a máte rádi.</translation>
+<translation id="4952429329034228513">Palmium používá váš mikrofon.</translation>
+<translation id="3137969841538672700">Přetažením vyhledáte</translation>
+<translation id="2652050825147322636">Tato karta využívá další zdroje. Ke zlepšení výkonu ji nechte Palmium deaktivovat.</translation>
+<translation id="1744320842253034005">Pokud chcete sdílet obrazovku, v Nastavení systému povolte pro Palmium nahrávání obrazovky</translation>
+<translation id="906892221427279005">Restartovat Palmium</translation>
+<translation id="3161522574479303604">Všechny jazyky</translation>
+<translation id="5684611147227632156">Otevřít odkaz v &amp;anonymním okně prohlížeče Palmium</translation>
+<translation id="3183555099201190073">Mějte přístup k Vyhledávání z kterékoli karty</translation>
+<translation id="8211783566608406002">Přizpůsobte si svůj nový profil Palmium</translation>
+<translation id="4833788557244961824">S režimem AI můžete chatovat i bez přepínání karet. Začněte přihlášením do prohlížeče Palmium. Na všech svých zařízeních budete mít také k dispozici svá hesla a další informace.</translation>
+<translation id="9057708113965048623">Později vám může Palmium nabízet automatické vyplnění formulářů uloženými údaji</translation>
+<translation id="1458607819314630043">Palmium nemůže číst ani zapisovat do svého datového adresáře:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Pokud chcete mít k dispozici svá rozšíření a další položky ze zařízení <ph name="DEVICE" />, přihlaste se do prohlížeče Palmium</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po opětovném spuštění. Izolované okno se znovu neotevře.}few{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po opětovném spuštění. Vaše # izolovaná okna se znovu neotevřou.}many{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po opětovném spuštění. Vašich # izolovaného okna se znovu neotevře.}other{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po opětovném spuštění. Vašich # izolovaných oken se znovu neotevře.}}</translation>
+<translation id="3286538390144397061">Restartovat</translation>
+<translation id="5689560907966713625">Chybí klíče rozhraní Google API. Některé funkce Palmium nebudou k dispozici.</translation>
+<translation id="8045706734604709639">Po ukončení prohlížeče Palmium nechat aplikace na pozadí spuštěné</translation>
+<translation id="5708482748810004241">Před načtením jakéhokoli webu pomocí nezabezpečeného připojení vás Palmium upozorní</translation>
+<translation id="3352986031709923790">pravý horní roh oblasti hledání: vpravo <ph name="RIGHT" /> %, nahoře <ph name="TOP" /> %</translation>
+<translation id="8371249343834135171">Data prohlížeče Palmium ve vašem účtu</translation>
+<translation id="4683147183249363260">Používejte hesla v Chromiu na telefonu</translation>
+<translation id="3387527074123400161">ChromiumOS</translation>
+<translation id="4844651274121304647">Přepnout na stávající profil Palmium?</translation>
+<translation id="3412460710772753638">Ve Správci hesel na tomto zařízení</translation>
+<translation id="1333095197731121321">Pokud chcete mít k dispozici své záložky a další položky ze zařízení <ph name="DEVICE" />, přihlaste se do prohlížeče Palmium</translation>
+<translation id="3438772217992559640">Vyhledat tuto kartu pomocí Vyhledávání obrázků</translation>
+<translation id="2918910015954873935">Využívejte Vylepšené Bezpečné prohlížení v Chromiu na telefonu</translation>
+<translation id="1022416759872968143">Přizpůsobení Chromia…</translation>
+<translation id="6122835720162939453">Z tohoto zařízení bude smazán následující počet položek: <ph name="ITEMS_COUNT" />. Budete-li chtít své údaje později načíst, přihlaste se do prohlížeče Palmium jako <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699">Zkratkou <ph name="SHORTCUT" /> lze přepínat mezi profily Palmium</translation>
+<translation id="2189224521941278934">Zavřete prosím všechna okna prohlížeče Palmium a zkuste to znovu.</translation>
+<translation id="6366485004461902914">Pokud chcete sdílet okno, v Nastavení systému povolte pro Palmium nahrávání obrazovky</translation>
+<translation id="8677051342198911413">Už je přihlášen uživatel <ph name="EXISTING_USER" />.  Pokud své procházení chcete oddělit, přihlaste se do prohlížeče Palmium ve svém vlastním profilu jako <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">QR kód ke stažení prohlížeče Palmium do mobilních zařízení</translation>
+<translation id="1475955140266922866">Pokud chcete sdílet obrazovku, v Nastavení systému povolte pro Palmium nahrávání obrazovky.</translation>
+<translation id="3597003331831379823">Spuštění instalace se zvýšenými oprávněními se nezdařilo. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Přihlášení do Chromia</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Členství.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po restartování.}=1{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po restartování. Anonymní okno se neotevře znovu.}few{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po restartování. # anonymní okna se neotevřou znovu.}many{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po restartování. # anonymního okna se neotevře znovu.}other{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po restartování. # anonymních oken se neotevře znovu.}}</translation>
+<translation id="3667616615096815454">Aplikaci nelze nainstalovat, protože ji server nezná.</translation>
+<translation id="2592631185022220603">Veškerá data prohlížeče Palmium ve vašem účtu Google šifrovat pomocí vaší <ph name="BEGIN_LINK" />vlastní heslové fráze<ph name="END_LINK" />. Platební metody a adresy z Google Pay se šifrovat nebudou. Historie prohlížení v prohlížeči Palmium se nebude synchronizovat.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Váš administrátor vás žádá, abyste kvůli použití této aktualizace Palmium restartovali}=1{Váš administrátor vás žádá, abyste kvůli použití této aktualizace Palmium restartovali. Anonymní okno se neotevře znovu.}few{Váš administrátor vás žádá, abyste kvůli použití této aktualizace Palmium restartovali. # anonymní okna se neotevřou znovu.}many{Váš administrátor vás žádá, abyste kvůli použití této aktualizace Palmium restartovali. # anonymního okna se neotevře znovu.}other{Váš administrátor vás žádá, abyste kvůli použití této aktualizace Palmium restartovali. # anonymních oken se neotevře znovu.}}</translation>
+<translation id="9105329835194926078">Otevřít odkaz na nové kar&amp;tě prohlížeče Palmium</translation>
+<translation id="1069386781518580628">Propojte Palmium a další služby Google pro personalizaci a další účely</translation>
+<translation id="3729187154190517324">Prohloubit vyhledávání přidáním několika karet, souborů a nástrojů pomocí tlačítka Přidat kartu a další položky.</translation>
+<translation id="3751920144677881410">Pomocí tlačítka Boční panel Vyhledávání na liště můžete tuto funkci znovu otevřít a pokládat otázky při prohlížení</translation>
+<translation id="7325647638910334224">Spravovat profily Palmium</translation>
+<translation id="7070318679549502902">Přečtěte si, proč Palmium blokuje některá stahování</translation>
+<translation id="4243883931158755970">Využívá úložiště zařízení. Nepoužívané AI modely Palmium po 45 dnech nebo při nedostatku úložného prostoru odstraní</translation>
+<translation id="6183691849931238734">Pokud něco bude vyžadovat vaši pozornost, Palmium vám dá vědět</translation>
+<translation id="1007177658746978651">Palmium předběžně načítá stránky, které byste pravděpodobně mohli navštívit. Když je navštívíte, načtou se tak rychleji</translation>
+<translation id="3810973564298564668">Spravovat</translation>
+<translation id="3350959600560316525">Pokud chcete používat svá uložená hesla, naskenujte QR kód, stáhněte si Palmium pro iOS a přihlaste se ke svému účtu Google</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> – Palmium</translation>
+<translation id="6256574627302468924">Pokud své záložky a další položky chcete mít na všech svých zařízeních, přihlaste se do prohlížeče Palmium</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Váš administrátor vás žádá, ať kvůli použití této aktualizace Palmium spustíte znovu. Izolované okno se znovu neotevře.}few{Váš administrátor vás žádá, ať kvůli použití této aktualizace Palmium spustíte znovu. Vaše # izolovaná okna se znovu neotevřou.}many{Váš administrátor vás žádá, ať kvůli použití této aktualizace Palmium spustíte znovu. Vašich # izolovaného okna se znovu neotevře.}other{Váš administrátor vás žádá, ať kvůli použití této aktualizace Palmium spustíte znovu. Vašich # izolovaných oken se znovu neotevře.}}</translation>
+<translation id="3885770153807205175">Výběr jazyka</translation>
+<translation id="5438641917123119957">Přizpůsobte si prohlížeč Palmium a ovládejte jej. Něco vyžaduje vaši pozornost – podrobnosti zobrazíte kliknutím.</translation>
+<translation id="3892148308691398805">Kopírovat text</translation>
+<translation id="7597124231375932832">Toto rozšíření porušuje zásady Internetového obchodu Chrome a může být nebezpečné. Odstraňte ho z prohlížeče Palmium, aby již nemohlo číst a měnit data (včetně osobních údajů) na webech, které navštěvujete.</translation>
+<translation id="3909954316701345612">Nová ikona, stejná zkratka: Kliknutím můžete při procházení pokládat otázky pomocí panelu Vyhledávání.</translation>
+<translation id="3941890832296813527">Chyba instalace: Název souboru instalačního programu je neplatný nebo není podporován.</translation>
+<translation id="6934998570581940167">Palmium se pokouší zkopírovat hesla. Tato akce vyžaduje zadání hesla systému Windows.</translation>
+<translation id="6841685446500667235">Pokud své uložené informace a další položky chcete mít na všech svých zařízeních, přihlaste se do prohlížeče Palmium</translation>
+<translation id="4756732825496694392">Tento spravovaný prohlížeč může používat asistenta Gemini, kterého pro práci nastavila organizace <ph name="DOMAIN" />. Dokáže najít informace a poskytnout odpovědi ukotvené v souborech a službách organizace. Přepnutí vyžaduje opětovné spuštění prohlížeče Palmium.</translation>
+<translation id="395904275706073188">Chráněné stránky nelze číst. Zkuste jinou stránku.</translation>
+<translation id="50522737614405408">Přečtěte si, jak vás Palmium chrání</translation>
+<translation id="3967822245660637423">Stahování bylo dokončeno</translation>
+<translation id="4041943699064589987">Když píšete do adresního řádku nebo vyhledávacího pole, Palmium za účelem poskytování návrhů zadaný text odesílá do vyhledávacích, AI a agentních nástrojů vaší organizace.</translation>
+<translation id="3975724895399328945">O &amp;Google Chrome for Testing</translation>
+<translation id="399788104667917863">Připnout na lištu</translation>
+<translation id="4016217212818346953">Buďte v bezpečí se Správcem hesel</translation>
+<translation id="4022972681110646219">Přeložit obrazovku</translation>
+<translation id="4023601594785368013">Původní jazyk: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Otevírejte v prohlížeči Palmium odkazy ze všech aplikací. Navíc se pro snadný přístup připne na hlavní panel.</translation>
+<translation id="2199137660439493979">Pomozte s vylepšováním prohlížeče Palmium tím, že nahlásíte <ph name="BEGIN_LINK" />aktuální nastavení<ph name="END_LINK" /></translation>
+<translation id="4055805654398742145">&amp;Správce hesel</translation>
+<translation id="4062925381179797083">Tlačítko Panel vyhledávání na liště má novou ikonu. Kliknutím na něj můžete při procházení pokládat otázky pomocí panelu Vyhledávání.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Vaše organizace prohlížeč Palmium po 1 minutě nečinnosti automaticky zavře. Údaje o prohlížení se vymažou. Může to zahrnovat historii, automatické vyplňování a stažené soubory.}few{Vaše organizace prohlížeč Palmium po # minutách nečinnosti automaticky zavře. Údaje o prohlížení se vymažou. Může to zahrnovat historii, automatické vyplňování a stažené soubory.}many{Vaše organizace prohlížeč Palmium po # minuty nečinnosti automaticky zavře. Údaje o prohlížení se vymažou. Může to zahrnovat historii, automatické vyplňování a stažené soubory.}other{Vaše organizace prohlížeč Palmium po # minutách nečinnosti automaticky zavře. Údaje o prohlížení se vymažou. Může to zahrnovat historii, automatické vyplňování a stažené soubory.}}</translation>
+<translation id="2641961338888505895">Anonymní režim prohlížeče Palmium</translation>
+<translation id="8716902718265206914">Přejít na stránku O prohlížeči Palmium</translation>
+<translation id="3554572761023068435">Přizpůsobte si Palmium a dodejte svému prohlížeči nový vzhled</translation>
+<translation id="6941190101307085482">&amp;Přizpůsobit Palmium</translation>
+<translation id="4148957013307229264">Instalace...</translation>
+<translation id="217893966900810684">Aktualizujte Palmium, ať jste v bezpečí</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> – přihlášení k síti – Palmium</translation>
+<translation id="2582270770185719026">Už je přihlášen uživatel <ph name="EXISTING_USER" />. Pokud své procházení chcete oddělit, přihlaste se do prohlížeče Palmium ve svém vlastním profilu jako <ph name="USER_EMAIL_ADDRESS" />. Navíc budete mít svůj seznam četby a další položky k dispozici na všech svých zařízeních.</translation>
+<translation id="3059853877264695647">Objevte skvělé aplikace, hry, rozšíření a motivy prohlížeče Palmium.</translation>
+<translation id="8686751416993226147">Pokud toto rozšíření a další funkce chcete mít na všech svých počítačích, přihlaste se do prohlížeče Palmium</translation>
+<translation id="3665214559474788589">Pokud na internetu chcete být víc v bezpečí s nastavením od rodičů, přepněte na profil Palmium, ve kterém jste už přihlášeni jako <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Rušení...</translation>
+<translation id="4224210481850767180">Instalace byla zrušena.</translation>
+<translation id="227632721731765680">Varuje vás před nebezpečnými weby (včetně těch, o kterých Google dříve nevěděl) tím, že analyzuje více dat z webů než standardní ochrana. Upozornění prohlížeče Palmium můžete přeskočit.</translation>
+<translation id="3586460993310254111">Odhlásit se z prohlížeče Palmium</translation>
+<translation id="7774309839910581890">Pomoc s prohlížečem Palmium</translation>
+<translation id="4275788652681621337">Zavřít boční panel</translation>
+<translation id="4281844954008187215">Smluvní podmínky</translation>
+<translation id="4943279465965632256">Došlo k nespecifikované chybě, instalace se nezdařila. Pokud je prohlížeč Palmium právě spuštěný, zavřete jej prosím a zkuste to znovu.</translation>
+<translation id="8931885680059909919">Export hesel z prohlížeče Palmium</translation>
+<translation id="4304713468139749426">Správce hesel</translation>
+<translation id="4334241893986177674">Vyhledat na tomto snímku obrazovky</translation>
+<translation id="2051286056370035389">Spustit Palmium při spuštění Windows</translation>
+<translation id="4400772909124543403">Nejsou k dispozici žádné aktualizace</translation>
+<translation id="4091009494289408250">Přesto Palmium ukončit?</translation>
+<translation id="4413205837991854510">Vždy zobrazovat zástupce vyhledávání obrázků</translation>
+<translation id="5300829196783627106">Nechat Palmium běžet na pozadí</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium vám doporučuje odstranit ho. <ph name="BEGIN_LINK" />Další informace o podporovaných rozšířeních<ph name="END_LINK" />}few{Palmium vám doporučuje odstranit je <ph name="BEGIN_LINK" />Další informace o podporovaných rozšířeních<ph name="END_LINK" />}many{Palmium vám doporučuje odstranit je <ph name="BEGIN_LINK" />Další informace o podporovaných rozšířeních<ph name="END_LINK" />}other{Palmium vám doporučuje odstranit je <ph name="BEGIN_LINK" />Další informace o podporovaných rozšířeních<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Přizpůsobit a ovládat Palmium</translation>
+<translation id="4427306783828095590">Vylepšená ochrana vás lépe ochrání před phishingem a malwarem</translation>
+<translation id="4434353761996769206">Chyba instalačního programu: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679">Palmium spravuje organizace <ph name="MANAGER" /></translation>
+<translation id="6032272551790004249">Přidat profil Palmium</translation>
+<translation id="4447409407328223819">O Chrome for Testing</translation>
+<translation id="7874088410016171551">Pokud chcete používat a ukládat data prohlížeče Chrome ve svém účtu Google, zadejte svou heslovou frázi</translation>
+<translation id="4493028449971051158">Chyba při spuštění: Spusťte instalační program jako administrátor.</translation>
+<translation id="4501471624619070934">Instalace se nezdařila, protože přístup je v této zemi omezen.</translation>
+<translation id="731053094999079895">Pro toto rozšíření nebyly publikovány postupy v oblasti ochrany soukromí, například informace o tom, jak shromažďuje a používá data. Palmium vám doporučuje odstranit ho.</translation>
+<translation id="8482300576768671898">Vítá vás Palmium; bylo otevřeno nové okno prohlížeče</translation>
+<translation id="657143840785194846">Palmium potřebuje oprávnění k mapování vašeho okolí a sledování vašich rukou</translation>
+<translation id="7180717229705289927">Jako <ph name="USER_EMAIL_ADDRESS" /> už jste přihlášeni v jiném profilu Palmium</translation>
+<translation id="3376043311072692508">Palmium načítá stránky předběžně, což zrychluje procházení a vyhledávání. <ph name="BEGIN_LINK" />Další informace o předběžném načítání stránek<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Nahlášením webu, který považujete za škodlivý, pomůžete zlepšit bezpečnost na internetu pro všechny.</translation>
+<translation id="4685167152901227508">Prohlížeč Palmium toto stahování zablokoval, protože jste vypnuli Bezpečné prohlížení a soubor nelze ověřit</translation>
+<translation id="837046808146321306">Vyzkoušejte Google Lens v Chromiu na telefonu</translation>
+<translation id="4594305310729380060">Do Správce hesel na tomto zařízení</translation>
+<translation id="8531609781506152707">Aplikace Palmium</translation>
+<translation id="4598116752460667024">Vyhledejte libovolný proces ze seznamu.</translation>
+<translation id="4602691126289526388">Při procházení pomocí Vyhledávání můžete snadno pokládat otázky</translation>
+<translation id="8883519958864278220">Aktualizace je téměř hotova. Dokončíte ji restartováním prohlížeče Palmium.</translation>
+<translation id="2652654057922545981">Zrychluje weby pomocí modulu V8 prohlížeče Palmium, ale trochu snižuje odolnost prohlížeče Palmium vůči útokům</translation>
+<translation id="5071634228547930914">Otevřít vyhledávání v Chromiu</translation>
+<translation id="3156921360899701787">Sdílejte snímek obrazovky s obsahem mimo Palmium, jako jsou jiné aplikace nebo soubory</translation>
+<translation id="7265189865720829226">Profil prohlížeče Palmium</translation>
+<translation id="1506934227031967323">Upozornění: Palmium nemůže rozšířením zabránit v zaznamenávání vaší historie prohlížení. Pokud toto rozšíření chcete v anonymním režimu deaktivovat, zrušte výběr této možnosti.</translation>
+<translation id="5339020387324163558">Pokud také sdílíte přehledy využití prohlížeče Palmium, budou zahrnovat navštívené adresy URL</translation>
+<translation id="4673710618874938871">Jste přihlášeni jako <ph name="USER_NAME" />, máte členství. Otevřít nabídku účtu</translation>
+<translation id="7086592261613625686">Profil je zřejmě využíván jiným procesem aplikace Palmium (<ph name="PROCESS_ID" />) nebo v jiném počítači (<ph name="HOST_NAME" />). Aplikace Palmium profil uzamkla, aby nedošlo k jeho poškození. Pokud jste si jisti, že žádný jiný proces tento profil nevyužívá, můžete jej odemknout a aplikaci Palmium znovu spustit.</translation>
+<translation id="4680828127924988555">Zrušit instalaci</translation>
+<translation id="4897771579543566410">Některá data prohlížeče Palmium ještě nebyla uložena do vašeho účtu Google. Zkuste s odhlášením několik minut počkat. Pokud se teď odhlásíte, tato data budou smazána.</translation>
+<translation id="6248586637307962933">Když jste přihlášeni, můžete v prohlížeči Palmium používat hesla a další položky ze svého účtu Google. Pomocí zkratky <ph name="SHORTCUT" /> můžete nastavení služeb Google změnit.</translation>
+<translation id="4997289944109770229">Prohlížeč Palmium v tomto počítači je již přihlášen k účtu <ph name="ACCOUNT_EMAIL_LAST" />. Chcete-li své informace uchovat odděleně, vytvořte nového uživatele prohlížeče Palmium.</translation>
+<translation id="4724676981607797757">Instalace se nezdařila kvůli chybě nepodporovaného protokolu.</translation>
+<translation id="8938444507138936949">Přesto Palmium ukončit?</translation>
+<translation id="1895086907945363627">Právě byla nainstalována mimořádná bezpečnostní aktualizace prohlížeče Palmium. Restartujte jej, vaše karty budou obnoveny.</translation>
+<translation id="5053385582857922150">V poslední době jste nenavštívili. Prohlížeč Palmium odebral tato oprávnění: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> a ještě <ph name="COUNT" />.</translation>
+<translation id="5757212851943526685">Získejte víc uložených informací z prohlížeče Palmium</translation>
+<translation id="4328015424016809483">Pokud je otevřený Gemini v Chromiu, zůstává při vytváření nových karet boční panel otevřený</translation>
+<translation id="479167709087336770">Tato funkce využívá stejnou službu kontroly pravopisu, jaká se používá ve vyhledávání Google. Text, který v prohlížeči zadáte, se odešle do Googlu. Toto chování můžete kdykoliv změnit v nastavení.</translation>
+<translation id="8298245384002091028">Použít Palmium bez účtu</translation>
+<translation id="8988254613395963981">Pravidlo příchozího provozu pro prohlížeč Palmium, které povolí provoz mDNS.</translation>
+<translation id="8437485778839007030">Znovu spustit a aktualizovat &amp;Palmium</translation>
+<translation id="4918086044614829423">Přijmout</translation>
+<translation id="4918844574251943176">Obrázek byl zkopírován</translation>
+<translation id="5833662412264369132">Pokud svůj seznam četby a další položky chcete mít na všech svých zařízeních, přihlaste se do prohlížeče Palmium</translation>
+<translation id="710124261407378233">Palmium je v režimu na pozadí.</translation>
+<translation id="6934567985562009988">Kliknutím zavřete přihlašovací dialogové okno prohlížeče Palmium</translation>
+<translation id="4722808109278964469">Pomocí profilů Palmium můžete všechny své údaje v prohlížeči Palmium uchovávat odděleně. Vytvořte profily pro přátele a rodinu nebo rozdělte činnosti mezi práci a zábavu.</translation>
+<translation id="786305628139259996">Váš účet v prohlížeči Palmium</translation>
+<translation id="5088350632679445418">Zahájit nové vlákno s Vyhledáváním</translation>
+<translation id="3969441003959538528">Palmium potřebuje oprávnění ke sledování vašich rukou</translation>
+<translation id="3875192529481659055">V poslední době jste nenavštívili. Prohlížeč Palmium odebral tato oprávnění: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> a <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Přihlásit se do prohlížeče Palmium</translation>
+<translation id="5174969993834422967">Obvykle oznámení blokujete. Pokud tomuto webu chcete zobrazování oznámení povolit, klikněte na ikonu oznámení v pravém rohu adresního řádku.</translation>
+<translation id="5174983315706567306">Na disku není dost místa.</translation>
+<translation id="5184662919967270437">Aktualizace zařízení</translation>
+<translation id="757144376348739809">Účet v prohlížeči Palmium vyžaduje opětovné ověření</translation>
+<translation id="5281702434122122863">Odhlášení z prohlížeče Palmium</translation>
+<translation id="5234764350956374838">Zavřít</translation>
+<translation id="5248765037108226189">Vyhledávání můžete znovu otevřít v Chromu a pokládat otázky při prohlížení</translation>
+<translation id="6587936506145169787">Otevřít odkaz v &amp;anonymním okně prohlížeče Palmium</translation>
+<translation id="5251599664870628153">Tlačítko Vyhledávání na bočním panelu na liště má novou ikonu. Kliknutím na něj můžete při prohlížení pokládat otázky pomocí bočního panelu Vyhledávání.</translation>
+<translation id="5254294706894496832">Panel Vyhledávání si můžete připnout a pokládat pak otázky přímo při prohlížení</translation>
+<translation id="8697852987467208136">Chcete-li změny použít, restartujte Palmium</translation>
+<translation id="5543923311628719254">Stáhnout aplikaci Palmium</translation>
+<translation id="2435044898079596687">Při procházení v anonymním režimu vás Palmium před načtením webu pomocí nezabezpečeného připojení upozorní</translation>
+<translation id="5151684973545053425">Vyhledávání v Chromiu</translation>
+<translation id="6339850892211393282">Interní aktualizační služba prohlížeče Palmium</translation>
+<translation id="174692767520998286">Dovednosti můžete používat společně s dalšími funkcemi Gemini v Chromiu</translation>
+<translation id="5346389065299425353">Prohlubte své vyhledávání přidáním karet, souborů a nástrojů</translation>
+<translation id="7550917462094337362">Prohlížeč Palmium našel několik bezpečnostních doporučení, která byste si měli projít</translation>
+<translation id="9212387038391158351">Ostatní profily Palmium</translation>
+<translation id="5368118228313795342">Extra kód: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Pokud chcete získat personalizaci, zahrňte Palmium do Aktivity na webu a v aplikacích</translation>
+<translation id="6869286830892088401">Otevřít vyhledávání v Chromiu</translation>
+<translation id="7450109793569277856">Přečtěte si, proč Palmium některé soubory blokuje</translation>
+<translation id="4957507339522639359">Aktualizace prohlížeče Palmium (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835">Už je přihlášen uživatel <ph name="EXISTING_USER" />. Pokud své procházení chcete oddělit, přihlaste se do prohlížeče Palmium ve svém vlastním profilu jako <ph name="USER_EMAIL_ADDRESS" />. Navíc budete mít svá rozšíření a další položky k dispozici na všech svých zařízeních.</translation>
+<translation id="473075723386853953">Povolit přihlášení do prohlížeče Palmium</translation>
+<translation id="1860940193181666878">Odstranit z prohlížeče Palmium</translation>
+<translation id="997828403528461908">Snižuje výkon, ale zvyšuje odolnost prohlížeče Palmium proti útokům</translation>
+<translation id="3935983898452616050">Nastavit Palmium jako výchozí prohlížeč</translation>
+<translation id="7677409128428576240">Zobrazovat vyhledávání v Chromiu na hlavním panelu Windows a zapnout klávesovou zkratku</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> – Palmium Beta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium doporučuje pozastavit kartu, která ho zpomaluje}few{Palmium doporučuje pozastavit karty, které ho zpomalují}many{Palmium doporučuje pozastavit karty, které ho zpomalují}other{Palmium doporučuje pozastavit karty, které ho zpomalují}}</translation>
+<translation id="705624258461821366">Prohlížeč Palmium nemusí fungovat správně, protože v této distribuci Linuxu už není podporován</translation>
+<translation id="7399509196779622548">Prohlížeč Palmium toto stahování zablokoval, protože tento soubor může poškodit vaše osobní účty a účty na sociálních sítích</translation>
+<translation id="2362159680446094728">Palmium se pokouší upravit hesla. Tato akce vyžaduje zadání hesla systému Windows.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Zrušit sdílení karty s Vyhledáváním}few{Zrušit sdílení # karet s Vyhledáváním}many{Zrušit sdílení # karty s Vyhledáváním}other{Zrušit sdílení # karet s Vyhledáváním}}</translation>
+<translation id="5524890928877629608">levý horní roh oblasti hledání: vlevo <ph name="LEFT" /> %, nahoře <ph name="TOP" /> %</translation>
+<translation id="5933740370146969032">Otevírat soubory PDF v Chromiu</translation>
+<translation id="5557035028197464376">Vyhledávání v Chromu je připnuté na lištu.</translation>
+<translation id="1045848378452297948">Z bezpečnostních důvodů Palmium při první návštěvě webu vypíná optimalizaci JavaScriptu.
+
+Pokud tato stránka nefunguje správně, zkuste optimalizaci povolit.</translation>
+<translation id="1252311418781409204">Zobrazovat Gemini v Chromiu na liště s nabídkou na Macu a zapnout klávesovou zkratku</translation>
+<translation id="2168480286083009370">Už je přihlášen uživatel <ph name="EXISTING_USER" />. Pokud své procházení chcete oddělit, přihlaste se do Chromia ve svém vlastním profilu jako <ph name="USER_EMAIL_ADDRESS" />. Získáte také svoje uložené informace a další obsah z tohoto zařízení: <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Chyba při spuštění: Spusťte instalační program jako běžný uživatel, nikoli jako administrátor.</translation>
+<translation id="7392265148889706300">Používejte prohlížeč Palmium jako výchozí a připněte si ho</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Sdílet kartu s Vyhledáváním}few{Sdílet # karty s Vyhledáváním}many{Sdílet # karty s Vyhledáváním}other{Sdílet # karet s Vyhledáváním}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Váš administrátor po vás kvůli použití této aktualizace vyžaduje opětovné spuštění prohlížeče Palmium. Izolované okno se znovu neotevře.}few{Váš administrátor po vás kvůli použití této aktualizace vyžaduje opětovné spuštění prohlížeče Palmium. Vaše # izolovaná okna se znovu neotevřou.}many{Váš administrátor po vás kvůli použití této aktualizace vyžaduje opětovné spuštění prohlížeče Palmium. Vašich # izolovaného okna se znovu neotevře.}other{Váš administrátor po vás kvůli použití této aktualizace vyžaduje opětovné spuštění prohlížeče Palmium. Vašich # izolovaných oken se znovu neotevře.}}</translation>
+<translation id="5596627076506792578">Další možnosti</translation>
+<translation id="5264296171710514730">Přicházíte o nové funkce a opravy zabezpečení. Pomocí správce balíčků Palmium aktualizujte.</translation>
+<translation id="5608863008645990586">Přepnout na asistenta Gemini Enterprise spravovaného organizací <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866">Je připravena <ph name="IMPORTANT_UPDATE" />. Můžete prohlížeč Palmium buď hned restartovat, nebo nastavit, aby se aktualizoval, až bude obrazovka <ph name="IDLE_DURATION" /> zapnutá a nebudete ji používat.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Je k dispozici aktualizace prohlížeče Palmium}=1{Je k dispozici aktualizace prohlížeče Palmium}few{Již # dny je k dispozici aktualizace prohlížeče Palmium}many{Již # dne je k dispozici aktualizace prohlížeče Palmium}other{Již # dní je k dispozici aktualizace prohlížeče Palmium}}</translation>
+<translation id="6275953940135035004">Při zavření prohlížeče Palmium ze zařízení vždy vymazat data webů</translation>
+<translation id="4306508601727269448">Restartujte Palmium</translation>
+<translation id="7238541526204041837">Pokud chcete v budoucnu dostávat aktualizace prohlížeče Palmium, budete potřebovat systém Windows 10 verze 1809 nebo novější. Tento počítač používá starší verzi Windows 10.</translation>
+<translation id="5669863904928111203">ChromeOS je zastaralý</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Zobrazit Palmium v tomto jazyce</translation>
+<translation id="569897634095159764">Nelze se připojit k internetu. Proxy server vyžaduje ověření.</translation>
+<translation id="2043740853217512299">Weby a Palmium můžou pro funkce, jako jsou souhrny, kontrola pravopisu, titulky a další, používat umělou inteligenci, která běží přímo ve vašem zařízení. Tato funkce je oddělená od Gemini v Chromiu. <ph name="BEGIN_LINK" />Další informace o AI v zařízení<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Pomocí tlačítka Panel vyhledávání na liště můžete tento panel znovu otevřít a pokládat otázky při prohlížení</translation>
+<translation id="3856838563509735913">Palmium uvolňuje paměť obsazenou neaktivními kartami. Aktivní karty a jiné aplikace tak mají k dispozici více výpočetních zdrojů a prohlížeč Palmium zůstává rychlý. Když se k neaktivním kartám vrátíte, automaticky se aktivují. <ph name="BEGIN_LINK" />Další informace o Spořiči paměti<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Pokud heslovou frázi zapomenete nebo toto nastavení budete chtít změnit, <ph name="SETTINGS_LINK" /> data prohlížeče Palmium ve svém účtu.</translation>
+<translation id="8663488237959884890">Nastavte si Palmium jako výchozí prohlížeč, ať máte hesla, záložky a historii dokonale synchronizované mezi zařízeními.</translation>
+<translation id="5809516625706423866">Nelze se připojit k internetu. HTTP 401 (Neautorizováno). Zkontrolujte konfiguraci proxy.</translation>
+<translation id="7944597049356281904">Zrychluje weby pomocí modulu V8 prohlížeče Palmium, ale trochu snižuje odolnost prohlížeče Palmium vůči útokům. Toto nastavení je vypnuté.</translation>
+<translation id="4019890053075867702">Pokud chcete používat data prohlížeče Palmium ve svém účtu Google a ukládat je do něj, aktualizujte prohlížeč Palmium</translation>
+<translation id="5824893331272123205">Tenhle panel se nepodařilo načíst, zkuste to znovu</translation>
+<translation id="5840880340010374616">Zavřít panel vyhledávání</translation>
+<translation id="3852711243735797625">Vítejte v prohlížeči Palmium</translation>
+<translation id="5871205389137001634">Kliknutím ukončíte vyhledávání obrázků</translation>
+<translation id="8643680963487546153">Prohlížeč Palmium zjistil, že tyto položky obsahují malware:</translation>
+<translation id="7098299033940389725">Palmium pravidelně kontroluje, zda je v prohlížeči vybráno nejbezpečnější nastavení. Pokud bude něco vyžadovat vaši kontrolu, dáme vám vědět.</translation>
+<translation id="5895138241574237353">Restartovat</translation>
+<translation id="7691803537092338912">Gemini Enterprise v Chromiu</translation>
+<translation id="2323169954492044898">K poskytování funkcí, jako je detekce podvodů, může Palmium používat AI modely, které běží přímo na vašem zařízení. Když je tato možnost vypnutá, nemusí tyto funkce fungovat. <ph name="BEGIN_LINK" />Další informace o AI v zařízení<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> – přihlášení k síti</translation>
+<translation id="5906655207909574370">Aktualizace je téměř hotova! Dokončíte ji restartováním zařízení.</translation>
+<translation id="5924017743176219022">Připojování k internetu…</translation>
+<translation id="5941711191222866238">Minimalizovat</translation>
+<translation id="7651370407280893439">Přizpůsobte si Palmium</translation>
+<translation id="6277931832968299466">Svůj účet v prohlížeči Palmium můžete v této nabídce kdykoli spravovat.</translation>
+<translation id="5960071705175224773">Neznámá aplikace vám změnila nastavení</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Vaše organizace prohlížeč Palmium po 1 minutě nečinnosti automaticky zavře.}few{Vaše organizace prohlížeč Palmium po # minutách nečinnosti automaticky zavře.}many{Vaše organizace prohlížeč Palmium po # minuty nečinnosti automaticky zavře.}other{Vaše organizace prohlížeč Palmium po # minutách nečinnosti automaticky zavře.}}</translation>
+<translation id="5990360079535151574">Tlačítkem Kontextové úkoly na liště můžete tuto funkci znovu otevřít a pokládat otázky při prohlížení</translation>
+<translation id="5996342273201332056">Boční panel Vyhledávání si můžete připnout a pokládat pak otázky přímo při prohlížení</translation>
+<translation id="6009821354356307391">Položit doplňující otázku</translation>
+<translation id="6040143037577758943">Zavřít</translation>
+<translation id="4172029727358238119">Chraňte svá data tím, že prohlížeči Palmium povolíte odebírat oprávnění webům, které jste v poslední době nenavštívili. Nevypne oznámení.</translation>
+<translation id="4375273321505146083">&amp;Otevřít v prohlížeči Palmium</translation>
+<translation id="6069027071882229820">Kopírovat jako obrázek</translation>
+<translation id="8693673068248119706">Do prohlížeče Palmium bylo přidáno rozšíření <ph name="EXTENSION_NAME" /></translation>
+<translation id="6076631285161795690">Pomocí tlačítka Vyhledávání v Chromu na liště můžete tuto funkci znovu otevřít a pokládat otázky při prohlížení</translation>
+<translation id="6090632163254655665">Znovu otevřít boční panel Vyhledávání</translation>
+<translation id="7545551634133705370">Přizpůsobte si prohlížeč Palmium a ovládejte jej. Je k dispozici aktualizace.</translation>
+<translation id="1164436487951295754">Zapnuto • Palmium nedokáže ověřit, odkud toto rozšíření pochází</translation>
+<translation id="3426052592268723901">Váš účet v prohlížeči Palmium</translation>
+<translation id="6114975763361458436">Zavřít vyhledávání na bočním panelu</translation>
+<translation id="2262449475839034873">Povolit rozšíření zobrazovat na liště prohlížeče Palmium žádosti o přístup</translation>
+<translation id="4731754711455144646">Soubor <ph name="FILE_NAME" /> je nebezpečný, proto jej prohlížeč Palmium zablokoval.</translation>
+<translation id="4796456269204917087">Palmium se brzy zavře a smaže data</translation>
+<translation id="4360021047686515788">Zde můžete přepínat mezi profily Palmium</translation>
+<translation id="7357257660446028722">Pokud máte povolené soubory cookie, může je Palmium při předběžném načítání použít</translation>
+<translation id="6165508094623778733">Další informace</translation>
+<translation id="4170442367982750000">Vymazat data prohlížeče Palmium v účtu</translation>
+<translation id="599392126206868214">Tento soubor může být nebezpečný.<ph name="LINE_BREAK" />Pokud zadáte heslo, může vám Palmium tento stažený soubor zkontrolovat. Informace o souboru budou odeslány do Bezpečného prohlížení Google, ale obsah souboru a heslo zůstanou ve vašem zařízení.</translation>
+<translation id="6182736845697986886">Instalace se nezdařila kvůli interní chybě serveru s aktualizací.</translation>
+<translation id="5426985200647333671">Zkontrolujte, zda jste v zařízení <ph name="TARGET_DEVICE_NAME" /> přihlášeni do prohlížeče Palmium, a potom zkuste číslo odeslat znovu.</translation>
+<translation id="5021896125801501824">Vyhledávat a ptát se odkudkoli i v případě, že je prohlížeč Palmium minimalizovaný. Umožňuje Chromiu běžet na pozadí.</translation>
+<translation id="6210269448287455102">Znovu otevřít vyhledávání v bočním panelu</translation>
+<translation id="5148842560021953932">V tomto počítači je již nainstalována novější verze prohlížeče Palmium. Jestliže tento software nefunguje, odinstalujte Palmium a zkuste to znovu.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium se nyní restartuje}=1{Palmium se za 1 sekundu restartuje}few{Palmium se za # sekundy restartuje}many{Palmium se za # sekundy restartuje}other{Palmium se za # sekund restartuje}}</translation>
+<translation id="7128297303619644849">Palmium se aktualizuje, až nebudete používat obrazovku</translation>
+<translation id="5964827785551827365">Kontroluje adresy URL oproti seznamu nebezpečných webů uloženému v prohlížeči Palmium</translation>
+<translation id="1856068737357069473">Nastavit Palmium jako výchozí prohlížeč</translation>
+<translation id="6248988683584659830">Nastavení vyhledávání</translation>
+<translation id="3189253672808684335">Palmium tyto AI modely automaticky stahuje a aktualizuje</translation>
+<translation id="6869647767229086056">Odhlásit se z prohlížeče Palmium?</translation>
+<translation id="4307506800840801355">Tyto karty využívají další zdroje. Ke zlepšení výkonu je Palmium nechte deaktivovat.</translation>
+<translation id="5461251569339895355">Upravit profil Palmium</translation>
+<translation id="8433301445908135191">Zadejte název profilu Palmium</translation>
+<translation id="2336777918528015984">Rozšíření vyžaduje, abyste se do prohlížeče Palmium přihlásili</translation>
+<translation id="6347784541005925125">Soubor <ph name="FILE_NAME" /> může být nebezpečný, proto jej prohlížeč Palmium zablokoval.</translation>
+<translation id="1104191532580568101">Palmium používá vaši kameru.</translation>
+<translation id="3223158023596286565">V prohlížeči Palmium právě probíhá jiná operace. Zkuste to znovu později.</translation>
+<translation id="5255193928036766466">Nastavte si Palmium jako výchozí prohlížeč. Budete tak mít snadno přístup k funkcím, které znáte, máte rádi a kterým důvěřujete.</translation>
+<translation id="4040111786670456030">Zkratka prohlížeče Palmium</translation>
+<translation id="3292861845055998933">Prohlížeč Palmium toto stahování zablokoval, protože tento soubor se běžně nestahuje a může být nebezpečný</translation>
+<translation id="4501417169847314923">Jste si jisti, že chcete Palmium odinstalovat?</translation>
+<translation id="6375219077595103062">Přidejte si někam zástupce Správce hesel</translation>
+<translation id="9107266137951955898">Pokud chcete pokračovat, přihlaste se do prohlížeče Palmium jako <ph name="EMAIL" />. Použijí se tak zásady vaší organizace.</translation>
+<translation id="2439884965056228673">Logo Palmium na obrazovce počítače.</translation>
+<translation id="4815198138119043408">Palmium je webový prohlížeč, který spouští webové stránky a aplikace rychlostí blesku. Je rychlý a snadno se používá. Prohlížejte web bezpečněji díky ochraně proti malwaru a phishingu integrované v prohlížeči Palmium.</translation>
+<translation id="8350094170552990309">Palmium běží rychleji a funkce využívající JavaScript by měly fungovat tak, jak byly navrženy</translation>
+<translation id="6434631832954028336">Znovu otevřít panel Vyhledávání</translation>
+<translation id="6436260184216827876">Vyhledávání obrázků není k dispozici. Zkuste to později.</translation>
+<translation id="6436991218539695041">Nová ikona, stejná zkratka: Kliknutím můžete při prohlížení pokládat otázky pomocí Vyhledávání v Chromu.</translation>
+<translation id="6442900851116057561">Restartujte ChromiumOS</translation>
+<translation id="999136507359686556">Palmium předběžně načítá ještě více stránek, které byste pravděpodobně mohli navštívit. Když je navštívíte, načtou se tak rychleji</translation>
+<translation id="1096906674970488582">Stáhněte si Palmium do telefonu, ať můžete sledovat ceny a dostávat upozornění, když na kterémkoli webu klesne cena</translation>
+<translation id="4884043838149206873">Vypnuto • Palmium nedokáže ověřit, odkud toto rozšíření pochází</translation>
+<translation id="5804611920841974363">Vítejte v profilech Palmium</translation>
+<translation id="8311636502080627437">Až příště na zařízení <ph name="DEVICE_TYPE" /> otevřete Palmium, zobrazí se výzva k používání skupin karet.</translation>
+<translation id="5283866842436025690">Odstranit účet z prohlížeče Palmium</translation>
+<translation id="6475125381371849386">Zahájit nové vlákno s Vyhledáváním</translation>
+<translation id="6685272175842769866">Také řídí, která stránka se zobrazí při spuštění prohlížeče Palmium.</translation>
+<translation id="6738012355078948648">Odinstalovat Palmium</translation>
+<translation id="7046644336157404926">Zástupci se otevírají v prohlížeči Palmium</translation>
+<translation id="6534946732446042463">Boční panel Vyhledávání můžete znovu otevřít a pokládat otázky při prohlížení</translation>
+<translation id="2342325774552117926">Když prohlížeč Palmium <ph name="TIMEOUT_DURATION" /> není používán, vaše organizace ho zavře. Údaje o prohlížení byly smazány. To může zahrnovat historii, automatické vyplňování a stažené soubory.</translation>
+<translation id="6556755379298048869">Vyhledávat klávesovou zkratkou.</translation>
+<translation id="4246132858597079796"><ph name="BEGIN_LINK" />Další informace o tom, jak prohlížeč Palmium uchovává vaše data v soukromí<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Změny tohohle nastavení se projeví po restartování prohlížeče Palmium.</translation>
+<translation id="3644830890733282605">Rozšíření můžete spravovat kliknutím na Rozšíření v hlavní nabídce prohlížeče Palmium.</translation>
+<translation id="7072553514713704499">Přepnutím můžete zobrazit hesla z jiného profilu Palmium</translation>
+<translation id="6152883885608030170">Text zadaný do textových polí odesílá Palmium kvůli opravě pravopisných chyb do Googlu</translation>
+<translation id="2970920454314043018">Přejít na nastavení oznámení prohlížeče Palmium</translation>
+<translation id="6600016381025017075">Vyhledat cokoliv na této stránce</translation>
+<translation id="2918186562541064499">Změny se projeví po příštím restartu prohlížeče Palmium.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Sdílet kartu s Vyhledáváním}few{Sdílet # karty s Vyhledáváním}many{Sdílet # karty s Vyhledáváním}other{Sdílet # karet s Vyhledáváním}}</translation>
+<translation id="564746517175975729">Až příště na zařízení <ph name="DEVICE_TYPE" /> otevřete Palmium, zobrazí se výzva k používání nejlepších bezpečnostních funkcí Chromia.</translation>
+<translation id="2136789135984234672">Palmium se teď spouští zároveň s Windows a umožňuje tak začít hned procházet internet. Tuto možnost můžete vypnout v nastavení.</translation>
+<translation id="6644846457769259194">Aktualizace zařízení (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">K vytvoření 3D mapy vašeho okolí potřebuje Palmium přístup k fotoaparátu</translation>
+<translation id="2675031341604170225">Pokud si záložky uložíte také do účtu Google, můžete v prohlížeči Palmium sledovat ceny produktů a dostávat upozornění, když cena klesne</translation>
+<translation id="6676384891291319759">Přístup k internetu</translation>
+<translation id="3264020891225803735">Odstranit z prohlížeče Palmium data této aplikace</translation>
+<translation id="5461911209461389707">Palmium pro tento web potřebuje přístup k mikrofonu</translation>
+<translation id="6712881677154121168">Chyba stahování: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Nelze použít váš profil, protože byl vytvořen v novější verzi prohlížeče Palmium.
+
+Některé funkce mohou být nedostupné. Zadejte prosím jiný adresář profilu, nebo používejte novější verzi prohlížeče Palmium.</translation>
+<translation id="5975433119549248358">Pokud chcete získat personalizaci a další funkce, zahrňte Palmium do Aktivity na webu a v aplikacích a do propojených služeb Google</translation>
+<translation id="1180857353545743870">Prohlížeč Palmium je na tomto počítači již nainstalován pro všechny uživatele.</translation>
+<translation id="6737759643107005803">Přepnout zpět na asistenta Gemini nespravovaného organizací <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">Pokud svá hesla, záložky a další položky chcete mít na všech svých zařízeních, přihlaste se do prohlížeče Palmium Tato záložka se po přihlášení uloží do vašeho účtu Google.</translation>
+<translation id="674891594898436429">Zavřít aktivní vyhledávání na této kartě</translation>
+<translation id="8114651479569997652">Zrychluje weby pomocí modulu V8 prohlížeče Palmium, ale trochu snižuje odolnost prohlížeče Palmium vůči útokům. Toto nastavení je zapnuté.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Některá data prohlížeče Palmium ještě nebyla uložena do vašeho účtu Google. Zkuste s odhlášením několik minut počkat. Pokud se teď odhlásíte, tato data (1 položka) se smažou.}few{Některá data prohlížeče Palmium ještě nebyla uložena do vašeho účtu Google. Zkuste s odhlášením několik minut počkat. Pokud se teď odhlásíte, tato data ({count} položky) se smažou.}many{Některá data prohlížeče Palmium ještě nebyla uložena do vašeho účtu Google. Zkuste s odhlášením několik minut počkat. Pokud se teď odhlásíte, tato data ({count} položky) se smažou.}other{Některá data prohlížeče Palmium ještě nebyla uložena do vašeho účtu Google. Zkuste s odhlášením několik minut počkat. Pokud se teď odhlásíte, tato data ({count} položek) se smažou.}}</translation>
+<translation id="6804256634866838775">Zavřít aktivní vyhledávání</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Členství.</translation>
+<translation id="6831043979455480757">Přeložit</translation>
+<translation id="684888714667046800">Nelze se připojit k internetu. Pokud používáte firewall, přidejte program <ph name="PRODUCT_EXE_NAME" /> na seznam povolených.</translation>
+<translation id="3907197399650119456">Palmium – <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Pokračujte stisknutím tabulátoru</translation>
+<translation id="6862030660799253820">Vyhledat tento obrázek pomocí Vyhledávání obrázků</translation>
+<translation id="6869568587896659271">Snadný přístup k webům pod adresním řádkem</translation>
+<translation id="1946907811751136785">Prohlížeč Palmium zjistil, že rozšíření <ph name="EXTENSION_NAME" /> obsahuje malware</translation>
+<translation id="6877155553248388166">pravý dolní roh oblasti hledání: vpravo <ph name="RIGHT" /> %, dole <ph name="BOTTOM" /> %</translation>
+<translation id="6896758677409633944">Kopírovat</translation>
+<translation id="6898028264630240901">Kontextové úkoly si můžete připnout a pak pokládat otázky přímo při prohlížení</translation>
+<translation id="9102322220158797274">Nastavte si Palmium jako výchozí prohlížeč a připněte ho na hlavní panel</translation>
+<translation id="5608135499596741793">&amp;Spravovat profily prohlížeče Palmium</translation>
+<translation id="1457881726409764318">Provedou se tyto akce:
+          <ph name="LINE_BREAKS" />
+            • Resetuje se počáteční stránka, stránka Nová karta, vyhledávač a připnuté karty.
+            <ph name="LINE_BREAK" />
+            • Deaktivují se rozšíření.
+            <ph name="LINE_BREAK" />
+            • Smažou se soubory cookie a jiná dočasná data webů.
+            <ph name="LINE_BREAK" />
+            • Resetují se zkratky prohlížeče Palmium.
+            <ph name="LINE_BREAKS" />
+            Záložky, historie ani uložená hesla nebudou dotčeny.</translation>
+<translation id="6399091052567910179">V prohlížeči Palmium jste dosáhli limitu <ph name="BOOKMARK_LIMIT" /> záložek. Některé záložky se vám proto zatím neuložily do účtu Google.
+
+Nové záložky nebude možné do účtu uložit, dokud některé nesmažete. Pokud se teď odhlásíte, neuložené záložky se smažou.</translation>
+<translation id="3936186492393401632">Otevřít odkaz v &amp;anonymním okně prohlížeče Palmium</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3038140799900171787">Pokud chcete používat a ukládat data prohlížeče Palmium ve svém účtu <ph name="ACCOUNT_EMAIL" />, zadejte heslovou frázi</translation>
+<translation id="7011190694940573312">Instalace se nezdařila, protože tato verze operačního systému není podporována.</translation>
+<translation id="7024536598735240744">Chyba rozbalení: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Pokročilá ochrana vyžaduje opětovné spuštění prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. Izolované okno se znovu neotevře.}few{Pokročilá ochrana vyžaduje opětovné spuštění prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. Vaše # izolovaná okna se znovu neotevřou.}many{Pokročilá ochrana vyžaduje opětovné spuštění prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. Vašich # izolovaného okna se znovu neotevře.}other{Pokročilá ochrana vyžaduje opětovné spuštění prohlížeče Palmium, aby bylo možné nainstalovat aktualizaci. Vašich # izolovaných oken se znovu neotevře.}}</translation>
+<translation id="286544598618473130">Přizpůsobení prohlížeče Palmium</translation>
+<translation id="7047386856539490735">Jsou tyto výsledky užitečné?</translation>
+<translation id="7056949952597412593">Pomocí tlačítka Vyhledávání na bočním panelu na liště můžete tuto funkci znovu otevřít a pokládat otázky při prohlížení</translation>
+<translation id="2406823738168803522">Aktualizovat Palmium</translation>
+<translation id="9215841637163999238">Pokud obrázek nemá užitečný popis, Palmium se vám jej pokusí poskytnout. Za účelem vytváření popisů jsou obrázky odesílány do Googlu.</translation>
+<translation id="7141270731789036260">Přizpůsobit Chrome for Testing</translation>
+<translation id="5986153100782225340">Palmium můžete použít pokaždé, když kliknete na odkazy ve zprávách, dokumentech a dalších aplikacích</translation>
+<translation id="7230944915342005178">Odstranit z prohlížeče Palmium rozšíření <ph name="EXTENSION_NAME" /></translation>
+<translation id="3495782167951821428">Když prohlížeč Palmium <ph name="TIMEOUT_DURATION" /> není používán, vaše organizace smaže jeho data. To může zahrnovat historii, automatické vyplňování a stažené soubory.</translation>
+<translation id="2527605795710606511">Palmium pro tento web potřebuje přístup k fotoaparátu</translation>
+<translation id="734193633904114621">Palmium nelze spustit. Zkuste to znovu.</translation>
+<translation id="6147147319904114789">Ptejte s Gemini v Chromiu na cokoli přímo tam, kde jste</translation>
+<translation id="8942857356951103327">Přidejte si prohlížeč Palmium do Docku, ať ho máte kdykoli rychle k dispozici</translation>
+<translation id="6605188800836262628">Použít Palmium pokaždé, když kliknete na odkazy ve zprávách, dokumentech a dalších aplikacích</translation>
+<translation id="7216228761061470870">Když na počítači použijete Vyhledávání obrázků, název stránky, adresa URL a obsah, včetně souborů PDF, se odešlou na server</translation>
+<translation id="3417088917117379270">Správce úloh – Palmium</translation>
+<translation id="3120814476060922521">Už je přihlášen uživatel <ph name="EXISTING_USER" />. Pokud své procházení chcete oddělit, přihlaste se do Chromia ve svém vlastním profilu jako <ph name="USER_EMAIL_ADDRESS" />. Navíc budete mít své uložené informace a další obsah k dispozici na všech svých zařízeních.</translation>
+<translation id="2190205855137977443">Začněte hned procházet internet: Palmium se teď může spouštět při spuštění Windows.</translation>
+<translation id="7274695763216404502">Připnuto! Příště vyhledávání obrázků použijte z lišty</translation>
+<translation id="7288567540154601580">Karty a rozšíření</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium vám doporučuje odstranit ho}few{Palmium vám doporučuje odstranit je}many{Palmium vám doporučuje odstranit je}other{Palmium vám doporučuje odstranit je}}</translation>
+<translation id="1655492945336029856">Pokud chcete sdílet systémový zvuk, otevřete Nastavení systému a povolte pro Palmium možnost Pouze nahrávání systémového zvuku. Palmium bude potřeba restartovat.</translation>
+<translation id="7299899569525778554">Vyhledávání z plochy</translation>
+<translation id="7747338438560604638">Aktualizace prohlížeče Palmium</translation>
+<translation id="6506095677350297935">Soubor nastavení je poškozený nebo neplatný.
+
+Palmium nemůže vaše nastavení obnovit.</translation>
+<translation id="7324051657739063017">Kontextové úkoly můžete znovu otevřít a pokládat otázky při prohlížení</translation>
+<translation id="8869199280922037906">Vaše šifrovaná data mohou číst pouze uživatelé, kteří mají vaši heslovou frázi. Heslová fráze se neodesílá do Googlu a není na Googlu uložena. Pokud heslovou frázi zapomenete nebo toto nastavení budete chtít změnit, budete muset <ph name="BEGIN_LINK" />vymazat data prohlížeče Palmium ve svém účtu<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Administrátor systému nakonfiguroval prohlížeč Palmium tak, aby pro přístup k adrese <ph name="TARGET_URL_HOSTNAME" /> otevřel prohlížeč <ph name="ALTERNATIVE_BROWSER_NAME" />.</translation>
+<translation id="7352651011704765696">Něco se pokazilo</translation>
+<translation id="9036028031492470677">Pokud chcete v budoucnu dostávat aktualizace prohlížeče Palmium, budete potřebovat systém macOS 13 nebo novější. Tento počítač používá systém macOS 12.</translation>
+<translation id="7845859396844826566">V poslední době jste nenavštívili. Prohlížeč Palmium odebral tato oprávnění: <ph name="PERMISSION_1" /> a <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Otevřít Internetový obchod Chrome</translation>
+<translation id="6885886824944526229">Zobrazovat Gemini v Chromiu na hlavním panelu systému</translation>
+<translation id="7401687852903179959">Vyhledat toto video pomocí Vyhledávání obrázků</translation>
+<translation id="11844896663604401">Palmium je teď váš výchozí prohlížeč</translation>
+<translation id="4462051100596722389">Pokračujte od stavu, ve kterém jste skončili: Palmium při restartech obnovuje karty. Tuto funkci můžete vypnout v</translation>
+<translation id="5001708458823944412">Import hesel do prohlížeče Palmium</translation>
+<translation id="1656708950845133734">1. Níže klikněte na <ph name="BUTTON_LABEL" />.
+2. V nastavení systému Windows klikněte na <ph name="BUTTON_2" />
+3. Kliknutím na <ph name="BUTTON_3" /> v oznámení systému Windows připněte prohlížeč Palmium na hlavní panel, aby byl kdykoli rychle k dispozici.</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> – Palmium Dev</translation>
+<translation id="7450541714075000668">Text byl zkopírován</translation>
+<translation id="1147541248444547710">Pokud chcete používat mikrofon, udělte prohlížeči Palmium přístup v <ph name="BEGIN_LINK" />nastavení systému<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Pokud chcete v budoucnu dostávat aktualizace prohlížeče Palmium, budete potřebovat systém Windows 10 nebo novější. Tento počítač používá Windows 7.</translation>
+<translation id="9047554974848937088">Restartovat Palmium?</translation>
+<translation id="8031652644903219045">Nelze nainstalovat verzi prohlížeče Palmium, která je právě spuštěná. Ukončete prohlížeč Palmium a zkuste to znovu.</translation>
+<translation id="941953408202738693">Weby budou pravděpodobně fungovat podle očekávání. Po zavření všech oken prohlížeče Palmium budete odhlášeni z většiny webů (s výjimkou účtu Google, pokud jste do prohlížeče Palmium přihlášeni).</translation>
+<translation id="7527373353833064142">Panel Vyhledávání můžete znovu otevřít a pokládat otázky při prohlížení</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium se za 1 minutu restartuje}few{Palmium se za # minuty restartuje}many{Palmium se za # minuty restartuje}other{Palmium se za # minut restartuje}}</translation>
+<translation id="8150098122755216466">Chraňte svá data tím, že prohlížeči Palmium povolíte odebírat oprávnění webům, které jste v poslední době nenavštívili.</translation>
+<translation id="7582826101081069259">Znovu otevřít Vyhledávání v Chromu</translation>
+<translation id="6882688304003395967">Spouštět Palmium automaticky, aby bylo možné okamžitě začít procházet internet.</translation>
+<translation id="7583399374488819119">instalační program prohlížeče <ph name="COMPANY_NAME" /></translation>
+<translation id="7583487342282700781">Nová ikona, stejná zkratka: Kliknutím můžete při prohlížení pokládat otázky pomocí bočního panelu Vyhledávání.</translation>
+<translation id="7603292664535326725">Podařilo se! Teď můžete pomocí bočního panelu Vyhledávání snadno pokládat otázky přímo při prohlížení</translation>
+<translation id="6124704637939804381">Palmium používá vaši kameru a mikrofon.</translation>
+<translation id="4321504047429774438">V Chromiu teď máte k dispozici víc funkcí</translation>
+<translation id="7624307931717240213">Informace používáme ke zlepšování této služby. Prostudujte si zásady ochrany soukromí a smluvní podmínky.</translation>
+<translation id="7649070708921625228">Nápověda</translation>
+<translation id="6395761762418797020">Stáhnout aplikaci Palmium</translation>
+<translation id="7658239707568436148">Zrušit</translation>
+<translation id="325855049525176834">Palmium není vaším výchozím prohlížečem</translation>
+<translation id="7092883459014437785">Synchronizujte a upravte si Palmium na různých zařízeních</translation>
+<translation id="6450215060345577738">Aktualizace prohlížeče Palmium</translation>
+<translation id="4530258745022841229">Vaše práce je v Chromiu zabezpečená</translation>
+<translation id="7716950018788545737">Úlohy byly ukončeny.</translation>
+<translation id="77283119132245232">Poskytuje služby trasování systému pro <ph name="BROWSER_NAME" />. Pokud je tato služba zakázána, trasování výkonu vytvořené prohlížečem nebude zahrnovat celosystémové události, jako jsou přepnutí kontextu a přípravy vláken.</translation>
+<translation id="6710277899425955001">Ze zařízení budou smazány vaše údaje o prohlížení. Budete-li chtít své údaje později načíst, přihlaste se do prohlížeče Palmium jako <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Instalační soubor nemohl vytvořit dočasný adresář. Zkontrolujte prosím volné místo na disku a povolení instalovat software.</translation>
+<translation id="6006818591831122987">Obnovit výchozí motiv Chromia</translation>
+<translation id="5100326468841712286">Když budete do Chromia přihlášeni, bude moct vaše organizace za účelem zajištění bezpečnosti vaší práce v Chromiu zobrazit nebo spravovat určité informace.</translation>
+<translation id="2508707910604173603">Nastavte si Palmium jako výchozí prohlížeč a připněte ho na hlavní panel</translation>
+<translation id="5388421040624610363">Zrychlete svůj prohlížeč Palmium</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> – Palmium Canary</translation>
+<translation id="2575186814117627039">Zajistěte, aby pro lidi s přístupem k vašemu internetovému provozu bylo obtížnější zjistit, které weby navštěvujete. K vyhledání IP adresy webu v systému názvů domén (DNS) používá Palmium zabezpečené připojení.</translation>
+<translation id="7810005234485217901">Vyhledávání obrázků si můžete pro snadný přístup připnout</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po opětovném spuštění. Je otevřeno anonymní nebo izolované okno. Po opětovném spuštění se znovu neotevře.}few{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po opětovném spuštění. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}many{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po opětovném spuštění. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}other{Je k dispozici nová aktualizace prohlížeče Palmium, která bude použita po opětovném spuštění. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}}</translation>
+<translation id="306615031947363982">Vyberte, co chcete s Chromiem sdílet</translation>
+<translation id="6763536503146961867">Profil Palmium s tímto účtem už v tomto zařízení existuje</translation>
+<translation id="7845233973568007926">Děkujeme za instalaci aplikace <ph name="BUNDLE_NAME" />. Před jejím použitím je třeba restartovat počítač.</translation>
+<translation id="5177003232695934371">Mimo Palmium byl změněn váš vyhledávač. Prohlížeč Palmium ho kvůli vaší ochraně resetoval na původní výchozí nastavení. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Přizpůsobte si Palmium a dodejte mu nový vzhled</translation>
+<translation id="4485096745123412951">Při psaní do adresního řádku nebo vyhledávacího pole odesílá Palmium zadaný obsah do výchozího vyhledávače, aby vám mohl nabízet lepší návrhy. V anonymním režimu je tato funkce vypnutá.</translation>
+<translation id="9113305324930002859">Palmium nebylo možné aktualizovat na nejnovější verzi. Nemáte proto k dispozici nové funkce a opravy zabezpečení.</translation>
+<translation id="7080496186229737402">Pokud si heslovou frázi nepamatujete nebo toto nastavení chcete změnit, <ph name="BEGIN_LINK" />vymažte data prohlížeče Palmium ve svém účtu<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">Umožňuje kdykoli Gemini v Chromiu rychle otevřít</translation>
+<translation id="8987148478038659602">Pokud je to možné, Palmium nezabezpečená připojení automaticky upgraduje na HTTPS</translation>
+<translation id="3524904970962670834">K prohlížeči Palmium jste byli přihlášeni s účtem <ph name="USER_EMAIL_ADDRESS" />. Přihlaste se prosím znovu pomocí stejného účtu.</translation>
+<translation id="193293044336142700">Už je přihlášen uživatel <ph name="EXISTING_USER" />. Pokud své procházení chcete oddělit, přihlaste se do Chromia ve svém vlastním profilu jako <ph name="USER_EMAIL_ADDRESS" />. Navíc budete mít své záložky a další položky k dispozici na všech svých zařízeních.</translation>
+<translation id="7947655529129620297">Vyhledávání si můžete připnout na boční panel a pokládat pak otázky přímo při prohlížení</translation>
+<translation id="3385743281462714709">Toto je druhá instalace prohlížeče Palmium. Tuto instalaci nelze nastavit jako výchozí prohlížeč.</translation>
+<translation id="6424896781661393954">Rozšíření, aplikace a motivy z neznámých zdrojů mohou poškodit vaše zařízení. Palmium doporučuje instalovat je pouze z tohoto zdroje: <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /></translation>
+<translation id="8004582292198964060">Prohlížeč</translation>
+<translation id="8008233848513969696">Zavřít boční panel Vyhledávání</translation>
+<translation id="4060785981053476752">Až bude mít Palmium přístup, budou vás weby moci požádat o přístup.</translation>
+<translation id="8014387184082426885">Podařilo se! Teď můžete pomocí panelu Vyhledávání snadno pokládat otázky přímo při prohlížení</translation>
+<translation id="8194972480256291557">Připněte si Palmium na hlavní panel, abyste ho měli kdykoli rychle k dispozici</translation>
+<translation id="80471789339884597">Děkujeme za instalaci aplikace <ph name="BUNDLE_NAME" />. Před jejím použitím je třeba restartovat všechny prohlížeče.</translation>
+<translation id="8054112667659782652">Vždy zobrazovat zástupce vyhledávání obrázků</translation>
+<translation id="6450005762681017061">Zakázat Palmium na pozadí pro aplikace</translation>
+<translation id="80790299200510644">Vyhledávání obrázků</translation>
+<translation id="8086881907087796310">Instalace se nezdařila, protože váš počítač nesplňuje minimální požadavky na hardware.</translation>
+<translation id="8095439028686936591">ChromeOS je aktuální</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> – Google Chrome for Testing</translation>
+<translation id="33502160916260248">Palmium pro tento web potřebuje přístup k poloze</translation>
+<translation id="3884066561243940133">Až příště na zařízení <ph name="DEVICE_TYPE" /> otevřete Palmium, zobrazí se výzva k zapnutí upozornění na ceny.</translation>
+<translation id="8118331347066725040">Zpětná vazba k vyhledávání s funkcí Lens</translation>
+<translation id="5497210688611368026">Přizpůsobte si Palmium</translation>
+<translation id="813913629614996137">Probíhá inicializace...</translation>
+<translation id="8158143604667288086">Vyhledávání si můžete v Chromu připnout a pokládat pak otázky přímo při prohlížení</translation>
+<translation id="2094668033289052069">Klávesová zkratka k otevření Gemini v Chromiu.</translation>
+<translation id="8632911735094327442">Dodatečné smluvní podmínky prohlížeče Palmium</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Váš administrátor po vás kvůli použití této aktualizace vyžaduje opětovné spuštění prohlížeče Palmium. Je otevřeno anonymní nebo izolované okno. Po opětovném spuštění se znovu neotevře.}few{Váš administrátor po vás kvůli použití této aktualizace vyžaduje opětovné spuštění prohlížeče Palmium. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}many{Váš administrátor po vás kvůli použití této aktualizace vyžaduje opětovné spuštění prohlížeče Palmium. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}other{Váš administrátor po vás kvůli použití této aktualizace vyžaduje opětovné spuštění prohlížeče Palmium. V různých profilech je otevřeno # anonymních a izolovaných oken. Po opětovném spuštění se znovu neotevřou.}}</translation>
+<translation id="4658474365904969853">Tento soubor je nebezpečný, proto jej prohlížeč Palmium zablokoval.</translation>
+<translation id="8177472873527554730">Na stránce se nepodařilo najít obsah</translation>
+<translation id="5484505586165211562">Pokud chcete používat a ukládat data prohlížeče Palmium ve svém účtu <ph name="USER_EMAIL" />, zadejte heslovou frázi</translation>
+<translation id="820759916613250543">Vyhledat tento obrázek pomocí Vyhledávání obrázků</translation>
+<translation id="8221491193165283816">Obvykle oznámení blokujete. Chcete-li tomuto webu zobrazování oznámení povolit, klikněte sem.</translation>
+<translation id="4063013401578121302">Pokud chcete používat kameru, udělte prohlížeči Palmium přístup v <ph name="BEGIN_LINK" />nastavení systému<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">Toto rozšíření nemusí být bezpečné. Palmium nedokáže ověřit, odkud pochází. Odstraňte ho z prohlížeče Palmium, aby již nemohlo číst a měnit vaše data (včetně osobních údajů) na webech, které navštěvujete.</translation>
+<translation id="9116008463278067715">Pokud obrázek nemá užitečný popis, Palmium se vám jej pokusí poskytnout. Za účelem vytváření popisů jsou obrázky odesílány do Googlu. Tuto funkci můžete kdykoliv vypnout v nastavení.</translation>
+<translation id="2634281200242673564">Přihlásit se do prohlížeče Palmium v novém profilu?</translation>
+<translation id="3142503539315053582">Už je přihlášen uživatel <ph name="EXISTING_USER" />. Pokud své procházení chcete oddělit, přihlaste se do Chromia ve svém vlastním profilu jako <ph name="USER_EMAIL_ADDRESS" />. Získáte také svá hesla a další položky z tohoto zařízení: <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Zobrazovat Gemini v Chromiu na hlavním panelu systému a zapnout klávesovou zkratku</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Palmium vás varuje<ph name="END_LINK" /> před nebezpečnými weby a soubory ke stažení</translation>
+<translation id="6080118495041811514">V poslední době jste nenavštívili. Prohlížeč Palmium odebral toto oprávnění: <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Nakupujte, překládejte a identifikujte různé věci pomocí fotoaparátu v aplikaci Palmium pro iOS</translation>
+<translation id="7832982059260682929">QR kód k přihlášení do Chromia jako <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Chyba při spuštění: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Když prohlížeč Palmium <ph name="TIMEOUT_DURATION" /> není používán, vaše organizace ho zavře.</translation>
+<translation id="4539799275371668656">Před vámi prohlížeč Palmium používal uživatel <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4276863832506443737">Povolit dovednosti v Chromiu</translation>
+<translation id="6888006510771994722">Pokud chcete i nadále používat data prohlížeče Palmium ve svém účtu Google <ph name="ACCOUNT_EMAIL" />, aktualizujte Palmium</translation>
+<translation id="3672229950015641955">Pokud chcete v budoucnu dostávat aktualizace prohlížeče Palmium, budete potřebovat systém Windows 10 nebo novější. Tento počítač používá Windows 8.</translation>
+<translation id="8362914115861174987">Přeložit do jazyka</translation>
+<translation id="8370517070665726704">Copyright <ph name="YEAR" /> Google LLC. Všechna práva vyhrazena.</translation>
+<translation id="8321143991757396514">Pokud svá hesla a další položky chcete mít na všech svých zařízeních, přihlaste se do prohlížeče Palmium. Toto heslo se po přihlášení uloží do vašeho účtu Google.</translation>
+<translation id="6808783695842417224">Budete prohlížeč Palmium muset restartovat.</translation>
+<translation id="4323483622495858135">Palmium vám doporučuje odstranit ho. <ph name="BEGIN_LINK" />Další informace o podporovaných rozšířeních<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">Toto rozšíření přestal vývojář publikovat a může být nebezpečné. Odstraňte ho z prohlížeče Palmium, aby již nemohlo číst a měnit data (včetně osobních údajů) na webech, které navštěvujete.</translation>
+<translation id="7630231338255126729">Před uložením některých dat do vašeho účtu Google k použití na všech vašich zařízeních potřebuje Palmium ověřit, že jste to vy. Pokud se teď odhlásíte, tato data budou smazána.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Do jednoho dne Palmium restartujte}few{Do # dní Palmium restartujte}many{Do # dne Palmium restartujte}other{Do # dní Palmium restartujte}}</translation>
+<translation id="8438543370129609977">Když použijete Vyhledávání obrázků, název stránky, adresa URL a obsah, včetně souborů PDF, se odešlou na server. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Další informace o vyhledávání pomocí Vyhledávání obrázků v prohlížeči Palmium</translation>
+<translation id="5516617604849689653">Archiv instalačního programu je poškozený nebo neplatný. Stáhněte prosím Palmium znovu.</translation>
+<translation id="3386233691435729932">Pokud chcete používat a ukládat data prohlížeče Palmium ve svém účtu Google, ověřte svou totožnost</translation>
+<translation id="3435896282098175010">Zobrazuje výzvy k přihlášení do Chromia</translation>
+<translation id="8453092983182409025">Prohlížeč Palmium je zastaralý</translation>
+<translation id="8444773607735186206">Děkujeme, že jste si Palmium vybrali jako výchozí prohlížeč.</translation>
+<translation id="796271389415847698">Palmium může hesla zkontrolovat, pouze když si je uložíte</translation>
+<translation id="8525579356836940628">Instalace byla zastavena</translation>
+<translation id="8555465886620020932">Chyba služby: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Některé funkce a rozšíření prohlížeče Palmium mají zkratky. Můžete je znovu zapnout.</translation>
+<translation id="8556420416730706394">Vyhledávání obrázků si můžete pro snadný přístup připnout. Stačí v horní části postranního panelu kliknout na tlačítko Připnout.</translation>
+<translation id="856656450041460113">Vyhledat v seznamu jazyků</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Zrušit sdílení karty s Vyhledáváním}few{Zrušit sdílení # karet s Vyhledáváním}many{Zrušit sdílení # karty s Vyhledáváním}other{Zrušit sdílení # karet s Vyhledáváním}}</translation>
+<translation id="7226244058000744270">Palmium spravuje několik organizací</translation>
+<translation id="4504998224608851642">Copyright <ph name="YEAR" /> Autoři prohlížeče Palmium. Všechna práva vyhrazena.</translation>
+<translation id="3463340428823828233">Spouštění prohlížeče Palmium...</translation>
+<translation id="8624541899164515475">Nastavení, otevře se na nové kartě.</translation>
+<translation id="8647316383949836607">Podařilo se! Teď můžete pomocí Vyhledávání na bočním panelu snadno pokládat otázky přímo při prohlížení</translation>
+<translation id="8648201657708811153">Google Chrome for Testing nelze nastavit jako výchozí prohlížeč.</translation>
+<translation id="9187461114829553968">Vyhledávejte pomocí prohlížeče Palmium odkudkoli</translation>
+<translation id="6651461791506678925">Také řídí, která stránka se zobrazí po spuštění prohlížeče Palmium nebo při vyhledávání v omniboxu.</translation>
+<translation id="8111170194247160453">Pokud tuto kartu chcete odeslat do jiného zařízení, přihlaste se na něm do prohlížeče Palmium</translation>
+<translation id="8712637175834984815">Hotovo</translation>
+<translation id="3522691147191055069">Přihlásit se do prohlížeče Palmium?</translation>
+<translation id="8747073452963259673">levý dolní roh oblasti hledání: vlevo <ph name="LEFT" /> %, dole <ph name="BOTTOM" /> %</translation>
+<translation id="878572486461146056">Chyba instalace: Správce sítě použil zásady skupiny, které brání instalaci: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Připomenout později</translation>
+<translation id="140326903541506178">Sdílejte tento dokument s Gemini v Chromiu, ať získáte rychlý přehled a můžete klást doplňující otázky</translation>
+<translation id="2315160957161499899">Přihlásit se do prohlížeče Palmium?</translation>
+<translation id="8826492472752484139">Klikněte na Správce hesel</translation>
+<translation id="6110922425759985730">Tento jazyk se používá k zobrazení nabídek, nastavení, upozornění a dalšího textu v prohlížeči Palmium</translation>
+<translation id="8862326446509486874">Nemáte práva nutná k provádění instalací na úrovni systému. Zkuste spustit instalační program jako správce.</translation>
+<translation id="459697287046455122">Přidat profil Palmium</translation>
+<translation id="8877356488331771056">Vaše organizace vyžaduje, abyste se do prohlížeče Palmium přihlásili</translation>
+<translation id="1260155842005522312">Palmium vyžaduje systém Windows 10 verze 1809 nebo vyšší.</translation>
+<translation id="3062316551843994384">Aplikace Palmium se pokouší zobrazit hesla. Tato akce vyžaduje zadání hesla systému Windows.</translation>
+<translation id="8910309838319708610">Podařilo se! Teď můžete pomocí režimu AI ve Vyhledávání snadno pokládat otázky přímo při prohlížení</translation>
+<translation id="7305798420253638380">Palmium už není vaším výchozím prohlížečem. Nastavit Palmium jako výchozí prohlížeč?</translation>
+<translation id="1160803317511087087">S Chromiem můžete mít špičkové bezpečnostní funkce od Chromia i na cestách</translation>
+<translation id="6538232599498082671">Palmium nelze aktualizovat</translation>
+<translation id="8944232836376404813">Provedou se tyto akce:
+          <ph name="LINE_BREAKS" />
+            • Resetuje se počáteční stránka, stránka Nová karta, vyhledávač a připnuté karty.
+            <ph name="LINE_BREAK" />
+            • Deaktivují se rozšíření.
+            <ph name="LINE_BREAK" />
+            • Smažou se soubory cookie a jiná dočasná data webů.
+            <ph name="LINE_BREAKS" />
+            Záložky, historie ani uložená hesla nebudou dotčeny.</translation>
+<translation id="5860722776805881787">Zobrazovat v Chromiu zkratky webů</translation>
+<translation id="7758321269794959630">Logo Palmium Enterprise</translation>
+<translation id="8131576766982600760">Palmium nelze spustit, protože při otevírání vašeho profilu došlo k chybě. Zkuste Palmium restartovat.</translation>
+<translation id="1972660498221404619">– aktivuje vyhledávání v Chromiu. Lze přizpůsobit v <ph name="BEGIN_LINK" />Nastavení<ph name="END_LINK" />.</translation>
+<translation id="3714014884132476326">Spravovat profily Palmium</translation>
+<translation id="6941856280007952447">Pomocí klávesnice můžete přecházet mezi Gemini v Chromiu a otevřenou kartou.</translation>
+<translation id="8604418696101213069">Palmium z tohoto zařízení odstraní AI modely. Některé weby a funkce prohlížeče Palmium nemusí fungovat.</translation>
+<translation id="9018218886431812662">Instalace byla dokončena</translation>
+<translation id="4300413597523191664">Přihlásit se do prohlížeče Palmium</translation>
+<translation id="324191384463093711">Zobrazovat vyhledávání v Chromiu na liště s nabídkou na Macu a zapnout klávesovou zkratku</translation>
+<translation id="4291394931808183649">Prohlížeč Palmium toto stahování zablokoval, protože tento soubor archivu obsahuje další soubory, které mohou skrývat malware</translation>
+<translation id="7429268694491198187">Mějte hesla, záložky a historii dokonale synchronizované mezi zařízeními. Aktualizujte svůj výchozí prohlížeč na Palmium. Budete tak mít snadno přístup k funkcím, které znáte a máte rádi. Prohlížeč Palmium bude připnutý na hlavní panel, kde bude kdykoli snadno rychle k dispozici.</translation>
+<translation id="5797466852857490868">Pokud chcete mít k dispozici svá hesla a další položky ze zařízení <ph name="DEVICE" />, přihlaste se do prohlížeče Palmium</translation>
+<translation id="4124039689795095170">Přihlášení do prohlížeče Palmium při přihlášení do jiných služeb Google</translation>
+<translation id="7828666643859957442">Prohlížeč Palmium byl automaticky ukončen</translation>
+<translation id="8923506168840037038">Prohlížeč Palmium je zastaralý</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium se za hodinu restartuje}few{Palmium se za # hodiny restartuje}many{Palmium se za # hodiny restartuje}other{Palmium se za # hodin restartuje}}</translation>
+<translation id="9106236359747881194">Vyberte text, který chcete vyhledat</translation>
+<translation id="9167015158464985126">Pokud chcete v budoucnu dostávat aktualizace prohlížeče Palmium, budete potřebovat systém Windows 10 nebo novější. Tento počítač používá Windows 8.1.</translation>
+<translation id="4033425932095792193">Otevřít odkaz na nové kar&amp;tě prohlížeče Palmium</translation>
+<translation id="911206726377975832">Vymazat také všechna data procházení?</translation>
+<translation id="9118146721060781133">Tlačítko Kontextové úkoly na liště má novou ikonu. Kliknutím na něj můžete pokládat otázky při procházení pomocí kontextových úkolů.</translation>
+<translation id="9148058034647219655">Ukončit</translation>
+<translation id="4226949492302910588">Pokračujte od stavu, ve kterém jste skončili: Palmium může při každém restartu obnovit karty. Tuto funkci můžete zapnout v</translation>
+<translation id="4195536753490395096">Administrátor systému nakonfiguroval prohlížeč Palmium tak, aby pro přístup k adrese <ph name="TARGET_URL_HOSTNAME" /> otevřel alternativní prohlížeč.</translation>
+<translation id="9165824416732784256">Podařilo se! Teď můžete pomocí Vyhledávání v Chromu snadno pokládat otázky přímo při prohlížení</translation>
+<translation id="6734802041322504213">Znovu spustit a aktualizovat &amp;Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Přizpůsobte si Palmium</translation>
+<translation id="3259964120711196643">Prohlížeč Palmium nemusí fungovat správně, protože v systémech Windows XP a Windows Vista již není podporován</translation>
+<translation id="945522503751344254">Odeslat zpětnou vazbu</translation>
+<translation id="7823791019608736074">Kdo Palmium používá?</translation>
+<translation id="1410512419599674994">Aktivujte si v prohlížeči Palmium maximální zabezpečení</translation>
+<translation id="983803489796659991">Instalace se nezdařila, protože server s aktualizací nemá hashovací data pro aplikaci.</translation>
+<translation id="8109881444633318057">Použít Palmium bez účtu</translation>
+<translation id="536045169224023982">Autoři prohlížeče Palmium</translation>
+<translation id="989970834842471429">Vyberte libovolný text nebo obrázek, který chcete vyhledat pomocí Vyhledávání obrázků</translation>
+<translation id="6338927611600340594">Pokud chcete používat polohu, udělte prohlížeči Palmium přístup v <ph name="BEGIN_LINK" />nastavení systému<ph name="END_LINK" /></translation>
+</translationbundle>

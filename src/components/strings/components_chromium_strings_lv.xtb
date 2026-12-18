@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="lv">
+<translation id="130631256467250065">Izmaiņas stāsies spēkā nākamajā reizē, kad restartēsiet ierīci.</translation>
+<translation id="5866853865299794537">Palmium padoms: paroļu saglabāšana</translation>
+<translation id="8728644861134493146">Pārejiet uz Palmium izvēlni &gt; <ph name="SETTINGS_TITLE" /> &gt; <ph name="SYSTEM_TITLE" /> &gt; <ph name="PROXIES_TITLE" /> un konfigurācijai iestatiet opciju “Bez starpniekservera” vai “Tiešs savienojums”.</translation>
+<translation id="5090471771983986661">Avāriju pārskatu sūtīšana nav pieejama pārlūkā Palmium.</translation>
+<translation id="6433641439080871078">Jūs skatāt drošu Palmium lapu.</translation>
+<translation id="3411556616828698986">Pārlūkā Palmium tiek mēģināts mainīt maksājuma veidu aizpildes iestatījumus.</translation>
+<translation id="5691779683018644365">Palmium logotips</translation>
+<translation id="5338717964701147409">Palmium padoms: funkcija “Droša pārlūkošana ar papildu aizsardzību”</translation>
+<translation id="8288191178049265036">Pārlūkā Palmium tiek mēģināts automātiski rediģēt maksājuma veidus.</translation>
+<translation id="3949281740780501811">Palmium ir kļuvis iespējams, pateicoties <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> atklātā pirmkoda projektam un citai <ph name="BEGIN_LINK_OSS" />atklātā pirmkoda programmatūrai<ph name="END_LINK_OSS" />.</translation>
+<translation id="6335021983138186734">Šī lapa ir bloķēta pārlūkā Palmium.</translation>
+<translation id="9108320486734883830">Ugunsmūra vai antivīrusu programmas iestatījumu maiņa, lai atļautu pārlūkam Palmium piekļūt tīklam.</translation>
+<translation id="4949828774841497663">Pārejiet uz sadaļu Applications (Lietojumprogrammas) &gt; System Settings (Sistēmas iestatījumi) &gt; Network (Tīkls), atlasiet aktīvo tīklu, noklikšķiniet uz pogas “Details...” (Detalizēta informācija) un noņemiet atlasi visiem starpniekserveriem, kas, iespējams, ir atlasīti.</translation>
+<translation id="7711700899042200193">Atgādinājums: vienmēr pieejamas Palmium labākās drošības funkcijas</translation>
+<translation id="4824964725235646846">Pārejiet uz Palmium izvēlni &gt; <ph name="SETTINGS_TITLE" /> &gt; <ph name="SYSTEM_TITLE" /> &gt; <ph name="PROXIES_TITLE" /> &gt; Tīkls un internets &gt; Starpniekserveris un noņemiet atzīmi no izvēles rūtiņas “Automātiski noteikt iestatījumus”.</translation>
+<translation id="6266202460376462729">Šīs lapas ir paredzētas Palmium izstrādātājiem, un tās var nebūt aktīvi uzturētas vai testētas. Lai tās iespējotu, pārejiet uz lapu <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, noklikšķiniet uz pogas, lai iespējotu atkļūdošanas lapas, un pēc tam atkal pārejiet uz šo lapu.</translation>
+<translation id="682387559912217736">Pārlūku Palmium nodrošina arī cita <ph name="BEGIN_LINK_OSS" />atklātā pirmkoda programmatūra<ph name="END_LINK_OSS" />.</translation>
+<translation id="2918186562541064499">Izmaiņas stāsies spēkā, kad restartēsiet Palmium.</translation>
+<translation id="3296050609057494916">Pārlūkam Palmium ir nepieciešama Bluetooth piekļuve, lai turpinātu savienošanu pārī. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Izmantojiet lietotni Palmium, lai piekļūtu Palmium drošības iespējām, atrodoties ceļā.</translation>
+<translation id="4112527199693317738">Pārlūku Palmium nodrošina <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> atklātā pirmkoda projekts.</translation>
+<translation id="1958474597699735452">Atveriet
+        Palmium izvēlni &gt;
+        <ph name="SETTINGS_TITLE" />
+        &gt;
+        <ph name="ADVANCED_TITLE" />
+        un noņemiet atzīmi no izvēles rūtiņas “<ph name="NO_PREFETCH_DESCRIPTION" />”.
+        Ja problēmu neizdodas novērst, ieteicams atkal atlasīt šo opciju,
+        lai uzlabotu veiktspēju.</translation>
+<translation id="8597726643333341451">Jūs skatāt drošu pārlūka Chrome for Testing lapu</translation>
+<translation id="2236459624890609252">Palmium netika pareizi izslēgts.</translation>
+<translation id="504289644307469760">Palmium padoms: meklējiet, izmantojot Lens</translation>
+</translationbundle>

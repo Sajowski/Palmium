@@ -778,13 +778,19 @@ void ChromeBrowserMainPartsWin::PostProfileInit(Profile* profile,
 }
 
 static void LaunchPalmiumUpdaterOnWorker() {
-  base::FilePath exe_dir;
-  if (!base::PathService::Get(base::DIR_EXE, &exe_dir)) {
-    return;
+  base::FilePath updater_path;
+  for (int path_key : {base::DIR_MODULE, base::DIR_EXE}) {
+    base::FilePath dir;
+    if (base::PathService::Get(path_key, &dir)) {
+      base::FilePath candidate =
+          dir.Append(FILE_PATH_LITERAL("palmium-updater.exe"));
+      if (base::PathExists(candidate)) {
+        updater_path = candidate;
+        break;
+      }
+    }
   }
-  base::FilePath updater_path =
-      exe_dir.Append(FILE_PATH_LITERAL("palmium-updater.exe"));
-  if (!base::PathExists(updater_path)) {
+  if (updater_path.empty()) {
     return;
   }
   base::CommandLine cmd(updater_path);

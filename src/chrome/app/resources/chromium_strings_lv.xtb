@@ -1,0 +1,820 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="lv">
+<translation id="1006344083777662909">Jūs kopīgojat šo cilni ar pakalpojumu Meklēšana</translation>
+<translation id="1026101648481255140">Atsākt instalēšanu</translation>
+<translation id="1029669172902658969">Atkārtoti palaist, lai atjauninātu &amp;Chromium OS</translation>
+<translation id="1212342684164393946">Palmium komanda iesaka pārskatīt šo paplašinājumu.</translation>
+<translation id="30572319798677473">Kad vietnē tiek piedāvāts privāti iepriekš ielādēt saites lapā, pārlūks Palmium izmanto Google serverus. Tādējādi jūsu identitāte tiek slēpta no iepriekš ielādētās lapas īpašniekiem, taču Google uzzina, kādas lapas tiek iepriekš ielādētas.</translation>
+<translation id="1065672644894730302">Jūsu preferences nevar nolasīt. Dažas funkcijas var nebūt pieejamas, un preferenču izmaiņas netiks saglabātas</translation>
+<translation id="8862444232193894917">Viens no jūsu vecākiem ir izslēdzis iestatījumu “Atļaujas vietnēm, lietotnēm un paplašinājumiem” pārlūkam Palmium.</translation>
+<translation id="3335204906557594186">Pārlūkam Palmium ir nepieciešama piekļuve jūsu lokālajam tīklam, lai atrastu un izmantotu tuvumā esošās ierīces.</translation>
+<translation id="2244894202325270176">Lai meklētu konkrētu Palmium funkciju vai paplašinājumu, adreses joslā ievadiet tā saīsni un pēc tam nospiediet izvēlēto īsinājumtaustiņu</translation>
+<translation id="5861852787073550258">Rādīt meklēšanu pārlūkā Palmium sistēmas teknē un ieslēgt īsinājumtaustiņu</translation>
+<translation id="3862332126513602992">Pārlūkā Palmium tiek mēģināts eksportēt jūsu paroles. Lai to atļautu, ievadiet savu Windows paroli.</translation>
+<translation id="112640046208448578">Varat identificēt priekšmetus vai vietas un kopēt vai tulkot tekstu. Kad izmantojat funkciju Attēlu meklēšana, uz serveri tiek nosūtīts lapas ekrānuzņēmums. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Lai pārbaudītu, vai jūsu paroles ir aizsargātas pret datu pārkāpumiem un citām drošības problēmām, <ph name="BEGIN_LINK" />pierakstieties pārlūkā Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Lai lietotu šo atjauninājumu, administrators lūdz atkārtoti palaist pārlūku Palmium. Ir atvērts inkognito vai izolēts logs. Pēc atkārtotas palaišanas tas vairs netiks atvērts.}zero{Lai lietotu šo atjauninājumu, administrators lūdz atkārtoti palaist pārlūku Palmium. Dažādos profilos ir atvērti # inkognito režīma un izolēti logi. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}one{Lai lietotu šo atjauninājumu, administrators lūdz atkārtoti palaist pārlūku Palmium. Dažādos profilos ir atvērts # inkognito režīma un izolēts logs. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}other{Lai lietotu šo atjauninājumu, administrators lūdz atkārtoti palaist pārlūku Palmium. Dažādos profilos ir atvērti # inkognito režīma un izolēti logi. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}}</translation>
+<translation id="730909258670031082">Noklikšķiniet uz Palmium izvēlnes</translation>
+<translation id="1157985233335035034">Nesen izmantotās valodas</translation>
+<translation id="1184145431117212167">Instalēšana neizdevās, jo jūsu izmantotā Windows versija netiek atbalstīta.</translation>
+<translation id="1049718968647108359">Par Palmium</translation>
+<translation id="798942346149724070">Brīdinājumu saņemšana par cenu izsekošanu, izmantojot pārlūku Palmium savā tālrunī</translation>
+<translation id="1203500561924088507">Pateicamies, ka veicāt instalēšanu. Pirms <ph name="BUNDLE_NAME" /> izmantošanas ir jārestartē pārlūkprogramma.</translation>
+<translation id="1208896746806402915">Jauna ikona, tā pati saīsne: noklikšķiniet, lai uzdotu jautājumus pārlūkošanas laikā, izmantojot meklēšanu sānu panelī.</translation>
+<translation id="1232234696885483911">Kad atvērsiet attēlu meklēšanu, serverim tiks automātiski nosūtīts lapas nosaukums, vietrādis URL un saturs, tostarp PDF faili. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Kamēr esat pierakstījies, pārlūkā Palmium varat izmantot savas paroles un citu saturu no Google konta. Lai to mainītu, pārejiet uz sadaļu “Jūsu konts pārlūkā Palmium”.</translation>
+<translation id="8666847504472159798">Rādīt Gemini pārlūkā Palmium Mac izvēļņu joslā</translation>
+<translation id="7436873351472871881">Lai pakalpojumā Gemini pārlūkā Palmium atlasītu ekrāna daļu, izmantojiet īsinājumtaustiņu.</translation>
+<translation id="4750865994508677323">Kamēr šī cilne bija neaktīva, tika atbrīvota atmiņa pārlūka Palmium ātrākai darbībai. Varat izvēlēties vienmēr saglabāt šo vietni aktīvu.</translation>
+<translation id="7653218612663713903">Pārlūkā Palmium šī lejupielāde tika bloķēta, jo fails ir bīstams.</translation>
+<translation id="6962919913588330171">Ja pierakstāties Google pakalpojumos, piemēram, Gmail vai YouTube, ar kontu <ph name="USER_EMAIL" />, varat automātiski pierakstīties pārlūkā Palmium ar to pašu kontu.</translation>
+<translation id="1290883685122687410">Iestatīšanas kļūda: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Rīkjoslas pogai “Meklēšana pārlūkā Chrome” ir jauna ikona. Noklikšķiniet uz tās, lai uzdotu jautājumus pārlūkošanas laikā, izmantojot meklēšanu pārlūkā Chrome.</translation>
+<translation id="4146240425133989113">Jaunā Palmium profila iestatīšana</translation>
+<translation id="7984507288819656954">Izmēģināt, izmantojot Gemini pārlūkā Palmium</translation>
+<translation id="3168013029572869169">Pārlūkam Palmium ir nepieciešama Bluetooth piekļuve, lai atrastu Bluetooth ierīces. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Pierakstieties pārlūkā Palmium savā tālrunī</translation>
+<translation id="1330562121671411446">Valodas noteikšana</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir atkārtoti jāpalaiž, lai atjauninājums tiktu lietots. Ir atvērts inkognito vai izolēts logs. Pēc atkārtotas palaišanas tas vairs netiks atvērts.}zero{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir atkārtoti jāpalaiž, lai atjauninājums tiktu lietots. Dažādos profilos ir atvērti # inkognito režīma un izolēti logi. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}one{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir atkārtoti jāpalaiž, lai atjauninājums tiktu lietots. Dažādos profilos ir atvērts # inkognito režīma un izolēts logs. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}other{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir atkārtoti jāpalaiž, lai atjauninājums tiktu lietots. Dažādos profilos ir atvērti # inkognito režīma un izolēti logi. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}}</translation>
+<translation id="1345251407431278948">Piesprausts! Varat atkal piekļūt funkcijai Attēlu meklēšana, izmantojot jauno pogu rīkjoslā.</translation>
+<translation id="1383876407941801731">Meklēt</translation>
+<translation id="141901961143729572">Dalieties domās!</translation>
+<translation id="5839584811397946618">Lai kopīgotu logu, sistēmas iestatījumos atļaujiet ekrāna ierakstīšanu pārlūkā Palmium.</translation>
+<translation id="1478370723027452770">Saņemt palīdzību saistībā ar Chrome for Testing</translation>
+<translation id="3152048277597403385">Lai piekļūtu saglabātajai informācijai un citiem datiem no ierīces <ph name="DEVICE" />, pierakstieties pārlūkā Palmium.</translation>
+<translation id="1497802159252041924">Instalēšanas kļūda: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Šī lapa ir aizsargāta</translation>
+<translation id="8432550259098780043">Palmium cilnes kopīgošana</translation>
+<translation id="9156870081198575192">Pierakstīties pārlūkā Palmium</translation>
+<translation id="1547469039832541117">Tiek pabeigts atzīmētais uzdevums.</translation>
+<translation id="5948154267086811356">Piespraust pārlūku Palmium</translation>
+<translation id="1572572333538561328">Atkārtoti atvērt meklēšanas MI režīmu</translation>
+<translation id="2731484147516183917">Palmium drošības rīki</translation>
+<translation id="7163305647199462649">Palmium pieprasa dzēst jūsu paroļu pārvaldnieka datus. Lai to atļautu, ierakstiet savu Windows paroli.</translation>
+<translation id="4772778110901011756">Ja šis iestatījums ir izslēgts, pārlūkā Palmium tiek noņemti ierīcē saglabātie MI modeļi un tie vairs netiek lejupielādēti. Dažas vietnes un Palmium funkcijas var nedarboties.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Lai lietotu atjauninājumu, administrators pieprasa restartēt pārlūku Palmium.}=1{Lai lietotu atjauninājumu, administrators pieprasa restartēt pārlūku Palmium. Jūsu inkognito režīma logs netiks atkārtoti atvērts.}zero{Lai lietotu atjauninājumu, administrators pieprasa restartēt pārlūku Palmium. # jūsu inkognito režīma logi netiks atkārtoti atvērti.}one{Lai lietotu atjauninājumu, administrators pieprasa restartēt pārlūku Palmium. # jūsu inkognito režīma logs netiks atkārtoti atvērts.}other{Lai lietotu atjauninājumu, administrators pieprasa restartēt pārlūku Palmium. # jūsu inkognito režīma logi netiks atkārtoti atvērti.}}</translation>
+<translation id="7688435517613930121">Pārskatiet svarīgākās konfidencialitātes un drošības vadīklas pārlūkā Palmium.</translation>
+<translation id="1640672724030957280">Notiek lejupielāde...</translation>
+<translation id="1648201623125974721">Jauna ikona, tā pati saīsne: noklikšķiniet, lai uzdotu jautājumus pārlūkošanas laikā, izmantojot kontekstuālus uzdevumus.</translation>
+<translation id="1665602916345474427">Veikta pierakstīšanās kā lietotājam <ph name="USER_NAME" /> (<ph name="USER_EMAIL" />), un jums ir abonements. Atvērt konta izvēlni</translation>
+<translation id="5183984802863888534">Varat izmantot pārlūku Palmium ikreiz, kad noklikšķināt uz saitēm ziņojumos, dokumentos un citās lietotnēs. Tas arī tiks piesprausts uzdevumu joslai.</translation>
+<translation id="1709772298389099340">Nodrošina augstas privilēģijas pārlūkam <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">Tādējādi varēsiet atlasīt kādu no pieejamām ierīcēm un parādīt tajā saturu.</translation>
+<translation id="8266804678239545063">Pārlūkā Palmium drīz tiks dzēsti pārlūkošanas dati</translation>
+<translation id="4554501844800217359">Pārlūkā Palmium tiks mēģināts navigācijai izmantot HTTPS.</translation>
+<translation id="453292708136003964">Palmium dati dzēsti</translation>
+<translation id="4730990582465834381">Pārlūks Palmium tiks restartēts pēc: <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Ja HTTPS nav pieejams, pārlūkā Palmium bez brīdinājuma tiks izmantots nedrošs savienojums.</translation>
+<translation id="4989543864136317270">Ļaut Palmium darboties fonā</translation>
+<translation id="553361173306834566">Varat jebkurā laikā tos noņemt. Pārlūks Palmium var tos automātiski lejupielādēt vēlreiz, kad tie būs nepieciešami kādai vietnei vai funkcijai.</translation>
+<translation id="7655694775332965131">Windows paziņojumā noklikšķiniet uz <ph name="BEGIN_BOLD" />Jā<ph name="END_BOLD" />, lai piespraustu pārlūku Palmium uzdevumu joslai, tādējādi nodrošinot ātru piekļuvi.</translation>
+<translation id="1961403768954973674">Pārinstalēt Palmium</translation>
+<translation id="3853505549439010128">Izmantojiet lietotni Palmium savā tālrunī, lai iegūtu Palmium labākās drošības funkcijas, atrodoties ceļā</translation>
+<translation id="5335819824434191622">Palmium mēģina <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931">Jau ir pierakstījies lietotājs <ph name="EXISTING_USER" />. Lai atdalītu pārlūkošanu, pierakstieties pārlūkā Palmium savā profilā, izmantojot e-pasta adresi <ph name="USER_EMAIL_ADDRESS" />. Varēsiet arī piekļūt paplašinājumiem un citiem datiem no <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">Kad nākamreiz savā ierīcē (<ph name="DEVICE_TYPE" />) atvērsiet pārlūku Palmium, tiks parādīts aicinājums izmantot Google paroļu pārvaldnieku.</translation>
+<translation id="8357731539021632185">Lai vienmēr varētu atgriezties vietnēs, ko saglabājāt kā grāmatzīmes, skenējiet kvadrātkodu ar tālruņa kameru un pierakstieties pārlūkā Palmium.</translation>
+<translation id="1838374766361614909">Notīrīt meklēšanas vaicājumu</translation>
+<translation id="7597825297141495181">Lai dzēstu pārlūkošanas datus tikai no šīs ierīces un paturētu tos Google kontā, <ph name="BEGIN_LINK" />izrakstieties no Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Lejupielādējiet pārlūku Palmium savā tālrunī, lai atvērtu vai izveidotu jaunas ciļņu grupas, atrodoties ceļā.</translation>
+<translation id="1858576284142106424">Aizvērt meklēšanas MI režīmu</translation>
+<translation id="1862852878885210965">Meklēšana, izmantojot funkciju Attēlu meklēšana</translation>
+<translation id="1313072889340615612">Jau ir pierakstījies lietotājs <ph name="EXISTING_USER" />. Lai atdalītu pārlūkošanu, pierakstieties pārlūkā Palmium savā profilā, izmantojot e-pasta adresi <ph name="USER_EMAIL_ADDRESS" />. Varēsiet arī piekļūt grāmatzīmēm un citiem datiem no <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731"><ph name="DEVICE_TYPE" /> ierīce ir atjaunināta.</translation>
+<translation id="1880495786739455486">Varat atkārtoti atvērt meklēšanu sānu panelī, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="1880677175115548835">Atlasīt tekstu</translation>
+<translation id="188102464690227119">Rīkjoslā pieejamajai pogai “Meklēšana sānu panelī” ir jauna ikona. Noklikšķiniet uz tās, lai uzdotu jautājumus pārlūkošanas laikā, izmantojot meklēšanu sānu panelī.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> — jūs kopīgojat šo cilni ar pakalpojumu Meklēšana</translation>
+<translation id="45725385048793062">Pārlūkā Palmium tiek taupīta akumulatora enerģija, ierobežojot darbības fonā un vizuālos efektus, piemēram, vienmērīgu ritināšanu un video kadru nomaiņas ātrumu. Varat <ph name="BEGIN_LINK" />uzzināt vairāk par enerģijas taupīšanas režīmu<ph name="END_LINK" />.</translation>
+<translation id="8121939178003045865">Palmium atjauninātāja pakalpojums</translation>
+<translation id="8461448267830941433">Palmium nereaģē. Vai restartēt to tūlīt?</translation>
+<translation id="5238378406175795666">Saskaņā ar jūsu organizācijas (<ph name="MANAGER" />) politiku jums ir jāpierakstās pārlūkā Palmium.</translation>
+<translation id="193439633299369377">Chromium OS ir jārestartē, lai lietotu atjauninājumu.</translation>
+<translation id="4090789713002558959">Pārlūkā Palmium šī lejupielāde tika bloķēta, jo šī tipa faili parasti netiek lejupielādēti un var būt bīstami.</translation>
+<translation id="992271353824719123">Palmium nevar noteikt vai iestatīt noklusējuma pārlūku.</translation>
+<translation id="197326043290947695">Viedāka pārlūkošana, izmantojot attēlu meklēšanu</translation>
+<translation id="616294648674050398">Uzzināt, kāpēc pārlūkā Palmium daži faili tiek bloķēti (saite tiks atvērta jaunā cilnē)</translation>
+<translation id="7438164279072543094">Nodrošina Palmium programmatūras pastāvīgu atjaunināšanu. Ja šis pakalpojums tiks atspējots vai pārtraukts, jūsu Palmium programmatūra netiks pastāvīgi atjaunināta, kas nozīmē, ka nebūs iespējams labot drošības ievainojamības, ja tādas radīsies, turklāt var nedarboties funkcijas. Šis pakalpojums pats tiek atinstalēts, ja neviena Palmium programmatūra to neizmanto.</translation>
+<translation id="2896659996514315043">Veicot šo darbību, no šīs ierīces tiks dzēsts 1 vienums. Lai vēlāk izgūtu datus, pierakstieties pārlūkā Palmium kā <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Instalēšana neizdevās. Lūdzu, mēģiniet vēlreiz.</translation>
+<translation id="2039417478970545937">Iestatījumi.</translation>
+<translation id="6690587196086001987">Izvēlieties, vai iekļaut Palmium vēsturi, lai iegūtu personalizētākas iespējas Google pakalpojumos.</translation>
+<translation id="908844380438849716">Iebūvēts pārlūkā Palmium, lai palīdzētu jums izveidot, saglabāt un automātiski aizpildīt drošas paroles. Pievienojiet saīsni ērtai piekļuvei.</translation>
+<translation id="7185146601191758335">Jaunas cilnes lapā noklikšķiniet uz pogas Pielāgot Palmium, lai piešķirtu pārlūkam Palmium jaunu izskatu.</translation>
+<translation id="6299294193216325644">Pārlūkā Palmium šī lejupielāde tika bloķēta, jo fails ir maldinošs un var veikt neparedzētas izmaiņas jūsu ierīcē.</translation>
+<translation id="4675706238844233962">Kad nākamreiz iOS ierīcē atvērsiet pārlūku Palmium, tiks parādīts aicinājums izmēģināt funkciju <ph name="FEATURE_NAME" />.</translation>
+<translation id="568391022148719943">Jūsu paroles un citi Palmium dati, ko saglabājāt savā Google kontā, tiks noņemti no šīs ierīces. Lai atkal izmantotu šos datus pārlūkā Palmium, atkārtoti pierakstieties.</translation>
+<translation id="2043426085014798530">Varat pārslēgties uz Gemini, kas sākotnēji bija saistīts ar jūsu Google kontu un ko nepārvalda <ph name="DOMAIN" />. Lai pārslēgtos, ir atkārtoti jāpalaiž pārlūks Palmium.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Jūsu organizācija automātiski dzēš pārlūkošanas datus, ja pārlūks Palmium nav izmantots vienu minūti. Tie var ietvert vēsturi, automātiskās aizpildes datus un lejupielādes. Cilnes joprojām būs atvērtas.}zero{Jūsu organizācija automātiski dzēš pārlūkošanas datus, ja pārlūks Palmium nav izmantots # minūtes. Tie var ietvert vēsturi, automātiskās aizpildes datus un lejupielādes. Cilnes joprojām būs atvērtas.}one{Jūsu organizācija automātiski dzēš pārlūkošanas datus, ja pārlūks Palmium nav izmantots # minūti. Tie var ietvert vēsturi, automātiskās aizpildes datus un lejupielādes. Cilnes joprojām būs atvērtas.}other{Jūsu organizācija automātiski dzēš pārlūkošanas datus, ja pārlūks Palmium nav izmantots # minūtes. Tie var ietvert vēsturi, automātiskās aizpildes datus un lejupielādes. Cilnes joprojām būs atvērtas.}}</translation>
+<translation id="2126108037660393668">Neizdevās verificēt lejupielādēto failu.</translation>
+<translation id="2135919691573380097">Ziņošana par šo vietni</translation>
+<translation id="2137162749895930932">Aizvērt tulkošanas ekrānu</translation>
+<translation id="2147218225094845757">Slēpt sānu paneli</translation>
+<translation id="7963575734250491182">Pārlūkā Palmium šī lejupielāde tika bloķēta, jo vietnē netiek izmantots drošs savienojums un, iespējams, failā ir veiktas izmaiņas.</translation>
+<translation id="2170098639895543546">Atlasīt jebkādu saturu lapā</translation>
+<translation id="4624697697132223527">Pielāgot pārlūkprogrammu Palmium</translation>
+<translation id="2174917724755363426">Instalēšana nav pabeigta. Vai tiešām vēlaties atcelt?</translation>
+<translation id="8107752888237638984">Palmium — pierakstīšanās tīklā — <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Atjauninājumu pārbaudes kļūda: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Ja visās savās ierīcēs pārlūkā Palmium izmantojat vienu un to pašu kontu, varat piekļūt lielākam datu apjomam un turpināt darbu no vietas, kur to pārtraucāt.</translation>
+<translation id="3465266614541325031">Noņemt kontu no pārlūka Palmium</translation>
+<translation id="2199625713624030299">Aizvērt meklēšanu pārlūkā Chrome</translation>
+<translation id="3783315973609502830">Izolēt pārlūku Palmium no citām lietotnēm</translation>
+<translation id="3872017341665317285">Saņemiet labāku aizsardzību, atrodoties ceļā, ar funkciju “Droša pārlūkošana ar papildu aizsardzību” pārlūkā Palmium operētājsistēmai iOS.</translation>
+<translation id="6653303899121853696">Bīstama vietne. Pārlūkā Palmium tika noņemti paziņojumi.</translation>
+<translation id="2236949375853147973">Manas darbības</translation>
+<translation id="3612059984618432760">Pierakstieties pārlūkā Palmium, lai varētu piekļūt adresēm un citiem datiem visās savās ierīcēs. Šī adrese tiks saglabāta jūsu Google kontā pēc pierakstīšanās.</translation>
+<translation id="5473874153454040486">Prasmes pārlūkā Palmium</translation>
+<translation id="2283803047247799269">Meklēt šajā cilnē, izmantojot attēlu meklēšanas funkciju</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium iesaka pārtraukt tās cilnes darbību, kas palēnina pārlūka darbību}zero{Palmium iesaka pārtraukt to ciļņu darbību, kas palēnina pārlūka darbību}one{Palmium iesaka pārtraukt to ciļņu darbību, kas palēnina pārlūka darbību}other{Palmium iesaka pārtraukt to ciļņu darbību, kas palēnina pārlūka darbību}}</translation>
+<translation id="2307973900865360088">Paturēt dokā</translation>
+<translation id="8108987106557374138">Vietrāži URL tiek pārbaudīti, salīdzinot ar nedrošo vietņu sarakstu, kas ir saglabāts pārlūkprogrammā Palmium. Ja kādā vietnē tiek mēģināts nozagt jūsu paroli vai ja jūs lejupielādējat kaitīgu failu, Palmium var arī nosūtīt attiecīgos URL, tostarp lapas satura fragmentus, uz funkciju Droša pārlūkošana.</translation>
+<translation id="2356070529366658676">Vaicāt</translation>
+<translation id="2359808026110333948">Turpināt</translation>
+<translation id="2026834574071173464">Paplašinājums “<ph name="EXTENSION_NAME" />” pieprasa, lai jūs pierakstītos pārlūkā Palmium</translation>
+<translation id="5773971577583472002">Atspējot Palmium darbību fonā lietotnēm</translation>
+<translation id="5126136205991240824">Lai izmantotu šo paplašinājumu kontā <ph name="USER_EMAIL_ADDRESS" />, pierakstieties pārlūkā Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Vismaz viens Palmium paplašinājums piekļuva 1 HID ierīcei}=1{Vismaz viens Palmium paplašinājums piekļūst 1 HID ierīcei}zero{Vismaz viens Palmium paplašinājums piekļūst # HID ierīcēm}one{Vismaz viens Palmium paplašinājums piekļūst # HID ierīcei}other{Vismaz viens Palmium paplašinājums piekļūst # HID ierīcēm}}</translation>
+<translation id="8309019375005771575">Pārlūkam Palmium ir nepieciešama atļauja izmantot kameru un mikrofonu šajā vietnē.</translation>
+<translation id="2403703063067034158">Palaišanas kļūda: pašlaik ir aktīvs cits iestatīšanas process. Lūdzu, vēlāk mēģiniet vēlreiz.</translation>
+<translation id="2239179777400912011">Izmantojiet lietotni Palmium savā ierīcē (<ph name="DEVICE_TYPE" />), lai piekļūtu Palmium drošības iespējām, atrodoties ceļā</translation>
+<translation id="4349028442332566577">Atveriet saites pārlūkā Palmium no jebkuras lietotnes un saglabājiet pārlūku pieejamu uzdevumu joslā.</translation>
+<translation id="5475772761858088798">Noklikšķiniet uz pogas Apkopot, lai kopīgotu šo dokumentu ar Gemini pārlūkā Palmium, iegūtu īsu kopsavilkumu un uzdotu papildu jautājumus.</translation>
+<translation id="8091331066662672906">Izmantojot <ph name="BEGIN_LINK" />Palmium rīkus<ph name="END_LINK" />, varat droši pārlūkot saturu un pārvaldīt jums pieejamās iespējas.</translation>
+<translation id="5309434951679919950">Jau ir pierakstījies lietotājs <ph name="EXISTING_USER" />. Lai atdalītu pārlūkošanu, pierakstieties pārlūkā Palmium savā profilā, izmantojot e-pasta adresi <ph name="USER_EMAIL_ADDRESS" />. Varēsiet arī piekļūt parolēm un citiem datiem visās savās ierīcēs.</translation>
+<translation id="7963719428526719510">Lai varētu izmantot saglabātās paroles dažādās ierīcēs, skenējiet kvadrātkodu ar tālruņa kameru un pierakstieties pārlūkā Palmium.</translation>
+<translation id="2451727308784734061">Izmantojot saīsni, varat ātri piekļūt Google paroļu pārvaldniekam. Varat pārvietot saīsni uz datora sākuma ekrānu vai lietotņu palaidēju.</translation>
+<translation id="2388018132715599552">Palmium drīz tiks aizvērts</translation>
+<translation id="6461397821597508176">Pārlūkā Palmium</translation>
+<translation id="2485422356828889247">Atinstalēt</translation>
+<translation id="2513154137948333830">Nepieciešama atkārtota palaišana: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">jūsu organizācija</translation>
+<translation id="2542968102051442371">Atlasiet tekstu, ko meklēt, izmantojot funkciju Attēlu meklēšana</translation>
+<translation id="8157532219578165114">Pārlūkā Palmium tiek mēģināts aizstāt esošās paroles. Lai to atļautu, ierakstiet savu Windows paroli.</translation>
+<translation id="3420073500580827974">Palmium palīgs</translation>
+<translation id="2575822587468774919">Atlasiet jebko, lai to meklētu, izmantojot funkciju Attēlu meklēšana</translation>
+<translation id="1575348754368353723">Pierakstieties pārlūkā Palmium, lai varētu piekļūt parolēm un citiem datiem visās savās ierīcēs.</translation>
+<translation id="5485505622354359202">Skenējiet kvadrātkodu, izmantojot tālruni, lai lejupielādētu pārlūku Palmium un pierakstītos savā Google kontā.</translation>
+<translation id="8957560572641711724">meklēšanai pārlūkā Palmium.</translation>
+<translation id="4972278293435418914">Turpināt lietot Palmium</translation>
+<translation id="259935314519650377">Lejupielādēto instalēšanas programmu neizdevās saglabāt kešatmiņā. Kļūda: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Sistēma</translation>
+<translation id="7658863740940627836">Jūsu organizācija var skatīt un pārvaldīt pārlūkošanas datus, piemēram, grāmatzīmes, vēsturi un paroles. Tā nevar skatīt pārlūkošanas datus citos Palmium profilos.</translation>
+<translation id="85141688877370772">Lai izmantotu un saglabātu Palmium datus savā kontā (<ph name="ACCOUNT_EMAIL" />), apstipriniet savu identitāti.</translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir jāpalaiž atkārtoti, lai atjauninājums tiktu lietots.}=1{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir jāpalaiž atkārtoti, lai atjauninājums tiktu lietots. Inkognito režīma logs netiks atkārtoti atvērts.}zero{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir jāpalaiž atkārtoti, lai atjauninājums tiktu lietots. # inkognito režīma logi netiks atkārtoti atvērti.}one{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir jāpalaiž atkārtoti, lai atjauninājums tiktu lietots. # inkognito režīma logs netiks atkārtoti atvērts.}other{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir jāpalaiž atkārtoti, lai atjauninājums tiktu lietots. # inkognito režīma logi netiks atkārtoti atvērti.}}</translation>
+<translation id="4552382086660332825">Startēt Palmium</translation>
+<translation id="5000122221104477668">Instalācijas laikā radās operētājsistēmas kļūda. Lejupielādējiet Palmium vēlreiz.</translation>
+<translation id="8114423324939697181">Ērti piekļūstiet pakalpojumam Gemini pārlūkā Palmium savā ierīcē, pat ja pārlūka Palmium logs ir minimizēts.</translation>
+<translation id="7411319795955704904">Palmium cilne</translation>
+<translation id="5537563141121264002">Papildu drošības nolūkos Palmium šifrēs jūsu datus.</translation>
+<translation id="1554844167207961418">Pierakstieties pārlūkā Palmium, lai varētu piekļūt parolēm, grāmatzīmēm un citiem datiem visās savās ierīcēs.</translation>
+<translation id="2738871930057338499">Nevar izveidot savienojumu ar internetu. HTTP 403 — aizliegts. Lūdzu, pārbaudiet starpniekservera konfigurāciju.</translation>
+<translation id="2753623023919742414">Noklikšķiniet, lai meklētu</translation>
+<translation id="5938092773438774340">Iestatiet Palmium kā noklusējuma PDF failu skatītāju.</translation>
+<translation id="2250543796943018473">Šis paplašinājums satur ļaunprātīgu programmatūru un nav drošs. Noņemiet to no pārlūka Palmium, lai tas jūsu apmeklētajās vietnēs vairs nevarētu skatīt un mainīt jūsu datus, tostarp jūsu personas informāciju.</translation>
+<translation id="2799223571221894425">Restartēt</translation>
+<translation id="8048130832078713040">Jūsu Palmium</translation>
+<translation id="2816462166102338036">Meklēt šo videoklipu, izmantojot attēlu meklēšanas funkciju</translation>
+<translation id="2461825800316126802">Brīdinājums! Palmium nevar novērst to, ka paplašinājumi ieraksta jūsu pārlūkošanas vēsturi. Lai atspējotu šo paplašinājumu izolētajā režīmā, noņemiet šīs opcijas atlasi.</translation>
+<translation id="2841525013647267359">Tulkot no šādas valodas:</translation>
+<translation id="2846251086934905009">Instalēšanas kļūda: instalēšanas programma nepabeidza darbu. Instalēšana ir priekšlaikus pārtraukta.</translation>
+<translation id="5961794935730389610">Tiek nodrošināta jūsu aizsardzība pārlūkprogrammā Palmium. Šis režīms var tikt izmantots jūsu drošības uzlabošanai citās Google lietotnēs, kad esat pierakstījies.</translation>
+<translation id="2885378588091291677">Uzdevumu pārvaldnieks</translation>
+<translation id="7563184616512765925">Par &amp;Palmium</translation>
+<translation id="2915996080311180594">Restartēt vēlāk</translation>
+<translation id="376476821935849894">Jūsu dati ir šifrēti, izmantojot ieejas frāzi. Ievadiet ieejas frāzi, lai izmantotu un saglabātu Palmium datus savā Google kontā.</translation>
+<translation id="2945997411976714835">Instalēšanas kļūda: neizdevās palaist instalēšanas programmu.</translation>
+<translation id="7437516810909560508">Ātrāk pierakstieties vietnēs, izmantojot saglabātās paroles pārlūkam Palmium operētājsistēmā iOS.</translation>
+<translation id="2962881353230064314">Pārlūku Palmium pārvalda jūsu organizācija</translation>
+<translation id="7830813792418009722">Palmium ir atjaunināts</translation>
+<translation id="7549285077705808153">Ja kādā vietnē tiek mēģināts nozagt jūsu paroli vai ja jūs lejupielādējat kaitīgu failu, Palmium var arī nosūtīt attiecīgos URL, tostarp lapas satura fragmentus, uz funkciju Droša pārlūkošana.</translation>
+<translation id="2336245069466860431">Lai tiktu lietoti jūsu vecāka izvēlētie iestatījumi un jūs tiešsaistē saņemtu labāku aizsardzību, pierakstieties pārlūkā Palmium</translation>
+<translation id="2550546239153425738">Tiek aizsargāta Palmium atmiņa no citām lietojumprogrammām jūsu datorā.</translation>
+<translation id="3003694935412297923">Visi uzdevumi</translation>
+<translation id="5375047435208650017">{count,plural, =1{Pārlūkā Palmium ir jāverificē jūsu identitāte, lai noteiktus datus varētu saglabāt jūsu Google kontā un izmantot visās jūsu ierīcēs. Ja izrakstīsieties tūlīt, šie dati (1 vienums) tiks dzēsti.}zero{Pārlūkā Palmium ir jāverificē jūsu identitāte, lai noteiktus datus varētu saglabāt jūsu Google kontā un izmantot visās jūsu ierīcēs. Ja izrakstīsieties tūlīt, šie dati ({count} vienumu) tiks dzēsti.}one{Pārlūkā Palmium ir jāverificē jūsu identitāte, lai noteiktus datus varētu saglabāt jūsu Google kontā un izmantot visās jūsu ierīcēs. Ja izrakstīsieties tūlīt, šie dati ({count} vienums) tiks dzēsti.}other{Pārlūkā Palmium ir jāverificē jūsu identitāte, lai noteiktus datus varētu saglabāt jūsu Google kontā un izmantot visās jūsu ierīcēs. Ja izrakstīsieties tūlīt, šie dati ({count} vienumi) tiks dzēsti.}}</translation>
+<translation id="4430432349883894505">Atveriet vietrādi <ph name="URL" /> jaunā cilnē pārlūkā Palmium.</translation>
+<translation id="4296053400819857447">Lai piekļūtu paplašinājumiem un citiem datiem visās savās ierīcēs, pierakstieties pārlūkā Palmium.</translation>
+<translation id="9069070985465476856">Notiek pievienošana pārlūkam Palmium...</translation>
+<translation id="3038232873781883849">Gaida, lai instalētu...</translation>
+<translation id="3045032126857188731">Tulkojuma valoda: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Aizvērt atsauksmju dialoglodziņu</translation>
+<translation id="3762769592007797070">Jau ir pierakstījies lietotājs <ph name="EXISTING_USER" />. Lai atdalītu pārlūkošanu, pierakstieties pārlūkā Palmium savā profilā, izmantojot e-pasta adresi <ph name="USER_EMAIL_ADDRESS" />. Varēsiet arī piekļūt lasīšanas sarakstam un citiem datiem no <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Citi Palmium profili</translation>
+<translation id="1242480846405860334">Paplašinājumi ir papildinājumi, kas ļauj pielāgot pārlūku Palmium. Paplašinājumi palīdz jums pielāgot pārlūku Palmium, sākot no darba organizēšanas līdz ikdienas uzdevumu vienkāršošanai.</translation>
+<translation id="7242944517223596276">Palīdzēt uzlabot Palmium, nosūtot Google serveriem avāriju pārskatus un <ph name="UMA_LINK" /></translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Vismaz viens Palmium paplašinājums piekļuva 1 USB ierīcei}=1{Vismaz viens Palmium paplašinājums piekļūst 1 USB ierīcei}zero{Vismaz viens Palmium paplašinājums piekļūst # USB ierīcēm}one{Vismaz viens Palmium paplašinājums piekļūst # USB ierīcei}other{Vismaz viens Palmium paplašinājums piekļūst # USB ierīcēm}}</translation>
+<translation id="5339430930115142959">Lai iegūtu lasīšanas sarakstu un citus datus no ierīces <ph name="DEVICE" />, pierakstieties pārlūkā Palmium.</translation>
+<translation id="6889775533171696129">Palmium vēsture</translation>
+<translation id="5187795071973219862">Instalēšanas programmai neizdevās atarhivēt arhīvu. Lejupielādējiet Palmium vēlreiz.</translation>
+<translation id="310459126943037700">Neizdevās pabeigt uzdevumus.</translation>
+<translation id="7399470163687276553">Nevainojami sinhronizējiet savas paroles, grāmatzīmes un vēsturi visās ierīcēs. Ērti piekļūstiet zināmajām un iecienītajām funkcijām, atjauninot noklusējuma pārlūku uz Palmium.</translation>
+<translation id="4952429329034228513">Pārlūkā Palmium tiek izmantots jūsu mikrofons.</translation>
+<translation id="3137969841538672700">Velciet, lai meklētu</translation>
+<translation id="2652050825147322636">Šī cilne izmanto papildu resursus. Lai uzlabotu veiktspēju, ļaujiet pārlūkam Palmium padarīt to neaktīvu.</translation>
+<translation id="1744320842253034005">Lai kopīgotu ekrānu, sistēmas iestatījumos atļaujiet ekrāna ierakstīšanu pārlūkā Palmium.</translation>
+<translation id="906892221427279005">Restartēt Palmium</translation>
+<translation id="3161522574479303604">Visas valodas</translation>
+<translation id="5684611147227632156">Atvērt saiti inko&amp;gnito režīma logā</translation>
+<translation id="3183555099201190073">Piekļūstiet meklēšanai no jebkuras cilnes</translation>
+<translation id="8211783566608406002">Pielāgojiet savu jauno Palmium profilu.</translation>
+<translation id="4833788557244961824">Varat turpināt tērzēšanu MI režīmā, nepārslēdzot cilnes. Lai sāktu darbu, pierakstieties pārlūkā Palmium. Jūs arī varēsiet piekļūt parolēm un citiem datiem visās savās ierīcēs.</translation>
+<translation id="9057708113965048623">Vēlāk pārlūkā Palmium var tikt vaicāts, vai vēlaties izmantot saglabāto informāciju veidlapu automātiskai aizpildei.</translation>
+<translation id="1458607819314630043">Palmium nevar nolasīt savu datu direktoriju un ierakstīt tajā:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Lai piekļūtu paplašinājumiem un citiem datiem no ierīces <ph name="DEVICE" />, pierakstieties pārlūkā Palmium.</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz atkārtoti palaidīsiet pārlūku. Izolētais logs netiks atkārtoti atvērts.}zero{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz atkārtoti palaidīsiet pārlūku. # izolētie logi netiks atkārtoti atvērti.}one{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz atkārtoti palaidīsiet pārlūku. # izolētais logs netiks atkārtoti atvērts.}other{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz atkārtoti palaidīsiet pārlūku. # izolētie logi netiks atkārtoti atvērti.}}</translation>
+<translation id="3286538390144397061">Restartēt tūlīt</translation>
+<translation id="5689560907966713625">Trūkst Google API atslēgu. Tiks atspējotas dažas Palmium funkcijas.</translation>
+<translation id="8045706734604709639">Turpināt lietotņu izpildi fonā, kad Palmium ir aizvērts</translation>
+<translation id="5708482748810004241">Pārlūkā Palmium tiks parādīts brīdinājums pirms jebkuras vietnes ielādes, izmantojot nedrošu savienojumu.</translation>
+<translation id="3352986031709923790">meklēšanas apgabala augšējais labais stūris: <ph name="RIGHT" />% pa labi, <ph name="TOP" />% augšdaļā</translation>
+<translation id="8371249343834135171">Palmium dati jūsu kontā</translation>
+<translation id="4683147183249363260">Izmantojiet savas paroles pārlūkā Palmium savā tālrunī</translation>
+<translation id="3387527074123400161">Chromium OS</translation>
+<translation id="4844651274121304647">Vai pāriet uz esošo Palmium profilu?</translation>
+<translation id="3412460710772753638">Tā tiks atjaunināta Paroļu pārvaldniekā šajā ierīcē</translation>
+<translation id="1333095197731121321">Lai piekļūtu grāmatzīmēm un citiem datiem no ierīces <ph name="DEVICE" />, pierakstieties pārlūkā Palmium.</translation>
+<translation id="3438772217992559640">Meklēt šajā cilnē, izmantojot attēlu meklēšanas funkciju</translation>
+<translation id="2918910015954873935">Izmantojiet funkciju “Droša pārlūkošana ar papildu aizsardzību” pārlūkā Palmium savā tālrunī</translation>
+<translation id="1022416759872968143">Notiek Palmium pielāgošana…</translation>
+<translation id="6122835720162939453">Veicot šo darbību, no šīs ierīces tiks dzēsts(-i) <ph name="ITEMS_COUNT" /> vienums(-i). Lai vēlāk izgūtu datus, pierakstieties pārlūkā Palmium kā <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699">Lai pārslēgtos starp Palmium profiliem, izmantojiet īsinājumtaustiņu <ph name="SHORTCUT" />.</translation>
+<translation id="2189224521941278934">Aizveriet visus Palmium logus un mēģiniet vēlreiz.</translation>
+<translation id="6366485004461902914">Lai kopīgotu logu, sistēmas iestatījumos atļaujiet ekrāna ierakstīšanu pārlūkā Palmium.</translation>
+<translation id="8677051342198911413">Jau ir pierakstījies lietotājs <ph name="EXISTING_USER" />.  Lai atdalītu pārlūkošanu, pierakstieties pārlūkā Palmium savā profilā, izmantojot e-pasta adresi <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">Kvadrātkods pārlūka Palmium lejupielādei mobilajās ierīcēs</translation>
+<translation id="1475955140266922866">Lai kopīgotu ekrānu, sistēmas iestatījumos atļaujiet ekrāna ierakstīšanu pārlūkā Palmium.</translation>
+<translation id="3597003331831379823">Neizdevās izpildīt iestatīšanu ar augstām privilēģijām. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Pierakstīšanās pārlūkā Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Abonements.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz restartēsiet pārlūku.}=1{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz restartēsiet pārlūku. Jūsu inkognito režīma logs netiks atkārtoti atvērts.}zero{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz restartēsiet pārlūku. # jūsu inkognito režīma logi netiks atkārtoti atvērti.}one{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz restartēsiet pārlūku. # jūsu inkognito režīma logs netiks atkārtoti atvērts.}other{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz restartēsiet pārlūku. # jūsu inkognito režīma logi netiks atkārtoti atvērti.}}</translation>
+<translation id="3667616615096815454">Nevar instalēt. Lietojumprogramma serverim nav zināma.</translation>
+<translation id="2592631185022220603">Izmantot jūsu <ph name="BEGIN_LINK" />ieejas frāzi<ph name="END_LINK" /> visu Palmium datu šifrēšanai jūsu Google kontā. Maksājumu veidi un adreses no pakalpojuma Google Pay netiks šifrētas. Pārlūkā Palmium saglabātā pārlūkošanas vēsture netiks sinhronizēta.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Lai lietotu šo atjauninājumu, administrators lūdz restartēt pārlūku Palmium.}=1{Lai lietotu šo atjauninājumu, administrators lūdz restartēt pārlūku Palmium. Jūsu inkognito režīma logs netiks atkārtoti atvērts.}zero{Lai lietotu šo atjauninājumu, administrators lūdz restartēt pārlūku Palmium. # jūsu inkognito režīma logi netiks atkārtoti atvērti.}one{Lai lietotu šo atjauninājumu, administrators lūdz restartēt pārlūku Palmium. # jūsu inkognito režīma logs netiks atkārtoti atvērts.}other{Lai lietotu šo atjauninājumu, administrators lūdz restartēt pārlūku Palmium. # jūsu inkognito režīma logi netiks atkārtoti atvērti.}}</translation>
+<translation id="9105329835194926078">Atvērt saiti jaunā Palmium &amp;cilnē</translation>
+<translation id="1069386781518580628">Saistiet pārlūku Palmium un citus Google pakalpojumus personalizēšanai un citiem mērķiem</translation>
+<translation id="3729187154190517324">Padziļiniet meklēšanu, izmantojot pogu “Pievienot cilni un citu kontekstu”, lai pievienotu vairākas cilnes, failus un rīkus.</translation>
+<translation id="3751920144677881410">Izmantojot rīkjoslā pieejamo pogu “Meklēšanas sānu panelis”, varat atkārtoti atvērt meklēšanas sānu paneli, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="7325647638910334224">Pārvaldīt Palmium profilus</translation>
+<translation id="7070318679549502902">Uzziniet, kāpēc Palmium bloķē noteiktas lejupielādes</translation>
+<translation id="4243883931158755970">Tiek izmantota ierīces krātuve. Palmium noņem neizmantotos MI modeļus pēc 45 dienām vai tad, ja krātuvē ir maz vietas.</translation>
+<translation id="6183691849931238734">Ja kaut kas būs jāpārskata, saņemsiet Palmium paziņojumu</translation>
+<translation id="1007177658746978651">Pārlūkā Palmium tiek iepriekš ielādētas lapas, ko jūs, iespējams, apmeklēsiet. Tādējādi var tās ielādēt ātrāk tad, kad tās tiešām apmeklējat.</translation>
+<translation id="3810973564298564668">Pārvaldīt</translation>
+<translation id="3350959600560316525">Lai izmantotu savas saglabātās paroles, izmantojiet saiti kvadrātkodā, lejupielādējiet pārlūku Palmium operētājsistēmai iOS un pierakstieties savā Google kontā.</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> — Palmium</translation>
+<translation id="6256574627302468924">Lai piekļūtu grāmatzīmēm un citiem datiem visās savās ierīcēs, pierakstieties pārlūkā Palmium.</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Lai lietotu šo atjauninājumu, administrators lūdz atkārtoti palaist pārlūku Palmium. Izolētais logs netiks atkārtoti atvērts.}zero{Lai lietotu šo atjauninājumu, administrators lūdz atkārtoti palaist pārlūku Palmium. # izolētie logi netiks atkārtoti atvērti.}one{Lai lietotu šo atjauninājumu, administrators lūdz atkārtoti palaist pārlūku Palmium. # izolētais logs netiks atkārtoti atvērts.}other{Lai lietotu šo atjauninājumu, administrators lūdz atkārtoti palaist pārlūku Palmium. # izolētie logi netiks atkārtoti atvērti.}}</translation>
+<translation id="3885770153807205175">Valodas atlasītājs</translation>
+<translation id="5438641917123119957">Pielāgojiet un kontrolējiet pārlūkprogrammu Palmium. Ir nepieciešama jūsu uzmanība. Noklikšķiniet, lai skatītu plašāku informāciju.</translation>
+<translation id="3892148308691398805">Kopēt tekstu</translation>
+<translation id="7597124231375932832">Šis paplašinājums pārkāpj Chrome interneta veikala politiku, un, iespējams, tas nav drošs. Noņemiet to no pārlūka Palmium, lai tas jūsu apmeklētajās vietnēs vairs nevarētu skatīt un mainīt jūsu datus, tostarp jūsu personas informāciju.</translation>
+<translation id="3909954316701345612">Jauna ikona, tā pati saīsne: noklikšķiniet, lai uzdotu jautājumus pārlūkošanas laikā, izmantojot meklēšanas paneli.</translation>
+<translation id="3941890832296813527">Instalēšanas kļūda: instalēšanas programmas faila nosaukums nav derīgs vai netiek atbalstīts.</translation>
+<translation id="6934998570581940167">Palmium mēģina nokopēt paroles. Lai to atļautu, ierakstiet savu Windows paroli.</translation>
+<translation id="6841685446500667235">Lai iegūtu saglabāto informāciju un citus datus visās savās ierīcēs, pierakstieties pārlūkā Palmium.</translation>
+<translation id="4756732825496694392">Šis pārvaldītais pārlūks var izmantot Gemini, ko darbam iestatīja <ph name="DOMAIN" />. Tas var atrast informāciju un sniegt atbildes, kuru pamatā ir organizācijas faili un pakalpojumi. Lai pārslēgtos, ir atkārtoti jāpalaiž pārlūks Palmium.</translation>
+<translation id="395904275706073188">Aizsargātas lapas nevar lasīt. Izmēģiniet citu lapu.</translation>
+<translation id="50522737614405408">Uzziniet, kā Palmium rūpējas par jūsu drošību</translation>
+<translation id="3967822245660637423">Lejupielāde pabeigta</translation>
+<translation id="4041943699064589987">Kad rakstāt adreses joslā vai meklēšanas lodziņā, pārlūks Palmium nosūta rakstīto tekstu jūsu organizācijas meklēšanas, MI un starpnieku rīkiem, lai iegūtu ieteikumus.</translation>
+<translation id="3975724895399328945">Par Google Chrome for Testing</translation>
+<translation id="399788104667917863">Piespraust rīkjoslai</translation>
+<translation id="4016217212818346953">Gādājiet par drošību, izmantojot paroļu pārvaldnieku</translation>
+<translation id="4022972681110646219">Tulkot ekrāna tekstu</translation>
+<translation id="4023601594785368013">Oriģinālvaloda: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Atveriet saites pārlūkā Palmium no jebkuras lietotnes. Turklāt pārlūks tiks piesprausts uzdevumjoslā, lai nodrošinātu ērtāku piekļuvi.</translation>
+<translation id="2199137660439493979">Palīdziet uzlabot pārlūku Palmium, ziņojot par <ph name="BEGIN_LINK" />pašreizējiem iestatījumiem<ph name="END_LINK" />.</translation>
+<translation id="4055805654398742145">P&amp;aroļu pārvaldnieks</translation>
+<translation id="4062925381179797083">Rīkjoslā pieejamajai pogai “Meklēšanas panelis” ir jauna ikona. Noklikšķiniet uz tās, lai uzdotu jautājumus pārlūkošanas laikā, izmantojot meklēšanas paneli.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Jūsu organizācija automātiski aizver pārlūku Palmium, ja tas nav izmantots vienu minūti. Pārlūkošanas dati tiek izdzēsti. Tie var ietvert vēsturi, automātiskās aizpildes datus un lejupielādes.}zero{Jūsu organizācija automātiski aizver pārlūku Palmium, ja tas nav izmantots # minūtes. Pārlūkošanas dati tiek izdzēsti. Tie var ietvert vēsturi, automātiskās aizpildes datus un lejupielādes.}one{Jūsu organizācija automātiski aizver pārlūku Palmium, ja tas nav izmantots # minūti. Pārlūkošanas dati tiek izdzēsti. Tie var ietvert vēsturi, automātiskās aizpildes datus un lejupielādes.}other{Jūsu organizācija automātiski aizver pārlūku Palmium, ja tas nav izmantots # minūtes. Pārlūkošanas dati tiek izdzēsti. Tie var ietvert vēsturi, automātiskās aizpildes datus un lejupielādes.}}</translation>
+<translation id="2641961338888505895">Palmium inkognito režīms</translation>
+<translation id="8716902718265206914">Pāriet uz lapu “Par Palmium”</translation>
+<translation id="3554572761023068435">Pielāgojiet pārlūku Palmium, lai piešķirtu tam jaunu izskatu.</translation>
+<translation id="6941190101307085482">P&amp;ielāgot pārlūku Palmium</translation>
+<translation id="4148957013307229264">Notiek instalēšana...</translation>
+<translation id="217893966900810684">Atjauniniet Palmium, lai gādātu par savu drošību</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> — pierakstīšanās tīklā — Palmium</translation>
+<translation id="2582270770185719026">Jau ir pierakstījies lietotājs <ph name="EXISTING_USER" />. Lai atdalītu pārlūkošanu, pierakstieties pārlūkā Palmium savā profilā, izmantojot e-pasta adresi <ph name="USER_EMAIL_ADDRESS" />. Varēsiet arī piekļūt lasīšanas sarakstam un citiem datiem visās savās ierīcēs.</translation>
+<translation id="3059853877264695647">Atklājiet lieliskas lietotnes, spēles, paplašinājumus un motīvus, ko varat izmantot pārlūkā Palmium.</translation>
+<translation id="8686751416993226147">Lai piekļūtu šim paplašinājumam un citiem datiem visos savos datoros, pierakstieties pārlūkā Palmium.</translation>
+<translation id="3665214559474788589">Lai tiktu lietoti jūsu vecāka izvēlētie iestatījumi un jūs tiešsaistē saņemtu labāku aizsardzību, pārslēdzieties uz Palmium profilu, kurā jau pierakstījāties ar kontu <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="4222932583846282852">Notiek atcelšana...</translation>
+<translation id="4224210481850767180">Instalēšana ir atcelta.</translation>
+<translation id="227632721731765680">Tiek rādīts brīdinājums par bīstamām vietnēm (pat ja Google par tām iepriekš nezināja), analizējot vairāk datu no vietnēm, nekā analizē standarta aizsardzība. Varat izlaist Palmium brīdinājumus.</translation>
+<translation id="3586460993310254111">Izrakstīties no pārlūka Palmium</translation>
+<translation id="7774309839910581890">Saņemt palīdzību par Palmium</translation>
+<translation id="4275788652681621337">Aizvērt sānu paneli</translation>
+<translation id="4281844954008187215">Google pakalpojumu noteikumi</translation>
+<translation id="4943279465965632256">Instalācija neizdevās nenoteiktas kļūdas dēļ. Ja Palmium šobrīd darbojas, aizveriet to un mēģiniet vēlreiz.</translation>
+<translation id="8931885680059909919">Paroļu eksportēšana no pārlūka Palmium</translation>
+<translation id="4304713468139749426">Paroļu pārvaldnieks</translation>
+<translation id="4334241893986177674">Meklēt šajā ekrānuzņēmumā</translation>
+<translation id="2051286056370035389">Palaist pārlūku Palmium, kad tiek palaista operētājsistēma Windows</translation>
+<translation id="4400772909124543403">Neviens atjauninājums nav pieejams.</translation>
+<translation id="4091009494289408250">Vai tik un tā aizvērt pārlūku Palmium?</translation>
+<translation id="4413205837991854510">Vienmēr rādīt funkcijas Attēlu meklēšana saīsni</translation>
+<translation id="5300829196783627106">Ļaut pārlūkam Palmium darboties fonā</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium iesaka to noņemt. <ph name="BEGIN_LINK" />Uzziniet vairāk par atbalstītajiem paplašinājumiem<ph name="END_LINK" />.}zero{Palmium iesaka tos noņemt. <ph name="BEGIN_LINK" />Uzziniet vairāk par atbalstītajiem paplašinājumiem<ph name="END_LINK" />.}one{Palmium iesaka tos noņemt. <ph name="BEGIN_LINK" />Uzziniet vairāk par atbalstītajiem paplašinājumiem<ph name="END_LINK" />.}other{Palmium iesaka tos noņemt. <ph name="BEGIN_LINK" />Uzziniet vairāk par atbalstītajiem paplašinājumiem<ph name="END_LINK" />.}}</translation>
+<translation id="1730089639661549106">Pielāgot un kontrolēt Palmium</translation>
+<translation id="4427306783828095590">Uzlabotā aizsardzība labāk bloķē pikšķerēšanas mēģinājumus un ļaunprātīgu programmatūru</translation>
+<translation id="4434353761996769206">Instalēšanas kļūda: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679">Pārlūku Palmium pārvalda organizācija “<ph name="MANAGER" />”</translation>
+<translation id="6032272551790004249">Pievienot Palmium profilu</translation>
+<translation id="4447409407328223819">Par Chrome for Testing</translation>
+<translation id="7874088410016171551">Lai izmantotu un saglabātu Palmium datus savā Google kontā, ievadiet ieejas frāzi.</translation>
+<translation id="4493028449971051158">Palaišanas kļūda: lūdzu, palaidiet instalēšanas programmu kā administrators.</translation>
+<translation id="4501471624619070934">Instalēšana neizdevās, jo šajā valstī piekļuve ir ierobežota.</translation>
+<translation id="731053094999079895">Nav norādīta konfidencialitātes prakse šim paplašinājumam, piemēram, kā tas vāc un izmanto datus. Palmium iesaka to noņemt.</translation>
+<translation id="8482300576768671898">Laipni lūdzam pārlūkā Palmium (tika atvērts jauns pārlūka logs)!</translation>
+<translation id="657143840785194846">Pārlūkam Palmium ir nepieciešama atļauja jūsu apkārtnes kartēšanai un roku kustību izsekošanai</translation>
+<translation id="7180717229705289927">Ar kontu <ph name="USER_EMAIL_ADDRESS" /> jau esat pierakstījies citā Palmium profilā</translation>
+<translation id="3376043311072692508">Pārlūkā Palmium tiek iepriekš ielādētas lapas, tādējādi paātrinot pārlūkošanu un meklēšanu. Varat <ph name="BEGIN_LINK" />uzzināt vairāk par lapu iepriekšēju ielādi<ph name="END_LINK" />.</translation>
+<translation id="4549180975214802957">Uzlabojiet tiešsaistes drošību visiem lietotājiem, ziņojot par vietni, kas, jūsuprāt, ir kaitīga.</translation>
+<translation id="4685167152901227508">Pārlūkā Palmium šī lejupielāde tika bloķēta, jo jūs izslēdzāt drošu pārlūkošanu un failu nevar verificēt.</translation>
+<translation id="837046808146321306">Izmēģiniet Google Lens pārlūkā Palmium savā tālrunī</translation>
+<translation id="4594305310729380060">Tā tiks saglabāta Paroļu pārvaldniekā šajā ierīcē</translation>
+<translation id="8531609781506152707">Palmium lietotnes</translation>
+<translation id="4598116752460667024">Sarakstā meklējiet jebkuru procesu.</translation>
+<translation id="4602691126289526388">Ērti uzdodiet jautājumus pārlūkošanas laikā, izmantojot meklēšanu.</translation>
+<translation id="8883519958864278220">Atjaunināšana ir gandrīz pabeigta. Lai pabeigtu atjaunināšanu, atkārtoti palaidiet pārlūku Palmium.</translation>
+<translation id="2652654057922545981">Paātrina vietņu darbību, izmantojot Palmium programmu V8, taču nedaudz samazina Palmium izturību pret uzbrukumiem.</translation>
+<translation id="5071634228547930914">Atvērt meklēšanu pārlūkā Palmium</translation>
+<translation id="3156921360899701787">Kopīgojiet ekrānuzņēmumu ar saturu ārpus pārlūka Palmium, piemēram, ar citām lietotnēm vai failiem.</translation>
+<translation id="7265189865720829226">Palmium profils</translation>
+<translation id="1506934227031967323">Brīdinājums! Palmium nevar novērst to, ka paplašinājumi ieraksta jūsu pārlūkošanas vēsturi. Lai atspējotu šo paplašinājumu inkognito režīmā, noņemiet šīs opcijas atlasi.</translation>
+<translation id="5339020387324163558">Ja kopīgojat arī Palmium lietojuma pārskatus, šajos pārskatos tiek iekļauti jūsu apmeklētie vietrāži URL.</translation>
+<translation id="4673710618874938871">Veikta pierakstīšanās kā lietotājam <ph name="USER_NAME" />, un jums ir abonements. Atvērt konta izvēlni</translation>
+<translation id="7086592261613625686">Šķiet, ka profils tiek izmantots citā Palmium procesā (<ph name="PROCESS_ID" />) citā datorā (<ph name="HOST_NAME" />). Lai profils netiktu bojāts, pārlūkā Palmium tas ir bloķēts. Ja esat pārliecināts, ka šis profils netiek izmantots citos procesos, varat to atbloķēt un restartēt pārlūku Palmium.</translation>
+<translation id="4680828127924988555">Atcelt instalēšanu</translation>
+<translation id="4897771579543566410">Noteikti jūsu Palmium dati vēl nav saglabāti jūsu Google kontā. Pirms izrakstāties, uzgaidiet dažas minūtes. Ja izrakstīsieties tūlīt, šie dati tiks dzēsti.</translation>
+<translation id="6248586637307962933">Kamēr esat pierakstījies, pārlūkā Palmium varat izmantot savas paroles un citu saturu no Google konta. <ph name="SHORTCUT" /> var mainīt jūsu Google pakalpojumu iestatījumus.</translation>
+<translation id="4997289944109770229">Kāds iepriekš pierakstījās pārlūkā Palmium šajā datorā, izmantojot e-pasta adresi <ph name="ACCOUNT_EMAIL_LAST" />. Lūdzu, izveidojiet jaunu Palmium lietotāju, lai nošķirtu savu informāciju.</translation>
+<translation id="4724676981607797757">Instalēšana neizdevās, jo radās neatbalstīta protokola kļūda.</translation>
+<translation id="8938444507138936949">Vai tik un tā aizvērt pārlūku Palmium?</translation>
+<translation id="1895086907945363627">Tikko tika piemērots īpašs Palmium drošības atjauninājums. Restartējiet tūlīt, un mēs atjaunosim jūsu cilnes.</translation>
+<translation id="5053385582857922150">Pēdējā laikā šī vietne nav apmeklēta. Pārlūkā Palmium tika noņemtas šādas atļaujas: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> un vēl <ph name="COUNT" />.</translation>
+<translation id="5757212851943526685">Plašāka piekļuve jūsu pārlūkā Palmium saglabātajai informācijai</translation>
+<translation id="4328015424016809483">Ja pakalpojums Gemini pārlūkā Palmium ir atvērts, jaunu ciļņu izveidošanas laikā sānu panelis paliek atvērts.</translation>
+<translation id="479167709087336770">Šeit tiek izmantota tāds pats pareizrakstības pārbaudītājs, kāds tiek izmantots Google meklēšanā. Pārlūkprogrammā ievadītais teksts tiek nosūtīts Google serveriem. Jebkurā brīdī varat mainīt šo darbību iestatījumos.</translation>
+<translation id="8298245384002091028">Izmantot Palmium, nepierakstoties kontā</translation>
+<translation id="8988254613395963981">Ienākošo savienojumu kārtula pārlūkam Palmium, lai atļautu mDNS datplūsmu.</translation>
+<translation id="8437485778839007030">Atkārtoti palaist, lai atjauninātu &amp;Palmium</translation>
+<translation id="4918086044614829423">Pieņemt</translation>
+<translation id="4918844574251943176">Attēls ir nokopēts</translation>
+<translation id="5833662412264369132">Lai piekļūtu lasīšanas sarakstam un citiem datiem visās savās ierīcēs, pierakstieties pārlūkā Palmium.</translation>
+<translation id="710124261407378233">Palmium darbojas fona režīmā.</translation>
+<translation id="6934567985562009988">Noklikšķiniet, lai aizvērtu Palmium pierakstīšanās dialoglodziņu</translation>
+<translation id="4722808109278964469">Izmantojot Palmium profilus, varat nodalīt visu savu Palmium saturu. Izveidojiet profilus draugiem un ģimenes locekļiem vai nodaliet darba un izklaides saturu.</translation>
+<translation id="786305628139259996">Jūsu konts pārlūkā Palmium</translation>
+<translation id="5088350632679445418">Sākt jaunu pavedienu, izmantojot pakalpojumu Meklēšana</translation>
+<translation id="3969441003959538528">Pārlūkam Palmium ir nepieciešama atļauja izsekot jūsu roku kustības.</translation>
+<translation id="3875192529481659055">Pēdējā laikā šī vietne nav apmeklēta. Pārlūkā Palmium tika noņemtas šādas atļaujas: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Pierakstīšanās pārlūkprogrammā Palmium</translation>
+<translation id="5174969993834422967">Parasti jūs bloķējat paziņojumus. Lai ļautu šai vietnei sūtīt jums paziņojumus, noklikšķiniet uz paziņojumu ikonas atrašanās vietas joslas labajā stūrī.</translation>
+<translation id="5174983315706567306">Diskā nepietiek brīvas vietas.</translation>
+<translation id="5184662919967270437">Notiek ierīces atjaunināšana</translation>
+<translation id="757144376348739809">Palmium kontam nepieciešama atkārtota autentifikācija</translation>
+<translation id="5281702434122122863">Izrakstīšanās no Palmium</translation>
+<translation id="5234764350956374838">Nerādīt</translation>
+<translation id="5248765037108226189">Varat atkārtoti atvērt meklēšanu pārlūkā Chrome, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="6587936506145169787">Atvērt saiti inko&amp;gnito režīma logā</translation>
+<translation id="5251599664870628153">Rīkjoslā pieejamajai pogai “Meklēšanas sānu panelis” ir jauna ikona. Noklikšķiniet uz tās, lai uzdotu jautājumus pārlūkošanas laikā, izmantojot meklēšanas sānu paneli.</translation>
+<translation id="5254294706894496832">Varat piespraust meklēšanas paneli, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="8697852987467208136">Lai ieviestu veiktās izmaiņas, atkārtoti palaidiet pārlūku Palmium.</translation>
+<translation id="5543923311628719254">Iegūt lietotni Palmium</translation>
+<translation id="2435044898079596687">Ja veicat pārlūkošanu inkognito režīmā, pārlūkā Palmium tiks parādīts brīdinājums pirms vietnes ielādes, izmantojot nedrošu savienojumu.</translation>
+<translation id="5151684973545053425">Meklēšana pārlūkā Palmium</translation>
+<translation id="6339850892211393282">Palmium atjauninātājs: iekšējais pakalpojums</translation>
+<translation id="174692767520998286">Izmantojiet tās kopā ar citām Gemini funkcijām pārlūkā Palmium.</translation>
+<translation id="5346389065299425353">Padziļiniet meklēšanu, pievienojot vairākas cilnes, failus un rīkus.</translation>
+<translation id="7550917462094337362">Pārlūkā Palmium tika atrasti daži drošības ieteikumi par jūsu atsauksmi</translation>
+<translation id="9212387038391158351">Citi Palmium profili</translation>
+<translation id="5368118228313795342">Papildu kods: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Lai izmantotu personalizēšanu, iekļaujiet pārlūku Palmium iestatījumā “Darbības tīmeklī un lietotnēs”</translation>
+<translation id="6869286830892088401">Atvērt meklēšanu pārlūkā Palmium</translation>
+<translation id="7450109793569277856">Uzzināt, kāpēc pārlūkā Palmium daži faili tiek bloķēti</translation>
+<translation id="4957507339522639359">Notiek Palmium atjaunināšana (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835">Jau ir pierakstījies lietotājs <ph name="EXISTING_USER" />. Lai atdalītu pārlūkošanu, pierakstieties pārlūkā Palmium savā profilā, izmantojot e-pasta adresi <ph name="USER_EMAIL_ADDRESS" />. Varēsiet arī piekļūt paplašinājumiem un citiem datiem visās savās ierīcēs.</translation>
+<translation id="473075723386853953">Atļaut pierakstīties pārlūkā Palmium</translation>
+<translation id="1860940193181666878">Noņemt no pārlūka Palmium</translation>
+<translation id="997828403528461908">Samazina veiktspēju, taču uzlabo Palmium izturību pret uzbrukumiem.</translation>
+<translation id="3935983898452616050">Iestatīt Palmium kā noklusējuma pārlūku</translation>
+<translation id="7677409128428576240">Rādīt Palmium meklēšanu Windows uzdevumu joslā un ieslēgt īsinājumtaustiņus.</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> — Palmium beta versija</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium iesaka pārtraukt tās cilnes darbību, kas palēnina pārlūka darbību}zero{Palmium iesaka pārtraukt to ciļņu darbību, kas palēnina pārlūka darbību}one{Palmium iesaka pārtraukt to ciļņu darbību, kas palēnina pārlūka darbību}other{Palmium iesaka pārtraukt to ciļņu darbību, kas palēnina pārlūka darbību}}</translation>
+<translation id="705624258461821366">Iespējams, pārlūks Palmium nedarbosies pareizi, jo tas vairs netiek atbalstīts šajā Linux izdevumā.</translation>
+<translation id="7399509196779622548">Pārlūkā Palmium šī lejupielāde tika bloķēta, jo šis fails var kaitēt jūsu personīgajiem un sociālo tīklu kontiem</translation>
+<translation id="2362159680446094728">Palmium mēģina rediģēt paroles. Lai to atļautu, ierakstiet savu Windows paroli.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Pārtraukt cilnes kopīgošanu ar pakalpojumu Meklēšana}zero{Pārtraukt # ciļņu kopīgošanu ar pakalpojumu Meklēšana}one{Pārtraukt # cilnes kopīgošanu ar pakalpojumu Meklēšana}other{Pārtraukt # ciļņu kopīgošanu ar pakalpojumu Meklēšana}}</translation>
+<translation id="5524890928877629608">meklēšanas apgabala augšējais kreisais stūris: <ph name="LEFT" />% pa kreisi, <ph name="TOP" />% augšdaļā</translation>
+<translation id="5933740370146969032">Atvērt PDF failus pārlūkā Palmium</translation>
+<translation id="5557035028197464376">Meklēšana ir piesprausta rīkjoslai pārlūkā Chrome.</translation>
+<translation id="1045848378452297948">Drošības apsvērumu dēļ pārlūkā Palmium tiek izslēgta JavaScript optimizācija, kad pirmoreiz apmeklējat kādu vietni.
+
+Ja šī lapa nedarbojas, kā paredzēts, mēģiniet atļaut optimizāciju.</translation>
+<translation id="1252311418781409204">Rādīt pakalpojumu Gemini pārlūkā Palmium Mac izvēļņu joslā un ieslēgt īsinājumtaustiņu</translation>
+<translation id="2168480286083009370">Jau ir pierakstījies lietotājs <ph name="EXISTING_USER" />. Lai atdalītu pārlūkošanu, pierakstieties pārlūkā Palmium savā profilā, izmantojot e-pasta adresi <ph name="USER_EMAIL_ADDRESS" />. Varēsiet arī piekļūt saglabātajai informācijai un citiem datiem no <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Palaišanas kļūda: lūdzu, palaidiet instalēšanas programmu kā parasts lietotājs, nevis kā administrators.</translation>
+<translation id="7392265148889706300">Izmantojiet pārlūku Palmium pēc noklusējuma un piespraudiet to</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Kopīgot cilni ar pakalpojumu Meklēšana}zero{Kopīgot # cilnes ar pakalpojumu Meklēšana}one{Kopīgot # cilni ar pakalpojumu Meklēšana}other{Kopīgot # cilnes ar pakalpojumu Meklēšana}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Lai lietotu atjauninājumu, administrators pieprasa atkārtoti palaist pārlūku Palmium. Izolētais logs netiks atkārtoti atvērts.}zero{Lai lietotu atjauninājumu, administrators pieprasa atkārtoti palaist pārlūku Palmium. # izolētie logi netiks atkārtoti atvērti.}one{Lai lietotu atjauninājumu, administrators pieprasa atkārtoti palaist pārlūku Palmium. # izolētais logs netiks atkārtoti atvērts.}other{Lai lietotu atjauninājumu, administrators pieprasa atkārtoti palaist pārlūku Palmium. # izolētie logi netiks atkārtoti atvērti.}}</translation>
+<translation id="5596627076506792578">Citas opcijas</translation>
+<translation id="5264296171710514730">Jūs neizmantojat jaunās funkcijas un drošības labojumus. Lai atjauninātu pārlūku Palmium, izmantojiet pakotnes pārvaldības sistēmu.</translation>
+<translation id="5608863008645990586">Pārslēgties uz Gemini Enterprise, ko pārvalda <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866"><ph name="IMPORTANT_UPDATE" /> ir gatavs. Varat veikt atkārtotu palaišanu tūlīt vai iestatīt, lai pārlūks Palmium tiktu atjaunināts, kad nākamreiz ekrāns būs ieslēgts un netiks izmantots vismaz <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Ir pieejams Palmium atjauninājums}=1{Ir pieejams Palmium atjauninājums}zero{Palmium atjauninājums ir pieejams jau # dienu}one{Palmium atjauninājums ir pieejams jau # dienu}other{Palmium atjauninājums ir pieejams jau # dienas}}</translation>
+<translation id="6275953940135035004">Vienmēr notīrīt vietnes datus no ierīces, kad tiek aizvērts pārlūks Palmium</translation>
+<translation id="4306508601727269448">Lūdzu, nekavējoties restartējiet pārlūku Palmium</translation>
+<translation id="7238541526204041837">Lai saņemtu turpmākus Palmium atjauninājumus, nepieciešama operētājsistēma Windows 10 versija 1809 vai jaunāka versija. Šajā datorā tiek izmantota vecāka Windows 10 versija.</translation>
+<translation id="5669863904928111203">ChromeOS ir novecojusi.</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Rādīt Palmium šajā valodā</translation>
+<translation id="569897634095159764">Nevar izveidot savienojumu ar internetu. Starpniekserverī ir nepieciešama autentifikācija.</translation>
+<translation id="2043740853217512299">Vietnes un pārlūks Palmium var izmantot MI, kas darbojas tieši jūsu ierīcē, lai nodrošinātu tādas funkcijas kā kopsavilkumi, pareizrakstības pārbaude, subtitri un citas funkcijas. Tas atšķiras no Gemini pārlūkā Palmium. <ph name="BEGIN_LINK" />Uzziniet vairāk par ierīcē iebūvētu MI<ph name="END_LINK" />.</translation>
+<translation id="5762954990778294910">Izmantojot rīkjoslā pieejamo pogu “Meklēšanas panelis”, varat atkārtoti atvērt meklēšanas paneli, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="3856838563509735913">Pārlūkā Palmium neaktīvās cilnēs tiek atbrīvota atmiņa. Tādējādi aktīvajām cilnēm un citām lietotnēm tiek nodrošināts vairāk datora resursu un tiek uzlabots Palmium darbības ātrums. Neaktīvās cilnes atkal tiek automātiski aktivizētas, kad tās atverat. Varat <ph name="BEGIN_LINK" />uzzināt vairāk par atmiņas taupīšanas režīmu<ph name="END_LINK" />.</translation>
+<translation id="7791948104812136129">Ja aizmirsāt ieejas frāzi vai vēlaties mainīt šo iestatījumu, varat <ph name="SETTINGS_LINK" /> Palmium datus savā kontā.</translation>
+<translation id="8663488237959884890">Nevainojami sinhronizējiet savas paroles, grāmatzīmes un vēsturi visās ierīcēs, iestatot Palmium kā noklusējuma pārlūku.</translation>
+<translation id="5809516625706423866">Nevar izveidot savienojumu ar internetu. HTTP 401 — neatļauts. Lūdzu, pārbaudiet starpniekservera konfigurāciju.</translation>
+<translation id="7944597049356281904">Paātrina vietņu darbību, izmantojot Palmium programmu V8, bet nedaudz samazina Palmium izturību pret uzbrukumiem. Šis iestatījums ir izslēgts.</translation>
+<translation id="4019890053075867702">Lai izmantotu un saglabātu Palmium datus Google kontā, atjauniniet pārlūku Palmium.</translation>
+<translation id="5824893331272123205">Nevarēja ielādēt šo paneli. Mēģiniet vēlreiz.</translation>
+<translation id="5840880340010374616">Aizvērt meklēšanas paneli</translation>
+<translation id="3852711243735797625">Laipni lūdzam pārlūkā Palmium!</translation>
+<translation id="5871205389137001634">Noklikšķiniet, lai izietu no funkcijas Attēlu meklēšana</translation>
+<translation id="8643680963487546153">Pārlūkā Palmium tika konstatēts, ka tālāk norādītie vienumi satur ļaunprātīgu programmatūru:</translation>
+<translation id="7098299033940389725">Palmium regulāri pārbauda, vai pārlūkā ir atlasīti visdrošākie iestatījumi. Ja kaut kas būs jāpārskata, saņemsiet paziņojumu.</translation>
+<translation id="5895138241574237353">Restartēt</translation>
+<translation id="7691803537092338912">Gemini Enterprise pārlūkā Palmium</translation>
+<translation id="2323169954492044898">Lai nodrošinātu tādas funkcijas kā krāpniecības noteikšana, pārlūkā Palmium var tikt izmantoti MI modeļi, kas darbojas tieši jūsu ierīcē. Ja šī opcija ir izslēgta, šīs funkcijas var nedarboties. <ph name="BEGIN_LINK" />Uzziniet vairāk par ierīcē iebūvētu MI<ph name="END_LINK" />.</translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> — pierakstīšanās tīklā</translation>
+<translation id="5906655207909574370">Atjaunināšana ir gandrīz pabeigta. Restartējiet ierīci, lai pabeigtu atjaunināšanu.</translation>
+<translation id="5924017743176219022">Notiek savienojuma izveide ar internetu...</translation>
+<translation id="5941711191222866238">Minimizēt</translation>
+<translation id="7651370407280893439">Palmium personalizēšana</translation>
+<translation id="6277931832968299466">Varat jebkurā laikā pārvaldīt savu kontu pārlūkā Palmium, izmantojot šo izvēlni.</translation>
+<translation id="5960071705175224773">Jūsu iestatījumus mainīja nezināma lietotne</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Jūsu organizācija automātiski aizver pārlūku Palmium, ja tas nav izmantots vienu minūti.}zero{Jūsu organizācija automātiski aizver pārlūku Palmium, ja tas nav izmantots # minūtes.}one{Jūsu organizācija automātiski aizver pārlūku Palmium, ja tas nav izmantots # minūti.}other{Jūsu organizācija automātiski aizver pārlūku Palmium, ja tas nav izmantots # minūtes.}}</translation>
+<translation id="5990360079535151574">Izmantojot rīkjoslā pieejamo pogu “Kontekstuālie uzdevumi”, varat atkārtoti atvērt kontekstuālos uzdevumus, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="5996342273201332056">Varat piespraust meklēšanas sānu paneli, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="6009821354356307391">Uzdot papildu jautājumu</translation>
+<translation id="6040143037577758943">Aizvērt</translation>
+<translation id="4172029727358238119">Lai aizsargātu savus datus, ļaujiet pārlūkā Palmium atsaukt atļaujas vietnēm, ko pēdējā laikā neesat apmeklējis (paziņojumi netiks bloķēti)</translation>
+<translation id="4375273321505146083">&amp;Atvērt pārlūkā Palmium</translation>
+<translation id="6069027071882229820">Kopēt kā attēlu</translation>
+<translation id="8693673068248119706">Paplašinājums <ph name="EXTENSION_NAME" /> ir pievienots pārlūkam Palmium</translation>
+<translation id="6076631285161795690">Izmantojot rīkjoslā pieejamo pogu “Meklēšana pārlūkā Chrome”, varat atkārtoti atvērt meklēšanu pārlūkā Chrome, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="6090632163254655665">Atkārtoti atvērt meklēšanas sānu paneli</translation>
+<translation id="7545551634133705370">Pielāgojiet un pārvaldiet pārlūku Palmium. Ir pieejams atjauninājums.</translation>
+<translation id="1164436487951295754">Ieslēgts • Palmium nevar pārbaudīt šī paplašinājuma izcelsmi</translation>
+<translation id="3426052592268723901">Jūsu konts pārlūkā Palmium</translation>
+<translation id="6114975763361458436">Aizvērt Meklēšanu sānu panelī</translation>
+<translation id="2262449475839034873">Atļaut paplašinājumam rādīt piekļuves pieprasījumus Palmium rīkjoslā</translation>
+<translation id="4731754711455144646">Fails <ph name="FILE_NAME" /> ir bīstams, tādēļ Palmium to bloķēja.</translation>
+<translation id="4796456269204917087">Palmium drīz tiks aizvērts, un dati tiks izdzēsti</translation>
+<translation id="4360021047686515788">Šeit varat pārslēgties starp Palmium profiliem.</translation>
+<translation id="7357257660446028722">Ja atļaujat sīkfailus, pārlūks Palmium var tos izmantot iepriekšējai ielādei.</translation>
+<translation id="6165508094623778733">Uzzināt vairāk</translation>
+<translation id="4170442367982750000">Notīrīt Palmium datus savā kontā</translation>
+<translation id="599392126206868214">Šis fails var būt bīstams.<ph name="LINE_BREAK" />Palmium var pārbaudīt šo lejupielādi, ja norādīsiet paroli. Informācija par failu tiek nosūtīta funkcijai “Google droša pārlūkošana”, taču faila saturs un parole paliek jūsu ierīcē.</translation>
+<translation id="6182736845697986886">Instalēšana neizdevās, jo radās atjauninājumu servera iekšēja kļūda.</translation>
+<translation id="5426985200647333671">Ierīcē <ph name="TARGET_DEVICE_NAME" /> pierakstieties pārlūkā Palmium un pēc tam vēlreiz mēģiniet veikt sūtīšanu.</translation>
+<translation id="5021896125801501824">Meklējiet un uzdodiet jautājumus no jebkuras vietas, pat ja pārlūka Palmium logs ir minimizēts. Pārlūks Palmium var darboties fonā.</translation>
+<translation id="6210269448287455102">Atkārtoti atvērt Meklēšanu sānu panelī</translation>
+<translation id="5148842560021953932">Šim datoram jau ir jaunākā Palmium versija. Ja programmatūra nedarbojas, atinstalējiet pārlūku Palmium un mēģiniet vēlreiz.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Pārlūks Palmium tūlīt tiks restartēts}=1{Pārlūks Palmium pēc 1 sekundes tiks restartēts}zero{Pārlūks Palmium pēc # sekundēm tiks restartēts}one{Pārlūks Palmium pēc # sekundes tiks restartēts}other{Pārlūks Palmium pēc # sekundēm tiks restartēts}}</translation>
+<translation id="7128297303619644849">Pārlūks Palmium tiks atjaunināts, kad ekrāns netiks izmantots.</translation>
+<translation id="5964827785551827365">Vietrāži URL tiek pārbaudīti, salīdzinot ar nedrošo vietņu sarakstu, kas ir saglabāts pārlūkprogrammā Palmium.</translation>
+<translation id="1856068737357069473">Padarīt Palmium par noklusējuma pārlūku</translation>
+<translation id="6248988683584659830">Meklēt iestatījumus</translation>
+<translation id="3189253672808684335">Palmium automātiski lejupielādē un atjaunina šos MI modeļus.</translation>
+<translation id="6869647767229086056">Vai izrakstīties no Palmium?</translation>
+<translation id="4307506800840801355">Šīs cilnes izmanto papildu resursus. Lai uzlabotu veiktspēju, ļaujiet pārlūkam Palmium padarīt tās neaktīvas.</translation>
+<translation id="5461251569339895355">Pielāgot Palmium profilu</translation>
+<translation id="8433301445908135191">Palmium profila nosaukšana</translation>
+<translation id="2336777918528015984">Viens no paplašinājumiem pieprasa, lai jūs pierakstītos pārlūkā Palmium</translation>
+<translation id="6347784541005925125">Fails <ph name="FILE_NAME" /> var būt bīstams, tādēļ Palmium to bloķēja.</translation>
+<translation id="1104191532580568101">Chrome saitē tiek izmantota kamera.</translation>
+<translation id="3223158023596286565">Tiek veikta cita darbība pārlūkā Palmium. Lūdzu, vēlāk mēģiniet vēlreiz.</translation>
+<translation id="5255193928036766466">Iegūstiet ērtu piekļuvi zināmajām, iecienītajām un uzticamajām funkcijām, iestatot Palmium kā noklusējuma pārlūku.</translation>
+<translation id="4040111786670456030">Palmium saīsne</translation>
+<translation id="3292861845055998933">Pārlūkā Palmium šī lejupielāde tika bloķēta, jo fails parasti netiek lejupielādēts un var būt bīstams.</translation>
+<translation id="4501417169847314923">Vai tiešām vēlaties atinstalēt pārlūku Palmium?</translation>
+<translation id="6375219077595103062">Saīsnes pievienošana paroļu pārvaldniekam</translation>
+<translation id="9107266137951955898">Lai turpinātu, pierakstieties pārlūkā Palmium ar kontu <ph name="EMAIL" />. Tas nodrošinās jūsu organizācijas politiku ievērošanu.</translation>
+<translation id="2439884965056228673">Palmium logotips datora ekrānā.</translation>
+<translation id="4815198138119043408">Palmium ir tīmekļa pārlūks, kas darbina tīmekļa lapas un lietojumprogrammas zibenīgā ātrumā. Tas ir ātrs, stabils un ērti lietojams. Pārlūkojiet tīmekli vēl drošāk ar aizsardzību pret ļaunprātīgu programmatūru un pikšķerēšanu, kas iebūvēta pārlūkā Palmium.</translation>
+<translation id="8350094170552990309">Palmium darbojas ātrāk, un funkcijas, kurās tiek izmantota valoda JavaScript, darbojas paredzētajā veidā</translation>
+<translation id="6434631832954028336">Atkārtoti atvērt meklēšanas paneli</translation>
+<translation id="6436260184216827876">Funkcija Attēlu meklēšana nav pieejama. Vēlāk mēģiniet vēlreiz.</translation>
+<translation id="6436991218539695041">Jauna ikona, tā pati saīsne: noklikšķiniet, lai uzdotu jautājumus pārlūkošanas laikā, izmantojot meklēšanu pārlūkā Chrome.</translation>
+<translation id="6442900851116057561">Chromium OS restartēšana</translation>
+<translation id="999136507359686556">Pārlūkā Palmium tiek iepriekš ielādēts vēl vairāk lapu, ko jūs, iespējams, apmeklēsiet. Tādējādi var tās ielādēt ātrāk tad, kad tās tiešām apmeklējat.</translation>
+<translation id="1096906674970488582">Lejupielādējiet pārlūku Palmium savā tālrunī, lai izsekotu cenas un saņemtu brīdinājumus, kad kādā vietnē tiek konstatēts cenas samazinājums.</translation>
+<translation id="4884043838149206873">Izslēgts • Palmium nevar pārbaudīt šī paplašinājuma izcelsmi</translation>
+<translation id="5804611920841974363">Laipni lūdzam Palmium profilos!</translation>
+<translation id="8311636502080627437">Kad nākamreiz savā ierīcē (<ph name="DEVICE_TYPE" />) atvērsiet pārlūku Palmium, tiks parādīts aicinājums izmantot ciļņu grupas.</translation>
+<translation id="5283866842436025690">Noņemt kontu no pārlūka Palmium</translation>
+<translation id="6475125381371849386">Sākt jaunu pavedienu, izmantojot pakalpojumu Meklēšana</translation>
+<translation id="6685272175842769866">Tas nosaka arī to, kāda lapa tiks rādīta, kad atvērsiet pārlūku Palmium.</translation>
+<translation id="6738012355078948648">Atinstalēt Palmium</translation>
+<translation id="7046644336157404926">Saīsnes tiek atvērtas pārlūkā Palmium</translation>
+<translation id="6534946732446042463">Varat atkārtoti atvērt meklēšanas sānu paneli, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="2342325774552117926">Jūsu organizācija aizver pārlūku Palmium, ja tas <ph name="TIMEOUT_DURATION" /> netiek izmantots. Pārlūkošanas dati tika izdzēsti. Tie var ietvert vēsturi, automātiskās aizpildes datus un lejupielādes.</translation>
+<translation id="6556755379298048869">Veiciet meklēšanu, izmantojot īsinājumtaustiņu.</translation>
+<translation id="4246132858597079796">Uzziniet vairāk par to, <ph name="BEGIN_LINK" />kā pārlūkā Palmium tiek saglabāta jūsu datu konfidencialitāte<ph name="END_LINK" />.</translation>
+<translation id="4395261842556218770">Šī iestatījuma izmaiņas tiks lietotas pēc pārlūka Palmium restartēšanas.</translation>
+<translation id="3644830890733282605">Pārvaldiet savus paplašinājumus, Palmium galvenajā izvēlnē noklikšķinot uz Paplašinājumi.</translation>
+<translation id="7072553514713704499">Varat pārslēgties, lai skatītu paroles no cita Palmium profila.</translation>
+<translation id="6152883885608030170">Lai izlabotu pareizrakstības kļūdas, Palmium nosūta teksta laukos ievadīto tekstu Google serveriem.</translation>
+<translation id="2970920454314043018">Pāriet uz Palmium paziņojumu iestatījumiem</translation>
+<translation id="6600016381025017075">Meklēt informāciju par jebkuru šīs lapas satura daļu</translation>
+<translation id="2918186562541064499">Izmaiņas stāsies spēkā, kad restartēsiet Palmium.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Kopīgot cilni ar pakalpojumu Meklēšana}zero{Kopīgot # cilnes ar pakalpojumu Meklēšana}one{Kopīgot # cilni ar pakalpojumu Meklēšana}other{Kopīgot # cilnes ar pakalpojumu Meklēšana}}</translation>
+<translation id="564746517175975729">Kad nākamreiz savā ierīcē (<ph name="DEVICE_TYPE" />) atvērsiet pārlūku Palmium, tiks parādīts aicinājums iegūt Palmium labākās drošības funkcijas.</translation>
+<translation id="2136789135984234672">Tagad pārlūks Palmium tiek palaists, kad tiek palaista operētājsistēma Windows, lai jūs varētu uzreiz sākt pārlūkošanu. Šo funkciju var izslēgt iestatījumos.</translation>
+<translation id="6644846457769259194">Notiek ierīces atjaunināšana (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Pārlūkam Palmium ir nepieciešama atļauja izmantot kameru, lai varētu izveidot jūsu apkārtnes 3D karti.</translation>
+<translation id="2675031341604170225">Ja saglabāsiet grāmatzīmes arī Google kontā, varēsiet izsekot produktu cenām pārlūkā Palmium un saņemt paziņojumus par cenu kritumiem.</translation>
+<translation id="6676384891291319759">Piekļūt internetam</translation>
+<translation id="3264020891225803735">Noņemt šo lietotņu datus no Palmium</translation>
+<translation id="5461911209461389707">Pārlūkam Palmium ir nepieciešama atļauja izmantot mikrofonu šajā vietnē.</translation>
+<translation id="6712881677154121168">Lejupielādes kļūda: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Jūsu profilu nevar izmantot, jo tas ir no jaunākas Palmium versijas.
+
+Dažas funkcijas var nebūt pieejamas. Norādiet citu profila direktoriju vai izmantojiet jaunāku Palmium versiju.</translation>
+<translation id="5975433119549248358">Lai varētu izmantot personalizēšanu un citas funkcijas, iekļaujiet pārlūku Palmium iestatījumos “Darbības tīmeklī un lietotnēs” un “Saistītie Google pakalpojumi”.</translation>
+<translation id="1180857353545743870">Pārlūks Palmium jau ir instalēts visiem lietotājiem jūsu datorā.</translation>
+<translation id="6737759643107005803">Pārslēgties atpakaļ uz Gemini, ko nepārvalda <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">Pierakstieties pārlūkā Palmium, lai varētu piekļūt grāmatzīmēm un citiem datiem visās savās ierīcēs. Šī grāmatzīme tiks saglabāta jūsu Google kontā pēc pierakstīšanās.</translation>
+<translation id="674891594898436429">Nerādīt aktīvo meklēšanu šajā cilnē</translation>
+<translation id="8114651479569997652">Paātrina vietņu darbību, izmantojot Palmium programmu V8, bet nedaudz samazina Palmium izturību pret uzbrukumiem. Šis iestatījums ir ieslēgts.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Noteikti jūsu Palmium dati vēl nav saglabāti jūsu Google kontā. Pirms izrakstāties, uzgaidiet dažas minūtes. Ja izrakstīsieties tūlīt, šie dati (1 vienums) tiks dzēsti.}zero{Noteikti jūsu Palmium dati vēl nav saglabāti jūsu Google kontā. Pirms izrakstāties, uzgaidiet dažas minūtes. Ja izrakstīsieties tūlīt, šie dati ({count} vienumu) tiks dzēsti.}one{Noteikti jūsu Palmium dati vēl nav saglabāti jūsu Google kontā. Pirms izrakstāties, uzgaidiet dažas minūtes. Ja izrakstīsieties tūlīt, šie dati ({count} vienumus) tiks dzēsti.}other{Noteikti jūsu Palmium dati vēl nav saglabāti jūsu Google kontā. Pirms izrakstāties, uzgaidiet dažas minūtes. Ja izrakstīsieties tūlīt, šie dati ({count} vienumi) tiks dzēsti.}}</translation>
+<translation id="6804256634866838775">Nerādīt aktīvo meklēšanu</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Abonements.</translation>
+<translation id="6831043979455480757">Tulkot</translation>
+<translation id="684888714667046800">Nevar izveidot savienojumu ar internetu. Ja izmantojat ugunsmūri, failam <ph name="PRODUCT_EXE_NAME" /> noteikti ir jābūt iekļautam atļaušanas sarakstā.</translation>
+<translation id="3907197399650119456">Palmium — <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Nospiediet tabulēšanas taustiņu, lai turpinātu</translation>
+<translation id="6862030660799253820">Meklēt šo attēlu, izmantojot attēlu meklēšanas funkciju</translation>
+<translation id="6869568587896659271">Ērti piekļūstiet tīmekļa vietnēm zem adreses joslas.</translation>
+<translation id="1946907811751136785">Pārlūkā Palmium tika konstatēts, ka paplašinājums “<ph name="EXTENSION_NAME" />” satur ļaunprātīgu programmatūru.</translation>
+<translation id="6877155553248388166">meklēšanas apgabala apakšējais labais stūris: <ph name="RIGHT" />% pa labi, <ph name="BOTTOM" />% apakšdaļā</translation>
+<translation id="6896758677409633944">Kopēt</translation>
+<translation id="6898028264630240901">Varat piespraust kontekstuālos uzdevumus, lai pārlūkošanas laikā uzdotu jautājumus.</translation>
+<translation id="9102322220158797274">Iestatiet Palmium kā noklusējuma pārlūku un piespraudiet to uzdevumjoslai</translation>
+<translation id="5608135499596741793">&amp;Pārvaldīt Palmium profilus</translation>
+<translation id="1457881726409764318">Veicot šo darbību, tiks ieviestas tālāk norādītās izmaiņas.
+          <ph name="LINE_BREAKS" />
+            • Tiks atiestatīta jūsu sākumlapa, jaunas cilnes lapa, meklētājprogramma un piespraustās cilnes.
+            <ph name="LINE_BREAK" />
+            • Tiks atspējoti paplašinājumi.
+            <ph name="LINE_BREAK" />
+            • Tiks dzēsti sīkfaili un citi vietņu pagaidu dati.
+            <ph name="LINE_BREAK" />
+            • Tiks atiestatīti Palmium īsinājumtaustiņi.
+            <ph name="LINE_BREAKS" />
+            Grāmatzīmes, vēsture un saglabātās paroles netiks ietekmētas.</translation>
+<translation id="6399091052567910179">Ir sasniegts Palmium grāmatzīmju skaita ierobežojums (<ph name="BOOKMARK_LIMIT" />), tāpēc noteiktas jūsu grāmatzīmes vēl nav saglabātas jūsu Google kontā.
+
+Jaunas grāmatzīmes nevar saglabāt jūsu kontā, kamēr neizdzēsīsiet dažas no tām. Ja izrakstīsieties tūlīt, nesaglabātās grāmatzīmes tiks dzēstas.</translation>
+<translation id="3936186492393401632">Atvērt saiti inko&amp;gnito režīma logā</translation>
+<translation id="6965382102122355670">Labi</translation>
+<translation id="3038140799900171787">Lai savā kontā (<ph name="ACCOUNT_EMAIL" />) izmantotu un saglabātu Palmium datus, ievadiet ieejas frāzi.</translation>
+<translation id="7011190694940573312">Instalēšana neizdevās, jo šī operētājsistēmas versija netiek atbalstīta.</translation>
+<translation id="7024536598735240744">Atpakošanas kļūda: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir atkārtoti jāpalaiž, lai atjauninājums tiktu lietots. Izolētais logs netiks atkārtoti atvērts.}zero{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir atkārtoti jāpalaiž, lai atjauninājums tiktu lietots. # izolētie logi netiks atkārtoti atvērti.}one{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir atkārtoti jāpalaiž, lai atjauninājums tiktu lietots. # izolētais logs netiks atkārtoti atvērts.}other{Ja tiek izmantota papildu aizsardzība, pārlūkprogramma Palmium ir atkārtoti jāpalaiž, lai atjauninājums tiktu lietots. # izolētie logi netiks atkārtoti atvērti.}}</translation>
+<translation id="286544598618473130">Pielāgojiet pārlūku Palmium savām vajadzībām</translation>
+<translation id="7047386856539490735">Vai šie rezultāti ir noderīgi?</translation>
+<translation id="7056949952597412593">Izmantojot rīkjoslā pieejamo pogu “Meklēšana sānu panelī”, varat atkārtoti atvērt meklēšanu sānu panelī, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="2406823738168803522">Atjaunināt Palmium</translation>
+<translation id="9215841637163999238">Ja attēlam nav vērtīga apraksta, pārlūks Palmium mēģinās jums tādu nodrošināt. Lai izveidotu aprakstus, attēli tiek nosūtīti uzņēmumam Google.</translation>
+<translation id="7141270731789036260">Pielāgot versiju Chrome for Testing</translation>
+<translation id="5986153100782225340">Varat izmantot pārlūku Palmium ikreiz, kad noklikšķināt uz saitēm ziņojumos, dokumentos un citās lietotnēs.</translation>
+<translation id="7230944915342005178">Noņemt paplašinājumu <ph name="EXTENSION_NAME" /> no pārlūka Palmium</translation>
+<translation id="3495782167951821428">Jūsu organizācija dzēš Palmium datus, ja šis pārlūks <ph name="TIMEOUT_DURATION" /> netiek izmantots. Tie var ietvert vēsturi, automātiskās aizpildes datus un lejupielādes.</translation>
+<translation id="2527605795710606511">Pārlūkam Palmium ir nepieciešama atļauja izmantot kameru šajā vietnē.</translation>
+<translation id="734193633904114621">Neizdevās palaist Palmium. Mēģiniet vēlreiz.</translation>
+<translation id="6147147319904114789">Atvērtajā ekrānā varat jautāt jebko Gemini pārlūkā Palmium</translation>
+<translation id="8942857356951103327">Paturiet pārlūku Palmium dokā, lai jebkurā laikā varētu tam ātri piekļūt.</translation>
+<translation id="6605188800836262628">Izmantojiet Palmium ikreiz, kad noklikšķināt uz saitēm ziņojumos, dokumentos un citās lietotnēs</translation>
+<translation id="7216228761061470870">Kad izmantojat attēlu meklēšanu, serverim tiek nosūtīts lapas nosaukums, URL un saturs, tostarp PDF faili.</translation>
+<translation id="3417088917117379270">Uzdevumu pārvaldnieks — Palmium</translation>
+<translation id="3120814476060922521">Jau ir pierakstījies lietotājs <ph name="EXISTING_USER" />. Lai atdalītu pārlūkošanu, pierakstieties pārlūkā Palmium savā profilā, izmantojot e-pasta adresi <ph name="USER_EMAIL_ADDRESS" />. Varēsiet arī piekļūt saglabātajai informācijai un citiem datiem visās savās ierīcēs.</translation>
+<translation id="2190205855137977443">Sāciet pārlūkošanu uzreiz: tagad pārlūks Palmium var tikt palaists, kad tiek palaista operētājsistēma Windows.</translation>
+<translation id="7274695763216404502">Piesprausts! Varat atkal piekļūt funkcijai Attēlu meklēšana no rīkjoslas.</translation>
+<translation id="7288567540154601580">Cilnes un paplašinājumi</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium iesaka to noņemt.}zero{Palmium iesaka tos noņemt.}one{Palmium iesaka tos noņemt.}other{Palmium iesaka tos noņemt.}}</translation>
+<translation id="1655492945336029856">Lai kopīgotu sistēmas audio, pārejiet uz sistēmas iestatījumiem un iespējojiet iestatījumu “Tikai sistēmas audio ierakstīšana” pārlūkam Palmium. Pēc tam jums būs jārestartē pārlūks Palmium.</translation>
+<translation id="7299899569525778554">Meklēšana no darbvirsmas</translation>
+<translation id="7747338438560604638">Notiek Palmium atjaunināšana</translation>
+<translation id="6506095677350297935">Jūsu preferenču fails ir bojāts vai nederīgs. Palmium nespēj atkopt jūsu iestatījumus.</translation>
+<translation id="7324051657739063017">Varat atkārtoti atvērt kontekstuālos uzdevumus, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="8869199280922037906">Jūsu šifrētos datus var lasīt tikai personas, kurām ir jūsu ieejas frāze. Ieejas frāze netiek sūtīta uzņēmumam Google, un uzņēmums Google to neuzglabā. Ja aizmirsīsiet ieejas frāzi vai vēlēsieties mainīt šo iestatījumu, jums būs <ph name="BEGIN_LINK" />jāizdzēš Palmium dati savā kontā<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Jūsu sistēmas administrators ir konfigurējis Palmium atvērt <ph name="ALTERNATIVE_BROWSER_NAME" />, lai piekļūtu <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">Radās problēma</translation>
+<translation id="9036028031492470677">Lai saņemtu turpmākus Palmium atjauninājumus, nepieciešama operētājsistēma macOS 13 vai jaunāka versija. Šajā datorā tiek izmantota operētājsistēma macOS 12.</translation>
+<translation id="7845859396844826566">Pēdējā laikā šī vietne nav apmeklēta. Pārlūkā Palmium tika noņemtas šādas atļaujas: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Atveriet Chrome interneta veikalu</translation>
+<translation id="6885886824944526229">Rādīt Gemini pārlūkā Palmium sistēmas teknē</translation>
+<translation id="7401687852903179959">Meklēt šo videoklipu, izmantojot attēlu meklēšanas funkciju</translation>
+<translation id="11844896663604401">Tagad Palmium ir jūsu noklusējuma pārlūks.</translation>
+<translation id="4462051100596722389">Turpiniet darbu no vietas, kur to pārtraucāt: pārlūkā Palmium tiek atjaunotas jūsu cilnes ikreiz, kad to restartējat. Lai to izslēgtu, pārejiet uz lapu</translation>
+<translation id="5001708458823944412">Paroļu importēšana pārlūkā Palmium</translation>
+<translation id="1656708950845133734">1. Noklikšķiniet uz tālāk redzamās pogas <ph name="BUTTON_LABEL" />.
+2. Windows iestatījumos noklikšķiniet uz <ph name="BUTTON_2" />.
+3. Windows paziņojumā noklikšķiniet uz <ph name="BUTTON_3" />, lai piespraustu pārlūku Palmium uzdevumu joslai, tādējādi nodrošinot ātru piekļuvi.</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> — Palmium izstrādātāju versija</translation>
+<translation id="7450541714075000668">Teksts ir nokopēts</translation>
+<translation id="1147541248444547710">Lai izmantotu mikrofonu, piešķiriet pārlūkam Palmium piekļuvi <ph name="BEGIN_LINK" />sistēmas iestatījumos<ph name="END_LINK" />.</translation>
+<translation id="8921438205957254993">Lai saņemtu turpmākus Palmium atjauninājumus, nepieciešama operētājsistēma Windows 10 vai jaunāka versija. Šajā datorā tiek izmantota operētājsistēma Windows 7.</translation>
+<translation id="9047554974848937088">Vai atkārtoti palaist Palmium?</translation>
+<translation id="8031652644903219045">Nevar instalēt to pašu Palmium versiju, kas jau šobrīd darbojas. Aizveriet Palmium un mēģiniet vēlreiz.</translation>
+<translation id="941953408202738693">Vietnes, visticamāk, darbosies, kā paredzēts. Aizverot visus Palmium logus, automātiski izrakstīsieties no lielākās daļas vietņu, bet ne no Google konta, ja esat pierakstījies pārlūkā Palmium.</translation>
+<translation id="7527373353833064142">Varat atkārtoti atvērt meklēšanas paneli, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="3844440667855128425">{0,plural, =1{Pārlūks Palmium pēc 1 minūtes tiks restartēts}zero{Pārlūks Palmium pēc # minūtēm tiks restartēts}one{Pārlūks Palmium pēc # minūtes tiks restartēts}other{Pārlūks Palmium pēc # minūtēm tiks restartēts}}</translation>
+<translation id="8150098122755216466">Lai aizsargātu savus datus, ļaujiet pārlūkā Palmium noņemt atļaujas vietnēm, ko pēdējā laikā neesat apmeklējis.</translation>
+<translation id="7582826101081069259">Atkārtoti atvērt meklēšanu pārlūkā Chrome</translation>
+<translation id="6882688304003395967">Automātiski palaidiet pārlūku Palmium, lai uzreiz sāktu pārlūkošanu.</translation>
+<translation id="7583399374488819119"><ph name="COMPANY_NAME" /> instalēšanas programma</translation>
+<translation id="7583487342282700781">Jauna ikona, tā pati saīsne: noklikšķiniet, lai uzdotu jautājumus pārlūkošanas laikā, izmantojot meklēšanas sānu paneli.</translation>
+<translation id="7603292664535326725">Gatavs! Tagad varat ērti uzdot jautājumus pārlūkošanas laikā, izmantojot meklēšanas sānu paneli.</translation>
+<translation id="6124704637939804381">Pārlūkā Palmium tiek izmantota jūsu kamera un mikrofons.</translation>
+<translation id="4321504047429774438">Tagad pārlūkā Palmium ir pieejams vairāk funkciju.</translation>
+<translation id="7624307931717240213">Mēs izmantojam informāciju, lai uzlabotu šo pakalpojumu. Skatiet konfidencialitātes politiku un pakalpojumu sniegšanas noteikumus.</translation>
+<translation id="7649070708921625228">Palīdzība</translation>
+<translation id="6395761762418797020">Iegūt lietotni Palmium</translation>
+<translation id="7658239707568436148">Atcelt</translation>
+<translation id="325855049525176834">Palmium nav jūsu noklusējuma pārlūks.</translation>
+<translation id="7092883459014437785">Palmium sinhronizēšana un personalizēšana visās savās ierīcēs</translation>
+<translation id="6450215060345577738">Palmium atjauninājums</translation>
+<translation id="4530258745022841229">Jūsu darbs ir aizsargāts pārlūkā Palmium</translation>
+<translation id="7716950018788545737">Uzdevumi ir pabeigti.</translation>
+<translation id="77283119132245232">Nodrošina sistēmas izsekošanas pakalpojumus pārlūkā <ph name="BROWSER_NAME" />. Ja šis pakalpojums ir atspējots, pārlūka izveidotajos veiktspējas izsekošanas datos netiek ietverti sistēmas līmeņa notikumi, piemēram, konteksta maiņas un pavedienu gatavības notikumi.</translation>
+<translation id="6710277899425955001">Veicot šo darbību, no šīs ierīces tiks dzēsti pārlūkošanas dati. Lai vēlāk izgūtu datus, pierakstieties pārlūkā Palmium kā <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Instalētājam neizdevās izveidot pagaidu katalogu. Lūdzu, pārbaudiet, vai diskā pietiek vietas un vai ir atļauja instalēt programmatūru.</translation>
+<translation id="6006818591831122987">Atiestatīt Palmium noklusējuma motīvu</translation>
+<translation id="5100326468841712286">Lai aizsargātu jūsu darbu pārlūkā Palmium, jūsu organizācija varēs skatīt vai pārvaldīt noteiktu informāciju, kad būsiet pierakstījies pārlūkā Palmium.</translation>
+<translation id="2508707910604173603">Iestatiet Palmium kā noklusējuma pārlūku un piespraudiet to uzdevumu joslai</translation>
+<translation id="5388421040624610363">Pārlūka Palmium darbības paātrināšana</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> — Palmium Canary</translation>
+<translation id="2575186814117627039">Neļaujiet personām, kurām ir piekļuve jūsu interneta datplūsmai, viegli skatīt jūsu apmeklētās vietnes. Palmium izmanto drošu savienojumu, lai meklētu vietnes IP adresi sistēmā DNS (domēnu nosaukumu sistēmā).</translation>
+<translation id="7810005234485217901">Varat piespraust funkciju Attēlu meklēšana, lai ērti tai varētu piekļūt.</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz atkārtoti palaidīsiet pārlūku. Ir atvērts inkognito vai izolēts logs. Pēc atkārtotas palaišanas tas vairs netiks atvērts.}zero{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz atkārtoti palaidīsiet pārlūku. Dažādos profilos ir atvērti # inkognito režīma un izolēti logi. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}one{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz atkārtoti palaidīsiet pārlūku. Dažādos profilos ir atvērts # inkognito režīma un izolēts logs. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}other{Pieejams Palmium atjauninājums, un tas tiks lietots, tiklīdz atkārtoti palaidīsiet pārlūku. Dažādos profilos ir atvērti # inkognito režīma un izolēti logi. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}}</translation>
+<translation id="306615031947363982">Izvēlieties, kādu saturu kopīgot ar Palmium</translation>
+<translation id="6763536503146961867">Šajā ierīcē jau pastāv Palmium profils ar šādu kontu.</translation>
+<translation id="7845233973568007926">Pateicamies, ka veicāt instalēšanu. Pirms <ph name="BUNDLE_NAME" /> izmantošanas ir jārestartē dators.</translation>
+<translation id="5177003232695934371">Jūsu meklētājprogramma tika mainīta ārpus pārlūka Palmium. Lai jūs aizsargātu, pārlūkā Palmium tā tika atiestatīta uz sākotnējo noklusējuma meklētājprogrammu. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Pielāgojiet pārlūku Palmium, lai piešķirtu tam jaunu izskatu.</translation>
+<translation id="4485096745123412951">Kad rakstāt adreses joslā vai meklēšanas lodziņā, pārlūks Palmium nosūta ierakstīto tekstu jūsu noklusējuma meklētājprogrammai, lai iegūtu labākus ieteikumus. Inkognito režīmā šis iestatījums ir izslēgts.</translation>
+<translation id="9113305324930002859">Nevarēja atjaunināt uz jaunāko Palmium versiju, tādēļ jūs nevarēsiet piekļūt jaunākajām funkcijām un drošības labojumiem.</translation>
+<translation id="7080496186229737402">Ja aizmirstat ieejas frāzi vai vēlaties mainīt šo iestatījumu, <ph name="BEGIN_LINK" />izdzēsiet Palmium datus savā kontā<ph name="END_LINK" />.</translation>
+<translation id="3198439630284901649">Ātri atveriet pakalpojumu Gemini pārlūkā Palmium, kad tas ir nepieciešams.</translation>
+<translation id="8987148478038659602">Pārlūkā Palmium nedrošie savienojumi tiek automātiski jaunināti uz HTTPS, ja iespējams.</translation>
+<translation id="3524904970962670834">Operētājsistēmā Palmium iepriekš pierakstījāties kā lietotājs <ph name="USER_EMAIL_ADDRESS" />. Lai pierakstītos vēlreiz, lūdzu, izmantojiet to pašu kontu.</translation>
+<translation id="193293044336142700">Jau ir pierakstījies lietotājs <ph name="EXISTING_USER" />. Lai atdalītu pārlūkošanu, pierakstieties pārlūkā Palmium savā profilā, izmantojot e-pasta adresi <ph name="USER_EMAIL_ADDRESS" />. Varēsiet arī piekļūt grāmatzīmēm un citiem datiem visās savās ierīcēs.</translation>
+<translation id="7947655529129620297">Varat piespraust meklēšanu sānu panelī, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="3385743281462714709">Šī ir Palmium papildu instalācija, un to nevar izmantot kā noklusējuma pārlūku.</translation>
+<translation id="6424896781661393954">No nezināmiem avotiem iegūti paplašinājumi, lietotnes un motīvi var kaitēt ierīcei. Palmium komanda iesaka instalēt tos tikai no veikala <ph name="IDS_EXTENSION_WEB_STORE_TITLE" />.</translation>
+<translation id="8004582292198964060">Pārlūkprogramma</translation>
+<translation id="8008233848513969696">Aizvērt meklēšanas sānu paneli</translation>
+<translation id="4060785981053476752">Tiklīdz pārlūkam Palmium tiks sniegta piekļuve, vietnes varēs lūgt jums piekļuvi.</translation>
+<translation id="8014387184082426885">Gatavs! Tagad varat ērti uzdot jautājumus pārlūkošanas laikā, izmantojot meklēšanas paneli.</translation>
+<translation id="8194972480256291557">Piespraudiet pārlūku Palmium uzdevumu joslai, lai jebkurā laikā varētu tam ātri piekļūt.</translation>
+<translation id="80471789339884597">Pateicamies, ka veicāt instalēšanu. Pirms <ph name="BUNDLE_NAME" /> izmantošanas ir jārestartē visas pārlūkprogrammas.</translation>
+<translation id="8054112667659782652">Vienmēr rādīt funkcijas Attēlu meklēšana saīsni</translation>
+<translation id="6450005762681017061">Atspējot Palmium darbību fonā lietotnēm</translation>
+<translation id="80790299200510644">Attēlu meklēšana</translation>
+<translation id="8086881907087796310">Instalēšana neizdevās, jo jūsu dators neatbilst minimālajām aparatūras prasībām.</translation>
+<translation id="8095439028686936591">ChromeOS ir atjaunināta.</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> — Google Chrome for Testing</translation>
+<translation id="33502160916260248">Pārlūkam Palmium ir nepieciešama atrašanās vietas atļauja šai vietnei.</translation>
+<translation id="3884066561243940133">Kad nākamreiz savā ierīcē (<ph name="DEVICE_TYPE" />) atvērsiet pārlūku Palmium, tiks parādīts aicinājums iespējot brīdinājumus par cenu izsekošanu.</translation>
+<translation id="8118331347066725040">Sūtiet atsauksmes par meklēšanu, izmantojot Lens</translation>
+<translation id="5497210688611368026">Palmium personalizēšana</translation>
+<translation id="813913629614996137">Notiek inicializēšana...</translation>
+<translation id="8158143604667288086">Varat piespraust meklēšanu pārlūkā Chrome, lai uzdotu jautājumus pārlūkošanas laikā.</translation>
+<translation id="2094668033289052069">Atveriet pakalpojumu Gemini pārlūkā Palmium, izmantojot īsinājumtaustiņu.</translation>
+<translation id="8632911735094327442">Palmium pakalpojumu sniegšanas papildu noteikumi</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Lai lietotu atjauninājumu, administrators pieprasa atkārtoti palaist pārlūku Palmium. Ir atvērts inkognito vai izolēts logs. Pēc atkārtotas palaišanas tas vairs netiks atvērts.}zero{Lai lietotu atjauninājumu, administrators pieprasa atkārtoti palaist pārlūku Palmium. Dažādos profilos ir atvērti # inkognito režīma un izolēti logi. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}one{Lai lietotu atjauninājumu, administrators pieprasa atkārtoti palaist pārlūku Palmium. Dažādos profilos ir atvērts # inkognito režīma un izolēts logs. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}other{Lai lietotu atjauninājumu, administrators pieprasa atkārtoti palaist pārlūku Palmium. Dažādos profilos ir atvērti # inkognito režīma un izolēti logi. Pēc atkārtotas palaišanas tie vairs netiks atvērti.}}</translation>
+<translation id="4658474365904969853">Šis fails ir bīstams, tāpēc Palmium to bloķēja.</translation>
+<translation id="8177472873527554730">Nevar atrast saturu lapā</translation>
+<translation id="5484505586165211562">Lai savā kontā (<ph name="USER_EMAIL" />) izmantotu un saglabātu Palmium datus, ievadiet ieejas frāzi.</translation>
+<translation id="820759916613250543">Meklēt šo attēlu, izmantojot attēlu meklēšanas funkciju</translation>
+<translation id="8221491193165283816">Parasti jūs bloķējat paziņojumus. Lai ļautu šai vietnei sūtīt jums paziņojumus, noklikšķiniet šeit.</translation>
+<translation id="4063013401578121302">Lai izmantotu kameru, piešķiriet pārlūkam Palmium piekļuvi <ph name="BEGIN_LINK" />sistēmas iestatījumos<ph name="END_LINK" />.</translation>
+<translation id="2152340993770284445">Palmium nevar pārbaudīt šī paplašinājuma izcelsmi, un, iespējams, tas nav drošs. Noņemiet to no pārlūka Palmium, lai tas jūsu apmeklētajās vietnēs vairs nevarētu skatīt un mainīt jūsu datus, tostarp personas informāciju.</translation>
+<translation id="9116008463278067715">Ja attēlam nav vērtīga apraksta, pārlūks Palmium mēģinās jums tādu nodrošināt. Lai izveidotu aprakstus, attēli tiek nosūtīti uzņēmumam Google. Jebkurā brīdī iestatījumos varat izslēgt šo iespēju.</translation>
+<translation id="2634281200242673564">Vai pierakstīties pārlūkā Palmium, izmantojot jaunu profilu?</translation>
+<translation id="3142503539315053582">Jau ir pierakstījies lietotājs <ph name="EXISTING_USER" />. Lai atdalītu pārlūkošanu, pierakstieties pārlūkā Palmium savā profilā, izmantojot e-pasta adresi <ph name="USER_EMAIL_ADDRESS" />. Varēsiet arī piekļūt parolēm un citiem datiem no <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Rādīt pakalpojumu Gemini pārlūkā Palmium sistēmas teknē un ieslēgt īsinājumtaustiņu</translation>
+<translation id="8529894337423005624">Pārlūkā <ph name="BEGIN_LINK" />Palmium tiek rādīti brīdinājumi<ph name="END_LINK" /> par nedrošām vietnēm un lejupielādēm</translation>
+<translation id="6080118495041811514">Pēdējā laikā šī vietne nav apmeklēta. Pārlūkā Palmium tika noņemta šāda atļauja: <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Iepērcieties, tulkojiet un identificējiet redzamo saturu, izmantojot kameru iOS lietotnē Palmium.</translation>
+<translation id="7832982059260682929">Kvadrātkods, lai pierakstītos pārlūkā Palmium ar kontu <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Palaišanas kļūda: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Jūsu organizācija aizver pārlūku Palmium, ja tas <ph name="TIMEOUT_DURATION" /> netiek izmantots.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> iepriekš izmantoja Palmium</translation>
+<translation id="4276863832506443737">Iespējot prasmes pārlūkā Palmium</translation>
+<translation id="6888006510771994722">Lai turpinātu izmantot Palmium datus savā Google kontā (<ph name="ACCOUNT_EMAIL" />), atjauniniet pārlūku Palmium.</translation>
+<translation id="3672229950015641955">Lai saņemtu turpmākus Palmium atjauninājumus, nepieciešama operētājsistēma Windows 10 vai jaunāka versija. Šajā datorā tiek izmantota operētājsistēma Windows 8.</translation>
+<translation id="8362914115861174987">Tulkot šādā valodā:</translation>
+<translation id="8370517070665726704">Autortiesības: <ph name="YEAR" /> Google LLC. Visas tiesības paturētas.</translation>
+<translation id="8321143991757396514">Pierakstieties pārlūkā Palmium, lai varētu piekļūt parolēm un citiem datiem visās savās ierīcēs. Šī parole tiks saglabāta jūsu Google kontā pēc pierakstīšanās.</translation>
+<translation id="6808783695842417224">Pēc tam jums būs jārestartē pārlūks Palmium.</translation>
+<translation id="4323483622495858135">Palmium iesaka to noņemt. <ph name="BEGIN_LINK" />Uzziniet vairāk par atbalstītajiem paplašinājumiem<ph name="END_LINK" />.</translation>
+<translation id="7324416280426156490">Šī paplašinājuma publicēšanu atcēla izstrādātājs, un paplašinājums, iespējams, nav drošs. Noņemiet to no pārlūka Palmium, lai tas jūsu apmeklētajās vietnēs vairs nevarētu skatīt un mainīt jūsu datus, tostarp jūsu personas informāciju.</translation>
+<translation id="7630231338255126729">Pārlūkā Palmium ir jāverificē jūsu identitāte, lai noteiktus datus varētu saglabāt jūsu Google kontā un izmantot visās jūsu ierīcēs. Ja izrakstīsieties tūlīt, šie dati tiks dzēsti.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Restartējiet pārlūku Palmium vienas dienas laikā}zero{Restartējiet pārlūku Palmium # dienu laikā}one{Restartējiet pārlūku Palmium # dienas laikā}other{Restartējiet pārlūku Palmium # dienu laikā}}</translation>
+<translation id="8438543370129609977">Kad izmantojat funkciju Attēlu meklēšana, serverim tiek nosūtīts lapas nosaukums, URL un saturs, tostarp PDF faili. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Uzzināt vairāk par meklēšanu, izmantojot attēlu meklēšanu pārlūkā Palmium</translation>
+<translation id="5516617604849689653">Instalēšanas programmas arhīvs ir bojāts vai nav derīgs. Lejupielādējiet Palmium vēlreiz.</translation>
+<translation id="3386233691435729932">Lai izmantotu un saglabātu Palmium datus savā Google kontā, apstipriniet savu identitāti.</translation>
+<translation id="3435896282098175010">Tiek rādīti aicinājumi pierakstīties pārlūkā Palmium.</translation>
+<translation id="8453092983182409025">Palmium versija ir novecojusi</translation>
+<translation id="8444773607735186206">Paldies, ka izvēlējāties Palmium kā noklusējuma pārlūku!</translation>
+<translation id="796271389415847698">Pārlūkprogrammā Palmium var pārbaudīt jūsu paroles, ja jūs tās saglabājat.</translation>
+<translation id="8525579356836940628">Instalēšana apturēta</translation>
+<translation id="8555465886620020932">Pakalpojuma kļūda: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Dažām Palmium funkcijām un paplašinājumiem ir pieejamas saīsnes. Varat izvēlēties tos atkal ieslēgt.</translation>
+<translation id="8556420416730706394">Varat piespraust funkciju Attēlu meklēšana, lai ērti tai piekļūtu. Sānu paneļa augšdaļā noklikšķiniet uz pogas “Piespraust”.</translation>
+<translation id="856656450041460113">Meklēt valodu sarakstā</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Pārtraukt cilnes kopīgošanu ar pakalpojumu Meklēšana}zero{Pārtraukt # ciļņu kopīgošanu ar pakalpojumu Meklēšana}one{Pārtraukt # cilnes kopīgošanu ar pakalpojumu Meklēšana}other{Pārtraukt # ciļņu kopīgošanu ar pakalpojumu Meklēšana}}</translation>
+<translation id="7226244058000744270">Pārlūku Palmium pārvalda vairākas organizācijas</translation>
+<translation id="4504998224608851642">Autortiesības <ph name="YEAR" /> Palmium autori. Visas tiesības paturētas.</translation>
+<translation id="3463340428823828233">Notiek Palmium palaišana...</translation>
+<translation id="8624541899164515475">Iestatījumi; tiks atvērta jauna cilne.</translation>
+<translation id="8647316383949836607">Gatavs! Tagad varat ērti uzdot jautājumus pārlūkošanas laikā, izmantojot meklēšanu sānu panelī.</translation>
+<translation id="8648201657708811153">Google Chrome for Testing nevar iestatīt kā noklusējuma pārlūku.</translation>
+<translation id="9187461114829553968">Meklēšana pārlūkā Palmium no jebkuras vietas</translation>
+<translation id="6651461791506678925">Tas nosaka arī to, kāda lapa tiks rādīta, kad atvērsiet pārlūku Palmium vai meklēsiet, izmantojot universālo lodziņu.</translation>
+<translation id="8111170194247160453">Lai nosūtītu šo cilni uz citu ierīci, otrā ierīcē pierakstieties pārlūkā Palmium.</translation>
+<translation id="8712637175834984815">Sapratu!</translation>
+<translation id="3522691147191055069">Vai pierakstīties pārlūkā Palmium?</translation>
+<translation id="8747073452963259673">meklēšanas apgabala apakšējais kreisais stūris: <ph name="LEFT" />% pa kreisi, <ph name="BOTTOM" />% apakšdaļā</translation>
+<translation id="878572486461146056">Instalēšanas kļūda: administrators ir piemērojis grupas politiku, kas neļauj veikt instalēšanu: <ph name="INSTALL_ERROR" />.</translation>
+<translation id="8813277370772331957">Atgādināt vēlāk</translation>
+<translation id="140326903541506178">Kopīgojiet šo dokumentu ar Gemini pārlūkā Palmium, lai iegūtu īsu kopsavilkumu un uzdotu papildu jautājumus.</translation>
+<translation id="2315160957161499899">Vai pierakstīties pārlūkā Palmium?</translation>
+<translation id="8826492472752484139">Noklikšķiniet uz vienuma Paroļu pārvaldnieks.</translation>
+<translation id="6110922425759985730">Šī valoda tiek izmantota, lai rādītu izvēlnes, iestatījumus, brīdinājumus un citu tekstu pārlūkā Palmium.</translation>
+<translation id="8862326446509486874">Jums nav vajadzīgo tiesību, lai instalētu sistēmas līmenī. Mēģiniet vēlreiz palaist instalēšanas programmu kā administrators.</translation>
+<translation id="459697287046455122">Pievienot Palmium profilu</translation>
+<translation id="8877356488331771056">Saskaņā ar jūsu organizācijas politiku jums ir jāpierakstās pārlūkā Palmium.</translation>
+<translation id="1260155842005522312">Pārlūka Palmium izmantošanai nepieciešama operētājsistēma Windows 10 (versija 1809) vai jaunāka versija.</translation>
+<translation id="3062316551843994384">Palmium mēģina rādīt paroles. Lai to atļautu, ierakstiet savu Windows paroli.</translation>
+<translation id="8910309838319708610">Gatavs! Tagad varat ērti uzdot jautājumus pārlūkošanas laikā, izmantojot meklēšanas MI režīmu.</translation>
+<translation id="7305798420253638380">Palmium vairs nav jūsu noklusējuma pārlūks. Vai iestatīt Palmium par noklusējuma pārlūku?</translation>
+<translation id="1160803317511087087">Izmantojiet lietotni Palmium, lai iegūtu Palmium labākās drošības funkcijas, atrodoties ceļā.</translation>
+<translation id="6538232599498082671">Nevar atjaunināt Palmium</translation>
+<translation id="8944232836376404813">Veicot šo darbību, tiks ieviestas tālāk norādītās izmaiņas.
+          <ph name="LINE_BREAKS" />
+            • Tiks atiestatīta jūsu sākumlapa, jaunas cilnes lapa, meklētājprogramma un piespraustās cilnes.
+            <ph name="LINE_BREAK" />
+            • Tiks atspējoti paplašinājumi.
+            <ph name="LINE_BREAK" />
+            • Tiks dzēsti sīkfaili un citi vietņu pagaidu dati.
+            <ph name="LINE_BREAKS" />
+            Grāmatzīmes, vēsture un saglabātās paroles netiks ietekmētas.</translation>
+<translation id="5860722776805881787">Rādīt vietņu saīsnes pārlūkā Palmium</translation>
+<translation id="7758321269794959630">Palmium Enterprise logotips</translation>
+<translation id="8131576766982600760">Nevar palaist pārlūku Palmium, jo radās problēma, atverot jūsu profilu. Mēģiniet restartēt pārlūku Palmium.</translation>
+<translation id="1972660498221404619">meklēšanai pārlūkā Palmium vai pielāgošanai sadaļā <ph name="BEGIN_LINK" />Iestatījumi<ph name="END_LINK" />.</translation>
+<translation id="3714014884132476326">Pārvaldīt Palmium profilus</translation>
+<translation id="6941856280007952447">Izmantojiet tastatūru, lai pārvietotos starp Gemini pārlūkā Palmium un atvērto cilni.</translation>
+<translation id="8604418696101213069">Palmium noņems MI modeļus no šīs ierīces. Dažas vietnes un Palmium funkcijas var nedarboties.</translation>
+<translation id="9018218886431812662">Instalēšana pabeigta</translation>
+<translation id="4300413597523191664">Pierakstieties pārlūkā Palmium</translation>
+<translation id="324191384463093711">Rādīt meklēšanu pārlūkā Palmium Mac izvēļņu joslā un ieslēgt īsinājumtaustiņu</translation>
+<translation id="4291394931808183649">Pārlūkā Palmium šī lejupielāde tika bloķēta, jo šajā arhīva failā ir ietverti citi faili, kas, iespējams, slēpj ļaunprātīgu programmatūru</translation>
+<translation id="7429268694491198187">Nevainojami sinhronizējiet savas paroles, grāmatzīmes un vēsturi visās ierīcēs. Ērti piekļūstiet zināmajām un iecienītajām funkcijām, atjauninot noklusējuma pārlūku uz Palmium. Lai nodrošinātu ātru piekļuvi, pārlūks Palmium tiks piesprausts uzdevumu joslai.</translation>
+<translation id="5797466852857490868">Lai iegūtu paroles un citus datus no ierīces <ph name="DEVICE" />, pierakstieties pārlūkā Palmium.</translation>
+<translation id="4124039689795095170">Automātiska pierakstīšanās pārlūkā Palmium, kad pierakstāties citos Google pakalpojumos</translation>
+<translation id="7828666643859957442">Pārlūks Palmium tika automātiski aizvērts</translation>
+<translation id="8923506168840037038">Palmium versija ir novecojusi.</translation>
+<translation id="4991458826648605094">{0,plural, =1{Pārlūks Palmium pēc stundas tiks restartēts}zero{Pārlūks Palmium pēc # stundām tiks restartēts}one{Pārlūks Palmium pēc # stundas tiks restartēts}other{Pārlūks Palmium pēc # stundām tiks restartēts}}</translation>
+<translation id="9106236359747881194">Atlasiet tekstu, ko meklēt</translation>
+<translation id="9167015158464985126">Lai saņemtu turpmākus Palmium atjauninājumus, nepieciešama operētājsistēma Windows 10 vai jaunāka versija. Šajā datorā tiek izmantota operētājsistēma Windows 8.1.</translation>
+<translation id="4033425932095792193">Atvērt saiti jaunā Palmium &amp;cilnē</translation>
+<translation id="911206726377975832">Vai dzēst arī pārlūkošanas datus?</translation>
+<translation id="9118146721060781133">Rīkjoslā pieejamajai pogai “Kontekstuāli uzdevumi” ir jauna ikona. Noklikšķiniet uz tās, lai uzdotu jautājumus pārlūkošanas laikā, izmantojot kontekstuālus uzdevumus.</translation>
+<translation id="9148058034647219655">Iziet</translation>
+<translation id="4226949492302910588">Turpiniet darbu no vietas, kur to pārtraucāt: pārlūkā Palmium var tikt atjaunotas jūsu cilnes ikreiz, kad to restartējat. Lai to ieslēgtu, pārejiet uz lapu</translation>
+<translation id="4195536753490395096">Sistēmas administrators ir konfigurējis Palmium, lai vietne <ph name="TARGET_URL_HOSTNAME" /> tiktu atvērta papildu pārlūkā.</translation>
+<translation id="9165824416732784256">Gatavs! Tagad varat ērti uzdot jautājumus pārlūkošanas laikā, izmantojot meklēšanu pārlūkā Chrome.</translation>
+<translation id="6734802041322504213">Atkārtoti palaist, lai atjauninātu &amp;Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS ienākošie savienojumi)</translation>
+<translation id="3937073970260633980">Pielāgojiet pārlūku Palmium savām vajadzībām</translation>
+<translation id="3259964120711196643">Iespējams, Palmium nedarbosies pareizi, jo tas vairs netiek atbalstīts operētājsistēmās Windows XP un Windows Vista.</translation>
+<translation id="945522503751344254">Sūtīt atsauksmes</translation>
+<translation id="7823791019608736074">Kas izmanto pārlūku Palmium?</translation>
+<translation id="1410512419599674994">Visaugstākais Palmium drošības līmenis</translation>
+<translation id="983803489796659991">Instalēšana neizdevās, jo atjauninājumu serverim nav nekādu jaukšanas datu lietojumprogrammai.</translation>
+<translation id="8109881444633318057">Izmantot Palmium, nepierakstoties kontā</translation>
+<translation id="536045169224023982">Palmium autori</translation>
+<translation id="989970834842471429">Atlasiet jebkuru tekstu vai attēlu, lai to meklētu, izmantojot funkciju Attēlu meklēšana</translation>
+<translation id="6338927611600340594">Lai izmantotu atrašanās vietas datus, piešķiriet pārlūkam Palmium piekļuvi <ph name="BEGIN_LINK" />sistēmas iestatījumos<ph name="END_LINK" />.</translation>
+</translationbundle>

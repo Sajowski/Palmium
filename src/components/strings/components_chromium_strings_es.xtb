@@ -1,0 +1,38 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="es">
+<translation id="130631256467250065">Los cambios se aplicarán la próxima vez que reinicies el dispositivo.</translation>
+<translation id="5866853865299794537">Consejo de Palmium: guarda contraseñas</translation>
+<translation id="8728644861134493146">Accede al menú de Palmium, haz clic en <ph name="SETTINGS_TITLE" /> &gt; <ph name="SYSTEM_TITLE" /> &gt; <ph name="PROXIES_TITLE" /> y asegúrate de que esté seleccionada la opción de configuración sin proxy o directa.</translation>
+<translation id="5090471771983986661">Los informes de errores no se encuentran disponibles en Palmium.</translation>
+<translation id="6433641439080871078">Estás viendo una página de Palmium segura</translation>
+<translation id="3411556616828698986">Palmium está intentando modificar la configuración para completar los métodos de pago.</translation>
+<translation id="5691779683018644365">Logotipo de Palmium</translation>
+<translation id="5338717964701147409">Consejo de Palmium: Navegación segura mejorada</translation>
+<translation id="8288191178049265036">Palmium está intentando editar los métodos de pago.</translation>
+<translation id="3949281740780501811">Palmium se ha creado gracias al proyecto de software libre <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> y a otro <ph name="BEGIN_LINK_OSS" />software libre<ph name="END_LINK_OSS" />.</translation>
+<translation id="6335021983138186734">Palmium ha bloqueado esta página</translation>
+<translation id="9108320486734883830">Configura tu cortafuegos o tu antivirus para permitir el acceso de Palmium
+          a la red.</translation>
+<translation id="4949828774841497663">Ve a Aplicaciones &gt; Ajustes del sistema &gt; Red, selecciona la red activa, haz clic en el botón Detalles... y desmarca los proxies que puedan estar seleccionados.</translation>
+<translation id="7711700899042200193">Recordatorio: Las mejores funciones de seguridad de Palmium en tu bolsillo</translation>
+<translation id="4824964725235646846">Ve al menú de Palmium &gt; <ph name="SETTINGS_TITLE" /> &gt; <ph name="SYSTEM_TITLE" /> &gt; <ph name="PROXIES_TITLE" /> &gt; Red e Internet &gt; Proxy y desmarca la opción Detectar configuración automáticamente.</translation>
+<translation id="6266202460376462729">Estas páginas están pensadas para que las usen los desarrolladores de Palmium y es posible que no se mantengan ni se prueben activamente. Para habilitarlas, ve a <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, haz clic en el botón para habilitar las páginas de depuración y vuelve a esta página.</translation>
+<translation id="682387559912217736">Palmium también se ha podido crear gracias a otro <ph name="BEGIN_LINK_OSS" />software libre<ph name="END_LINK_OSS" />.</translation>
+<translation id="2918186562541064499">Los cambios se aplicarán la próxima vez que reinicies Palmium.</translation>
+<translation id="3296050609057494916">Palmium necesita acceso al Bluetooth para continuar 
+ con la vinculación. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Usa la aplicación Palmium para contar con la seguridad de Palmium en cualquier lugar</translation>
+<translation id="4112527199693317738">Palmium se ha podido crear gracias al proyecto de software libre <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" />.</translation>
+<translation id="1958474597699735452">Accede al
+          menú de Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="ADVANCED_TITLE" />
+          y desactiva la opción "<ph name="NO_PREFETCH_DESCRIPTION" />".
+          Si esto no soluciona el problema, te recomendamos que vuelvas a seleccionar esta opción
+          para conseguir un mejor rendimiento.</translation>
+<translation id="8597726643333341451">Estás viendo una página segura de Chrome for Testing</translation>
+<translation id="2236459624890609252">Palmium no se ha cerrado correctamente.</translation>
+<translation id="504289644307469760">Consejo de Palmium: busca con Lens</translation>
+</translationbundle>

@@ -1,0 +1,47 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="it">
+<translation id="130631256467250065">Le modifiche verranno applicate al successivo riavvio del dispositivo.</translation>
+<translation id="5866853865299794537">Suggerimento per Palmium: salva le password</translation>
+<translation id="8728644861134493146">Seleziona
+          il menu Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          e verifica che la configurazione sia impostata su "nessun proxy" o "diretta".</translation>
+<translation id="5090471771983986661">I report sugli arresti anomali non sono disponibili in Palmium.</translation>
+<translation id="6433641439080871078">È visualizzata una pagina protetta di Palmium</translation>
+<translation id="3411556616828698986">Palmium sta cercando di modificare le impostazioni per la compilazione dei metodi di pagamento.</translation>
+<translation id="5691779683018644365">Logo di Palmium</translation>
+<translation id="5338717964701147409">Suggerimento per Palmium: Navigazione sicura avanzata</translation>
+<translation id="8288191178049265036">Palmium sta cercando di modificare i metodi di pagamento.</translation>
+<translation id="3949281740780501811">La realizzazione di Palmium è stata possibile grazie al progetto open source <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> e ad altri <ph name="BEGIN_LINK_OSS" />software open source<ph name="END_LINK_OSS" />.</translation>
+<translation id="6335021983138186734">Questa pagina è stata bloccata da Palmium</translation>
+<translation id="9108320486734883830">Consenti a Palmium di accedere alla rete nelle impostazioni del firewall o del software
+         antivirus.</translation>
+<translation id="4949828774841497663">Vai a Applicazioni &gt; Impostazioni di sistema &gt; Rete, seleziona la rete attiva, fai clic sul pulsante Dettagli… e deseleziona eventuali proxy che potrebbero essere stati selezionati.</translation>
+<translation id="7711700899042200193">Promemoria: le migliori funzionalità di sicurezza di Palmium sempre in tasca</translation>
+<translation id="4824964725235646846">Vai al
+          menu Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          Rete e internet &gt; Proxy
+          e deseleziona "Rileva automaticamente impostazioni".</translation>
+<translation id="6266202460376462729">Queste pagine sono destinate agli sviluppatori di Palmium e potrebbero non essere attivamente gestite o testate. Per attivarle, vai a <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, fai clic sul pulsante per attivare le pagine di debug, quindi torna a questa pagina.</translation>
+<translation id="682387559912217736">La realizzazione di Palmium è stata possibile anche grazie ad altri <ph name="BEGIN_LINK_OSS" />software open source<ph name="END_LINK_OSS" />.</translation>
+<translation id="2918186562541064499">Le modifiche verranno applicate al prossimo riavvio di Palmium.</translation>
+<translation id="3296050609057494916">Palmium richiede l'accesso al Bluetooth per continuare l'accoppiamento. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Usa l'app Palmium per portare con te la sicurezza di Palmium ovunque ti trovi</translation>
+<translation id="4112527199693317738">La realizzazione di Palmium è stata possibile grazie al progetto open source <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" />.</translation>
+<translation id="1958474597699735452">Seleziona il menu Palmium &gt; <ph name="SETTINGS_TITLE" /> &gt; <ph name="ADVANCED_TITLE" /> e deseleziona "<ph name="NO_PREFETCH_DESCRIPTION" />".
+Se il problema non si risolve, dovresti riselezionare questa opzione per ottenere prestazioni migliori.</translation>
+<translation id="8597726643333341451">Stai visualizzando una pagina sicura di Chrome for Testing</translation>
+<translation id="2236459624890609252">Palmium non si è chiuso correttamente.</translation>
+<translation id="504289644307469760">Suggerimento per Palmium: Cerca con Lens</translation>
+</translationbundle>

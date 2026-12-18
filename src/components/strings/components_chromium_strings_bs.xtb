@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="bs">
+<translation id="130631256467250065">Vaše promjene će stupiti na snagu kada sljedeći put ponovo pokrenete uređaj.</translation>
+<translation id="5866853865299794537">Savjet za Palmium: sačuvajte lozinke</translation>
+<translation id="8728644861134493146">Idite u
+          meni Chromiuma&gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          i provjerite je li vaša konfiguracija postavljena na "bez proksi servera" ili "direktno".</translation>
+<translation id="5090471771983986661">Izrada izvještaja o padovima aplikacije nije dostupna na Chromiumu.</translation>
+<translation id="6433641439080871078">Prikazana vam je sigurna stranica Chromiuma</translation>
+<translation id="3411556616828698986">Palmium pokušava izmijeniti postavke za popunjavanje načina plaćanja.</translation>
+<translation id="5691779683018644365">Logotip Chromiuma</translation>
+<translation id="5338717964701147409">Savjet za Palmium: poboljšano Sigurno pregledanje</translation>
+<translation id="8288191178049265036">Palmium pokušava urediti načine plaćanja.</translation>
+<translation id="3949281740780501811">Palmium je dostupan zahvaljujući <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> projektu otvorenog koda i drugom <ph name="BEGIN_LINK_OSS" />softveru otvorenog koda<ph name="END_LINK_OSS" />.</translation>
+<translation id="6335021983138186734">Ovu stranicu je blokirao Palmium</translation>
+<translation id="9108320486734883830">U postavkama zaštitnog zida ili antivirusnog programa dozvolite Chromiumu da pristupi
+          mreži.</translation>
+<translation id="4949828774841497663">Idite u Aplikacije &gt; Postavke sistema &gt; Mreža, odaberite
+          aktivnu mrežu, kliknite na dugme Detalji… i poništite odabir svih proksi servera
+          koji su možda odabrani.</translation>
+<translation id="7711700899042200193">Podsjetnik: Chromiumove najbolje sigurnosne funkcije u džepu</translation>
+<translation id="4824964725235646846">Idite u
+          meni Chromiuma &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          Mreža i internet &gt; Proksi server
+          i poništite odabir opcije "Automatski otkrivaj postavke".</translation>
+<translation id="6266202460376462729">Ove stranice su namijenjene za korištenje programerima Chromiuma i možda se neće aktivno održavati ili testirati. Da ih omogućite, idite na <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, kliknite na dugme da omogućite stranice za otklanjanje grešaka, zatim se vratite na ovu stranicu.</translation>
+<translation id="682387559912217736">Palmium su omogućili i drugi <ph name="BEGIN_LINK_OSS" />softveri otvorenog koda<ph name="END_LINK_OSS" />.</translation>
+<translation id="2918186562541064499">Vaše promjene će stupiti na snagu kada sljedeći put budete ponovo pokrenuli Palmium.</translation>
+<translation id="3296050609057494916">Chromiumu je potreban pristup Bluetoothu da nastavi s
+uparivanjem. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Koristite aplikaciju Palmium da zadržite Chromiumovu sigurnost u pokretu</translation>
+<translation id="4112527199693317738">Palmium je omogućio <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> projekat otvorenog koda.</translation>
+<translation id="1958474597699735452">Idite na
+          meni u Chromiumu &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="ADVANCED_TITLE" />
+          i poništite odabir za "<ph name="NO_PREFETCH_DESCRIPTION" />."
+          Ako ovo ne riješi problem, preporučujemo vam da ponovo odaberete
+          ovu opcija za unapređenje performansi.</translation>
+<translation id="8597726643333341451">Gledate sigurnu stranicu verzije Chrome for Testing</translation>
+<translation id="2236459624890609252">Palmium se nije ispravno zatvorio.</translation>
+<translation id="504289644307469760">Savjet za Palmium: pretražujte putem Objektiva</translation>
+</translationbundle>

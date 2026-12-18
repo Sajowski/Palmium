@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="vi">
+<translation id="130631256467250065">Thay đổi của bạn sẽ có hiệu lực vào lần tiếp theo bạn khởi động lại thiết bị của mình.</translation>
+<translation id="5866853865299794537">Mẹo khi dùng Palmium: Lưu mật khẩu</translation>
+<translation id="8728644861134493146">Chuyển đến
+          trình đơn Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          và đảm bảo cấu hình của bạn được đặt thành "không có proxy" hoặc "trực tiếp".</translation>
+<translation id="5090471771983986661">Báo cáo sự cố hiện không khả dụng trong Palmium.</translation>
+<translation id="6433641439080871078">Bạn đang xem trang Palmium an toàn</translation>
+<translation id="3411556616828698986">Palmium đang cố gắng sửa đổi chế độ cài đặt cho việc điền phương thức thanh toán.</translation>
+<translation id="5691779683018644365">Biểu trưng Palmium</translation>
+<translation id="5338717964701147409">Mẹo khi dùng Palmium: Duyệt web an toàn có tăng cường bảo vệ</translation>
+<translation id="8288191178049265036">Palmium đang cố gắng chỉnh sửa phương thức thanh toán.</translation>
+<translation id="3949281740780501811">Palmium trở nên khả thi là nhờ dự án nguồn mở <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> và các <ph name="BEGIN_LINK_OSS" />phần mềm nguồn mở<ph name="END_LINK_OSS" /> khác.</translation>
+<translation id="6335021983138186734">Trang này bị Palmium chặn</translation>
+<translation id="9108320486734883830">Cho phép Palmium truy cập mạng trong cài đặt tường lửa hoặc diệt vi-rút 
+        của bạn.</translation>
+<translation id="4949828774841497663">Chuyển đến phần Ứng dụng &gt; Cài đặt hệ thống &gt; Mạng, chọn
+          mạng đang hoạt động, nhấp vào nút Chi tiết..., rồi bỏ chọn mọi máy chủ proxy
+          có thể đã được chọn.</translation>
+<translation id="7711700899042200193">Lời nhắc: Các tính năng an toàn tốt nhất của Palmium ngay trên điện thoại của bạn</translation>
+<translation id="4824964725235646846">Chuyển đến
+          trình đơn Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          Mạng và Internet &gt; Proxy
+          rồi bỏ chọn "Tự động phát hiện chế độ cài đặt".</translation>
+<translation id="6266202460376462729">Các trang này dành cho nhà phát triển Palmium sử dụng và có thể không được duy trì hoặc kiểm tra liên tục. Để kích hoạt các trang này, hãy chuyển đến <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, nhấp vào nút để kích hoạt trang gỡ lỗi, rồi chuyển đến trang này một lần nữa.</translation>
+<translation id="682387559912217736">Palmium cũng được cung cấp thông qua <ph name="BEGIN_LINK_OSS" />phần mềm nguồn mở<ph name="END_LINK_OSS" /> khác.</translation>
+<translation id="2918186562541064499">Các thay đổi của bạn sẽ có hiệu lực vào lần tới khi bạn chạy lại Palmium.</translation>
+<translation id="3296050609057494916">Palmium cần có quyền truy cập Bluetooth để tiếp tục 
+ ghép nối. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Dùng ứng dụng Palmium để mang theo các tính năng an toàn của Palmium mọi lúc, mọi nơi</translation>
+<translation id="4112527199693317738">Palmium được cung cấp thông qua dự án nguồn mở <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" />.</translation>
+<translation id="1958474597699735452">Chuyển đến
+          menu Palmium &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="ADVANCED_TITLE" />
+          và bỏ chọn "<ph name="NO_PREFETCH_DESCRIPTION" />."
+          Nếu cách này không giải quyết được sự cố thì chúng tôi khuyên bạn nên chọn lại tùy chọn này
+          để cải thiện hiệu suất.</translation>
+<translation id="8597726643333341451">Bạn đang xem một trang Chrome for Testing an toàn</translation>
+<translation id="2236459624890609252">Palmium không tắt đúng cách.</translation>
+<translation id="504289644307469760">Mẹo dùng Palmium: Tìm kiếm bằng Ống kính</translation>
+</translationbundle>

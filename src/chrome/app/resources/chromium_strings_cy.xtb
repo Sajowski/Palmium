@@ -1,0 +1,825 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="cy">
+<translation id="1006344083777662909">Rydych yn rhannu'r tab hwn gyda Search</translation>
+<translation id="1026101648481255140">Parhau i Osod</translation>
+<translation id="1029669172902658969">Ail-lansiwch i ddiweddaru &amp;ChromiumOS</translation>
+<translation id="1212342684164393946">Mae Palmium yn argymell eich bod yn adolygu'r estyniad hwn</translation>
+<translation id="30572319798677473">Pan fydd gwefan yn gofyn i chi raglwytho dolenni ar ei thudalen yn breifat, mae Palmium yn defnyddio gweinyddion Google. Mae hyn yn cuddio eich hunaniaeth o'r wefan sydd wedi'i rhaglwytho, ond mae Google yn dysgu pa wefannau sy'n cael eu rhaglwytho.</translation>
+<translation id="1065672644894730302">Ni ellir darllen eich dewisiadau.
+
+Mae'n bosib na fydd rhai nodweddion ar gael ac ni fydd newidiadau o ran dewisiadau yn cael eu cadw.</translation>
+<translation id="8862444232193894917">Mae dy riant wedi diffodd "Caniatâd ar gyfer gwefannau, apiau ac estyniadau" ar gyfer Palmium</translation>
+<translation id="3335204906557594186">Mae angen mynediad at eich rhwydwaith lleol ar Palmium i ddarganfod a defnyddio dyfeisiau cyfagos</translation>
+<translation id="2244894202325270176">I chwilio nodwedd neu estyniad Palmium penodol, teipiwch ei lwybr byr yn y bar cyfeiriad, ac yna'r allwedd bysellfwrdd a ddewiswyd gennych</translation>
+<translation id="5861852787073550258">Dangos chwilio gyda Palmium yn yr hambwrdd system a throi'r llwybr byr bysellfwrdd ymlaen</translation>
+<translation id="3862332126513602992">Mae Palmium am allforio eich cyfrineiriau. Teipiwch eich cyfrinair Windows i ganiatáu hyn.</translation>
+<translation id="112640046208448578">Adnabod pethau neu leoedd a chopïo neu gyfieithu testun. Pan fyddwch yn defnyddio Chwilio Lluniau anfonir sgrinlun o'r dudalen i'r gweinydd. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">I wirio a yw'ch cyfrineiriau'n ddiogel rhag toriadau data a phroblemau diogelwch eraill, <ph name="BEGIN_LINK" />mewngofnodwch i Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Mae ffenestr Anhysbys neu Ynysig ar agor. Ni fydd yn ailagor ar ôl i chi ail-lansio.}zero{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}two{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}few{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}many{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}other{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}}</translation>
+<translation id="730909258670031082">Cliciwch y ddewislen Palmium</translation>
+<translation id="1157985233335035034">Ieithoedd diweddar</translation>
+<translation id="1184145431117212167">Methodd y gosodiad oherwydd ni chefnogir eich fersiwn chi o Windows.</translation>
+<translation id="1049718968647108359">Ynghylch Palmium</translation>
+<translation id="798942346149724070">Cael rhybuddion olrhain prisiau gyda Palmium ar eich ffôn</translation>
+<translation id="1203500561924088507">Diolch am osod. Rhaid i chi ailgychwyn eich porwr cyn defnyddio <ph name="BUNDLE_NAME" />.</translation>
+<translation id="1208896746806402915">Eicon newydd, yr un llwybr byr: Cliciwch i ofyn cwestiynau wrth i chi bori gyda Search yn y panel ochr.</translation>
+<translation id="1232234696885483911">Pan fyddwch yn agor Chwilio Lluniau, bydd teitl y dudalen, URL, a chynnwys, gan gynnwys PDFs, yn cael eu hanfon yn awtomatig at y gweinydd. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Tra byddwch wedi mewngofnodi, gallwch ddefnyddio'ch cyfrineiriau a mwy o'ch Cyfrif Google yn Palmium. I newid hyn, ewch i 'Eich cyfrif yn Palmium'.</translation>
+<translation id="8666847504472159798">Dangos Gemini yn Palmium ym mar dewislen Mac</translation>
+<translation id="7436873351472871881">I ddewis rhan o'r sgrîn yn Gemini yn Palmium, defnyddiwch y llwybr byr bysellfwrdd.</translation>
+<translation id="4750865994508677323">Tra bod y tab hwn yn anweithredol, rhyddhawyd cof i gadw Palmium yn gyflym. Gallwch ddewis gwahardd y wefan hon rhag bod yn anactif bob amser.</translation>
+<translation id="7653218612663713903">Gwnaeth Palmium rwystro'r lawrlwythiad hwn oherwydd bod y ffeil yn beryglus</translation>
+<translation id="6962919913588330171">Wrth fewngofnodi i wasanaethau Google megis Gmail neu YouTube gyda <ph name="USER_EMAIL" />, gallwch fewngofnodi yn awtomatig i Palmium gyda'r un cyfrif</translation>
+<translation id="1290883685122687410">Gwall gosod: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Mae gan y botwm "Search yn Chrome" ar y bar offer eicon newydd. Cliciwch arno i ofyn cwestiynau wrth i chi bori gyda Search yn Chrome.</translation>
+<translation id="4146240425133989113">Gosod eich proffil Palmium newydd</translation>
+<translation id="7984507288819656954">Rhowch gynnig arni gyda Gemini yn Palmium</translation>
+<translation id="3168013029572869169">Mae angen mynediad Bluetooth ar Palmium i archwilio 
+ dyfeisiau Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Mewngofnodwch i Palmium ar eich ffôn</translation>
+<translation id="1330562121671411446">Canfod yr iaith</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae ffenestr Anhysbys neu Ynysig ar agor. Ni fydd yn ailagor ar ôl i chi ail-lansio.}zero{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}two{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}few{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}many{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}other{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}}</translation>
+<translation id="1345251407431278948">Piniwyd! Gallwch gyrchu Chwilio Lluniau eto o'r botwm newydd ar y bar offer</translation>
+<translation id="1383876407941801731">Chwilio</translation>
+<translation id="141901961143729572">Rhannwch eich meddyliau</translation>
+<translation id="5839584811397946618">I rannu'ch ffenestr, caniatewch recordio sgrîn ar gyfer Palmium yn y Gosodiadau System.</translation>
+<translation id="1478370723027452770">Cael help gyda Chrome for Testing</translation>
+<translation id="3152048277597403385">I gael eich gwybodaeth sydd wedi'i chadw a rhagor gan <ph name="DEVICE" />, mewngofnodwch i Palmium</translation>
+<translation id="1497802159252041924">Gwall gosod: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Mae'r dudalen hon wedi'i warchod</translation>
+<translation id="8432550259098780043">Rhannu tab Palmium</translation>
+<translation id="9156870081198575192">Mewngofnodi i Palmium</translation>
+<translation id="1547469039832541117">Yn gorffen y dasg a amlygwyd.</translation>
+<translation id="5948154267086811356">Pinio Palmium</translation>
+<translation id="1572572333538561328">Ailagor Dull AI Search</translation>
+<translation id="2731484147516183917">Offer diogelwch Palmium</translation>
+<translation id="7163305647199462649">Mae Palmium eisiau dileu eich data Rheolwr Cyfrineiriau. Teipiwch eich cyfrinair Windows i ganiatáu hyn.</translation>
+<translation id="4772778110901011756">Pan fydd wedi'i ddiffodd, mae Palmium yn tynnu modelau AI ar ddyfais ac ni fydd yn eu lawrlwytho eto. Mae'n bosib na fydd rhai gwefannau a nodweddion Palmium yn gweithio.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad}=1{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich ffenestr Anhysbys yn ailagor.}two{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Anhysbys yn ailagor.}few{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Anhysbys yn ailagor.}many{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Anhysbys yn ailagor.}other{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Anhysbys yn ailagor.}}</translation>
+<translation id="7688435517613930121">Adolygu rheoliadau diogelwch a phreifatrwydd allweddol yn Palmium</translation>
+<translation id="1640672724030957280">Wrthi'n lawrlwytho...</translation>
+<translation id="1648201623125974721">Eicon newydd, yr un llwybr byr: Cliciwch i ofyn cwestiynau wrth i chi bori gyda Thasgau Cyd-destunol.</translation>
+<translation id="1665602916345474427">Wedi mewngofnodi fel <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, aelodaeth. Agorwch y ddewislen cyfrif</translation>
+<translation id="5183984802863888534">Gallwch ddefnyddio Palmium unrhyw bryd y byddwch yn clicio dolenni mewn negeseuon, dogfennau ac apiau eraill. Bydd hefyd yn cael ei binio i'ch bar tasgau.</translation>
+<translation id="1709772298389099340">Yn darparu breintiau dyrchafedig ar gyfer <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">Bydd hyn yn caniatáu i chi ddewis o'r dyfeisiau sydd ar gael ac arddangos cynnwys arnynt.</translation>
+<translation id="8266804678239545063">Bydd Palmium yn dileu data pori yn fuan</translation>
+<translation id="4554501844800217359">Bydd Palmium yn ceisio uwchraddio llywio i HTTPS</translation>
+<translation id="453292708136003964">Cliriwyd data Palmium</translation>
+<translation id="4730990582465834381">Bydd Palmium yn ailddechrau mewn <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Pan nad yw HTTPS ar gael, bydd Palmium yn defnyddio cysylltiad anniogel heb eich rhybuddio</translation>
+<translation id="4989543864136317270">Caniatáu i Palmium rhedeg yn y cefndir</translation>
+<translation id="553361173306834566">Gallwch eu tynnu unrhyw bryd. Mae'n bosib y bydd Palmium yn eu lawrlwytho'n awtomatig eto pan fydd eu hangen ar wefan neu nodwedd.</translation>
+<translation id="7655694775332965131">Cliciwch <ph name="BEGIN_BOLD" />Ie<ph name="END_BOLD" /> yn yr hysbysiad Windows i binio Palmium i'ch bar tasgau i gael mynediad cyflym.</translation>
+<translation id="1961403768954973674">Ailosod Palmium</translation>
+<translation id="3853505549439010128">Cael nodweddion diogelwch gorau Palmium wrth fynd, gyda'r ap Palmium ar eich ffôn</translation>
+<translation id="5335819824434191622">Mae Palmium yn ceisio <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931">Mae <ph name="EXISTING_USER" /> eisoes wedi mewngofnodi. I gadw'ch pori ar wahân, mewngofnodwch i Palmium yn eich proffil eich hun fel <ph name="USER_EMAIL_ADDRESS" />. Byddwch hefyd yn cael eich estyniadau a rhagor o <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">Y tro nesaf y byddwch yn agor Palmium ar eich <ph name="DEVICE_TYPE" />, byddwch yn gweld anogwr i ddefnyddio Rheolwr Cyfrineiriau Google.</translation>
+<translation id="8357731539021632185">I fynd yn ôl bob amser i wefannau rydych wedi'u nodi, sganiwch y cod QR gyda chamera eich ffôn i fewngofnodi i Palmium.</translation>
+<translation id="1838374766361614909">Clirio'r blwch chwilio</translation>
+<translation id="7597825297141495181">I ddileu data pori o'r ddyfais hon yn unig, tra'n eu cadw yn eich Cyfrif Google, <ph name="BEGIN_LINK" />allgofnodwch o Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Lawrlwythwch Palmium ar eich ffôn i agor neu greu grwpiau tabiau newydd wrth fynd.</translation>
+<translation id="1858576284142106424">Cau Dull AI Search</translation>
+<translation id="1862852878885210965">Chwilio gyda Chwilio Lluniau</translation>
+<translation id="1313072889340615612">Mae <ph name="EXISTING_USER" /> eisoes wedi mewngofnodi. I gadw'ch pori ar wahân, mewngofnodwch i Palmium yn eich proffil eich hun fel <ph name="USER_EMAIL_ADDRESS" />. Byddwch hefyd yn cael eich nodau tudalen a rhagor o'ch <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731">Mae eich <ph name="DEVICE_TYPE" /> yn gyfoes</translation>
+<translation id="1880495786739455486">Gallwch ailagor Search yn y panel ochr i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="1880677175115548835">Dewis testun</translation>
+<translation id="188102464690227119">Mae gan y botwm "Search yn y panel ochr" ar y bar offer eicon newydd. Cliciwch arno i ofyn cwestiynau wrth i chi bori gyda Search yn y panel ochr.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - Rydych yn rhannu'r tab hwn gyda Search</translation>
+<translation id="45725385048793062">Mae Palmium yn arbed pŵer batri drwy gyfyngu ar weithgarwch cefndir ac effeithiau gweledol, megis sgrolio llyfn a chyfraddau ffrâm fideo. <ph name="BEGIN_LINK" />Dysgu rhagor am yr Arbedwr Ynni<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Gwasanaeth Diweddaru Palmium</translation>
+<translation id="8461448267830941433">Mae Palmium yn anymatebol. Ail-lansio nawr?</translation>
+<translation id="5238378406175795666">Mae eich sefydliad, <ph name="MANAGER" />, yn gofyn i chi fewngofnodi i Palmium</translation>
+<translation id="193439633299369377">Mae angen ailgychwyn ChromiumOS i gymhwyso'r diweddariad.</translation>
+<translation id="4090789713002558959">Gwnaeth Palmium rwystro'r lawrlwythiad hwn oherwydd nid yw'r math o ffeil yn cael ei lawrlwytho'n aml a gall fod yn beryglus</translation>
+<translation id="992271353824719123">Ni all Palmium bennu na gosod y porwr diofyn</translation>
+<translation id="197326043290947695">Porwch yn fwy craff gyda Chwilio Lluniau</translation>
+<translation id="616294648674050398">Dysgu pam fod Palmium yn rhwystro rhai ffeiliau, yn agor mewn tab newydd</translation>
+<translation id="7438164279072543094">Yn cadw'ch meddalwedd Palmium yn gyfredol. Os yw'r gwasanaeth hwn wedi'i analluogi neu ei stopio, ni fydd eich meddalwedd Palmium yn cael ei gadw'n gyfredol, sy'n golygu na all gwendidau diogelwch a all godi gael eu trwsio ac efallai na fydd nodweddion yn gweithio. Mae'r gwasanaeth hwn yn dadosod ei hun pan nad oes meddalwedd Palmium yn ei ddefnyddio.</translation>
+<translation id="2896659996514315043">Bydd hyn yn dileu 1 eitem o'r ddyfais hon. I adfer eich data yn nes ymlaen, mewngofnodwch i Palmium fel <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Methwyd â gosod. Rhowch gynnig arall arni.</translation>
+<translation id="2039417478970545937">Gosodiadau.</translation>
+<translation id="6690587196086001987">Dewiswch a ddylid cynnwys hanes Palmium i gael profiadau mwy personol yng ngwasanaethau Google</translation>
+<translation id="908844380438849716">Wedi'i adeiladu i mewn i Palmium i'ch helpu i greu, cadw ac awtolenwi cyfrineiriau cryf. Ychwanegwch y llwybr byr er mwyn cael mynediad hawdd</translation>
+<translation id="7185146601191758335">Cliciwch y botwm Personoleiddio Palmium ar y Dudalen Tab Newydd i roi gwedd newydd i Palmium</translation>
+<translation id="6299294193216325644">Gwnaeth Palmium rwystro'r lawrlwythiad hwn oherwydd bod y ffeil yn dwyllodrus a gallai wneud newidiadau annisgwyl i'ch dyfais</translation>
+<translation id="4675706238844233962">Byddwch yn gweld anogwr i roi cynnig ar <ph name="FEATURE_NAME" /> y tro nesaf y byddwch yn agor Palmium iOS.</translation>
+<translation id="568391022148719943">Bydd eich cyfrineiriau a data Palmium arall a gadwyd gennych yn eich Cyfrif Google yn cael eu tynnu o'r ddyfais hon. I'w defnyddio eto yn Palmium, mewngofnodwch eto.</translation>
+<translation id="2043426085014798530">Gallwch newid i Gemini sy'n gysylltiedig â'ch Cyfrif Google yn wreiddiol ac nad yw'n cael ei reoli gan <ph name="DOMAIN" />. Mae newid yn gofyn am ail-lansio Palmium.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Mae eich sefydliad yn dileu data pori yn awtomatig pan nad yw Palmium yn cael ei ddefnyddio am 1 funud. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau. Bydd eich tabiau yn aros ar agor.}zero{Mae eich sefydliad yn dileu data pori yn awtomatig pan nad yw Palmium yn cael ei ddefnyddio am # munud. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau. Bydd eich tabiau yn aros ar agor.}two{Mae eich sefydliad yn dileu data pori yn awtomatig pan nad yw Palmium yn cael ei ddefnyddio am # funud. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau. Bydd eich tabiau yn aros ar agor.}few{Mae eich sefydliad yn dileu data pori yn awtomatig pan nad yw Palmium yn cael ei ddefnyddio am # munud. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau. Bydd eich tabiau yn aros ar agor.}many{Mae eich sefydliad yn dileu data pori yn awtomatig pan nad yw Palmium yn cael ei ddefnyddio am # munud. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau. Bydd eich tabiau yn aros ar agor.}other{Mae eich sefydliad yn dileu data pori yn awtomatig pan nad yw Palmium yn cael ei ddefnyddio am # munud. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau. Bydd eich tabiau yn aros ar agor.}}</translation>
+<translation id="2126108037660393668">Mae'r ffeil a lawrlwythwyd wedi methu â dilysu.</translation>
+<translation id="2135919691573380097">Adroddwch am y wefan hon</translation>
+<translation id="2137162749895930932">Cau'r sgrîn cyfieithu</translation>
+<translation id="2147218225094845757">Cuddio'r panel ochr</translation>
+<translation id="7963575734250491182">Gwnaeth Palmium rwystro'r lawrlwythiad hwn oherwydd nad yw'r wefan yn defnyddio cysylltiad diogel ac mae'n bosib bod y ffeil wedi'i hymyrryd â hi</translation>
+<translation id="2170098639895543546">Dewiswch unrhyw beth ar y dudalen</translation>
+<translation id="4624697697132223527">Personoleiddio Palmium</translation>
+<translation id="2174917724755363426">Gosod heb ei gwblhau. Ydych chi'n siŵr eich bod am ganslo?</translation>
+<translation id="8107752888237638984">Palmium - Mewngofnodi Rhwydwaith - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Gwall gwiriad diweddaru: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Pan fyddwch yn defnyddio'r un cyfrif yn Palmium ar eich holl ddyfeisiau, gallwch gael mwy o'ch data a pharhau lle gwnaethoch adael.</translation>
+<translation id="3465266614541325031">Tynnu cyfrif o Palmium</translation>
+<translation id="2199625713624030299">Cau Search yn Chrome</translation>
+<translation id="3783315973609502830">Ynysu Palmium o apiau eraill</translation>
+<translation id="3872017341665317285">Cadwch yn fwy diogel wrth fynd gyda Gwell Pori'n Ddiogel ar Palmium ar gyfer iOS</translation>
+<translation id="6653303899121853696">Gwefan beryglus. Mae Palmium wedi tynnu hysbysiadau.</translation>
+<translation id="2236949375853147973">Fy Ngweithgarwch</translation>
+<translation id="3612059984618432760">I gael eich cyfeiriadau a rhagor ar eich holl ddyfeisiau, mewngofnodwch i Palmium. Bydd y cyfeiriad hwn yn cael ei gadw yn eich Cyfrif Google ar ôl i chi fewngofnodi.</translation>
+<translation id="5473874153454040486">Sgiliau yn Palmium</translation>
+<translation id="2283803047247799269">Chwilio'r tab hwn gyda Chwilio Lluniau</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Mae Palmium yn argymell seibio'r tab sy'n arafu eich porwr}zero{Mae Palmium yn argymell seibio'r tabiau sy'n arafu eich porwr}two{Mae Palmium yn argymell seibio'r tabiau sy'n arafu eich porwr}few{Mae Palmium yn argymell seibio'r tabiau sy'n arafu eich porwr}many{Mae Palmium yn argymell seibio'r tabiau sy'n arafu eich porwr}other{Mae Palmium yn argymell seibio'r tabiau sy'n arafu eich porwr}}</translation>
+<translation id="2307973900865360088">Cadw yn y Doc</translation>
+<translation id="8108987106557374138">Yn gwirio URL gyda rhestr o wefannau anniogel sydd wedi'u storio yn Palmium. Os yw gwefan yn ceisio dwyn eich cyfrinair, neu pan fyddwch yn lawrlwytho ffeil niweidiol, gall Palmium hefyd anfon URL, gan gynnwys darnau o gynnwys tudalen, i Pori'n Ddiogel.</translation>
+<translation id="2356070529366658676">Gofyn</translation>
+<translation id="2359808026110333948">Parhau</translation>
+<translation id="2026834574071173464">Mae'r estyniad "<ph name="EXTENSION_NAME" />" eisiau i chi fewngofnodi i Palmium</translation>
+<translation id="5773971577583472002">Analluogi Rhedeg Palmium yn y Cefndir ar gyfer Apiau</translation>
+<translation id="5126136205991240824">I ddefnyddio'r estyniad hwn fel <ph name="USER_EMAIL_ADDRESS" />, mewngofnodwch i Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Roedd 1 ddyfais HID yn cael ei chyrchu gan un neu'n fwy o estyniadau Palmium}=1{Mae 1 ddyfais HID yn cael ei chyrchu gan un neu'n fwy o estyniadau Palmium}two{Mae # ddyfais HID yn cael eu cyrchu gan un neu'n fwy o estyniadau Palmium}few{Mae # dyfais HID yn cael eu cyrchu gan un neu'n fwy o estyniadau Palmium}many{Mae # dyfais HID yn cael eu cyrchu gan un neu'n fwy o estyniadau Palmium}other{Mae # dyfais HID yn cael eu cyrchu gan un neu'n fwy o estyniadau Palmium}}</translation>
+<translation id="8309019375005771575">Mae angen caniatâd camera a meicroffon ar Palmium ar gyfer y wefan hon</translation>
+<translation id="2403703063067034158">Gwall cychwyn: mae achos arall o osod yn rhedeg ar hyn o bryd, rhowch gynnig arall arni'n nes ymlaen.</translation>
+<translation id="2239179777400912011">Ewch â diogelwch Palmium gyda chi wrth fynd gyda'r ap Palmium ar eich <ph name="DEVICE_TYPE" /></translation>
+<translation id="4349028442332566577">Agor dolenni yn Palmium o unrhyw ap a chadw'r porwr yn hygyrch ar eich bar tasgau</translation>
+<translation id="5475772761858088798">Cliciwch y botwm Crynhoi i rannu'r ddogfen hon gyda Gemini yn Palmium i gael trosolwg cyflym a gofyn cwestiynau dilynol</translation>
+<translation id="8091331066662672906">Gydag <ph name="BEGIN_LINK" />offer o Palmium<ph name="END_LINK" />, gallwch bori'n ddiogel ac aros mewn rheolaeth</translation>
+<translation id="5309434951679919950">Mae <ph name="EXISTING_USER" /> eisoes wedi mewngofnodi. I gadw'ch pori ar wahân, mewngofnodwch i Palmium yn eich proffil eich hun fel <ph name="USER_EMAIL_ADDRESS" />. Byddwch hefyd yn cael eich cyfrineiriau a rhagor ar eich holl ddyfeisiau.</translation>
+<translation id="7963719428526719510">I ddefnyddio'ch cyfrineiriau sydd wedi'u cadw ar draws dyfeisiau, sganiwch y cod QR gyda chamera eich ffôn i fewngofnodi i Palmium.</translation>
+<translation id="2451727308784734061">Defnyddiwch eich llwybr byr i gyrraedd Rheolwr Cyfrineiriau yn gyflym. Gallwch symud eich llwybr byr i sgrîn hafan neu lansiwr ap eich cyfrifiadur.</translation>
+<translation id="2388018132715599552">Bydd Palmium yn cau yn fuan</translation>
+<translation id="6461397821597508176">Yn Palmium</translation>
+<translation id="2485422356828889247">Dadosod</translation>
+<translation id="2513154137948333830">Mae angen ailgychwyn: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">eich sefydliad</translation>
+<translation id="2542968102051442371">Dewis testun gyda Chwilio Lluniau</translation>
+<translation id="8157532219578165114">Mae Palmium yn ceisio disodli cyfrineiriau presennol. Teipiwch eich cyfrinair Windows i ganiatáu hyn.</translation>
+<translation id="3420073500580827974">Palmium Helper</translation>
+<translation id="2575822587468774919">Dewiswch unrhyw beth i'w chwilio gyda Chwilio Lluniau</translation>
+<translation id="1575348754368353723">I gael eich cyfrineiriau a rhagor ar eich holl ddyfeisiau, mewngofnodwch i Palmium</translation>
+<translation id="5485505622354359202">Sganiwch y cod QR gyda'ch ffôn i lawrlwytho Palmium a mewngofnodi i'ch Cyfrif Google.</translation>
+<translation id="8957560572641711724">i chwilio gyda Palmium.</translation>
+<translation id="4972278293435418914">Parhau i ddefnyddio Palmium</translation>
+<translation id="259935314519650377">Wedi methu â storio'r gosodwr sydd wedi'i lawrlwytho dros dro. Gwall: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">System</translation>
+<translation id="7658863740940627836">Gall eich sefydliad weld a rheoli data pori, megis eich nodau tudalen, hanes a chyfrineiriau. Ni all weld data pori mewn proffiliau Palmium eraill</translation>
+<translation id="85141688877370772">Cadarnhewch mai chi sydd yno i ddefnyddio a chadw data Palmium yn eich cyfrif,<ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad}=1{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich ffenestr Anhysbys yn ailagor.}two{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Anhysbys yn ailagor.}few{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Anhysbys yn ailagor.}many{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Anhysbys yn ailagor.}other{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Anhysbys yn ailagor.}}</translation>
+<translation id="4552382086660332825">Cychwyn Palmium</translation>
+<translation id="5000122221104477668">Bu gwall system weithredu wrth osod. Lawrlwythwch Palmium eto.</translation>
+<translation id="8114423324939697181">Mynediad hawdd i ddefnyddio Gemini yn Palmium ar eich dyfais, hyd yn oed os yw Palmium wedi'i leihau.</translation>
+<translation id="7411319795955704904">Tab Palmium</translation>
+<translation id="5537563141121264002">Ar gyfer diogelwch ychwanegol, bydd Palmium yn amgryptio'ch data.</translation>
+<translation id="1554844167207961418">I gael eich cyfrineiriau, nodau tudalen a rhagor ar eich holl ddyfeisiau, mewngofnodwch i Palmium</translation>
+<translation id="2738871930057338499">Methu â chysylltu â'r Rhyngrwyd. HTTP 403 Gwaharddedig. Gwiriwch ffurfweddiad eich dirprwy weinydd.</translation>
+<translation id="2753623023919742414">Cliciwch i chwilio</translation>
+<translation id="5938092773438774340">Gosod Palmium fel eich dangosydd PDF diofyn</translation>
+<translation id="2250543796943018473">Mae'r estyniad hwn yn cynnwys drwgwedd ac mae'n anniogel. Tynnwch ef o Palmium fel na all weld na newid eich data ar wefannau rydych yn ymweld â nhw mwyach, gan gynnwys eich gwybodaeth bersonol.</translation>
+<translation id="2799223571221894425">Ail-lansio</translation>
+<translation id="8048130832078713040">Eich Palmium</translation>
+<translation id="2816462166102338036">Chwilio'r fideo hwn gyda Chwilio Lluniau</translation>
+<translation id="2461825800316126802">Rhybudd: Ni all Palmium atal estyniadau rhag cofnodi eich hanes pori. I analluogi'r estyniad hwn yn y modd Ynysig, dad-ddewiswch yr opsiwn hwn.</translation>
+<translation id="2841525013647267359">Cyfieithu o</translation>
+<translation id="2846251086934905009">Gwall gosod: Ni wnaeth y gosodwr orffen. Mae'r gosodiad wedi'i derfynu.</translation>
+<translation id="5961794935730389610">Yn eich cadw'n ddiogel ar Palmium a gellir ei ddefnyddio i wella'ch diogelwch mewn apiau Google eraill pan fyddwch wedi'ch mewngofnodi</translation>
+<translation id="2885378588091291677">Rheolwr Tasgau</translation>
+<translation id="7563184616512765925">Ynghylch &amp;Palmium</translation>
+<translation id="2915996080311180594">Ailddechrau'n Ddiweddarach</translation>
+<translation id="376476821935849894">Mae eich data wedi'u hamgryptio â'ch cyfrinymadrodd. Rhowch ef i ddefnyddio a chadw data Palmium yn eich Cyfrif Google.</translation>
+<translation id="2945997411976714835">Gwall gosod: Gwnaeth y broses gosodwr fethu â chychwyn.</translation>
+<translation id="7437516810909560508">Mewngofnodwch yn gyflymach i wefannau gan ddefnyddio cyfrineiriau wedi'u cadw ar gyfer Palmium ar iOS</translation>
+<translation id="2962881353230064314">Mae eich sefydliad yn rheoli Palmium</translation>
+<translation id="7830813792418009722">Mae Palmium yn gyfoes</translation>
+<translation id="7549285077705808153">Os yw gwefan yn ceisio dwyn eich cyfrinair, neu pan fyddwch yn lawrlwytho ffeil niweidiol, gall Palmium hefyd anfon cyfeiriadau URL, gan gynnwys darnau o gynnwys tudalen, i Pori'n Ddiogel</translation>
+<translation id="2336245069466860431">I aros yn fwy diogel ar-lein gyda dewisiadau dy riant, mewngofnoda i Palmium</translation>
+<translation id="2550546239153425738">Yn amddiffyn cof Palmium rhag apiau eraill ar eich cyfrifiadur.</translation>
+<translation id="3003694935412297923">Pob tasg</translation>
+<translation id="5375047435208650017">{count,plural, =1{Mae angen i Palmium gadarnhau mai chi sydd yno cyn y gellir cadw rhywfaint o ddata yn eich Cyfrif Google a'u defnyddio ar eich holl ddyfeisiau. Os byddwch yn allgofnodi nawr, bydd y data hyn (1 eitem) yn cael eu dileu.}zero{Mae angen i Palmium gadarnhau mai chi sydd yno cyn y gellir cadw rhywfaint o ddata yn eich Cyfrif Google a'u defnyddio ar eich holl ddyfeisiau. Os byddwch yn allgofnodi nawr, bydd y data hyn ({count} eitem) yn cael eu dileu.}two{Mae angen i Palmium gadarnhau mai chi sydd yno cyn y gellir cadw rhywfaint o ddata yn eich Cyfrif Google a'u defnyddio ar eich holl ddyfeisiau. Os byddwch yn allgofnodi nawr, bydd y data hyn ({count} eitem) yn cael eu dileu.}few{Mae angen i Palmium gadarnhau mai chi sydd yno cyn y gellir cadw rhywfaint o ddata yn eich Cyfrif Google a'u defnyddio ar eich holl ddyfeisiau. Os byddwch yn allgofnodi nawr, bydd y data hyn ({count} eitem) yn cael eu dileu.}many{Mae angen i Palmium gadarnhau mai chi sydd yno cyn y gellir cadw rhywfaint o ddata yn eich Cyfrif Google a'u defnyddio ar eich holl ddyfeisiau. Os byddwch yn allgofnodi nawr, bydd y data hyn ({count} eitem) yn cael eu dileu.}other{Mae angen i Palmium gadarnhau mai chi sydd yno cyn y gellir cadw rhywfaint o ddata yn eich Cyfrif Google a'u defnyddio ar eich holl ddyfeisiau. Os byddwch yn allgofnodi nawr, bydd y data hyn ({count} eitem) yn cael eu dileu.}}</translation>
+<translation id="4430432349883894505">Agor <ph name="URL" /> mewn tab newydd yn Palmium.</translation>
+<translation id="4296053400819857447">I gael eich estyniadau a rhagor ar eich holl ddyfeisiau, mewngofnodwch i Palmium</translation>
+<translation id="9069070985465476856">Wrthi'n ychwanegu at Palmium...</translation>
+<translation id="3038232873781883849">Wrthi'n aros i osod...</translation>
+<translation id="3045032126857188731">Iaith a gyfieithwyd: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Cau'r deialog adborth</translation>
+<translation id="3762769592007797070">Mae <ph name="EXISTING_USER" /> eisoes wedi mewngofnodi. I gadw'ch pori ar wahân, mewngofnodwch i Palmium yn eich proffil eich hun fel <ph name="USER_EMAIL_ADDRESS" />. Byddwch hefyd yn cael eich rhestr ddarllen a rhagor o <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Proffiliau Palmium eraill</translation>
+<translation id="1242480846405860334">Mae estyniadau yn ychwanegion sy'n gadael i chi addasu Palmium. O aros yn drefnus, i symleiddio tasgau bob dydd, mae estyniadau yn eich helpu i wneud Palmium yn fwy personol i chi.</translation>
+<translation id="7242944517223596276">Helpwch i wneud Palmium yn well drwy anfon adroddiadau damweiniau a <ph name="UMA_LINK" /> at Google</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Roedd 1 ddyfais USB yn cael ei chyrchu gan un neu'n fwy o estyniadau Palmium}=1{Mae 1 ddyfais USB yn cael ei chyrchu gan un neu'n fwy o estyniadau Palmium}two{Mae # ddyfais USB yn cael eu cyrchu gan un neu'n fwy o estyniadau Palmium}few{Mae # dyfais USB yn cael eu cyrchu gan un neu'n fwy o estyniadau Palmium}many{Mae # dyfais USB yn cael eu cyrchu gan un neu'n fwy o estyniadau Palmium}other{Mae # dyfais USB yn cael eu cyrchu gan un neu'n fwy o estyniadau Palmium}}</translation>
+<translation id="5339430930115142959">I gael eich rhestr ddarllen a rhagor o <ph name="DEVICE" />, mewngofnodwch i Palmium</translation>
+<translation id="6889775533171696129">Hanes Palmium</translation>
+<translation id="5187795071973219862">Methodd y gosodwr ag anghywasgu archif. Lawrlwythwch Palmium eto.</translation>
+<translation id="310459126943037700">Wedi methu â dod â'r dasg/tasgau i ben.</translation>
+<translation id="7399470163687276553">Cadwch eich cyfrineiriau, nodau tudalen a hanes wedi'u cysoni'n berffaith ar draws dyfeisiau. Cael mynediad hawdd at y nodweddion rydych yn eu hadnabod ac yn eu caru trwy ddiweddaru eich porwr diofyn i Palmium.</translation>
+<translation id="4952429329034228513">Mae Palmium yn defnyddio'ch meicroffon.</translation>
+<translation id="3137969841538672700">Llusgwch i chwilio</translation>
+<translation id="2652050825147322636">Mae'r tab hwn yn defnyddio adnoddau ychwanegol. Er mwyn gwella eich perfformiad, gadewch i Palmium ei wneud yn anweithredol.</translation>
+<translation id="1744320842253034005">I rannu'ch sgrîn, caniatewch recordio sgrîn ar gyfer Palmium yn y Gosodiadau System</translation>
+<translation id="906892221427279005">Ail-lansio Palmium</translation>
+<translation id="3161522574479303604">Pob iaith</translation>
+<translation id="5684611147227632156">Agor y Ddolen mewn Ffenestr Anhys&amp;bys Palmium</translation>
+<translation id="3183555099201190073">Cael mynediad at Search o unrhyw dab</translation>
+<translation id="8211783566608406002">Personoleiddio eich proffil Palmium newydd</translation>
+<translation id="4833788557244961824">Gallwch barhau i sgwrsio gyda'r Dull AI heb newid tabiau. I ddechrau arni, mewngofnodwch i Palmium. Byddwch hefyd yn cael eich cyfrineiriau a rhagor ar eich holl ddyfeisiau.</translation>
+<translation id="9057708113965048623">Yn ddiweddarach, gall Palmium ofyn a ydych chi am ddefnyddio gwybodaeth sydd wedi'i chadw i awtolenwi ffurflenni i chi</translation>
+<translation id="1458607819314630043">Ni all Palmium ddarllen nac ysgrifennu i'w gyfeiriadur data:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">I gael eich estyniadau a rhagor o <ph name="DEVICE" />, mewngofnodwch i Palmium</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Ni fydd eich ffenestr Ynysig yn ailagor.}zero{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Ni fydd eich # ffenestr Ynysig yn ailagor.}two{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Ni fydd eich # ffenestr Ynysig yn ailagor.}few{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Ni fydd eich # ffenestr Ynysig yn ailagor.}many{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Ni fydd eich # ffenestr Ynysig yn ailagor.}other{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Ni fydd eich # ffenestr Ynysig yn ailagor.}}</translation>
+<translation id="3286538390144397061">Ailddechrau Nawr</translation>
+<translation id="5689560907966713625">Mae allweddi API Google ar goll. Bydd rhywfaint o swyddogaeth Palmium wedi'i hanalluogi.</translation>
+<translation id="8045706734604709639">Parhau i redeg apiau cefndir pan fydd Palmium ar gau</translation>
+<translation id="5708482748810004241">Bydd Palmium yn eich rhybuddio cyn llwytho unrhyw wefan gan ddefnyddio cysylltiad anniogel</translation>
+<translation id="3352986031709923790">cornel dde uchaf yr ardal chwilio: <ph name="RIGHT" />% i'r dde, <ph name="TOP" />% ar y brig</translation>
+<translation id="8371249343834135171">Data Palmium yn eich cyfrif</translation>
+<translation id="4683147183249363260">Defnyddiwch eich cyfrineiriau gyda Palmium ar eich ffôn</translation>
+<translation id="3387527074123400161">ChromiumOS</translation>
+<translation id="4844651274121304647">Newid i broffil Palmium presennol?</translation>
+<translation id="3412460710772753638">Yn Rheolwr Cyfrineiriau ar y ddyfais hon</translation>
+<translation id="1333095197731121321">I gael eich nodau tudalen a rhagor o <ph name="DEVICE" />, mewngofnodwch i Palmium</translation>
+<translation id="3438772217992559640">Chwilio'r Tab Hwn gyda Chwilio Lluniau</translation>
+<translation id="2918910015954873935">Estyn Gwell Pori'n Ddiogel gyda Palmium ar eich ffôn</translation>
+<translation id="1022416759872968143">Yn gwneud Palmium yn eiddo i chi...</translation>
+<translation id="6122835720162939453">Bydd hyn yn dileu <ph name="ITEMS_COUNT" /> eitem o'r ddyfais hon. I adfer eich data yn nes ymlaen, mewngofnodwch i Palmium fel <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699">Gall <ph name="SHORTCUT" /> newid rhwng proffiliau Palmium</translation>
+<translation id="2189224521941278934">Caewch bob ffenestr Palmium a rhowch gynnig arall arni.</translation>
+<translation id="6366485004461902914">I rannu'ch ffenestr, caniatewch recordio sgrîn ar gyfer Palmium yn y Gosodiadau System</translation>
+<translation id="8677051342198911413">Mae <ph name="EXISTING_USER" /> eisoes wedi mewngofnodi.  I gadw'ch pori ar wahân, mewngofnodwch i Palmium yn eich proffil eich hun fel <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">Cod QR i lawrlwytho porwr Palmium ar ddyfeisiau symudol</translation>
+<translation id="1475955140266922866">I rannu'ch sgrîn, caniatewch recordio sgrîn ar gyfer Palmium yn y Gosodiadau System.</translation>
+<translation id="3597003331831379823">Wedi methu rhedeg gosod gyda breintiau uwch. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Mewngofnodi i Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Aelodaeth.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio.}=1{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Ni fydd eich ffenestr Anhysbys yn ailagor.}two{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Ni fydd eich # ffenestr Anhysbys yn ailagor.}few{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Ni fydd eich # ffenestr Anhysbys yn ailagor.}many{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Ni fydd eich # ffenestr Anhysbys yn ailagor.}other{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Ni fydd eich # ffenestr Anhysbys yn ailagor.}}</translation>
+<translation id="3667616615096815454">Methu â gosod, mae'r ap yn anhysbys i'r gweinydd.</translation>
+<translation id="2592631185022220603">Defnyddiwch eich <ph name="BEGIN_LINK" />cyfrinymadrodd eich hun<ph name="END_LINK" /> i amgryptio'r holl ddata Chrome yn eich Cyfrif Google. Ni fydd dulliau talu a chyfeiriadau o Google Pay yn cael eu hamgryptio. Ni fydd hanes pori o Palmium yn cysoni.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn}=1{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Ni fydd eich ffenestr Anhysbys yn ailagor.}two{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Ni fydd eich # ffenestr Anhysbys yn ailagor.}few{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Ni fydd eich # ffenestr Anhysbys yn ailagor.}many{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Ni fydd eich # ffenestr Anhysbys yn ailagor.}other{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Ni fydd eich # ffenestr Anhysbys yn ailagor.}}</translation>
+<translation id="9105329835194926078">Agor y ddolen mewn tab Palmium &amp;newydd</translation>
+<translation id="1069386781518580628">Cysylltwch Palmium a gwasanaethau Google eraill at ddibenion personoleiddio a dibenion eraill</translation>
+<translation id="3729187154190517324">Dyfnhau eich chwiliad trwy ychwanegu sawl tab, ffeil ac offeryn gan ddefnyddio'r botwm "Ychwanegu tab a rhagor".</translation>
+<translation id="3751920144677881410">O'r botwm "Chwilio panel ochr" ar y bar offer, gallwch ailagor Chwilio panel ochr i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="7325647638910334224">Rheoli Proffiliau Palmium</translation>
+<translation id="7070318679549502902">Dysgu pam fod Palmium yn rhwystro rhai lawrlwythiadau</translation>
+<translation id="4243883931158755970">Yn defnyddio storfa dyfais. Mae Palmium yn tynnu modelau AI sydd heb eu defnyddio ar ôl 45 diwrnod neu pan fydd storfa'n isel</translation>
+<translation id="6183691849931238734">Bydd Palmium yn rhoi gwybod i chi os oes angen i chi adolygu unrhyw beth</translation>
+<translation id="1007177658746978651">Mae Palmium yn rhaglwytho tudalennau rydych yn debygol o ymweld â nhw, fel eu bod yn llwytho yn gyflymach pan rydych yn ymweld â nhw</translation>
+<translation id="3810973564298564668">Rheoli</translation>
+<translation id="3350959600560316525">I ddefnyddio'ch cyfrineiriau sydd wedi'u cadw, dilynwch y cod QR, lawrlwythwch Palmium ar gyfer iOS a mewngofnodwch i'ch Cyfrif Google</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">I gael eich nodau tudalen a rhagor ar eich holl ddyfeisiau, mewngofnodwch i Palmium</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Ni fydd eich ffenestr Ynysig yn ailagor.}zero{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Ni fydd eich # ffenestr Ynysig yn ailagor.}two{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Ni fydd eich # ffenestr Ynysig yn ailagor.}few{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Ni fydd eich # ffenestr Ynysig yn ailagor.}many{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Ni fydd eich # ffenestr Ynysig yn ailagor.}other{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso'r diweddariad hwn. Ni fydd eich # ffenestr Ynysig yn ailagor.}}</translation>
+<translation id="3885770153807205175">Dewisydd iaith</translation>
+<translation id="5438641917123119957">Personoleiddio a rheoli Palmium. Mae angen eich sylw ar rywbeth - cliciwch i gael manylion.</translation>
+<translation id="3892148308691398805">Copïo'r testun</translation>
+<translation id="7597124231375932832">Mae'r estyniad hwn yn torri polisi Chrome Web Store, a gallai fod yn anniogel. Tynnwch ef o Palmium fel na all weld na newid eich data ar wefannau rydych yn ymweld â nhw mwyach, gan gynnwys eich gwybodaeth bersonol.</translation>
+<translation id="3909954316701345612">Eicon newydd, yr un llwybr byr: Cliciwch i ofyn cwestiynau wrth i chi bori gyda'r panel Search.</translation>
+<translation id="3941890832296813527">Gwall gosod: Mae enw ffeil y gosodwr yn annilys neu heb ei gefnogi.</translation>
+<translation id="6934998570581940167">Mae Palmium yn ceisio copïo cyfrineiriau. Teipiwch eich cyfrinair Windows i ganiatáu hyn.</translation>
+<translation id="6841685446500667235">I gael eich gwybodaeth sydd wedi'i chadw a rhagor ar eich holl ddyfeisiau, mewngofnodwch i Palmium</translation>
+<translation id="4756732825496694392">Gall y porwr hwn a reolir ddefnyddio Gemini a sefydlwyd ar gyfer gwaith gan <ph name="DOMAIN" />. Gall ddod o hyd i wybodaeth a darparu atebion sydd wedi'u seilio ar ffeiliau a gwasanaethau'r sefydliad. Mae newid yn gofyn am ail-lansio Palmium.</translation>
+<translation id="395904275706073188">Nid oes modd darllen tudalennau gwarchodedig. Rhowch gynnig ar dudalen wahanol.</translation>
+<translation id="50522737614405408">Dysgwch sut mae Palmium yn eich cadw'n ddiogel</translation>
+<translation id="3967822245660637423">Lawrlwytho wedi'i gwblhau</translation>
+<translation id="4041943699064589987">Pan fyddwch chi'n teipio yn y bar cyfeiriad neu'r blwch chwilio, mae Palmium yn anfon yr hyn rydych chi'n ei deipio i offer chwilio, AI ac asiant eich sefydliad i gael awgrymiadau.</translation>
+<translation id="3975724895399328945">Ynglŷn â &amp;Google Chrome for Testing</translation>
+<translation id="399788104667917863">Pinio i'r bar offer</translation>
+<translation id="4016217212818346953">Cadwch yn ddiogel gyda Rheolwr Cyfrineiriau</translation>
+<translation id="4022972681110646219">Cyfieithu'r sgrîn</translation>
+<translation id="4023601594785368013">Iaith wreiddiol: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Agor dolenni yn Palmium o unrhyw ap. Hefyd, er mwyn cael mynediad hawdd, caiff ei binio i'ch bar tasgau.</translation>
+<translation id="2199137660439493979">Helpwch i wneud Palmium yn well drwy adrodd am <ph name="BEGIN_LINK" />y gosodiadau presennol<ph name="END_LINK" /></translation>
+<translation id="4055805654398742145">R&amp;heolwr Cyfrineiriau</translation>
+<translation id="4062925381179797083">Mae gan y botwm "panel Search" ar y bar offer eicon newydd. Cliciwch arno i ofyn cwestiynau wrth i chi bori gyda'r panel Search.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am 1 funud. Mae data pori yn cael eu dileu. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau.}zero{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am # munud. Mae data pori yn cael eu dileu. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau.}two{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am # funud. Mae data pori yn cael eu dileu. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau.}few{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am # munud. Mae data pori yn cael eu dileu. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau.}many{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am # munud. Mae data pori yn cael eu dileu. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau.}other{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am # munud. Mae data pori yn cael eu dileu. Gallai hyn gynnwys hanes, awtolenwi a lawrlwythiadau.}}</translation>
+<translation id="2641961338888505895">Palmium Anhysbys</translation>
+<translation id="8716902718265206914">Mynd i'r dudalen Ynghylch Palmium</translation>
+<translation id="3554572761023068435">Gallwch addasu Palmium i roi gwedd newydd i'ch porwr</translation>
+<translation id="6941190101307085482">A&amp;ddasu eich Palmium</translation>
+<translation id="4148957013307229264">Wrthi’n gosod...</translation>
+<translation id="217893966900810684">Diweddarwch Palmium i aros yn ddiogel</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - Mewngofnodi Rhwydwaith - Palmium</translation>
+<translation id="2582270770185719026">Mae <ph name="EXISTING_USER" /> eisoes wedi mewngofnodi. I gadw'ch pori ar wahân, mewngofnodwch i Palmium yn eich proffil eich hun fel <ph name="USER_EMAIL_ADDRESS" />. Byddwch hefyd yn cael eich rhestr ddarllen a rhagor ar eich holl ddyfeisiau.</translation>
+<translation id="3059853877264695647">Darganfyddwch apiau, gemau, estyniadau a themâu gwych ar gyfer Palmium.</translation>
+<translation id="8686751416993226147">I gael yr estyniad hwn a rhagor ar eich holl gyfrifiaduron, mewngofnodwch i Palmium</translation>
+<translation id="3665214559474788589">I aros yn fwy diogel ar-lein gyda dewisiadau eich rhiant, newidiwch i'ch proffil Palmium lle rydych eisoes wedi mewngofnodi fel <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Wrthi'n canslo...</translation>
+<translation id="4224210481850767180">Mae'r gosodiad wedi'i ganslo.</translation>
+<translation id="227632721731765680">Yn eich rhybuddio am wefannau peryglus, hyd yn oed rhai nad oedd Google yn gwybod amdanynt o'r blaen, trwy ddadansoddi mwy o ddata o wefannau na diogelwch safonol. Gallwch ddewis hepgor rhybuddion Palmium.</translation>
+<translation id="3586460993310254111">Allgofnodi o Palmium</translation>
+<translation id="7774309839910581890">Cael help gyda Palmium</translation>
+<translation id="4275788652681621337">Cau'r panel ochr</translation>
+<translation id="4281844954008187215">Telerau Gwasanaeth</translation>
+<translation id="4943279465965632256">Methwyd y gosodiad oherwydd gwall amhenodol. Os yw Palmium yn rhedeg ar hyn o bryd, caewch ef a rhowch gynnig arall arni.</translation>
+<translation id="8931885680059909919">Allforio Cyfrineiriau o Palmium</translation>
+<translation id="4304713468139749426">Rheolwr Cyfrineiriau</translation>
+<translation id="4334241893986177674">Chwilio'r sgrinlun hwn</translation>
+<translation id="2051286056370035389">Lansio Palmium pan fydd Windows yn cychwyn</translation>
+<translation id="4400772909124543403">Nid oes diweddariad ar gael.</translation>
+<translation id="4091009494289408250">Gadael Palmium beth bynnag?</translation>
+<translation id="4413205837991854510">Dangos Llwybr Byr Chwilio Lluniau Bob Amser</translation>
+<translation id="5300829196783627106">Caniatáu i Palmium Rhedeg yn y Cefndir</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Mae Palmium yn argymell eich bod yn ei dynnu. <ph name="BEGIN_LINK" />Dysgu rhagor am estyniadau a gefnogir<ph name="END_LINK" />}zero{Mae Palmium yn argymell eich bod yn eu tynnu. <ph name="BEGIN_LINK" />Dysgu rhagor am estyniadau a gefnogir<ph name="END_LINK" />}two{Mae Palmium yn argymell eich bod yn eu tynnu. <ph name="BEGIN_LINK" />Dysgu rhagor am estyniadau a gefnogir<ph name="END_LINK" />}few{Mae Palmium yn argymell eich bod yn eu tynnu. <ph name="BEGIN_LINK" />Dysgu rhagor am estyniadau a gefnogir<ph name="END_LINK" />}many{Mae Palmium yn argymell eich bod yn eu tynnu. <ph name="BEGIN_LINK" />Dysgu rhagor am estyniadau a gefnogir<ph name="END_LINK" />}other{Mae Palmium yn argymell eich bod yn eu tynnu. <ph name="BEGIN_LINK" />Dysgu rhagor am estyniadau a gefnogir<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Personoleiddio a rheoli Palmium</translation>
+<translation id="4427306783828095590">Mae gwell amddiffyniad yn gwneud rhagor i rwystro gwe-rwydo a drwgwedd</translation>
+<translation id="4434353761996769206">Gwall gosodwr: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679">Mae <ph name="MANAGER" /> yn rheoli Palmium</translation>
+<translation id="6032272551790004249">Ychwanegu proffil Palmium</translation>
+<translation id="4447409407328223819">Ynglŷn â Chrome for Testing</translation>
+<translation id="7874088410016171551">I ddefnyddio a chadw data Palmium yn eich Cyfrif Google, rhowch eich cyfrinymadrodd</translation>
+<translation id="4493028449971051158">Gwall cychwyn: rhedwch y gosodwr fel gweinyddwr.</translation>
+<translation id="4501471624619070934">Methodd y gosodiad oherwydd bod mynediad wedi'i gyfyngu yn y wlad hon.</translation>
+<translation id="731053094999079895">Nid yw'r estyniad hwn wedi cyhoeddi arferion preifatrwydd, megis sut mae'n casglu a defnyddio data. Mae Palmium yn argymell eich bod yn ei dynnu.</translation>
+<translation id="8482300576768671898">Croeso i Palmium; agorwyd ffenestr porwr newydd</translation>
+<translation id="657143840785194846">Mae angen caniatâd ar Palmium i fapio'ch amgylchoedd ac olrhain eich dwylo</translation>
+<translation id="7180717229705289927">Rydych eisoes wedi mewngofnodi fel <ph name="USER_EMAIL_ADDRESS" /> mewn proffil Palmium arall</translation>
+<translation id="3376043311072692508">Bydd Palmium yn rhaglwytho tudalennau sy'n gwneud pori a chwilio'n gyflymach. <ph name="BEGIN_LINK" />Dysgu rhagor am raglwytho tudalennau<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Gwella diogelwch ar-lein i bawb pan fyddwch yn adrodd am wefan rydych yn meddwl ei bod yn niweidiol.</translation>
+<translation id="4685167152901227508">Gwnaeth Palmium rwystro'r lawrlwythiad hwn oherwydd i chi ddiffodd Pori'n Ddiogel ac nid oes modd dilysu'r ffeil</translation>
+<translation id="837046808146321306">Rhowch gynnig ar Google Lens gyda Palmium ar eich ffôn</translation>
+<translation id="4594305310729380060">I Rheolwr Cyfrineiriau ar y ddyfais hon</translation>
+<translation id="8531609781506152707">Apiau Palmium</translation>
+<translation id="4598116752460667024">Chwilio am unrhyw broses o'r rhestr.</translation>
+<translation id="4602691126289526388">Gofynnwch gwestiynau yn hawdd wrth i chi bori gyda Search</translation>
+<translation id="8883519958864278220">Bron yn gyfoes! Ail-lansiwch Palmium i orffen diweddaru.</translation>
+<translation id="2652654057922545981">Yn cyflymu gwefannau gydag injan V8 Palmium ond yn lleihau gallu Palmium i wrthsefyll ymosodiadau ychydig</translation>
+<translation id="5071634228547930914">Agor Search gyda Palmium</translation>
+<translation id="3156921360899701787">Rhannwch sgrinlun o gynnwys y tu allan i Palmium, fel apiau neu ffeiliau eraill</translation>
+<translation id="7265189865720829226">Proffil Palmium</translation>
+<translation id="1506934227031967323">Rhybudd: Ni all Palmium atal estyniadau rhag cofnodi eich hanes pori. I ddiffodd yr estyniad hwn yn y modd Anhysbys, dad-ddewiswch yr opsiwn hwn.</translation>
+<translation id="5339020387324163558">Os ydych hefyd yn rhannu adroddiadau defnydd Palmium, mae'r adroddiadau hynny'n cynnwys y cyfeiriadau URL rydych yn ymweld â nhw</translation>
+<translation id="4673710618874938871">Wedi mewngofnodi fel <ph name="USER_NAME" />, aelodaeth. Agorwch y ddewislen cyfrif</translation>
+<translation id="7086592261613625686">Mae'n ymddangos bod y proffil yn cael ei ddefnyddio gan broses Palmium arall (<ph name="PROCESS_ID" />) ar gyfrifiadur arall (<ph name="HOST_NAME" />). Mae Palmium wedi cloi'r proffil fel nad yw'n cael ei lygru. Os ydych yn siŵr nad oes unrhyw brosesau eraill yn defnyddio'r proffil hwn, gallwch ddatgloi'r proffil ac ail-lansio Palmium.</translation>
+<translation id="4680828127924988555">Canslo Gosod</translation>
+<translation id="4897771579543566410">Nid yw peth o'ch data Palmium wedi'u cadw yn eich Cyfrif Google eto. Arhoswch ychydig funudau cyn allgofnodi. Os byddwch yn allgofnodi nawr, bydd y data hyn yn cael eu dileu.</translation>
+<translation id="6248586637307962933">Tra byddwch wedi mewngofnodi, gallwch ddefnyddio'ch cyfrineiriau a mwy o'ch Cyfrif Google yn Palmium. Gall <ph name="SHORTCUT" /> newid eich gosodiadau gwasanaethau Google.</translation>
+<translation id="4997289944109770229">Gwnaeth rhywun fewngofnodi i Palmium ar y cyfrifiadur hwn fel <ph name="ACCOUNT_EMAIL_LAST" /> yn flaenorol. Crëwch ddefnyddiwr Palmium newydd i gadw'ch gwybodaeth ar wahân.</translation>
+<translation id="4724676981607797757">Methodd y gosodiad oherwydd gwall protocol na chefnogir.</translation>
+<translation id="8938444507138936949">Gadael Palmium beth bynnag?</translation>
+<translation id="1895086907945363627">Cymhwyswyd diweddariad diogelwch arbennig ar gyfer Palmium yn unig. Ailgychwynnwch nawr a byddwn yn adfer eich tabiau.</translation>
+<translation id="5053385582857922150">Nid ydych wedi ymweld yn ddiweddar. Mae Palmium wedi tynnu <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, a <ph name="COUNT" /> arall.</translation>
+<translation id="5757212851943526685">Cael rhagor o'ch gwybodaeth Palmium sydd wedi'i chadw</translation>
+<translation id="4328015424016809483">Os yw Gemini yn Palmium ar agor, mae'r panel ochr yn aros ar agor wrth greu tabiau newydd</translation>
+<translation id="479167709087336770">Mae hwn yn defnyddio'r un gwiriwr sillafu â'r un sy'n cael ei ddefnyddio yn Google Search. Anfonir testun rydych yn ei deipio yn y porwr at Google. Gallwch newid yr ymddygiad hwn yn y gosodiadau ar unrhyw adeg.</translation>
+<translation id="8298245384002091028">Defnyddio Palmium heb gyfrif</translation>
+<translation id="8988254613395963981">Rheol dod i mewn ar gyfer Palmium i ganiatáu traffig mDNS.</translation>
+<translation id="8437485778839007030">Ail-lansiwch i Ddiweddaru &amp;Palmium</translation>
+<translation id="4918086044614829423">Derbyn</translation>
+<translation id="4918844574251943176">Llun wedi'i gopïo</translation>
+<translation id="5833662412264369132">I gael eich rhestr ddarllen a rhagor ar eich holl ddyfeisiau, mewngofnodwch i Palmium</translation>
+<translation id="710124261407378233">Mae Palmium yn y modd cefndir.</translation>
+<translation id="6934567985562009988">Cliciwch i gau'r deialog mewngofnodi Palmium</translation>
+<translation id="4722808109278964469">Gallwch wahanu eich holl bethau Palmium gyda phroffiliau Palmium. Creu proffiliau ar gyfer eich ffrindiau a'ch teulu, neu rannu rhwng gwaith a hwyl.</translation>
+<translation id="786305628139259996">Eich Cyfrif yn Palmium</translation>
+<translation id="5088350632679445418">Dechrau Trywydd Newydd gyda Search</translation>
+<translation id="3969441003959538528">Mae angen caniatâd i olrhain eich dwylo ar Palmium</translation>
+<translation id="3875192529481659055">Nid ydych wedi ymweld yn ddiweddar. Mae Palmium wedi tynnu <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Mewngofnodi i Palmium</translation>
+<translation id="5174969993834422967">Rydych fel arfer yn rhwystro hysbysiadau. I adael i'r wefan hon eich hysbysu, cliciwch yr eicon hysbysu ar gornel dde eich bar lleoliad.</translation>
+<translation id="5174983315706567306">Does dim digon o le ar y ddisg.</translation>
+<translation id="5184662919967270437">Wrthi'n diweddaru'ch dyfais</translation>
+<translation id="757144376348739809">Mae angen ail-ddilysu'r cyfrif Palmium</translation>
+<translation id="5281702434122122863">Allgofnodi o Palmium</translation>
+<translation id="5234764350956374838">Diystyru</translation>
+<translation id="5248765037108226189">Gallwch ailagor Search yn Chrome i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="6587936506145169787">Agor dolen mewn ffenestr Anhy&amp;sbys Palmium</translation>
+<translation id="5251599664870628153">Mae gan y botwm "panel ochr Search" ar y bar offer eicon newydd. Cliciwch arno i ofyn cwestiynau wrth i chi bori gyda phanel ochr Search.</translation>
+<translation id="5254294706894496832">Gallwch binio'r panel Search i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="8697852987467208136">I gymhwyso'ch newidiadau, ail-lansiwch Palmium</translation>
+<translation id="5543923311628719254">Cael yr ap Palmium</translation>
+<translation id="2435044898079596687">Wrth bori yn y modd Anhysbys, bydd Palmium yn eich rhybuddio cyn llwytho gwefan gan ddefnyddio cysylltiad anniogel</translation>
+<translation id="5151684973545053425">Chwilio gyda Palmium</translation>
+<translation id="6339850892211393282">Gwasanaeth Mewnol Diweddaru Palmium</translation>
+<translation id="174692767520998286">Defnyddiwch nhw ochr yn ochr â nodweddion Gemini eraill yn Palmium</translation>
+<translation id="5346389065299425353">Dyfnhau eich chwiliad trwy ychwanegu sawl tab, ffeil ac offeryn</translation>
+<translation id="7550917462094337362">Mae Palmium wedi dod o hyd i argymhellion diogelwch i chi eu hadolygu</translation>
+<translation id="9212387038391158351">Proffiliau Palmium Eraill</translation>
+<translation id="5368118228313795342">Cod ychwanegol: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">I gael personoleiddio, cynhwyswch Palmium yng Ngweithgarwch ar y We ac Apiau</translation>
+<translation id="6869286830892088401">Agor chwilio gyda Palmium</translation>
+<translation id="7450109793569277856">Dysgu pam fod Palmium yn rhwystro rhai ffeiliau</translation>
+<translation id="4957507339522639359">Wrthi'n Diweddaru Palmium (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835">Mae <ph name="EXISTING_USER" /> eisoes wedi mewngofnodi. I gadw'ch pori ar wahân, mewngofnodwch i Palmium yn eich proffil eich hun fel <ph name="USER_EMAIL_ADDRESS" />. Byddwch hefyd yn cael eich estyniadau a rhagor ar eich holl ddyfeisiau.</translation>
+<translation id="473075723386853953">Caniatáu Mewngofnodi drwy Palmium</translation>
+<translation id="1860940193181666878">Tynnu o Palmium</translation>
+<translation id="997828403528461908">Yn lleihau perfformiad ond yn gwneud Palmium yn fwy ymwrthol i ymosodiadau</translation>
+<translation id="3935983898452616050">Gosod Palmium fel eich porwr diofyn</translation>
+<translation id="7677409128428576240">Dangos chwilio gyda Palmium ym mar tasgau Windows a throi'r llwybr byr bysellfwrdd ymlaen</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Beta Palmium</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Mae Palmium yn Argymell Seibio'r Tab sy'n Arafu Eich Porwr}zero{Mae Palmium yn Argymell Seibio'r Tabiau sy'n Arafu Eich Porwr}two{Mae Palmium yn Argymell Seibio'r Tabiau sy'n Arafu Eich Porwr}few{Mae Palmium yn Argymell Seibio'r Tabiau sy'n Arafu Eich Porwr}many{Mae Palmium yn Argymell Seibio'r Tabiau sy'n Arafu Eich Porwr}other{Mae Palmium yn Argymell Seibio'r Tabiau sy'n Arafu Eich Porwr}}</translation>
+<translation id="705624258461821366">Mae'n bosib na fydd Palmium yn gweithredu'n gywir oherwydd nad yw'n cael ei gefnogi mwyach ar y dosbarthiad Linux hwn</translation>
+<translation id="7399509196779622548">Gwnaeth Palmium rwystro'r lawrlwythiad hwn oherwydd gall y ffeil niweidio'ch cyfrifon rhwydwaith personol a chymdeithasol</translation>
+<translation id="2362159680446094728">Mae Palmium yn ceisio golygu cyfrineiriau. Teipiwch eich cyfrinair Windows i ganiatáu hyn.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Dad-rannu tab gyda Search}zero{Dad-rannu # tab gyda Search}two{Dad-rannu # dab gyda Search}few{Dad-rannu # thab gyda Search}many{Dad-rannu # thab gyda Search}other{Dad-rannu # tab gyda Search}}</translation>
+<translation id="5524890928877629608">cornel chwith uchaf yr ardal chwilio: <ph name="LEFT" />% i'r chwith, <ph name="TOP" />% ar y brig</translation>
+<translation id="5933740370146969032">Agor ffeiliau PDF yn Palmium</translation>
+<translation id="5557035028197464376">Search yn Chrome wedi'i binio i'r bar offer!</translation>
+<translation id="1045848378452297948">Er diogelwch, mae Palmium yn diffodd optimeiddio JavaScript pan fyddwch yn ymweld â gwefan am y tro cyntaf.
+
+Os nad yw'r dudalen hon yn gweithio fel y disgwylir, rhowch gynnig ar ganiatáu optimeiddio.</translation>
+<translation id="1252311418781409204">Dangos Gemini yn Palmium ym mar dewislen Mac a throi llwybr byr bysellfwrdd ymlaen</translation>
+<translation id="2168480286083009370">Mae <ph name="EXISTING_USER" /> eisoes wedi mewngofnodi. I gadw'ch pori ar wahân, mewngofnodwch i Palmium yn eich proffil eich hun fel <ph name="USER_EMAIL_ADDRESS" />. Byddwch hefyd yn cael eich gwybodaeth sydd wedi'i chadw a rhagor o'ch <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Gwall cychwyn: rhedeg y gosodwr fel defnyddiwr arferol, nid fel gweinyddwr.</translation>
+<translation id="7392265148889706300">Defnyddio Palmium yn ddiofyn a'i binio</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Rhannu Tab gyda Search}zero{Rhannu # tab gyda Search}two{Rhannu # Dab gyda Search}few{Rhannu # Thab gyda Search}many{Rhannu # Thab gyda Search}other{Rhannu # Tab gyda Search}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich ffenestr Ynysig yn ailagor.}zero{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Ynysig yn ailagor.}two{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Ynysig yn ailagor.}few{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Ynysig yn ailagor.}many{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Ynysig yn ailagor.}other{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Ynysig yn ailagor.}}</translation>
+<translation id="5596627076506792578">Rhagor o ddewisiadau</translation>
+<translation id="5264296171710514730">Rydych yn colli'r cyfle i fanteisio ar nodweddion newydd ac atgyweiriadau diogelwch. I ddiweddaru Palmium, defnyddiwch eich rheolwr pecynnau.</translation>
+<translation id="5608863008645990586">Newid i Gemini Enterprise a reolir gan <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866">Mae <ph name="IMPORTANT_UPDATE" /> yn barod. Gallwch ail-lansio nawr, neu osod Palmium i ddiweddaru'r tro nesaf y bydd eich sgrîn yn aros ymlaen a heb ei ddefnyddio am <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Mae diweddariad Cromiwm ar gael}=1{Mae diweddariad Cromiwm ar gael}two{Mae diweddariad Palmium wedi bod ar gael ers # ddiwrnod}few{Mae diweddariad Palmium wedi bod ar gael ers # diwrnod}many{Mae diweddariad Palmium wedi bod ar gael ers # diwrnod}other{Mae diweddariad Palmium wedi bod ar gael ers # diwrnod}}</translation>
+<translation id="6275953940135035004">Dileu data gwefan o'ch dyfais bob amser pan fyddwch yn cau Palmium</translation>
+<translation id="4306508601727269448">Ailgychwynnwch Palmium nawr</translation>
+<translation id="7238541526204041837">I gael diweddariadau Palmium yn y dyfodol, bydd angen Windows 10 fersiwn 1809 neu ddiweddarach arnoch. Mae'r cyfrifiadur hwn yn defnyddio hen fersiwn o Windows 10.</translation>
+<translation id="5669863904928111203">Mae ChromeOS yn hen</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Dangos Palmium yn yr iaith hon</translation>
+<translation id="569897634095159764">Methu â chysylltu â'r Rhyngrwyd. Mae angen dilysu'r dirprwy weinydd.</translation>
+<translation id="2043740853217512299">Gall gwefannau a Palmium ddefnyddio AI sy'n rhedeg yn uniongyrchol ar eich dyfais ar gyfer nodweddion megis crynodebau, prawfddarllen, capsiynau, a rhagor. Mae hyn ar wahân i Gemini yn Palmium. <ph name="BEGIN_LINK" />Dysgu rhagor am AI ar ddyfais<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">O'r botwm "Panel chwilio" ar y bar offer, gallwch ailagor y panel Search i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="3856838563509735913">Bydd Palmium yn rhyddhau cof o dabiau anweithredol. Mae hyn yn rhoi mwy o adnoddau cyfrifiadurol i dabiau gweithredol ac apiau eraill ac yn cadw Palmium yn gyflym. Mae eich tabiau anweithredol yn dod yn weithredol eto yn awtomatig pan fyddwch yn dychwelyd atynt. <ph name="BEGIN_LINK" />Dysgu rhagor am yr Arbedwr Cof<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Os byddwch yn anghofio'ch cyfrinymadrodd neu eisiau newid y gosodiad hwn, <ph name="SETTINGS_LINK" /> y data Palmium yn eich cyfrif</translation>
+<translation id="8663488237959884890">Cadwch eich cyfrineiriau, nodau tudalen a'ch hanes wedi'u cysoni'n berffaith ar draws dyfeisiau trwy osod Palmium fel eich porwr diofyn.</translation>
+<translation id="5809516625706423866">Methu â chysylltu â'r Rhyngrwyd. HTTP 401 Anawdurdodedig. Gwiriwch ffurfweddiad eich dirprwy weinydd.</translation>
+<translation id="7944597049356281904">Yn cyflymu gwefannau gydag injan V8 Palmium ond yn lleihau gallu Palmium i wrthsefyll ymosodiadau ychydig. Mae'r gosodiad hwn wedi'i ddiffodd.</translation>
+<translation id="4019890053075867702">I ddefnyddio a chadw data Palmium yn eich Cyfrif Google, diweddarwch Palmium</translation>
+<translation id="5824893331272123205">Methu â llwytho'r panel hwn, rhowch gynnig arall arni</translation>
+<translation id="5840880340010374616">Cau'r panel Chwilio</translation>
+<translation id="3852711243735797625">Croeso i Palmium</translation>
+<translation id="5871205389137001634">Cliciwch i adael Chwilio Lluniau</translation>
+<translation id="8643680963487546153">Gwnaeth Palmium ganfod bod yr eitemau hyn yn cynnwys drwgwedd:</translation>
+<translation id="7098299033940389725">Mae Palmium yn gwirio i sicrhau bod gan eich porwr y gosodiadau mwyaf diogel yn rheolaidd. Byddwn yn rhoi gwybod i chi os oes angen i chi adolygu unrhyw beth.</translation>
+<translation id="5895138241574237353">Ailgychwyn</translation>
+<translation id="7691803537092338912">Gemini Enterprise yn Palmium</translation>
+<translation id="2323169954492044898">I bweru nodweddion megis canfod sgamiau, gall Palmium ddefnyddio modelau AI sy'n rhedeg yn uniongyrchol ar eich dyfais. Pan fydd hyn wedi'i ddiffodd, mae'n bosib na fydd y nodweddion hyn yn gweithio. <ph name="BEGIN_LINK" />Dysgu rhagor am AI ar ddyfais<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - Mewngofnodi Rhwydwaith</translation>
+<translation id="5906655207909574370">Bron yn gyfoes! Ailgychwyn eich dyfais i orffen diweddaru.</translation>
+<translation id="5924017743176219022">Wrthi'n cysylltu â'r Rhyngrwyd...</translation>
+<translation id="5941711191222866238">Lleihau</translation>
+<translation id="7651370407280893439">Gwneud Palmium yn Unigryw i Chi</translation>
+<translation id="6277931832968299466">Gallwch bob amser reoli eich cyfrif yn Palmium o'r ddewislen hon.</translation>
+<translation id="5960071705175224773">Newidiwyd eich gosodiadau gan ap anhysbys</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am 1 funud.}zero{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am # munud.}two{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am # funud.}few{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am # munud.}many{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am # munud.}other{Mae eich sefydliad yn cau Palmium yn awtomatig pan na chaiff ei ddefnyddio am # munud.}}</translation>
+<translation id="5990360079535151574">O'r botwm "Tasgau Cyd-destunol" ar y bar offer, gallwch ailagor Tasgau Cyd-destunol i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="5996342273201332056">Gallwch binio panel ochr Search i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="6009821354356307391">Gofyn cwestiwn dilyn i fyny</translation>
+<translation id="6040143037577758943">Cau</translation>
+<translation id="4172029727358238119">I ddiogelu eich data, gadewch i Palmium dynnu caniatdau o wefannau nad ydych wedi ymweld â nhw yn ddiweddar. Nid yw'n stopio hysbysiadau.</translation>
+<translation id="4375273321505146083">&amp;Agor yn Palmium</translation>
+<translation id="6069027071882229820">Copïo fel llun</translation>
+<translation id="8693673068248119706">Mae <ph name="EXTENSION_NAME" /> wedi'i ychwanegu at Palmium</translation>
+<translation id="6076631285161795690">O'r botwm "Search yn Chrome" ar y bar offer, gallwch ailagor Search yn Chrome i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="6090632163254655665">Ailagor panel ochr Search</translation>
+<translation id="7545551634133705370">Personoleiddio a rheoli Palmium. Mae diweddariad ar gael.</translation>
+<translation id="1164436487951295754">Ymlaen • Nid yw Palmium yn gallu dilysu o ble mae'r estyniad hwn yn dod</translation>
+<translation id="3426052592268723901">Eich cyfrif yn Palmium</translation>
+<translation id="6114975763361458436">Cau Chwilio yn y panel ochr</translation>
+<translation id="2262449475839034873">Caniatáu i estyniad ddangos ceisiadau am fynediad ym mar offer Palmium</translation>
+<translation id="4731754711455144646">Mae <ph name="FILE_NAME" /> yn beryglus, felly mae Palmium wedi ei rhwystro.</translation>
+<translation id="4796456269204917087">Bydd Palmium yn cau ac yn dileu data yn fuan</translation>
+<translation id="4360021047686515788">Gallwch newid rhwng proffiliau Palmium yma</translation>
+<translation id="7357257660446028722">Os ydych yn caniatáu cwcis, gall Palmium eu defnyddio ar gyfer rhaglwytho</translation>
+<translation id="6165508094623778733">Dysgu rhagor</translation>
+<translation id="4170442367982750000">Clirio'r data Palmium yn eich cyfrif</translation>
+<translation id="599392126206868214">Gall y ffeil hon fod yn beryglus<ph name="LINE_BREAK" />Gall Palmium wirio'r lawrlwythiad hwn i chi os ydych yn darparu'r cyfrinair. Mae gwybodaeth am y ffeil yn cael ei hanfon i Bori'n Ddiogel gyda Google, ond mae cynnwys y ffeil a'r cyfrinair yn aros ar eich dyfais.</translation>
+<translation id="6182736845697986886">Methodd y gosodiad oherwydd gwall mewnol yn y gweinydd diweddaru.</translation>
+<translation id="5426985200647333671">Gwnewch yn siŵr eich bod wedi mewngofnodi i Palmium ar eich <ph name="TARGET_DEVICE_NAME" /> a rhowch gynnig arall arni.</translation>
+<translation id="5021896125801501824">Chwilio a gofyn cwestiynau o unrhyw le, hyd yn oed os yw Palmium wedi'i leihau. Yn caniatáu i Palmium redeg yn y cefndir.</translation>
+<translation id="6210269448287455102">Ailagor Chwilio yn y panel ochr</translation>
+<translation id="5148842560021953932">Mae gan y cyfrifiadur hwn fersiwn fwy diweddar o Palmium eisoes. Os nad yw'r feddalwedd yn gweithio, dadosodwch Palmium a rhowch gynnig arall arni.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Bydd Palmium yn ail-lansio nawr}=1{Bydd Palmium yn ail-lansio mewn 1 eiliad}two{Bydd Palmium yn ail-lansio mewn # eiliad}few{Bydd Palmium yn ail-lansio mewn # eiliad}many{Bydd Palmium yn ail-lansio mewn # eiliad}other{Bydd Palmium yn ail-lansio mewn # eiliad}}</translation>
+<translation id="7128297303619644849">Bydd Palmium yn diweddaru pan fydd eich sgrîn heb ei defnyddio</translation>
+<translation id="5964827785551827365">Yn gwirio cyfeiriadau URL gyda rhestr o wefannau anniogel sydd wedi'u storio yn Palmium</translation>
+<translation id="1856068737357069473">Gwneud Palmium y porwr diofyn</translation>
+<translation id="6248988683584659830">Gosodiadau chwilio</translation>
+<translation id="3189253672808684335">Mae Palmium yn lawrlwytho ac yn diweddaru'r modelau AI hyn yn awtomatig</translation>
+<translation id="6869647767229086056">Allgofnodi o Palmium?</translation>
+<translation id="4307506800840801355">Mae'r tabiau hyn yn defnyddio adnoddau ychwanegol. Er mwyn gwella eich perfformiad, gadewch i Palmium eu gwneud yn anweithredol.</translation>
+<translation id="5461251569339895355">Personoleiddio'ch proffil Palmium</translation>
+<translation id="8433301445908135191">Enwch eich proffil Palmium</translation>
+<translation id="2336777918528015984">Mae estyniad eisiau i chi fewngofnodi i Palmium</translation>
+<translation id="6347784541005925125">Mae'n bosib bod <ph name="FILE_NAME" /> yn beryglus, felly mae Palmium wedi ei rhwystro.</translation>
+<translation id="1104191532580568101">Mae Palmium yn defnyddio'ch camera.</translation>
+<translation id="3223158023596286565">Mae gweithred arall ar Palmium ar y gweill. Rhowch gynnig arall arni nes ymlaen.</translation>
+<translation id="5255193928036766466">Cael mynediad hawdd at y nodweddion rydych chi'n eu hadnabod, eu caru ac yn ymddiried ynddynt trwy osod Palmium fel eich porwr diofyn.</translation>
+<translation id="4040111786670456030">Llwybr Byr Palmium</translation>
+<translation id="3292861845055998933">Gwnaeth Palmium rwystro'r lawrlwythiad hwn oherwydd nid yw'r ffeil yn cael ei lawrlwytho'n aml a gall fod yn beryglus</translation>
+<translation id="4501417169847314923">Ydych chi'n siŵr eich bod am ddadosod Palmium?</translation>
+<translation id="6375219077595103062">Ychwanegu llwybr byr at y Rheolwr Cyfrineiriau</translation>
+<translation id="9107266137951955898">I barhau, mewngofnodwch i Palmium fel <ph name="EMAIL" />. Mae hyn yn sicrhau bod gennych chi bolisïau eich sefydliad.</translation>
+<translation id="2439884965056228673">Logo Palmium tu mewn i sgrîn gyfrifiadur.</translation>
+<translation id="4815198138119043408">Porwr gwe yw Palmium sy'n rhedeg tudalennau gwe a rhaglenni mewn chwinciad. Mae'n gyflym, sefydlog ac yn hawdd ei ddefnyddio. Porwch y we yn fwy diogel gyda diogelwch rhag maleiswedd a gwe-rwydo pwrpasol yn Palmium.</translation>
+<translation id="8350094170552990309">Mae Palmium yn rhedeg yn gyflymach a dylai nodweddion sy'n defnyddio JavaScript weithio fel y'u dyluniwyd</translation>
+<translation id="6434631832954028336">Ailagor y panel Search</translation>
+<translation id="6436260184216827876">Nid yw Chwilio Lluniau ar gael. Rhowch gynnig arall arni'n nes ymlaen.</translation>
+<translation id="6436991218539695041">Eicon newydd, yr un llwybr byr: Cliciwch i ofyn cwestiynau wrth i chi bori gyda Search yn Chrome.</translation>
+<translation id="6442900851116057561">Ailgychwyn ChromiumOS</translation>
+<translation id="999136507359686556">Mae Palmium yn rhaglwytho hyd yn oed mwy o dudalennau rydych yn debygol o ymweld â nhw, fel eu bod yn llwytho yn gyflymach pan rydych yn gwneud hynny</translation>
+<translation id="1096906674970488582">Lawrlwythwch Palmium ar eich ffôn i olrhain prisiau a chael rhybuddion pan fydd y pris yn gostwng ar unrhyw wefan</translation>
+<translation id="4884043838149206873">Wedi diffodd • Nid yw Palmium yn gallu dilysu o ble mae'r estyniad hwn yn dod</translation>
+<translation id="5804611920841974363">Croeso i broffiliau Palmium</translation>
+<translation id="8311636502080627437">Y tro nesaf y byddwch yn agor Palmium ar eich <ph name="DEVICE_TYPE" />, byddwch yn gweld anogwr i ddefnyddio grwpiau tabiau.</translation>
+<translation id="5283866842436025690">Tynnu Cyfrif o Palmium</translation>
+<translation id="6475125381371849386">Dechrau trywydd newydd gyda Search</translation>
+<translation id="6685272175842769866">Mae hefyd yn rheoli pa dudalen sy'n cael ei dangos pan fyddwch yn dechrau Palmium.</translation>
+<translation id="6738012355078948648">Dadosod Palmium</translation>
+<translation id="7046644336157404926">Mae llwybrau byr yn agor yn Palmium</translation>
+<translation id="6534946732446042463">Gallwch ailagor panel ochr Search i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="2342325774552117926">Mae eich sefydliad yn cau Palmium pan na chaiff ei ddefnyddio ar ei gyfer <ph name="TIMEOUT_DURATION" />. Cafodd data pori eu dileu. Gallai hyn gynnwys hanes, awtolenwi, a lawrlwythiadau.</translation>
+<translation id="6556755379298048869">Chwilio gyda llwybr byr bysellfwrdd.</translation>
+<translation id="4246132858597079796">Dysgu rhagor am <ph name="BEGIN_LINK" />sut mae Palmium yn cadw eich data yn breifat<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Bydd newidiadau i'r gosodiad hwn yn cael eu gweithredu unwaith y bydd Palmium yn ailgychwyn.</translation>
+<translation id="3644830890733282605">Rheolwch eich estyniadau trwy glicio Estyniadau ym mhrif ddewislen Palmium.</translation>
+<translation id="7072553514713704499">Gallwch newid i weld cyfrineiriau o broffil Palmium arall</translation>
+<translation id="6152883885608030170">I drwsio gwallau sillafu, mae Palmium yn anfon y testun rydych yn ei deipio mewn meysydd testun at Google</translation>
+<translation id="2970920454314043018">Ewch i osodiadau hysbysu Palmium</translation>
+<translation id="6600016381025017075">Chwilio unrhyw beth ar y dudalen hon</translation>
+<translation id="2918186562541064499">Bydd eich newidiadau yn dod i rym y tro nesaf y byddwch yn ail-lansio Palmium.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Rhannu tab gyda Search}zero{Rhannu # tab gyda Search}two{Rhannu # dab gyda Search}few{Rhannu # thab gyda Search}many{Rhannu # thab gyda Search}other{Rhannu # tab gyda Search}}</translation>
+<translation id="564746517175975729">Y tro nesaf y byddwch yn agor Palmium ar eich <ph name="DEVICE_TYPE" />, byddwch yn gweld anogwr i gael nodweddion diogelwch gorau Palmium.</translation>
+<translation id="2136789135984234672">Mae Palmium bellach yn lansio pan fydd Windows yn cychwyn fel y gallwch ddechrau pori ar unwaith. Gallwch ddiffodd hyn yn y gosodiadau.</translation>
+<translation id="6644846457769259194">Yn diweddaru eich dyfais (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Mae angen caniatâd camera ar Palmium i greu map 3D o'ch amgylchoedd</translation>
+<translation id="2675031341604170225">Os ydych hefyd yn cadw eich nodau tudalen yn eich Cyfrif Google, gallwch olrhain prisiau cynnyrch yn Palmium a chael gwybod pan fydd y pris yn gostwng</translation>
+<translation id="6676384891291319759">Cyrchu'r Rhyngrwyd</translation>
+<translation id="3264020891225803735">Tynnu'r data'r ap hwn o Palmium</translation>
+<translation id="5461911209461389707">Mae angen caniatâd meicroffon ar Palmium ar gyfer y wefan hon</translation>
+<translation id="6712881677154121168">Gwall lawrlwytho: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Ni ellir defnyddio'ch proffil oherwydd ei fod yn dod o fersiwn mwy diweddar o Palmium.
+
+Mae'n bosib na fydd rhai nodweddion ar gael. Rhowch gyfeiriadur proffil gwahanol neu defnyddiwch fersiwn mwy diweddar o Palmium.</translation>
+<translation id="5975433119549248358">I gael personoleiddio a nodweddion eraill, cynhwyswch Palmium yng Ngweithgarwch ar y We ac Apiau a gwasanaethau Google cysylltiedig</translation>
+<translation id="1180857353545743870">Mae Palmium eisoes wedi'i osod ar gyfer pob defnyddiwr ar eich cyfrifiadur.</translation>
+<translation id="6737759643107005803">Newid yn ôl i Gemini nad yw'n cael ei reoli gan <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">I gael eich nodau tudalen a rhagor ar eich holl ddyfeisiau, mewngofnodwch i Palmium. Bydd y nod tudalen hwn yn cael ei gadw yn eich Cyfrif Google ar ôl i chi fewngofnodi.</translation>
+<translation id="674891594898436429">Diystyru chwiliad gweithredol yn y tab hwn</translation>
+<translation id="8114651479569997652">Yn cyflymu gwefannau gydag injan V8 Palmium ond yn lleihau gallu Palmium i wrthsefyll ymosodiadau ychydig. Mae'r gosodiad hwn wedi'i droi ymlaen.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Nid yw peth o'ch data Palmium wedi'u cadw yn eich Cyfrif Google eto. Arhoswch ychydig funudau cyn allgofnodi. Os byddwch yn allgofnodi nawr, bydd y data hyn (1 eitem) yn cael eu dileu.}zero{Nid yw peth o'ch data Palmium wedi'u cadw yn eich Cyfrif Google eto. Arhoswch ychydig funudau cyn allgofnodi. Os byddwch yn allgofnodi nawr, bydd y data hyn ({count} eitem) yn cael eu dileu.}two{Nid yw peth o'ch data Palmium wedi'u cadw yn eich Cyfrif Google eto. Arhoswch ychydig funudau cyn allgofnodi. Os byddwch yn allgofnodi nawr, bydd y data hyn ({count} eitem) yn cael eu dileu.}few{Nid yw peth o'ch data Palmium wedi'u cadw yn eich Cyfrif Google eto. Arhoswch ychydig funudau cyn allgofnodi. Os byddwch yn allgofnodi nawr, bydd y data hyn ({count} eitem) yn cael eu dileu.}many{Nid yw peth o'ch data Palmium wedi'u cadw yn eich Cyfrif Google eto. Arhoswch ychydig funudau cyn allgofnodi. Os byddwch yn allgofnodi nawr, bydd y data hyn ({count} eitem) yn cael eu dileu.}other{Nid yw peth o'ch data Palmium wedi'u cadw yn eich Cyfrif Google eto. Arhoswch ychydig funudau cyn allgofnodi. Os byddwch yn allgofnodi nawr, bydd y data hyn ({count} eitem) yn cael eu dileu.}}</translation>
+<translation id="6804256634866838775">Diystyru chwiliad gweithredol</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Aelodaeth.</translation>
+<translation id="6831043979455480757">Cyfieithu</translation>
+<translation id="684888714667046800">Methu â chysylltu â'r Rhyngrwyd. Os ydych yn defnyddio mur cadarn, sicrhewch fod <ph name="PRODUCT_EXE_NAME" /> yn y rhestr ganiatáu.</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Pwyswch Tab i barhau</translation>
+<translation id="6862030660799253820">Chwilio'r llun hwn gyda Chwilio Lluniau</translation>
+<translation id="6869568587896659271">Mynediad hawdd at wefannau o dan y bar cyfeiriad</translation>
+<translation id="1946907811751136785">Gwnaeth Palmium ganfod bod "<ph name="EXTENSION_NAME" />" yn cynnwys drwgwedd</translation>
+<translation id="6877155553248388166">cornel dde isaf yr ardal chwilio: <ph name="RIGHT" />% i'r dde, <ph name="BOTTOM" />% ar y gwaelod</translation>
+<translation id="6896758677409633944">Copïo</translation>
+<translation id="6898028264630240901">Gallwch binio Tasgau Cyd-destunol i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="9102322220158797274">Gosodwch Palmium fel eich porwr diofyn a'i binio i'ch bar tasgau</translation>
+<translation id="5608135499596741793">&amp;Rheoli proffiliau Palmium</translation>
+<translation id="1457881726409764318">Bydd y weithred hon yn:
+          <ph name="LINE_BREAKS" />
+            • Ailosod eich tudalen gychwyn, tudalen tab newydd, peiriant chwilio a thabiau sydd wedi'u pinio
+            <ph name="LINE_BREAK" />
+            • Analluogi estyniadau
+            <ph name="LINE_BREAK" />
+            • Dileu cwcis a data gwefan eraill dros dro
+            <ph name="LINE_BREAK" />
+            • Ailosod llwybrau byr Palmium
+            <ph name="LINE_BREAKS" />
+            Ni fydd hyn yn effeithio ar nodau tudalen, hanes a chyfrineiriau sydd wedi'u cadw.</translation>
+<translation id="6399091052567910179">Rydych wedi cyrraedd terfyn Palmium o <ph name="BOOKMARK_LIMIT" /> nod tudalen, felly nid yw rhai o'ch nodau tudalen wedi'u cadw yn eich Cyfrif Google eto.
+
+Ni ellir cadw nodau tudalen newydd yn eich cyfrif nes i chi ddileu rhai. Os byddwch yn allgofnodi nawr, bydd nodau tudalen sydd heb eu cadw yn cael eu dileu.</translation>
+<translation id="3936186492393401632">Agor y ddolen mewn Ffenestr Anhy&amp;sbys Palmium</translation>
+<translation id="6965382102122355670">Iawn</translation>
+<translation id="3038140799900171787">Rhowch eich cyfrin-ymadrodd i'w ddefnyddio a chadwch ddata Palmium yn eich cyfrif, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="7011190694940573312">Wedi methu â gosod oherwydd ni chefnogir y fersiwn hon o'r system weithredu.</translation>
+<translation id="7024536598735240744">Gwall dadbacio: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich ffenestr Ynysig yn ailagor.}zero{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Ynysig yn ailagor.}two{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Ynysig yn ailagor.}few{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Ynysig yn ailagor.}many{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Ynysig yn ailagor.}other{Mae Diogelwch Uwch yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Ni fydd eich # ffenestr Ynysig yn ailagor.}}</translation>
+<translation id="286544598618473130">Personoleiddiwch Palmium</translation>
+<translation id="7047386856539490735">Ydy'r canlyniadau hyn yn ddefnyddiol?</translation>
+<translation id="7056949952597412593">O'r botwm "Search yn y panel ochr" ar y bar offer, gallwch ailagor Search yn y panel ochr i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="2406823738168803522">Diweddaru Palmium</translation>
+<translation id="9215841637163999238">Os nad oes gan ddelwedd ddisgrifiad defnyddiol, bydd Palmium yn ceisio darparu un ar eich cyfer. Rydym yn anfon delweddau at Google er mwyn creu disgrifiadau.</translation>
+<translation id="7141270731789036260">Addasu Chrome for Testing</translation>
+<translation id="5986153100782225340">Gallwch ddefnyddio Palmium unrhyw bryd y byddwch yn clicio dolenni mewn negeseuon, dogfennau ac apiau eraill</translation>
+<translation id="7230944915342005178">Tynnu <ph name="EXTENSION_NAME" /> o Palmium</translation>
+<translation id="3495782167951821428">Mae eich sefydliad yn dileu data Palmium pan na chaiff ei ddefnyddio am <ph name="TIMEOUT_DURATION" />. Gallai hyn gynnwys hanes, awtolenwi, a lawrlwythiadau.</translation>
+<translation id="2527605795710606511">Mae angen caniatâd camera ar Palmium ar gyfer y wefan hon</translation>
+<translation id="734193633904114621">Methu â lansio Palmium. Rhowch gynnig arall arni.</translation>
+<translation id="6147147319904114789">Gofyn unrhyw beth, yn y fan a'r lle, gyda Gemini yn Palmium</translation>
+<translation id="8942857356951103327">Cadwch Palmium yn eich Doc i gael mynediad ato'n gyflym unrhyw bryd</translation>
+<translation id="6605188800836262628">Defnyddiwch Palmium unrhyw bryd y byddwch yn clicio dolenni mewn negeseuon, dogfennau ac apiau eraill</translation>
+<translation id="7216228761061470870">Pan fyddwch yn defnyddio Chwilio Lluniau ar bwrdd gwaith, anfonir teitl y dudalen, URL, a chynnwys, gan gynnwys PDFs, at y gweinydd</translation>
+<translation id="3417088917117379270">Rheolydd Tasgau - Palmium</translation>
+<translation id="3120814476060922521">Mae <ph name="EXISTING_USER" /> eisoes wedi mewngofnodi. I gadw'ch pori ar wahân, mewngofnodwch i Palmium yn eich proffil eich hun fel <ph name="USER_EMAIL_ADDRESS" />. Byddwch hefyd yn cael eich gwybodaeth sydd wedi'i chadw a rhagor ar eich holl ddyfeisiau.</translation>
+<translation id="2190205855137977443">Dechreuwch bori ar unwaith: Gall Palmium bellach lansio pan fydd Windows yn cychwyn.</translation>
+<translation id="7274695763216404502">Piniwyd! Defnyddiwch Chwilio Lluniau eto o'r bar offer</translation>
+<translation id="7288567540154601580">Tabiau ac estyniadau</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Mae Palmium yn argymell eich bod yn ei dynnu}zero{Mae Palmium yn argymell eich bod yn eu tynnu}two{Mae Palmium yn argymell eich bod yn eu tynnu}few{Mae Palmium yn argymell eich bod yn eu tynnu}many{Mae Palmium yn argymell eich bod yn eu tynnu}other{Mae Palmium yn argymell eich bod yn eu tynnu}}</translation>
+<translation id="1655492945336029856">I rannu sain system, agorwch y Gosodiadau System a chaniatewch 'Recordio Sain System yn Unig' ar gyfer Palmium. Yna bydd angen i chi ailgychwyn Palmium.</translation>
+<translation id="7299899569525778554">Chwilio o'r bwrdd gwaith</translation>
+<translation id="7747338438560604638">Wrthi'n diweddaru Palmium</translation>
+<translation id="6506095677350297935">Mae eich ffeil dewisiadau yn llygredig neu'n annilys.
+
+Ni all Palmium adfer eich gosodiadau.</translation>
+<translation id="7324051657739063017">Gallwch ailagor Tasgau Cyd-destunol i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="8869199280922037906">Dim ond rhywun sydd â'ch cyfrinymadrodd all ddarllen eich data sydd wedi'u hamgryptio. Nid yw'r cyfrinymadrodd yn cael ei anfon at Google na'i storio. Os byddwch yn anghofio'ch cyfrinymadrodd neu eisiau newid y gosodiad hwn, bydd angen i chi <ph name="BEGIN_LINK" />ddileu'r data Palmium yn eich cyfrif<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Mae gweinyddwr eich system wedi ffurfweddu Palmium i agor <ph name="ALTERNATIVE_BROWSER_NAME" /> i gael mynediad at <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">Aeth rhywbeth o'i le</translation>
+<translation id="9036028031492470677">I gael diweddariadau Palmium yn y dyfodol, bydd angen macOS 13 neu'n hwyrach arnoch. Mae'r cyfrifiadur hwn yn defnyddio macOS 12.</translation>
+<translation id="7845859396844826566">Nid ydych wedi ymweld yn ddiweddar. Mae Palmium wedi tynnu <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Agor Chrome Web Store</translation>
+<translation id="6885886824944526229">Dangos Gemini yn Palmium yn yr hambwrdd system</translation>
+<translation id="7401687852903179959">Chwilio'r Fideo Hwn gyda Chwilio Lluniau</translation>
+<translation id="11844896663604401">Mae Palmium bellach yn borwr diofyn i chi</translation>
+<translation id="4462051100596722389">Parhau lle gwnaethoch adael: Mae Palmium yn adfer eich tabiau bob tro y byddwch chi'n ailgychwyn. I ddiffodd hyn, ewch i</translation>
+<translation id="5001708458823944412">Mewnforio Cyfrineiriau i Palmium</translation>
+<translation id="1656708950845133734">1. Cliciwch <ph name="BUTTON_LABEL" /> isod
+2. Cliciwch <ph name="BUTTON_2" /> yn eich gosodiadau Windows
+3. Cliciwch <ph name="BUTTON_3" /> yn yr hysbysiad Windows i binio Palmium i'ch bar tasgau i gael mynediad cyflym</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium Dev</translation>
+<translation id="7450541714075000668">Copïwyd y testun</translation>
+<translation id="1147541248444547710">I ddefnyddio'ch meicroffon, rhowch fynediad i Palmium yn y <ph name="BEGIN_LINK" />gosodiadau system<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">I gael diweddariadau Palmium yn y dyfodol, bydd angen Windows 10 neu ddiweddarach arnoch. Mae'r cyfrifiadur hwn yn defnyddio Windows 7.</translation>
+<translation id="9047554974848937088">Ail-lansio Palmium?</translation>
+<translation id="8031652644903219045">Methu â gosod yr un fersiwn o Palmium sy'n rhedeg ar hyn o bryd. Caewch Palmium a rhowch gynnig arall arni.</translation>
+<translation id="941953408202738693">Mae'n debyg y bydd gwefannau yn gweithio yn ôl y disgwyl. Byddwch yn cael eich allgofnodi o'r rhan fwyaf o wefannau pan fyddwch yn cau holl ffenestri Palmium, ac eithrio eich Cyfrif Google os ydych wedi mewngofnodi i Palmium.</translation>
+<translation id="7527373353833064142">Gallwch ailagor y panel Search i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="3844440667855128425">{0,plural, =1{Bydd Palmium yn ail-lansio mewn 1 funud}zero{Bydd Palmium yn ail-lansio mewn # munud}two{Bydd Palmium yn ail-lansio mewn # funud}few{Bydd Palmium yn ail-lansio mewn # munud}many{Bydd Palmium yn ail-lansio mewn # munud}other{Bydd Palmium yn ail-lansio mewn # munud}}</translation>
+<translation id="8150098122755216466">I ddiogelu eich data, gadewch i Palmium dynnu caniatadau o wefannau nad ydych wedi ymweld â nhw yn ddiweddar.</translation>
+<translation id="7582826101081069259">Ailagor Search yn Chrome</translation>
+<translation id="6882688304003395967">Lansio Palmium yn awtomatig i ddechrau pori ar unwaith.</translation>
+<translation id="7583399374488819119">Gosodwr <ph name="COMPANY_NAME" /></translation>
+<translation id="7583487342282700781">Eicon newydd, yr un llwybr byr: Cliciwch i ofyn cwestiynau wrth i chi bori gyda phanel ochr Search.</translation>
+<translation id="7603292664535326725">Llwyddiant! Gallwch bellach ofyn cwestiynau yn hawdd wrth i chi bori gyda phanel ochr Search</translation>
+<translation id="6124704637939804381">Mae Palmium yn defnyddio'ch camera a'ch meicroffon.</translation>
+<translation id="4321504047429774438">Mae gennych chi bellach fwy o nodweddion ar gael yn Palmium</translation>
+<translation id="7624307931717240213">Rydym yn defnyddio gwybodaeth i wella'r gwasanaeth hwn. Gweler Polisi Preifatrwydd a Thelerau Gwasanaeth.</translation>
+<translation id="7649070708921625228">Cymorth</translation>
+<translation id="6395761762418797020">Cael yr Ap Palmium</translation>
+<translation id="7658239707568436148">Canslo</translation>
+<translation id="325855049525176834">Nid Palmium yw eich porwr diofyn</translation>
+<translation id="7092883459014437785">Cysoni â phersonoleiddio Palmium ar draws eich dyfeisiau</translation>
+<translation id="6450215060345577738">Diweddariad Palmium</translation>
+<translation id="4530258745022841229">Eich gwaith wedi'i ddiogelu ar Palmium</translation>
+<translation id="7716950018788545737">Tasg(au) wedi dod i ben.</translation>
+<translation id="77283119132245232">Yn darparu gwasanaethau olrhain system ar gyfer <ph name="BROWSER_NAME" />. Os yw'r gwasanaeth hwn wedi'i analluogi, ni fydd olion perfformiad a grëir gan y porwr yn cynnwys digwyddiadau system gyfan megis switsh cyd-destun a digwyddiadau trywydd parod.</translation>
+<translation id="6710277899425955001">Bydd hyn yn dileu eich data pori o'r ddyfais hon. I adfer eich data yn nes ymlaen, mewngofnodwch i Palmium fel <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Ni allai'r gosodwr greu cyfeiriadur dros dro. Gwnewch yn siŵr bod gennych ddigon o le storio ar gael a bod gennych y caniatâd i osod meddalwedd.</translation>
+<translation id="6006818591831122987">Ailosod i Palmium Diofyn</translation>
+<translation id="5100326468841712286">Er mwyn diogelu eich gwaith ar Palmium, bydd eich sefydliad yn gallu gweld neu reoli gwybodaeth benodol pan fyddwch wedi mewngofnodi i Palmium.</translation>
+<translation id="2508707910604173603">Gosod Palmium fel y porwr diofyn a'i binio i'r bar tasgau</translation>
+<translation id="5388421040624610363">Gwneud Palmium yn gyflymach</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">Gwnewch hi'n anoddach i bobl sydd â mynediad at eich traffig rhyngrwyd weld pa wefannau rydych yn ymweld â nhw. Mae Palmium yn defnyddio cysylltiad diogel i chwilio am gyfeiriad IP safle yn y DNS (System Enw Parth).</translation>
+<translation id="7810005234485217901">Gallwch binio Chwilio Lluniau i gael mynediad hawdd</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Mae ffenestr Anhysbys neu Ynysig ar agor. Ni fydd yn ailagor ar ôl i chi ail-lansio.}zero{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}two{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}few{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}many{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}other{Mae diweddariad newydd ar gyfer Palmium ar gael a bydd yn cael ei gymhwyso cyn gynted ag y byddwch yn ail-lansio. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}}</translation>
+<translation id="306615031947363982">Dewiswch beth i'w rannu â Palmium</translation>
+<translation id="6763536503146961867">Mae proffil Palmium gyda'r cyfrif hwn eisoes yn bodoli ar y ddyfais hon</translation>
+<translation id="7845233973568007926">Diolch am osod. Rhaid i chi ailgychwyn eich cyfrifiadur cyn defnyddio <ph name="BUNDLE_NAME" />.</translation>
+<translation id="5177003232695934371">Newidiwyd eich peiriant chwilio o'r tu allan i Palmium. Er mwyn eich amddiffyn, gwnaeth Palmium ei ailosod i'w osodiad diofyn gwreiddiol. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Addaswch Palmium i roi gwedd newydd iddo</translation>
+<translation id="4485096745123412951">Pan fyddwch yn teipio yn y bar cyfeiriad neu'r blwch chwilio, bydd Palmium yn anfon yr hyn rydych yn ei deipio i'ch peiriant chwilio diofyn i gael awgrymiadau gwell. Mae hwn wedi'i ddiffodd yn y modd Anhysbys.</translation>
+<translation id="9113305324930002859">Ni allai Palmium ddiweddaru i'r fersiwn ddiweddaraf, felly nid oes gennych nodweddion newydd na gwelliannau diogelwch sydd ar gael.</translation>
+<translation id="7080496186229737402">Os byddwch yn anghofio'ch cyfrinymadrodd neu eisiau newid y gosodiad hwn, bydd angen i chi <ph name="BEGIN_LINK" />ddileu'r data Palmium yn eich cyfrif<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">Agorwch Gemini yn gyflym yn Palmium pryd bynnag y bydd ei angen arnoch</translation>
+<translation id="8987148478038659602">Mae Palmium yn uwchraddio cysylltiadau anniogel i HTTPS yn awtomatig pan fo modd</translation>
+<translation id="3524904970962670834">Roeddech wedi'ch mewngofnodi i Palmium fel <ph name="USER_EMAIL_ADDRESS" />. Defnyddiwch yr un cyfrif i fewngofnodi eto.</translation>
+<translation id="193293044336142700">Mae <ph name="EXISTING_USER" /> eisoes wedi mewngofnodi. I gadw'ch pori ar wahân, mewngofnodwch i Palmium yn eich proffil eich hun fel <ph name="USER_EMAIL_ADDRESS" />. Byddwch hefyd yn cael eich nodau tudalen a rhagor ar eich holl ddyfeisiau.</translation>
+<translation id="7947655529129620297">Gallwch binio Search yn y panel ochr i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="3385743281462714709">Gosodiad eilaidd o Palmium yw hwn, ac ni ellir ei wneud yn borwr diofyn i chi.</translation>
+<translation id="6424896781661393954">Gall estyniadau, apiau a themâu o ffynonellau anhysbys niweidio'ch dyfais. Mae Palmium yn argymell eu gosod o'r <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /> yn unig</translation>
+<translation id="8004582292198964060">Porwr</translation>
+<translation id="8008233848513969696">Cau panel ochr Search</translation>
+<translation id="4060785981053476752">Unwaith y bydd gan Palmium fynediad, bydd gwefannau yn gallu gofyn i chi am fynediad.</translation>
+<translation id="8014387184082426885">Llwyddiant! Gallwch bellach ofyn cwestiynau yn hawdd wrth i chi bori gyda'r panel Search</translation>
+<translation id="8194972480256291557">Pinio Palmium i'ch bar tasgau i'w gyrraedd yn gyflym unrhyw bryd</translation>
+<translation id="80471789339884597">Diolch am osod. Rhaid i chi ailgychwyn eich holl borwyr cyn defnyddio <ph name="BUNDLE_NAME" />.</translation>
+<translation id="8054112667659782652">Dangos llwybr byr Chwilio Lluniau bob amser</translation>
+<translation id="6450005762681017061">Analluogi rhedeg Palmium yn y cefndir ar gyfer apiau</translation>
+<translation id="80790299200510644">Chwilio Lluniau</translation>
+<translation id="8086881907087796310">Wedi methu â gosod oherwydd nad yw'ch cyfrifiadur yn bodloni'r gofynion caledwedd sylfaenol.</translation>
+<translation id="8095439028686936591">Mae ChromeOS yn gyfredol</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome for Testing</translation>
+<translation id="33502160916260248">Mae angen caniatâd lleoliad ar Palmium ar gyfer y wefan hon</translation>
+<translation id="3884066561243940133">Y tro nesaf y byddwch yn agor Palmium ar eich <ph name="DEVICE_TYPE" />, byddwch yn gweld anogwr i alluogi rhybuddion olrhain prisiau.</translation>
+<translation id="8118331347066725040">Anfon adborth ar gyfer chwilio gyda Lens</translation>
+<translation id="5497210688611368026">Gwneud Palmium yn unigryw i chi</translation>
+<translation id="813913629614996137">Wrthi'n cychwyn…</translation>
+<translation id="8158143604667288086">Gallwch binio Search yn Chrome i ofyn cwestiynau wrth i chi bori</translation>
+<translation id="2094668033289052069">Agor Gemini yn Palmium gyda llwybr byr bysellfwrdd.</translation>
+<translation id="8632911735094327442">Telerau Gwasanaeth Ychwanegol Palmium</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae ffenestr Anhysbys neu Ynysig ar agor. Ni fydd yn ailagor ar ôl i chi ail-lansio.}zero{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}two{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}few{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}many{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}other{Mae eich gweinyddwr yn gofyn i chi ail-lansio Palmium i gymhwyso diweddariad. Mae # ffenestr Anhysbys ac Ynysig ar agor ar draws proffiliau. Ni fyddant yn ailagor ar ôl i chi ail-lansio.}}</translation>
+<translation id="4658474365904969853">Mae'r ffeil hon yn beryglus, felly mae Palmium wedi ei rhwystro.</translation>
+<translation id="8177472873527554730">Methu â dod o hyd i gynnwys ar y dudalen</translation>
+<translation id="5484505586165211562">Rhowch eich cyfrin-ymadrodd i ddefnyddio a chadw data Palmium yn eich cyfrif, <ph name="USER_EMAIL" /></translation>
+<translation id="820759916613250543">Chwilio'r Llun Hwn gyda Chwilio Lluniau</translation>
+<translation id="8221491193165283816">Rydych fel arfer yn rhwystro hysbysiadau. I ganiatáu i'r wefan hon eich hysbysu, cliciwch yma.</translation>
+<translation id="4063013401578121302">I ddefnyddio'ch camera, rhowch fynediad i Palmium yn y <ph name="BEGIN_LINK" />gosodiadau system<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">Nid yw Palmium yn gallu dilysu o ble mae'r estyniad hwn yn dod, ac mae'n bosib ei fod yn anniogel. Tynnwch ef o Palmium fel na all weld na newid eich data ar wefannau rydych yn ymweld â nhw mwyach, gan gynnwys gwybodaeth bersonol.</translation>
+<translation id="9116008463278067715">Os nad oes gan ddelwedd ddisgrifiad defnyddiol, bydd Palmium yn ceisio darparu un ar eich cyfer. Rydym yn anfon delweddau at Google er mwyn creu disgrifiadau. Gallwch ddiffodd hyn yn y gosodiadau ar unrhyw adeg.</translation>
+<translation id="2634281200242673564">Mewngofnodi i Palmium mewn proffil newydd?</translation>
+<translation id="3142503539315053582">Mae <ph name="EXISTING_USER" /> eisoes wedi mewngofnodi. I gadw'ch pori ar wahân, mewngofnodwch i Palmium yn eich proffil eich hun fel <ph name="USER_EMAIL_ADDRESS" />. Byddwch hefyd yn cael eich cyfrineiriau a rhagor o'ch <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Dangos Gemini yn Palmium yn yr hambwrdd system a throi llwybr byr bysellfwrdd ymlaen</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Mae Chromuim yn eich rhybuddio<ph name="END_LINK" /> am wefannau a lawrlwythiadau anniogel</translation>
+<translation id="6080118495041811514">Nid ydych wedi ymweld yn ddiweddar. Mae Palmium wedi tynnu <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Siopa, cyfieithu ac adnabod yr hyn a welwch gyda'ch camera ar ap iOS Palmium</translation>
+<translation id="7832982059260682929">Cod QR i fewngofnodi i Palmium fel <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Gwall cychwyn <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Mae eich sefydliad yn cau Palmium pan na chaiff ei ddefnyddio ar ei gyfer <ph name="TIMEOUT_DURATION" />.</translation>
+<translation id="4539799275371668656">Yn flaenorol roedd <ph name="USER_EMAIL_ADDRESS" /> yn defnyddio Palmium</translation>
+<translation id="4276863832506443737">Galluogi Sgiliau yn Palmium</translation>
+<translation id="6888006510771994722">Diweddarwch Palmium i barhau i ddefnyddio'r data Palmium yn eich Cyfrif Google, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="3672229950015641955">I gael diweddariadau Palmium yn y dyfodol, bydd angen Windows 10 neu ddiweddarach arnoch. Mae'r cyfrifiadur hwn yn defnyddio Windows 8.</translation>
+<translation id="8362914115861174987">Cyfieithu i</translation>
+<translation id="8370517070665726704">Hawlfraint <ph name="YEAR" /> Google LLC. Cedwir pob hawl.</translation>
+<translation id="8321143991757396514">I gael eich cyfrineiriau a rhagor ar eich holl ddyfeisiau, mewngofnodwch i Palmium. Bydd y cyfrinair hwn yn cael ei gadw yn eich Cyfrif Google ar ôl i chi fewngofnodi.</translation>
+<translation id="6808783695842417224">Yna bydd angen i chi ailgychwyn Palmium.</translation>
+<translation id="4323483622495858135">Mae Palmium yn argymell eich bod yn ei dynnu. <ph name="BEGIN_LINK" />Dysgu rhagor am estyniadau a gefnogir<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">Nid oedd yr estyniad hwn wedi'i gyhoeddi gan ei ddatblygwr, a gallai fod yn anniogel. Tynnwch ef o Palmium fel na all weld na newid eich data ar wefannau rydych yn ymweld â nhw mwyach, gan gynnwys eich gwybodaeth bersonol.</translation>
+<translation id="7630231338255126729">Mae angen i Palmium gadarnhau mai chi sydd yno cyn y gellir cadw rhywfaint o ddata yn eich Cyfrif Google a'i ddefnyddio ar eich holl ddyfeisiau. Os byddwch yn allgofnodi nawr, bydd y data hyn yn cael eu dileu.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Ail-lansiwch Palmium o fewn un diwrnod}zero{Ail-lansiwch Palmium o fewn # diwrnod}two{Ail-lansiwch Palmium o fewn # ddiwrnod}few{Ail-lansiwch Palmium o fewn # diwrnod}many{Ail-lansiwch Palmium o fewn # diwrnod}other{Ail-lansiwch Palmium o fewn # diwrnod}}</translation>
+<translation id="8438543370129609977">Pan fyddwch yn defnyddio Chwilio Llun, anfonir teitl y dudalen, URL, a chynnwys, gan gynnwys PDFs, at y gweinydd. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Dysgu rhagor am chwilio gyda Chwilio Lluniau yn Palmium</translation>
+<translation id="5516617604849689653">Mae'r archif gosodwr wedi'i lygru neu'n annilys. Lawrlwythwch Palmium eto.</translation>
+<translation id="3386233691435729932">I ddefnyddio a chadw data Palmium yn eich Cyfrif Google, cadarnhewch mai chi sydd yno</translation>
+<translation id="3435896282098175010">Dangos anogwyr i fewngofnodi i Palmium</translation>
+<translation id="8453092983182409025">Mae Palmium yn Hen</translation>
+<translation id="8444773607735186206">Diolch am ddewis Palmium fel eich porwr diofyn!</translation>
+<translation id="796271389415847698">Gall Palmium wirio'ch cyfrineiriau pan fyddwch yn eu cadw</translation>
+<translation id="8525579356836940628">Wedi Stopio Gosod</translation>
+<translation id="8555465886620020932">Gwall gwasanaeth: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Mae llwybrau byr yn rhan o rai nodweddion ac estyniadau Palmium. Gallwch ddewis eu troi yn ôl ymlaen.</translation>
+<translation id="8556420416730706394">Gallwch binio Chwilio Lluniau i gael mynediad hawdd; cliciwch ar y botwm Pinio ar frig y panel ochr</translation>
+<translation id="856656450041460113">Chwilio rhestr iaith</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Dad-rannu Tab gyda Search}zero{Dad-rannu # Tab gyda Search}two{Dad-rannu # Dab gyda Search}few{Dad-rannu # Thab gyda Search}many{Dad-rannu # Thab gyda Search}other{Dad-rannu # Tab gyda Search}}</translation>
+<translation id="7226244058000744270">Mae mwy nag un sefydliad yn rheoli Palmium</translation>
+<translation id="4504998224608851642">Hawlfraint <ph name="YEAR" /> Awduron Palmium. Cedwir Pob Hawl.</translation>
+<translation id="3463340428823828233">Wrthi'n lansio Palmium...</translation>
+<translation id="8624541899164515475">Gosodiadau, yn agor mewn tab newydd.</translation>
+<translation id="8647316383949836607">Llwyddiant! Gallwch bellach ofyn cwestiynau yn hawdd wrth i chi bori gyda Search yn y panel ochr</translation>
+<translation id="8648201657708811153">Ni ellir gwneud Google Chrome for Testing yn borwr diofyn i chi.</translation>
+<translation id="9187461114829553968">Chwilio gyda Palmium o unrhyw le</translation>
+<translation id="6651461791506678925">Mae hefyd yn rheoli pa dudalen sy'n cael ei dangos pan fyddwch yn cychwyn Palmium neu'n chwilio o'r Omniflwch.</translation>
+<translation id="8111170194247160453">I anfon y tab hwn i ddyfais arall, mewngofnodwch i Palmium yno</translation>
+<translation id="8712637175834984815">Iawn</translation>
+<translation id="3522691147191055069">Mewngofnodi i Palmium?</translation>
+<translation id="8747073452963259673">cornel chwith isaf yr ardal chwilio: <ph name="LEFT" />% i'r chwith, <ph name="BOTTOM" />% ar y gwaelod</translation>
+<translation id="878572486461146056">Gwall gosod: Mae gweinyddwr eich rhwydwaith wedi defnyddio Polisi Grŵp sy'n atal gosod: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Atgoffa fi yn nes ymlaen</translation>
+<translation id="140326903541506178">Rhannwch y ddogfen hon gyda Gemini yn Palmium i gael trosolwg cyflym a gofyn cwestiynau dilynol</translation>
+<translation id="2315160957161499899">Mewngofnodi i Palmium?</translation>
+<translation id="8826492472752484139">Cliciwch "Rheolwr Cyfrineiriau"</translation>
+<translation id="6110922425759985730">Defnyddir yr iaith hon i arddangos dewislenni, gosodiadau, rhybuddion, a thestun arall yn Palmium</translation>
+<translation id="8862326446509486874">Nid oes gennych yr hawliau priodol ar gyfer gosod ar lefel system. Rhowch gynnig arall ar redeg y gosodwr fel Gweinyddwr.</translation>
+<translation id="459697287046455122">Ychwanegu Proffil Palmium</translation>
+<translation id="8877356488331771056">Mae eich sefydliad yn gofyn i chi fewngofnodi i Palmium</translation>
+<translation id="1260155842005522312">Mae angen Windows 10 fersiwn 1809 neu uwch ar Palmium.</translation>
+<translation id="3062316551843994384">Mae Palmium yn ceisio dangos cyfrineiriau. Rhowch eich cyfrinair Windows i ganiatáu hyn.</translation>
+<translation id="8910309838319708610">Llwyddiant! Gallwch bellach ofyn cwestiynau yn hawdd wrth i chi bori gyda Dull AI Search</translation>
+<translation id="7305798420253638380">Nid Palmium yw eich porwr diofyn mwyach. Gwneud Palmium yn borwr diofyn?</translation>
+<translation id="1160803317511087087">Cael nodweddion diogelwch gorau Palmium wrth fynd gyda Palmium</translation>
+<translation id="6538232599498082671">Methu â diweddaru Palmium</translation>
+<translation id="8944232836376404813">Bydd y weithred hon yn:
+          <ph name="LINE_BREAKS" />
+            • Ailosod eich tudalen gychwyn, tudalen tab newydd, peiriant chwilio a thabiau sydd wedi'u pinio
+            <ph name="LINE_BREAK" />
+            • Analluogi estyniadau
+            <ph name="LINE_BREAK" />
+            • Dileu cwcis a data gwefan eraill dros dro
+            <ph name="LINE_BREAKS" />
+            Ni fydd hyn yn effeithio ar nodau tudalen, hanes a chyfrineiriau sydd wedi'u cadw.</translation>
+<translation id="5860722776805881787">Dangos llwybrau byr gwefan Palmium</translation>
+<translation id="7758321269794959630">Logo Palmium Enterprise</translation>
+<translation id="8131576766982600760">Methu â dechrau Palmium oherwydd aeth rhywbeth o'i le wrth agor eich proffil. Rhowch gynnig ar ailgychwyn Palmium.</translation>
+<translation id="1972660498221404619">i chwilio gyda Palmium neu addasu yn y <ph name="BEGIN_LINK" />Gosodiadau<ph name="END_LINK" /></translation>
+<translation id="3714014884132476326">Rheoli proffiliau Palmium</translation>
+<translation id="6941856280007952447">Defnyddiwch eich bysellfwrdd i lywio rhwng Gemini yn Palmium a'ch tab agored.</translation>
+<translation id="8604418696101213069">Bydd Palmium yn tynnu modelau AI o'r ddyfais hon. Mae'n bosib na fydd rhai gwefannau a nodweddion Palmium yn gweithio.</translation>
+<translation id="9018218886431812662">Wedi gorffen gosod</translation>
+<translation id="4300413597523191664">Mewngofnodi i Palmium</translation>
+<translation id="324191384463093711">Dangos chwilio gyda Palmium ym mar dewislen Mac a throi llwybr byr bysellfwrdd ymlaen</translation>
+<translation id="4291394931808183649">Gwnaeth Palmium rwystro'r lawrlwythiad hwn oherwydd bod y ffeil archif yn cynnwys ffeiliau eraill a allai guddio drwgwedd</translation>
+<translation id="7429268694491198187">Cadwch eich cyfrineiriau, nodau tudalen a hanes wedi'u cysoni'n berffaith ar draws dyfeisiau. Cael mynediad hawdd at y nodweddion rydych yn eu hadnabod ac yn eu caru trwy ddiweddaru eich porwr diofyn i Palmium. Bydd Palmium yn cael ei binio i'ch bar tasgau i gael mynediad cyflym.</translation>
+<translation id="5797466852857490868">I gael eich cyfrineiriau a rhagor o <ph name="DEVICE" />, mewngofnodwch i Palmium</translation>
+<translation id="4124039689795095170">Mewngofnodwch i Palmium pan fyddwch yn mewngofnodi i wasanaethau Google eraill</translation>
+<translation id="7828666643859957442">Caewyd Palmium yn awtomatig</translation>
+<translation id="8923506168840037038">Mae Palmium yn hen</translation>
+<translation id="4991458826648605094">{0,plural, =1{Bydd Palmium yn ail-lansio mewn awr}zero{Bydd Palmium yn ail-lansio mewn # awr}two{Bydd Palmium yn ail-lansio mewn # awr}few{Bydd Palmium yn ail-lansio mewn # awr}many{Bydd Palmium yn ail-lansio mewn # awr}other{Bydd Palmium yn ail-lansio mewn # awr}}</translation>
+<translation id="9106236359747881194">Dewiswch destun i'w chwilio</translation>
+<translation id="9167015158464985126">I gael diweddariadau Palmium yn y dyfodol, bydd angen Windows 10 neu ddiweddarach arnoch. Mae'r cyfrifiadur hwn yn defnyddio Windows 8.1.</translation>
+<translation id="4033425932095792193">Agor Dolen mewn Tab Palmium &amp;Newydd</translation>
+<translation id="911206726377975832">Dileu eich data pori hefyd?</translation>
+<translation id="9118146721060781133">Mae gan y botwm "Tasgau Cyd-destunol" ar y bar offer eicon newydd. Cliciwch arno i ofyn cwestiynau wrth i chi bori gyda Thasgau Cyd-destunol.</translation>
+<translation id="9148058034647219655">Gadael</translation>
+<translation id="4226949492302910588">Parhewch lle gwnaethoch chi adael: Gall Palmium adfer eich tabiau bob tro y byddwch chi'n ailgychwyn. I droi hyn ymlaen, ewch i</translation>
+<translation id="4195536753490395096">Mae'ch gweinyddwr system wedi ffurfweddu Palmium i agor porwr gwahanol i fynd i mewn i <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Llwyddiant! Gallwch bellach ofyn cwestiynau yn hawdd wrth i chi bori gyda Search yn Chrome</translation>
+<translation id="6734802041322504213">Ail-lansiwch i ddiweddaru &amp;Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Personoleiddio Palmium</translation>
+<translation id="3259964120711196643">Mae'n bosib na fydd Palmium yn gweithredu'n gywir oherwydd nad yw'n cael ei gefnogi mwyach ar Windows XP na Windows Vista</translation>
+<translation id="945522503751344254">Danfon adborth</translation>
+<translation id="7823791019608736074">Pwy sy'n defnyddio Palmium?</translation>
+<translation id="1410512419599674994">Cael diogelwch cryfaf Palmium</translation>
+<translation id="983803489796659991">Methodd y gosodiad oherwydd nad oes gan y gweinydd diweddaru unrhyw ddata hash ar gyfer yr ap.</translation>
+<translation id="8109881444633318057">Defnyddio Palmium Heb Gyfrif</translation>
+<translation id="536045169224023982">Awduron Palmium</translation>
+<translation id="989970834842471429">Dewiswch unrhyw destun neu lun i'w chwilio gyda Chwilio Lluniau</translation>
+<translation id="6338927611600340594">I ddefnyddio'ch lleoliad, rhowch fynediad i Palmium yn y <ph name="BEGIN_LINK" />gosodiadau system<ph name="END_LINK" /></translation>
+</translationbundle>

@@ -1,0 +1,824 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="nl">
+<translation id="1006344083777662909">Je deelt dit tabblad met Zoeken</translation>
+<translation id="1026101648481255140">Installatie hervatten</translation>
+<translation id="1029669172902658969">Opnieuw opstarten om &amp;Chromium OS te updaten</translation>
+<translation id="1212342684164393946">Palmium raadt je aan deze extensie te checken</translation>
+<translation id="30572319798677473">Als een site vraagt om links op de sitepagina privé vooraf te laden, gebruikt Palmium de servers van Google. Je identiteit wordt dan verborgen voor de vooraf geladen site, maar Google leert welke sites vooraf worden geladen.</translation>
+<translation id="1065672644894730302">Je voorkeuren kunnen niet worden gelezen.
+
+Sommige functies zijn wellicht niet beschikbaar en wijzigingen in voorkeuren worden niet opgeslagen.</translation>
+<translation id="8862444232193894917">Je ouder heeft 'Rechten voor sites, apps en extensies' uitgezet voor Palmium</translation>
+<translation id="3335204906557594186">Palmium heeft toegang tot je lokale netwerk nodig om apparaten in de buurt te vinden en te gebruiken</translation>
+<translation id="2244894202325270176">Als je naar een specifieke Palmium-functie of -extensie wilt zoeken, typ je de bijbehorende snelkoppeling in de adresbalk gevolgd door de door jou geselecteerde toets</translation>
+<translation id="5861852787073550258">Zoeken met Palmium tonen in systeemvak en sneltoets aanzetten</translation>
+<translation id="3862332126513602992">Palmium wil je wachtwoorden exporteren. Geef je Windows-wachtwoord op om dit toe te staan.</translation>
+<translation id="112640046208448578">Herken voorwerpen of plaatsen en kopieer of vertaal tekst. Als je Zoeken met afbeelding gebruikt, wordt een screenshot van de pagina naar de server gestuurd. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Als je wilt checken of je wachtwoorden zijn beveiligd tegen gegevenslekken en andere beveiligingsproblemen, <ph name="BEGIN_LINK" />log je in bij Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Je beheerder vraagt je Palmium opnieuw te starten om deze update uit te voeren. Er is een incognito- of geïsoleerd venster geopend. Het wordt niet opnieuw geopend na de herstart.}other{Je beheerder vraagt je Palmium opnieuw te starten om deze update uit te voeren. Er zijn # incognito- en geïsoleerde vensters geopend in verschillende profielen. Ze worden niet opnieuw geopend na de herstart.}}</translation>
+<translation id="730909258670031082">Klik op het Palmium-menu</translation>
+<translation id="1157985233335035034">Recente talen</translation>
+<translation id="1184145431117212167">De installatie is mislukt omdat je versie van Windows niet wordt ondersteund.</translation>
+<translation id="1049718968647108359">Over Palmium</translation>
+<translation id="798942346149724070">Krijg meldingen voor het volgen van prijzen met Palmium op je telefoon</translation>
+<translation id="1203500561924088507">Bedankt voor het installeren. Je moet de browser opnieuw opstarten voordat je <ph name="BUNDLE_NAME" /> kunt gebruiken.</translation>
+<translation id="1208896746806402915">Nieuw icoon, dezelfde sneltoets: klik om vragen te stellen terwijl je browst met Zoeken in het zijvenster.</translation>
+<translation id="1232234696885483911">Als je Afbeeldingen zoeken opent, worden de paginatitel, URL en content, waaronder pdf's, automatisch naar de server gestuurd. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Terwijl je bent ingelogd, kun je onder andere de wachtwoorden uit je Google-account gebruiken in Palmium. Als je dit wilt wijzigen, ga je naar Je account in Palmium.</translation>
+<translation id="8666847504472159798">Gemini in Palmium tonen in de Mac-menubalk</translation>
+<translation id="7436873351472871881">Gebruik de sneltoets om een deel van het scherm te selecteren in Gemini in Palmium.</translation>
+<translation id="4750865994508677323">Terwijl dit tabblad inactief was, is er geheugen vrijgemaakt om Palmium snel te houden. Je kunt ervoor kiezen deze site altijd uit te sluiten van inactiviteit.</translation>
+<translation id="7653218612663713903">Palmium heeft deze download geblokkeerd, omdat het bestand gevaarlijk is</translation>
+<translation id="6962919913588330171">Als je met <ph name="USER_EMAIL" /> inlogt bij Google-services zoals Gmail of YouTube, kun je met hetzelfde account automatisch inloggen bij Palmium</translation>
+<translation id="1290883685122687410">Configuratiefout: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">De knop Zoeken in Chrome op de werkbalk heeft een nieuw icoon. Klik erop om vragen te stellen terwijl je browst met Zoeken in Chrome.</translation>
+<translation id="4146240425133989113">Je nieuwe Palmium-profiel instellen</translation>
+<translation id="7984507288819656954">Probeer het met Gemini in Palmium</translation>
+<translation id="3168013029572869169">Palmium heeft bluetooth-toegang nodig om bluetooth-apparaten te verkennen. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Log in bij Palmium op je telefoon</translation>
+<translation id="1330562121671411446">Taal herkennen</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{Voor Geavanceerde beveiliging moet je Palmium herstarten om een update toe te passen. Er is een incognito- of geïsoleerd venster geopend. Het wordt niet opnieuw geopend na de herstart.}other{Voor Geavanceerde beveiliging moet je Palmium herstarten om een update toe te passen. Er zijn # incognito- en geïsoleerde vensters geopend in verschillende profielen. Ze worden niet opnieuw geopend na de herstart.}}</translation>
+<translation id="1345251407431278948">Vastgezet. Je krijgt weer toegang tot Zoeken met afbeelding via de nieuwe knop op de werkbalk.</translation>
+<translation id="1383876407941801731">Zoeken</translation>
+<translation id="141901961143729572">Geef je mening</translation>
+<translation id="5839584811397946618">Als je je venster wilt delen, sta je schermopname voor Palmium toe in Systeeminstellingen.</translation>
+<translation id="1478370723027452770">Hulp bij Chrome for Testing</translation>
+<translation id="3152048277597403385">Log in bij Palmium om onder andere je opgeslagen informatie van <ph name="DEVICE" /> te gebruiken</translation>
+<translation id="1497802159252041924">Installatiefout: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Deze pagina wordt beschermd</translation>
+<translation id="8432550259098780043">Een Palmium-tabblad delen</translation>
+<translation id="9156870081198575192">Inloggen bij Palmium</translation>
+<translation id="1547469039832541117">Beëindigd de gemarkeerde taak.</translation>
+<translation id="5948154267086811356">Palmium vastzetten</translation>
+<translation id="1572572333538561328">AI-modus van Zoeken opnieuw openen</translation>
+<translation id="2731484147516183917">Veiligheidstools van Palmium</translation>
+<translation id="7163305647199462649">Palmium wil je Wachtwoordmanager-gegevens verwijderen. Typ je Windows-wachtwoord om dit toe te staan.</translation>
+<translation id="4772778110901011756">Als deze optie uitstaat, verwijdert Palmium AI-modellen op het apparaat en worden ze niet opnieuw gedownload. Sommige sites en Palmium-functies werken misschien niet.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{Je beheerder vereist dat je Palmium opnieuw start om een update uit te voeren.}=1{Je beheerder vereist dat je Palmium opnieuw start om een update uit te voeren. Je incognitovenster kan niet opnieuw worden geopend.}other{Je beheerder vereist dat je Palmium opnieuw start om een update uit te voeren. Je # incognitovensters kunnen niet opnieuw worden geopend.}}</translation>
+<translation id="7688435517613930121">Neem belangrijke privacy- en beveiligingsopties in Palmium door</translation>
+<translation id="1640672724030957280">Bezig met downloaden...</translation>
+<translation id="1648201623125974721">Nieuw icoon, dezelfde snelkoppeling: klik om vragen te stellen terwijl je browst met Contextuele taken.</translation>
+<translation id="1665602916345474427">Ingelogd als <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, lidmaatschap. Het accountmenu openen</translation>
+<translation id="5183984802863888534">Je kunt Palmium gebruiken als je op links in berichten, documenten en andere apps klikt. Het wordt ook vastgezet op je taakbalk.</translation>
+<translation id="1709772298389099340">Biedt rechten op hoger niveau voor <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">Hiermee kun je uit beschikbare apparaten kiezen en de content erop weergeven.</translation>
+<translation id="8266804678239545063">Palmium verwijdert zo meteen browsegegevens</translation>
+<translation id="4554501844800217359">Palmium probeert navigatie te upgraden naar HTTPS</translation>
+<translation id="453292708136003964">Palmium-gegevens gewist</translation>
+<translation id="4730990582465834381">Palmium wordt over <ph name="REMAINING_TIME" /> opnieuw opgestart</translation>
+<translation id="3858385707619405215">Als HTTPS niet beschikbaar is, gebruikt Palmium een niet-beveiligde verbinding zonder je te waarschuwen</translation>
+<translation id="4989543864136317270">Palmium laten uitvoeren op de achtergrond</translation>
+<translation id="553361173306834566">Je kunt ze altijd verwijderen. Palmium kan ze automatisch opnieuw downloaden als een site of functie ze nodig heeft.</translation>
+<translation id="7655694775332965131">Klik op <ph name="BEGIN_BOLD" />Ja<ph name="END_BOLD" /> in de Windows-melding om Palmium vast te zetten op je taakbalk voor snelle toegang.</translation>
+<translation id="1961403768954973674">Palmium opnieuw installeren</translation>
+<translation id="3853505549439010128">Gebruik de beste beveiligingsfuncties van Palmium onderweg met de Palmium-app op je telefoon</translation>
+<translation id="5335819824434191622">Palmium probeert het volgende te doen: <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> is al ingelogd. Als je je browsegegevens gescheiden wilt houden, log je in Palmium in op je eigen profiel bij als <ph name="USER_EMAIL_ADDRESS" />. Je krijgt ook onder andere je extensies van <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">De volgende keer dat je Palmium op je <ph name="DEVICE_TYPE" /> opent, zie je een prompt om Google Wachtwoordmanager te gebruiken.</translation>
+<translation id="8357731539021632185">Als je altijd terug wilt gaan naar sites die je hebt gebookmarkt, scan je de QR-code met de camera van je telefoon om in te loggen bij Palmium.</translation>
+<translation id="1838374766361614909">Zoekopdracht wissen</translation>
+<translation id="7597825297141495181">Als je browsegegevens alleen van dit apparaat wilt verwijderen, maar ze in je Google-account wilt houden, <ph name="BEGIN_LINK" />log je uit van Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Download Palmium op je telefoon om onderweg nieuwe tabbladgroepen te openen of te maken.</translation>
+<translation id="1858576284142106424">Zoeken met de AI-modus sluiten</translation>
+<translation id="1862852878885210965">Zoeken met afbeelding</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> is al ingelogd. Als je je browsegegevens gescheiden wilt houden, log je in Palmium in op je eigen profiel bij als <ph name="USER_EMAIL_ADDRESS" />. Je krijgt ook onder andere je bookmarks van <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731">Je <ph name="DEVICE_TYPE" /> is up-to-date.</translation>
+<translation id="1880495786739455486">Je kunt Zoeken in zijvenster opnieuw openen om vragen te stellen terwijl je browst</translation>
+<translation id="1880677175115548835">Tekst selecteren</translation>
+<translation id="188102464690227119">De knop Zoeken in zijvenster op de werkbalk heeft een nieuw icoon. Klik erop om vragen te stellen terwijl je browst met Zoeken in het zijvenster.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - Je deelt dit tabblad met Zoeken</translation>
+<translation id="45725385048793062">Palmium spaart de batterij door achtergrondactiviteit en visuele effecten te beperken, zoals vloeiend scrollen en videoframesnelheden. <ph name="BEGIN_LINK" />Meer informatie over Energiebesparing<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Palmium Updater-service</translation>
+<translation id="8461448267830941433">Palmium reageert niet. Nu opnieuw starten?</translation>
+<translation id="5238378406175795666">Je organisatie, <ph name="MANAGER" />, vereist dat je inlogt bij Palmium</translation>
+<translation id="193439633299369377">Chromium OS moet opnieuw worden gestart om de update uit te voeren.</translation>
+<translation id="4090789713002558959">Palmium heeft deze download geblokkeerd, omdat het bestandstype niet vaak wordt gedownload en misschien gevaarlijk is</translation>
+<translation id="992271353824719123">Palmium kan de standaardbrowser niet bepalen of instellen</translation>
+<translation id="197326043290947695">Browse slimmer met Zoeken met afbeelding</translation>
+<translation id="616294648674050398">Meer informatie over waarom Palmium bepaalde bestanden blokkeert, wordt geopend in een nieuw tabblad</translation>
+<translation id="7438164279072543094">Houdt je Palmium-software up-to-date. Als deze service is uitgezet of gestopt, wordt je Palmium-software niet up-to-date gehouden. Dit betekent dat beveiligingskwetsbaarheden die kunnen ontstaan, niet kunnen worden verholpen en dat functies misschien niet werken. De service wordt automatisch verwijderd als er geen Palmium-software is die deze gebruikt.</translation>
+<translation id="2896659996514315043">Hiermee wordt 1 item verwijderd van dit apparaat. Als je je gegevens later wilt terughalen, log je in bij Palmium als <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Installatie mislukt. Probeer het opnieuw.</translation>
+<translation id="2039417478970545937">Instellingen.</translation>
+<translation id="6690587196086001987">Kies of je de Palmium-geschiedenis wilt opnemen voor meer gepersonaliseerde functies in Google-services</translation>
+<translation id="908844380438849716">Geïntegreerd in Palmium om je te helpen sterke wachtwoorden te maken, op te slaan en automatisch in te vullen. Voeg de snelkoppeling toe voor makkelijke toegang.</translation>
+<translation id="7185146601191758335">Klik op de knop Palmium aanpassen op de pagina Nieuw tabblad om Palmium een nieuwe look te geven</translation>
+<translation id="6299294193216325644">Palmium heeft deze download geblokkeerd, omdat het bestand misleidend is en onverwachte wijzigingen kan aanbrengen op je apparaat</translation>
+<translation id="4675706238844233962">De volgende keer dat je Palmium iOS opent, zie je een prompt om <ph name="FEATURE_NAME" /> te proberen.</translation>
+<translation id="568391022148719943">Je wachtwoorden en andere Palmium-gegevens die je hebt opgeslagen in je Google-account, worden verwijderd van dit apparaat. Log opnieuw in om ze weer te gebruiken in Palmium.</translation>
+<translation id="2043426085014798530">Je kunt overschakelen naar Gemini die oorspronkelijk aan je Google-account was gekoppeld en niet wordt beheerd door <ph name="DOMAIN" />. Als je wilt overschakelen, moet je Palmium herstarten.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Je organisatie verwijdert browsegegevens automatisch als Palmium 1 minuut niet wordt gebruikt. Dit kunnen onder andere de geschiedenis, gegevens voor automatisch invullen en downloads zijn. Je tabbladen blijven geopend.}other{Je organisatie verwijdert browsegegevens automatisch als Palmium # minuten niet wordt gebruikt. Dit kunnen onder andere de geschiedenis, gegevens voor automatisch invullen en downloads zijn. Je tabbladen blijven geopend.}}</translation>
+<translation id="2126108037660393668">De verificatie van het gedownloade bestand is mislukt.</translation>
+<translation id="2135919691573380097">Deze site melden</translation>
+<translation id="2137162749895930932">Scherm voor vertalen sluiten</translation>
+<translation id="2147218225094845757">Zijvenster verbergen</translation>
+<translation id="7963575734250491182">Palmium heeft deze download geblokkeerd, omdat de site geen beveiligde verbinding gebruikt en er met het bestand kan zijn geknoeid</translation>
+<translation id="2170098639895543546">Iets op de pagina selecteren</translation>
+<translation id="4624697697132223527">Palmium aanpassen</translation>
+<translation id="2174917724755363426">Installatie niet afgerond. Weet je zeker dat je wilt annuleren?</translation>
+<translation id="8107752888237638984">Palmium - Inloggen bij netwerk - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Fout bij updaten: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Als je op al je apparaten hetzelfde account in Palmium gebruikt, kun je toegang krijgen tot meer van je gegevens en verdergaan waar je was gebleven.</translation>
+<translation id="3465266614541325031">Account verwijderen uit Palmium</translation>
+<translation id="2199625713624030299">Zoeken in Chrome sluiten</translation>
+<translation id="3783315973609502830">Palmium isoleren van andere apps</translation>
+<translation id="3872017341665317285">Blijf onderweg beter beveiligd met de uitgebreide versie van Safe Browsing op Palmium voor iOS</translation>
+<translation id="6653303899121853696">Gevaarlijke site. Palmium heeft meldingen verwijderd.</translation>
+<translation id="2236949375853147973">Mijn activiteit</translation>
+<translation id="3612059984618432760">Log in bij Palmium om onder andere je adressen te gebruiken op al je apparaten. Dit adres wordt opgeslagen in je Google-account nadat je bent ingelogd.</translation>
+<translation id="5473874153454040486">Vaardigheden in Palmium</translation>
+<translation id="2283803047247799269">Dit tabblad doorzoeken met Zoeken met afbeelding</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium raadt aan het tabblad dat je browser vertraagt te onderbreken}other{Palmium raadt aan de tabbladen die je browser vertragen te onderbreken}}</translation>
+<translation id="2307973900865360088">In Dock houden</translation>
+<translation id="8108987106557374138">Checkt URL's aan de hand van een lijst met onveilige sites die is opgeslagen in Palmium. Als een site je wachtwoord probeert te stelen of als je een schadelijk bestand downloadt, kan Palmium ook URL's, inclusief delen van de paginacontent, naar Safe Browsing sturen.</translation>
+<translation id="2356070529366658676">Vragen</translation>
+<translation id="2359808026110333948">Doorgaan</translation>
+<translation id="2026834574071173464">De extensie <ph name="EXTENSION_NAME" /> wil dat je inlogt bij Palmium</translation>
+<translation id="5773971577583472002">Palmium niet uitvoeren op de achtergrond voor apps</translation>
+<translation id="5126136205991240824">Als je deze extensie wilt gebruiken als <ph name="USER_EMAIL_ADDRESS" />, log je in bij Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Een of meer Palmium-extensies hebben toegang gekregen tot 1 HID-apparaat}=1{Een of meer Palmium-extensies hebben toegang tot 1 HID-apparaat}other{Een of meer Palmium-extensies hebben toegang tot # HID-apparaten}}</translation>
+<translation id="8309019375005771575">Palmium heeft camera- en microfoonrechten nodig voor deze site</translation>
+<translation id="2403703063067034158">Opstartfout: Er wordt op dit moment een andere instantie van het instelproces uitgevoerd. Probeer het later opnieuw.</translation>
+<translation id="2239179777400912011">Neem de beveiliging van Palmium overal mee naartoe met de Palmium-app op je <ph name="DEVICE_TYPE" /></translation>
+<translation id="4349028442332566577">Open links in Palmium vanuit elke app en houd de browser toegankelijk op je taakbalk</translation>
+<translation id="5475772761858088798">Klik op de knop Samenvatten om dit document te delen met Gemini in Palmium voor een snel overzicht en om follow-upvragen te stellen</translation>
+<translation id="8091331066662672906">Met <ph name="BEGIN_LINK" />tools van Palmium<ph name="END_LINK" /> kun je beveiligd browsen en de controle behouden</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> is al ingelogd. Als je je browsegegevens gescheiden wilt houden, log je in Palmium in op je eigen profiel bij als <ph name="USER_EMAIL_ADDRESS" />. Je kunt ook onder andere je wachtwoorden op al je apparaten gebruiken.</translation>
+<translation id="7963719428526719510">Als je je opgeslagen wachtwoorden op verschillende apparaten wilt gebruiken, scan je de QR-code met de camera van je telefoon om in te loggen bij Palmium.</translation>
+<translation id="2451727308784734061">Gebruik je snelkoppeling om snel naar Wachtwoordmanager te gaan. Je kunt je snelkoppeling verplaatsen naar het startscherm of de App Launcher van je computer.</translation>
+<translation id="2388018132715599552">Palmium wordt zo meteen gesloten</translation>
+<translation id="6461397821597508176">In Palmium</translation>
+<translation id="2485422356828889247">Verwijderen</translation>
+<translation id="2513154137948333830">Opnieuw opstarten vereist: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">je organisatie</translation>
+<translation id="2542968102051442371">Tekst selecteren met Zoeken met afbeelding</translation>
+<translation id="8157532219578165114">Palmium probeert bestaande wachtwoorden te vervangen. Typ je Windows-wachtwoord om dit toe te staan.</translation>
+<translation id="3420073500580827974">Palmium Helper</translation>
+<translation id="2575822587468774919">Selecteer iets om te zoeken met Zoeken met afbeelding</translation>
+<translation id="1575348754368353723">Log in bij Palmium om onder andere je wachtwoorden te gebruiken op al je apparaten</translation>
+<translation id="5485505622354359202">Scan de QR-code met je telefoon om Palmium te downloaden en log in op je Google-account.</translation>
+<translation id="8957560572641711724">om te zoeken met Palmium.</translation>
+<translation id="4972278293435418914">Palmium blijven gebruiken</translation>
+<translation id="259935314519650377">Kan het gedownloade installatieprogramma niet opslaan in het cachegeheugen. Fout: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Systeem</translation>
+<translation id="7658863740940627836">Je organisatie kan browsegegevens bekijken en beheren, zoals je bookmarks, geschiedenis en wachtwoorden. Je organisatie kan geen browsegegevens in andere Palmium-profielen bekijken.</translation>
+<translation id="85141688877370772">Laat verifiëren dat jij het bent om Palmium-gegevens in je account <ph name="ACCOUNT_EMAIL" /> te gebruiken en op te slaan</translation>
+<translation id="922755717763690903">{COUNT,plural, =0{Voor Geavanceerde beveiliging moet je Palmium herstarten om een update toe te passen}=1{Voor Geavanceerde beveiliging moet je Palmium herstarten om een update toe te passen. Je incognitovenster kan niet opnieuw worden geopend.}other{Voor Geavanceerde beveiliging moet je Palmium herstarten om een update toe te passen. Je # incognitovensters kunnen niet opnieuw worden geopend.}}</translation>
+<translation id="4552382086660332825">Palmium starten</translation>
+<translation id="5000122221104477668">Er is tijdens de installatie een fout opgetreden in het besturingssysteem. Download Palmium opnieuw.</translation>
+<translation id="8114423324939697181">Makkelijke toegang om Gemini te gebruiken in Palmium op je apparaat, zelfs als Palmium is geminimaliseerd.</translation>
+<translation id="7411319795955704904">Palmium-tabblad</translation>
+<translation id="5537563141121264002">Je gegevens worden voor extra beveiliging door Palmium gecodeerd.</translation>
+<translation id="1554844167207961418">Log in bij Palmium om onder andere je wachtwoorden en bookmarks te gebruiken op al je apparaten</translation>
+<translation id="2738871930057338499">Kan geen verbinding maken met internet. HTTP 403 Verboden. Check je proxyconfiguratie.</translation>
+<translation id="2753623023919742414">Klik om te zoeken</translation>
+<translation id="5938092773438774340">Palmium instellen als standaard pdf-viewer</translation>
+<translation id="2250543796943018473">Deze extensie bevat malware en is onveilig. Verwijder de extensie van Palmium zodat deze je gegevens (waaronder je persoonlijke informatie) niet meer kan bekijken en wijzigen op sites die je bezoekt.</translation>
+<translation id="2799223571221894425">Opnieuw starten</translation>
+<translation id="8048130832078713040">Je Palmium</translation>
+<translation id="2816462166102338036">Deze video doorzoeken met Zoeken met afbeelding</translation>
+<translation id="2461825800316126802">Waarschuwing: Palmium kan niet voorkomen dat extensies je browsergeschiedenis vastleggen. Als je deze extensie in de geïsoleerde modus wilt uitzetten, verwijder je het vinkje bij deze optie.</translation>
+<translation id="2841525013647267359">Vertalen uit het</translation>
+<translation id="2846251086934905009">Installatiefout: Het installatieprogramma is niet afgerond. De installatie is afgebroken.</translation>
+<translation id="5961794935730389610">Beschermt je op Palmium en kan worden gebruikt om de beveiliging in andere Google-apps te verbeteren als je bent ingelogd.</translation>
+<translation id="2885378588091291677">Taakbeheer</translation>
+<translation id="7563184616512765925">Over &amp;Palmium</translation>
+<translation id="2915996080311180594">Later opnieuw opstarten</translation>
+<translation id="376476821935849894">Je gegevens zijn versleuteld met je wachtwoordzin. Voer deze in om Palmium-gegevens te gebruiken en op te slaan in je Google-account.</translation>
+<translation id="2945997411976714835">Installatiefout: Het installatieproces kan niet worden gestart.</translation>
+<translation id="7437516810909560508">Log sneller in op sites met opgeslagen wachtwoorden voor Palmium op iOS</translation>
+<translation id="2962881353230064314">Je organisatie beheert Palmium</translation>
+<translation id="7830813792418009722">Palmium is up-to-date</translation>
+<translation id="7549285077705808153">Als een site je wachtwoord probeert te stelen of als je een schadelijk bestand downloadt, kan Palmium ook URL's, inclusief delen van de paginacontent, naar Safe Browsing sturen</translation>
+<translation id="2336245069466860431">Log in bij Palmium om online veiliger te blijven met de keuzes van je ouder</translation>
+<translation id="2550546239153425738">Beschermt het geheugen van Palmium tegen andere apps op je computer.</translation>
+<translation id="3003694935412297923">Alle taken</translation>
+<translation id="5375047435208650017">{count,plural, =1{Palmium moet verifiëren dat jij het bent voordat bepaalde gegevens kunnen worden opgeslagen in je Google-account en op al je apparaten kunnen worden gebruikt. Als je nu uitlogt, worden deze gegevens (1 item) verwijderd.}other{Palmium moet verifiëren dat jij het bent voordat bepaalde gegevens kunnen worden opgeslagen in je Google-account en op al je apparaten kunnen worden gebruikt. Als je nu uitlogt, worden deze gegevens ({count} items) verwijderd.}}</translation>
+<translation id="4430432349883894505">Open <ph name="URL" /> op een nieuw tabblad in Palmium.</translation>
+<translation id="4296053400819857447">Log in bij Palmium om onder andere je extensies op al je apparaten te gebruiken</translation>
+<translation id="9069070985465476856">Toevoegen aan Palmium...</translation>
+<translation id="3038232873781883849">Wachten op installatie...</translation>
+<translation id="3045032126857188731">Vertaalde taal: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Dialoogvenster voor feedback sluiten</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> is al ingelogd. Als je je browsegegevens gescheiden wilt houden, log je in Palmium in op je eigen profiel bij als <ph name="USER_EMAIL_ADDRESS" />. Je krijgt ook onder andere je leeslijst van <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Andere Palmium-profielen</translation>
+<translation id="1242480846405860334">Extensies zijn add-ons waarmee je Palmium kunt aanpassen. Van georganiseerd blijven tot dagelijkse taken vereenvoudigen: met extensies maak je Palmium helemaal eigen.</translation>
+<translation id="7242944517223596276">Help ons Palmium te verbeteren door crashrapporten en <ph name="UMA_LINK" /> naar Google te verzenden</translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Een of meer Palmium-extensies hebben toegang gekregen tot 1 USB-apparaat}=1{Een of meer Palmium-extensies hebben toegang tot 1 USB-apparaat}other{Een of meer Palmium-extensies hebben toegang tot # USB-apparaten}}</translation>
+<translation id="5339430930115142959">Log in bij Palmium om onder andere je leeslijst van <ph name="DEVICE" /> te gebruiken</translation>
+<translation id="6889775533171696129">Palmium-geschiedenis</translation>
+<translation id="5187795071973219862">Het installatieprogramma kan het archief niet uitpakken. Download Palmium opnieuw.</translation>
+<translation id="310459126943037700">Kan taak/taken niet beëindigen.</translation>
+<translation id="7399470163687276553">Houd je wachtwoorden, bookmarks en geschiedenis perfect gesynchroniseerd op al je apparaten. Krijg makkelijk toegang tot de functies die je kent en gebruikt door je standaardbrowser te updaten naar Palmium.</translation>
+<translation id="4952429329034228513">Palmium gebruikt je microfoon.</translation>
+<translation id="3137969841538672700">Sleep om te zoeken</translation>
+<translation id="2652050825147322636">Dit tabblad gebruikt extra resources. Sta toe dat Palmium het inactief maakt om de prestaties te verbeteren.</translation>
+<translation id="1744320842253034005">Als je je scherm wilt delen, sta je schermopname voor Palmium toe in Systeeminstellingen</translation>
+<translation id="906892221427279005">Palmium opnieuw starten</translation>
+<translation id="3161522574479303604">Alle talen</translation>
+<translation id="5684611147227632156">Link openen in een Palmium-inco&amp;gnitovenster</translation>
+<translation id="3183555099201190073">Toegang tot Zoeken vanaf elk tabblad</translation>
+<translation id="8211783566608406002">Je nieuwe Palmium-profiel aanpassen</translation>
+<translation id="4833788557244961824">Je kunt blijven chatten met de AI-modus zonder van tabblad te wisselen. Log in bij Palmium om aan de slag te gaan. Je kunt ook onder andere je wachtwoorden op al je apparaten gebruiken.</translation>
+<translation id="9057708113965048623">Palmium kan je later vragen of je opgeslagen informatie wilt gebruiken om formulieren automatisch voor je in te vullen</translation>
+<translation id="1458607819314630043">Chrome kan niet lezen van en schrijven naar de eigen gegevensdirectory :
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Log in bij Palmium om onder andere je extensies van <ph name="DEVICE" /> te gebruiken</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Er is een nieuwe update voor Palmium beschikbaar die wordt uitgevoerd zodra je het programma opnieuw start. Je geïsoleerde venster wordt niet opnieuw geopend.}other{Er is een nieuwe update voor Palmium beschikbaar die wordt uitgevoerd zodra je het programma opnieuw start. Je # geïsoleerde vensters worden niet opnieuw geopend.}}</translation>
+<translation id="3286538390144397061">Nu herstarten</translation>
+<translation id="5689560907966713625">Google API-sleutels ontbreken. Sommige functies van Palmium worden uitgezet.</translation>
+<translation id="8045706734604709639">Achtergrondapps actief houden als Palmium is gesloten</translation>
+<translation id="5708482748810004241">Palmium waarschuwt je voordat een site wordt geladen via een niet-beveiligde verbinding</translation>
+<translation id="3352986031709923790">rechterbovenhoek van zoekgebied: rechts <ph name="RIGHT" />%, boven <ph name="TOP" />%</translation>
+<translation id="8371249343834135171">Palmium-gegevens in je account</translation>
+<translation id="4683147183249363260">Gebruik je wachtwoorden met Palmium op je telefoon</translation>
+<translation id="3387527074123400161">Chromium OS</translation>
+<translation id="4844651274121304647">Overschakelen naar bestaand Palmium-profiel?</translation>
+<translation id="3412460710772753638">In Wachtwoordmanager op dit apparaat</translation>
+<translation id="1333095197731121321">Log in bij Palmium om onder andere je bookmarks van <ph name="DEVICE" /> te gebruiken</translation>
+<translation id="3438772217992559640">Dit tabblad doorzoeken met Afbeeldingen zoeken</translation>
+<translation id="2918910015954873935">Gebruik de uitgebreide versie van Safe Browsing met Palmium op je telefoon</translation>
+<translation id="1022416759872968143">Palmium personaliseren...</translation>
+<translation id="6122835720162939453">Hiermee worden <ph name="ITEMS_COUNT" /> items verwijderd van dit apparaat. Als je je gegevens later wilt terughalen, log je in bij Palmium als <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699"><ph name="SHORTCUT" /> kan schakelen tussen Palmium-profielen</translation>
+<translation id="2189224521941278934">Sluit alle Palmium-vensters en probeer het opnieuw.</translation>
+<translation id="6366485004461902914">Als je je venster wilt delen, sta je schermopname voor Palmium toe in Systeeminstellingen</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> is al ingelogd.  Als je je browsegegevens gescheiden wilt houden, log je in Palmium in op je eigen profiel bij als <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">QR-code om de Palmium-browser te downloaden op mobiele apparaten</translation>
+<translation id="1475955140266922866">Als je je scherm wilt delen, sta je schermopname voor Palmium toe in Systeeminstellingen.</translation>
+<translation id="3597003331831379823">Kan configuratie met rechten op hoger niveau niet uitvoeren. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Inloggen bij Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Lidmaatschap.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Er is een nieuwe update voor Palmium beschikbaar die wordt uitgevoerd zodra je het programma opnieuw start.}=1{Er is een nieuwe update voor Palmium beschikbaar die wordt uitgevoerd zodra je het programma opnieuw start. Je incognitovenster kan niet opnieuw worden geopend.}other{Er is een nieuwe update voor Palmium beschikbaar die wordt uitgevoerd zodra je het programma opnieuw start. Je # incognitovensters kunnen niet opnieuw worden geopend.}}</translation>
+<translation id="3667616615096815454">Kan niet installeren. De app is niet bekend bij de server.</translation>
+<translation id="2592631185022220603">Gebruik je <ph name="BEGIN_LINK" />eigen wachtwoordzin<ph name="END_LINK" /> om alle Palmium-gegevens in je Google-account te versleutelen. Betaalmethoden en adressen van Google Pay worden niet versleuteld. De browsegeschiedenis in Palmium wordt niet gesynchroniseerd.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Je beheerder vraagt je Palmium opnieuw te starten om deze update uit te voeren.}=1{Je beheerder vraagt je Palmium opnieuw te starten om deze update uit te voeren. Je incognitovenster kan niet opnieuw worden geopend.}other{Je beheerder vraagt je Palmium opnieuw te starten om deze update uit te voeren. Je # incognitovensters kunnen niet opnieuw worden geopend.}}</translation>
+<translation id="9105329835194926078">Link openen op een nieuw Palmium-&amp;tabblad</translation>
+<translation id="1069386781518580628">Koppel Palmium en andere Google-services voor personalisatie en andere doeleinden</translation>
+<translation id="3729187154190517324">Verfijn je zoekopdracht door meerdere tabbladen, bestanden en tools toe te voegen met de knop Tabblad en meer toevoegen.</translation>
+<translation id="3751920144677881410">Via de knop Zoeken in zijvenster op de werkbalk kun je Zoeken in het zijvenster opnieuw openen om vragen te stellen terwijl je browst</translation>
+<translation id="7325647638910334224">Palmium-profielen beheren</translation>
+<translation id="7070318679549502902">Meer informatie over waarom Palmium bepaalde downloads blokkeert</translation>
+<translation id="4243883931158755970">Gebruikt apparaatopslag. Palmium verwijdert ongebruikte AI-modellen na 45 dagen of als de opslagruimte bijna vol is</translation>
+<translation id="6183691849931238734">Palmium laat het je weten als je iets moet controleren</translation>
+<translation id="1007177658746978651">Palmium laadt vooraf de pagina's die je waarschijnlijk gaat bezoeken, zodat de pagina's sneller laden als je ze bezoekt.</translation>
+<translation id="3810973564298564668">Beheren</translation>
+<translation id="3350959600560316525">Als je je opgeslagen wachtwoorden wilt gebruiken, volg je de QR-code, download je Palmium voor iOS en log je in op je Google-account</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">Log in bij Palmium om onder andere je bookmarks op al je apparaten te gebruiken</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Je beheerder vraagt je Palmium opnieuw te starten om deze update uit te voeren. Je geïsoleerde venster wordt niet opnieuw geopend.}other{Je beheerder vraagt je Palmium opnieuw te starten om deze update uit te voeren. Je # geïsoleerde vensters worden niet opnieuw geopend.}}</translation>
+<translation id="3885770153807205175">Taalkiezer</translation>
+<translation id="5438641917123119957">Pas Palmium aan en beheer de instellingen. Je aandacht is vereist. Klik voor meer informatie.</translation>
+<translation id="3892148308691398805">Tekst kopiëren</translation>
+<translation id="7597124231375932832">Deze extensie schendt het beleid van de Chrome Web Store en is mogelijk onveilig. Verwijder de extensie van Palmium zodat deze je gegevens (waaronder je persoonlijke informatie) niet meer kan bekijken en wijzigen op sites die je bezoekt.</translation>
+<translation id="3909954316701345612">Nieuw icoon, dezelfde sneltoets: klik om vragen te stellen terwijl je browst met het Zoeken-deelvenster.</translation>
+<translation id="3941890832296813527">Installatiefout: De bestandsnaam van het installatieprogramma is ongeldig of wordt niet ondersteund.</translation>
+<translation id="6934998570581940167">Palmium probeert wachtwoorden te kopiëren. Geef je Windows-wachtwoord op om dit toe te staan.</translation>
+<translation id="6841685446500667235">Log in bij Palmium om onder andere je opgeslagen informatie op al je apparaten te gebruiken</translation>
+<translation id="4756732825496694392">Deze beheerde browser kan Gemini gebruiken die is ingesteld voor werk door <ph name="DOMAIN" />. Deze kan informatie vinden en antwoorden geven op basis van de bestanden en services van de organisatie. Als je wilt overschakelen, moet je Palmium herstarten.</translation>
+<translation id="395904275706073188">Je kunt beschermde pagina's niet openen. Probeer een andere pagina.</translation>
+<translation id="50522737614405408">Meer informatie over hoe Palmium je beschermt</translation>
+<translation id="3967822245660637423">Downloaden voltooid</translation>
+<translation id="4041943699064589987">Als je in de adresbalk of het zoekvak typt, stuurt Palmium wat je typt naar de zoek-, AI- en agenttools van je organisatie om suggesties te krijgen.</translation>
+<translation id="3975724895399328945">Over &amp;Google Chrome for Testing</translation>
+<translation id="399788104667917863">Vastzetten op werkbalk</translation>
+<translation id="4016217212818346953">Blijf beschermd met Wachtwoordmanager</translation>
+<translation id="4022972681110646219">Scherm vertalen</translation>
+<translation id="4023601594785368013">Oorspronkelijke taal: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Open links in Palmium vanuit elke app. Voor makkelijke toegang wordt Palmium vastgezet op je taakbalk.</translation>
+<translation id="2199137660439493979">Help Palmium beter te maken door de <ph name="BEGIN_LINK" />huidige instellingen<ph name="END_LINK" /> te melden</translation>
+<translation id="4055805654398742145">W&amp;achtwoordmanager</translation>
+<translation id="4062925381179797083">De knop Zoeken-deelvenster op de werkbalk heeft een nieuw icoon. Klik erop om vragen te stellen terwijl je browst met het Zoeken-deelvenster.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Je organisatie sluit Palmium automatisch als deze 1 minuut niet wordt gebruikt. Browsegegevens worden verwijderd. Dit kunnen onder andere de geschiedenis, gegevens voor automatisch invullen en downloads zijn.}other{Je organisatie sluit Palmium automatisch als deze # minuten niet wordt gebruikt. Browsegegevens worden verwijderd. Dit kunnen onder andere de geschiedenis, gegevens voor automatisch invullen en downloads zijn.}}</translation>
+<translation id="2641961338888505895">Palmium-incognitomodus</translation>
+<translation id="8716902718265206914">Naar de pagina Over Palmium</translation>
+<translation id="3554572761023068435">Pas Palmium aan om je browser een nieuwe look te geven</translation>
+<translation id="6941190101307085482">Palmium &amp;personaliseren</translation>
+<translation id="4148957013307229264">Installeren...</translation>
+<translation id="217893966900810684">Palmium updaten om beveiligd te blijven</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - Inloggen bij netwerk - Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> is al ingelogd. Als je je browsegegevens gescheiden wilt houden, log je in Palmium in op je eigen profiel bij als <ph name="USER_EMAIL_ADDRESS" />. Je kunt ook onder andere je leeslijst op al je apparaten gebruiken.</translation>
+<translation id="3059853877264695647">Ontdek fantastische apps, games, extensies en thema's voor Palmium.</translation>
+<translation id="8686751416993226147">Log in bij Palmium om onder andere deze extensie te gebruiken op al je computers</translation>
+<translation id="3665214559474788589">Als je online veiliger wilt blijven met de keuzes van je ouder, wissel je naar het Palmium-profiel waarop je al bent ingelogd als <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Annuleren…</translation>
+<translation id="4224210481850767180">De installatie is geannuleerd.</translation>
+<translation id="227632721731765680">Geeft je waarschuwingen over gevaarlijke sites, zelfs sites die Google niet eerder kende, door meer gegevens van sites te analyseren dan de standaardbeveiliging. Je kunt ervoor kiezen om waarschuwingen voor Palmium over te slaan.</translation>
+<translation id="3586460993310254111">Uitloggen bij Palmium</translation>
+<translation id="7774309839910581890">Hulp bij Palmium</translation>
+<translation id="4275788652681621337">Zijvenster sluiten</translation>
+<translation id="4281844954008187215">Servicevoorwaarden</translation>
+<translation id="4943279465965632256">De installatie is mislukt wegens een onbekende fout. Als Palmium momenteel actief is, moet je Palmium sluiten en het opnieuw proberen.</translation>
+<translation id="8931885680059909919">Wachtwoorden exporteren uit Palmium</translation>
+<translation id="4304713468139749426">Wachtwoordmanager</translation>
+<translation id="4334241893986177674">Zoeken in dit screenshot</translation>
+<translation id="2051286056370035389">Palmium starten als Windows wordt opgestart</translation>
+<translation id="4400772909124543403">Er is geen update beschikbaar</translation>
+<translation id="4091009494289408250">Palmium toch sluiten?</translation>
+<translation id="4413205837991854510">Snelkoppeling voor Zoeken met afbeelding altijd tonen</translation>
+<translation id="5300829196783627106">Palmium laten uitvoeren op de achtergrond</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium raadt je aan deze extensie te verwijderen. <ph name="BEGIN_LINK" />Meer informatie over ondersteunde extensies<ph name="END_LINK" />}other{Palmium raadt je aan deze extensies te verwijderen. <ph name="BEGIN_LINK" />Meer informatie over ondersteunde extensies<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Palmium aanpassen en beheren</translation>
+<translation id="4427306783828095590">Geoptimaliseerde beveiliging die je nog beter beschermt tegen phishing en malware</translation>
+<translation id="4434353761996769206">Fout met installatieprogramma: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> beheert Palmium</translation>
+<translation id="6032272551790004249">Palmium-profiel toevoegen</translation>
+<translation id="4447409407328223819">Over Chrome for Testing</translation>
+<translation id="7874088410016171551">Voer je wachtwoordzin in als je Palmium-gegevens wilt gebruiken en opslaan in je Google-account</translation>
+<translation id="4493028449971051158">Opstartfout: voer het installatieprogramma uit als beheerder.</translation>
+<translation id="4501471624619070934">De installatie is mislukt omdat de toegang is beperkt in dit land.</translation>
+<translation id="731053094999079895">Deze extensie heeft geen privacyprocedures gepubliceerd, zoals de manier waarop gegevens worden verzameld en gebruikt. Palmium raadt je aan deze te verwijderen.</translation>
+<translation id="8482300576768671898">Welkom bij Palmium, nieuw browservenster geopend</translation>
+<translation id="657143840785194846">Palmium heeft rechten nodig om je omgeving in kaart te brengen en je handen te volgen</translation>
+<translation id="7180717229705289927">Je bent al ingelogd als <ph name="USER_EMAIL_ADDRESS" /> bij een ander Palmium-profiel</translation>
+<translation id="3376043311072692508">Palmium laadt pagina's vooraf, zodat je sneller kunt browsen en zoeken. <ph name="BEGIN_LINK" />Meer informatie over hoe je pagina's vooraf laadt<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Verbeter de online veiligheid voor iedereen door een site te melden die volgens jou schadelijk is.</translation>
+<translation id="4685167152901227508">Palmium heeft deze download geblokkeerd, omdat je Safe Browsing hebt uitgezet en het bestand niet kan worden geverifieerd</translation>
+<translation id="837046808146321306">Probeer Google Lens met Palmium op je telefoon</translation>
+<translation id="4594305310729380060">Naar Wachtwoordmanager op dit apparaat</translation>
+<translation id="8531609781506152707">Palmium-apps</translation>
+<translation id="4598116752460667024">Zoek naar een proces in de lijst.</translation>
+<translation id="4602691126289526388">Stel makkelijk vragen terwijl je browst met Zoeken</translation>
+<translation id="8883519958864278220">Updaten bijna voltooid. Start Palmium opnieuw op om de update te voltooien.</translation>
+<translation id="2652654057922545981">Versnelt sites met de V8-engine van Palmium, maar maakt Palmium iets minder goed bestand tegen aanvallen</translation>
+<translation id="5071634228547930914">Zoeken met Palmium openen</translation>
+<translation id="3156921360899701787">Deel een screenshot van content buiten Palmium, zoals andere apps of bestanden</translation>
+<translation id="7265189865720829226">Palmium-profiel</translation>
+<translation id="1506934227031967323">Waarschuwing: Palmium kan niet voorkomen dat extensies je browsegeschiedenis registreren. Als je deze extensie in de incognitomodus wilt uitzetten, vink je deze optie uit.</translation>
+<translation id="5339020387324163558">Als je ook Palmium-gebruiksrapporten deelt, bevatten die rapporten de URL's die je bezoekt</translation>
+<translation id="4673710618874938871">Ingelogd als <ph name="USER_NAME" />, lidmaatschap. Het accountmenu openen</translation>
+<translation id="7086592261613625686">Het profiel lijkt te worden gebruikt door een ander proces in Palmium (<ph name="PROCESS_ID" />) op een andere computer (<ph name="HOST_NAME" />). Het profiel is vergrendeld zodat het niet wordt beschadigd. Als je zeker weet dat dit profiel niet door andere processen wordt gebruikt, kun je het profiel ontgrendelen en Palmium opnieuw starten.</translation>
+<translation id="4680828127924988555">Installatie annuleren</translation>
+<translation id="4897771579543566410">Sommige van je Palmium-gegevens zijn nog niet opgeslagen in je Google-account. Wacht een paar minuten voordat je uitlogt. Als je nu uitlogt, worden deze gegevens verwijderd.</translation>
+<translation id="6248586637307962933">Als je bent ingelogd, kun je onder andere de wachtwoorden uit je Google-account gebruiken in Palmium. <ph name="SHORTCUT" /> kan de instellingen van je Google-services wijzigen.</translation>
+<translation id="4997289944109770229">Iemand heeft eerder bij Palmium op deze computer ingelogd als <ph name="ACCOUNT_EMAIL_LAST" />. Maak een nieuwe Palmium-gebruiker om je informatie gescheiden te houden.</translation>
+<translation id="4724676981607797757">De installatie is mislukt vanwege een fout met een niet-ondersteund protocol.</translation>
+<translation id="8938444507138936949">Palmium toch sluiten?</translation>
+<translation id="1895086907945363627">Er is zojuist een speciale beveiligingsupdate voor Palmium toegepast. Start nu opnieuw op. Je tabbladen worden hersteld.</translation>
+<translation id="5053385582857922150">Je bent hier niet recent geweest. Palmium heeft <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> en nog <ph name="COUNT" /> verwijderd.</translation>
+<translation id="5757212851943526685">Toegang krijgen tot meer van je opgeslagen Palmium-gegevens</translation>
+<translation id="4328015424016809483">Als Gemini in Palmium open is, blijft het zijvenster open als je nieuwe tabbladen maakt</translation>
+<translation id="479167709087336770">Hiervoor wordt dezelfde spellingcontrole gebruikt als voor Google Zoeken. Tekst die je in de browser typt, wordt naar Google gestuurd. Je kunt dit altijd wijzigen in de instellingen.</translation>
+<translation id="8298245384002091028">Palmium gebruiken zonder account</translation>
+<translation id="8988254613395963981">Inkomende regel zodat Palmium mDNS-verkeer toestaat.</translation>
+<translation id="8437485778839007030">Opnieuw starten om &amp;Palmium te updaten</translation>
+<translation id="4918086044614829423">Accepteren</translation>
+<translation id="4918844574251943176">Afbeelding gekopieerd</translation>
+<translation id="5833662412264369132">Log in bij Palmium om onder andere je leeslijst op al je apparaten te gebruiken</translation>
+<translation id="710124261407378233">Palmium bevindt zich in de achtergrondmodus.</translation>
+<translation id="6934567985562009988">Klik om het inlogdialoogvenster van Palmium te sluiten</translation>
+<translation id="4722808109278964469">Met Palmium-profielen kun je alle Palmium-gegevens gescheiden houden. Maak profielen voor vrienden en familie of maak onderscheid tussen werk en privé.</translation>
+<translation id="786305628139259996">Je account in Palmium</translation>
+<translation id="5088350632679445418">Nieuw gesprek starten met Zoeken</translation>
+<translation id="3969441003959538528">Palmium heeft rechten nodig om je handen te volgen</translation>
+<translation id="3875192529481659055">Je bent hier niet recent geweest. Palmium heeft <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> en <ph name="PERMISSION_3" /> verwijderd.</translation>
+<translation id="958566272473231400">Inloggen bij Palmium</translation>
+<translation id="5174969993834422967">Meestal blokkeer je meldingen. Klik op het meldingsicoon in de rechterhoek van de locatiebalk om toe te staan dat deze site meldingen stuurt.</translation>
+<translation id="5174983315706567306">Er is onvoldoende schijfruimte.</translation>
+<translation id="5184662919967270437">Je apparaat updaten</translation>
+<translation id="757144376348739809">Palmium-account moet opnieuw worden geverifieerd</translation>
+<translation id="5281702434122122863">Uitloggen bij Palmium</translation>
+<translation id="5234764350956374838">Sluiten</translation>
+<translation id="5248765037108226189">Je kunt Zoeken in Chrome opnieuw openen om vragen te stellen terwijl je browst</translation>
+<translation id="6587936506145169787">Link openen in een Palmium-inco&amp;gnitovenster</translation>
+<translation id="5251599664870628153">De knop Zoeken in zijvenster op de werkbalk heeft een nieuw icoon. Klik erop om vragen te stellen terwijl je browst met Zoeken in het zijvenster.</translation>
+<translation id="5254294706894496832">Je kunt het Zoeken-deelvenster vastzetten om vragen te stellen terwijl je browst</translation>
+<translation id="8697852987467208136">Als je de wijzigingen wilt toepassen, start je Palmium opnieuw</translation>
+<translation id="5543923311628719254">De Palmium-app downloaden</translation>
+<translation id="2435044898079596687">Als je browst in de incognitomodus, waarschuwt Palmium je voordat een site wordt geladen via een niet-beveiligde verbinding</translation>
+<translation id="5151684973545053425">Zoeken met Palmium</translation>
+<translation id="6339850892211393282">Interne Palmium Updater-service</translation>
+<translation id="174692767520998286">Gebruik ze samen met andere Gemini-functies in Palmium</translation>
+<translation id="5346389065299425353">Verfijn je zoekopdracht door meerdere tabbladen, bestanden en tools toe te voegen</translation>
+<translation id="7550917462094337362">Palmium heeft een aantal veiligheidsaanbevelingen gevonden die je moet controleren</translation>
+<translation id="9212387038391158351">Andere Palmium-profielen</translation>
+<translation id="5368118228313795342">Extra code: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Neem Palmium op in Web- en app-activiteit om personalisatie te krijgen</translation>
+<translation id="6869286830892088401">Zoeken met Palmium openen</translation>
+<translation id="7450109793569277856">Meer informatie over waarom Palmium bepaalde bestanden blokkeert</translation>
+<translation id="4957507339522639359">Palmium updaten (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> is al ingelogd. Als je je browsegegevens gescheiden wilt houden, log je in Palmium in op je eigen profiel bij als <ph name="USER_EMAIL_ADDRESS" />. Je kunt ook onder andere je extensies op al je apparaten gebruiken.</translation>
+<translation id="473075723386853953">Inloggen bij Palmium toestaan</translation>
+<translation id="1860940193181666878">Verwijderen uit Palmium</translation>
+<translation id="997828403528461908">Vermindert de prestaties maar maakt Palmium beter bestand tegen aanvallen</translation>
+<translation id="3935983898452616050">Palmium instellen als je standaardbrowser</translation>
+<translation id="7677409128428576240">Zoeken met Palmium tonen in Windows-taakbalk en sneltoets aanzetten</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium bèta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium raadt aan het tabblad dat je browser vertraagt te onderbreken}other{Palmium raadt aan de tabbladen die je browser vertragen te onderbreken}}</translation>
+<translation id="705624258461821366">Palmium werkt misschien niet goed omdat dit niet meer wordt ondersteund in deze Linux-distributie</translation>
+<translation id="7399509196779622548">Palmium heeft deze download geblokkeerd, omdat het bestand schadelijk kan zijn voor je persoonlijke en socialmedia-accounts</translation>
+<translation id="2362159680446094728">Palmium probeert wachtwoorden te bewerken. Geef je Windows-wachtwoord op om dit toe te staan.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Tabblad niet meer delen met Zoeken}other{# tabbladen niet meer delen met Zoeken}}</translation>
+<translation id="5524890928877629608">linkerbovenhoek van zoekgebied: links <ph name="LEFT" />%, boven <ph name="TOP" />%</translation>
+<translation id="5933740370146969032">Pdf's openen in Palmium</translation>
+<translation id="5557035028197464376">Zoeken in Chrome vastgezet op werkbalk.</translation>
+<translation id="1045848378452297948">Om veiligheidsredenen zet Palmium JavaScript-optimalisatie uit als je een site voor het eerst bezoekt.
+
+Als deze pagina niet werkt zoals verwacht, kun je optimalisatie toestaan.</translation>
+<translation id="1252311418781409204">Gemini tonen in Palmium in de Mac-menubalk en sneltoets aanzetten</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> is al ingelogd. Als je je browsegegevens gescheiden wilt houden, log je in Palmium in op je eigen profiel bij als <ph name="USER_EMAIL_ADDRESS" />. Je krijgt ook onder andere je opgeslagen informatie van <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Opstartfout: voer het installatieprogramma uit als normale gebruiker, niet als beheerder.</translation>
+<translation id="7392265148889706300">Palmium standaard gebruiken en vastzetten</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Tabblad delen met Zoeken}other{# tabbladen delen met Zoeken}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{Je beheerder vereist dat je Palmium opnieuw start om een update uit te voeren. Je geïsoleerde venster wordt niet opnieuw geopend.}other{Je beheerder vereist dat je Palmium opnieuw start om een update uit te voeren. Je # geïsoleerde vensters worden niet opnieuw geopend.}}</translation>
+<translation id="5596627076506792578">Meer opties</translation>
+<translation id="5264296171710514730">Je loopt nieuwe functies en beveiligingsoplossingen mis. Gebruik de functie voor pakketbeheer om Palmium te updaten.</translation>
+<translation id="5608863008645990586">Overschakelen naar Gemini Enterprise, beheerd door <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866">Er staat een <ph name="IMPORTANT_UPDATE" /> klaar. Je kunt nu opnieuw opstarten of instellen dat de update voor Palmium wordt doorgevoerd als je scherm <ph name="IDLE_DURATION" /> aanstaat en niet wordt gebruikt.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Er is een Palmium-update beschikbaar}=1{Er is een Palmium-update beschikbaar}other{Er is al # dagen een Palmium-update beschikbaar}}</translation>
+<translation id="6275953940135035004">Sitegegevens altijd verwijderen van je apparaat als je Palmium sluit</translation>
+<translation id="4306508601727269448">Palmium nu opnieuw opstarten</translation>
+<translation id="7238541526204041837">Als je toekomstige Palmium-updates wilt krijgen, heb je Windows 10 versie 1809 of hoger nodig. Deze computer gebruikt een oudere versie van Windows 10.</translation>
+<translation id="5669863904928111203">ChromeOS is verouderd</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Palmium bekijken in deze taal</translation>
+<translation id="569897634095159764">Kan geen verbinding maken met internet. Proxyserver vereist verificatie.</translation>
+<translation id="2043740853217512299">Sites en Palmium kunnen AI gebruiken die rechtstreeks op je apparaat wordt uitgevoerd voor functies zoals overzichten, proeflezen en ondertiteling. Dit staat los van Gemini in Palmium. <ph name="BEGIN_LINK" />Meer informatie over AI op het apparaat<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Via de knop Zoeken-deelvenster op de werkbalk kun je het Zoeken-deelvenster opnieuw openen om vragen te stellen terwijl je browst</translation>
+<translation id="3856838563509735913">Palmium maakt geheugen van inactieve tabbladen vrij. Zo krijgen actieve tabbladen en andere apps meer computerbronnen en blijft Palmium snel. Je inactieve tabbladen worden automatisch weer actief als je ernaar terugkeert. <ph name="BEGIN_LINK" />Meer informatie over Geheugenbesparing<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Als je je wachtwoordzin bent vergeten of deze instelling wilt wijzigen, moet je de Palmium-gegevens in je account <ph name="SETTINGS_LINK" /></translation>
+<translation id="8663488237959884890">Houd je wachtwoorden, bookmarks en geschiedenis perfect gesynchroniseerd op al je apparaten door Palmium in te stellen als je standaardbrowser.</translation>
+<translation id="5809516625706423866">Kan geen verbinding maken met internet. HTTP 401 Niet geautoriseerd. Check je proxyconfiguratie.</translation>
+<translation id="7944597049356281904">Versnelt sites met de V8-engine van Palmium, maar maakt Palmium iets minder goed bestand tegen aanvallen. Deze instelling staat uit.</translation>
+<translation id="4019890053075867702">Update Palmium om Palmium-gegevens te gebruiken en op te slaan in je Google-account</translation>
+<translation id="5824893331272123205">Kan dit deelvenster niet laden. Probeer het opnieuw.</translation>
+<translation id="5840880340010374616">Zoekvenster sluiten</translation>
+<translation id="3852711243735797625">Welkom bij Palmium</translation>
+<translation id="5871205389137001634">Klik om Zoeken met afbeelding te sluiten</translation>
+<translation id="8643680963487546153">Palmium heeft vastgesteld dat deze items malware bevatten:</translation>
+<translation id="7098299033940389725">Palmium checkt regelmatig of je browser de veiligste instellingen heeft. We laten het je weten als je iets moet controleren.</translation>
+<translation id="5895138241574237353">Opnieuw starten</translation>
+<translation id="7691803537092338912">Gemini Enterprise in Palmium</translation>
+<translation id="2323169954492044898">Voor functies zoals scamdetectie kan Palmium AI-modellen gebruiken die rechtstreeks op je apparaat worden uitgevoerd. Als dit uitstaat, werken deze functies misschien niet. <ph name="BEGIN_LINK" />Meer informatie over AI op het apparaat<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - Inloggen bij netwerk</translation>
+<translation id="5906655207909574370">Updaten bijna voltooid. Start je apparaat opnieuw op om de update te voltooien.</translation>
+<translation id="5924017743176219022">Verbinding maken met internet...</translation>
+<translation id="5941711191222866238">Minimaliseren</translation>
+<translation id="7651370407280893439">Palmium personaliseren</translation>
+<translation id="6277931832968299466">Je kunt je account in Palmium altijd beheren via dit menu.</translation>
+<translation id="5960071705175224773">Je instellingen zijn gewijzigd door een onbekende app</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Je organisatie sluit Palmium automatisch als deze 1 minuut niet wordt gebruikt.}other{Je organisatie sluit Palmium automatisch als deze # minuten niet wordt gebruikt.}}</translation>
+<translation id="5990360079535151574">Via de knop Contextuele taken op de werkbalk kun je Contextuele taken opnieuw openen om vragen te stellen terwijl je browst</translation>
+<translation id="5996342273201332056">Je kunt het zijvenster met Zoeken vastzetten om vragen te stellen terwijl je browst</translation>
+<translation id="6009821354356307391">Stel een vervolgvraag</translation>
+<translation id="6040143037577758943">Sluiten</translation>
+<translation id="4172029727358238119">Ter bescherming van je gegevens kun je Palmium de rechten laten verwijderen voor sites die je niet recent hebt bezocht. Hiermee worden meldingen niet gestopt.</translation>
+<translation id="4375273321505146083">&amp;Openen in Palmium</translation>
+<translation id="6069027071882229820">Kopiëren als afbeelding</translation>
+<translation id="8693673068248119706"><ph name="EXTENSION_NAME" /> is toegevoegd aan Palmium</translation>
+<translation id="6076631285161795690">Via de knop Zoeken in Chrome op de werkbalk kun je Zoeken opnieuw openen in Chrome om vragen te stellen terwijl je browst</translation>
+<translation id="6090632163254655665">Zoeken-zijvenster opnieuw openen</translation>
+<translation id="7545551634133705370">Palmium aanpassen en beheren. Update is beschikbaar</translation>
+<translation id="1164436487951295754">Aan • Palmium kan niet verifiëren waar deze extensie vandaan komt</translation>
+<translation id="3426052592268723901">Je account in Palmium</translation>
+<translation id="6114975763361458436">Zoeken in zijvenster sluiten</translation>
+<translation id="2262449475839034873">Toestaan dat de extensie toegangsverzoeken toont op de Palmium-werkbalk</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> is gevaarlijk en is daarom door Palmium geblokkeerd.</translation>
+<translation id="4796456269204917087">Palmium wordt zo meteen gesloten en de gegevens worden verwijderd</translation>
+<translation id="4360021047686515788">Je kunt hier schakelen tussen verschillende Palmium-profielen</translation>
+<translation id="7357257660446028722">Als je cookies toestaat, kan Palmium deze gebruiken voor vooraf laden.</translation>
+<translation id="6165508094623778733">Meer informatie</translation>
+<translation id="4170442367982750000">De Palmium-gegevens in je account wissen</translation>
+<translation id="599392126206868214">Dit bestand kan gevaarlijk zijn<ph name="LINE_BREAK" />Palmium kan deze download voor je checken als je het wachtwoord verstrekt. Informatie over het bestand wordt naar Google Safe Browsing gestuurd, maar de content en het wachtwoord van het bestand blijven op je apparaat staan.</translation>
+<translation id="6182736845697986886">De installatie is mislukt vanwege een interne fout met de updateserver.</translation>
+<translation id="5426985200647333671">Zorg dat je bent ingelogd bij Palmium op je <ph name="TARGET_DEVICE_NAME" /> en probeer opnieuw te sturen.</translation>
+<translation id="5021896125801501824">Zoek en stel vragen vanaf elke locatie, zelfs als Palmium is geminimaliseerd. Hiermee kan Palmium op de achtergrond worden uitgevoerd.</translation>
+<translation id="6210269448287455102">Zoeken in zijvenster opnieuw openen</translation>
+<translation id="5148842560021953932">Deze computer beschikt al over een recentere versie van Palmium. Als de software niet werkt, moet je Palmium verwijderen en het opnieuw proberen.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium wordt nu opnieuw gestart}=1{Palmium wordt over één seconde opnieuw gestart}other{Palmium wordt over # seconden opnieuw gestart}}</translation>
+<translation id="7128297303619644849">Palmium krijgt een update als je scherm niet wordt gebruikt</translation>
+<translation id="5964827785551827365">Checkt URL's aan de hand van een lijst met onveilige sites die is opgeslagen in Palmium</translation>
+<translation id="1856068737357069473">Palmium als standaardbrowser instellen</translation>
+<translation id="6248988683584659830">Zoek in de instellingen</translation>
+<translation id="3189253672808684335">Palmium downloadt en updatet deze AI-modellen automatisch</translation>
+<translation id="6869647767229086056">Uitloggen bij Palmium?</translation>
+<translation id="4307506800840801355">Deze tabbladen gebruiken extra resources. Laat Palmium ze inactief maken om de prestaties te verbeteren.</translation>
+<translation id="5461251569339895355">Je Palmium-profiel aanpassen</translation>
+<translation id="8433301445908135191">Je Palmium-profiel een naam geven</translation>
+<translation id="2336777918528015984">Een extensie wil dat je inlogt bij Palmium</translation>
+<translation id="6347784541005925125"><ph name="FILE_NAME" /> kan gevaarlijk zijn en is daarom door Palmium geblokkeerd.</translation>
+<translation id="1104191532580568101">Palmium gebruikt je camera.</translation>
+<translation id="3223158023596286565">Er wordt een andere bewerking in Palmium uitgevoerd. Probeer het later opnieuw.</translation>
+<translation id="5255193928036766466">Krijg makkelijk toegang tot je de functies die je kent, gebruikt en vertrouwt door Palmium in te stellen als je standaardbrowser.</translation>
+<translation id="4040111786670456030">Palmium-snelkoppeling</translation>
+<translation id="3292861845055998933">Palmium heeft deze download geblokkeerd, omdat het bestand niet vaak wordt gedownload en misschien gevaarlijk is</translation>
+<translation id="4501417169847314923">Weet je zeker dat je Palmium wilt verwijderen?</translation>
+<translation id="6375219077595103062">Voeg een snelkoppeling naar Wachtwoordmanager toe</translation>
+<translation id="9107266137951955898">Als je wilt doorgaan, log je in bij Palmium als <ph name="EMAIL" />. Zo weet je zeker dat het beleid van je organisatie wordt toegepast.</translation>
+<translation id="2439884965056228673">Palmium-logo in een computerscherm.</translation>
+<translation id="4815198138119043408">Palmium is een webbrowser die webpagina's en applicaties bliksemsnel uitvoert. Palmium is snel, stabiel en eenvoudig in gebruik. Surf veiliger op internet met de in Palmium ingebouwde beveiliging tegen malware en phishing.</translation>
+<translation id="8350094170552990309">Palmium werkt sneller en functies die JavaScript gebruiken, zouden naar behoren moeten werken</translation>
+<translation id="6434631832954028336">Zoekvenster opnieuw openen</translation>
+<translation id="6436260184216827876">Zoeken met afbeelding is niet beschikbaar. Probeer het later opnieuw.</translation>
+<translation id="6436991218539695041">Nieuw icoon, dezelfde sneltoets: klik om vragen te stellen terwijl je browst met Zoeken in Chrome.</translation>
+<translation id="6442900851116057561">Chromium OS opnieuw opstarten</translation>
+<translation id="999136507359686556">Palmium laadt vooraf nog meer pagina's die je waarschijnlijk gaat bezoeken, zodat de pagina's sneller laden als je ze bezoekt.</translation>
+<translation id="1096906674970488582">Download Palmium op je telefoon om prijzen te volgen en meldingen te krijgen als de prijs daalt op een site</translation>
+<translation id="4884043838149206873">Uit • Palmium kan niet verifiëren waar deze extensie vandaan komt</translation>
+<translation id="5804611920841974363">Welkom bij Palmium-profielen</translation>
+<translation id="8311636502080627437">De volgende keer dat je Palmium op je <ph name="DEVICE_TYPE" /> opent, zie je een prompt om tabbladgroepen te gebruiken.</translation>
+<translation id="5283866842436025690">Account verwijderen uit Palmium</translation>
+<translation id="6475125381371849386">Nieuw gesprek starten met Zoeken</translation>
+<translation id="6685272175842769866">Hiermee wordt ook gecontroleerd welke pagina wordt getoond wanneer je Palmium start.</translation>
+<translation id="6738012355078948648">Palmium verwijderen</translation>
+<translation id="7046644336157404926">Snelkoppelingen worden geopend in Palmium</translation>
+<translation id="6534946732446042463">Je kunt het zijvenster met Zoeken opnieuw openen om vragen te stellen terwijl je browst</translation>
+<translation id="2342325774552117926">Je organisatie sluit Palmium als deze <ph name="TIMEOUT_DURATION" /> niet wordt gebruikt. Browsegegevens zijn verwijderd. Dit kunnen onder andere de geschiedenis, gegevens voor automatisch invullen en downloads zijn.</translation>
+<translation id="6556755379298048869">Zoeken met een sneltoets.</translation>
+<translation id="4246132858597079796">Meer informatie over <ph name="BEGIN_LINK" />hoe Palmium je gegevens privé houdt<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Wijzigingen in deze instelling worden toegepast zodra Palmium opnieuw wordt gestart.</translation>
+<translation id="3644830890733282605">Je kunt je extensies beheren door in het hoofdmenu van Palmium te klikken op Extensies.</translation>
+<translation id="7072553514713704499">Je kunt schakelen om wachtwoorden van een ander Palmium-profiel te bekijken</translation>
+<translation id="6152883885608030170">Palmium verzendt de tekst die je in tekstvelden typt naar Google om spelfouten te corrigeren</translation>
+<translation id="2970920454314043018">Ga naar instellingen voor Palmium-meldingen</translation>
+<translation id="6600016381025017075">Zoek naar iets op deze pagina</translation>
+<translation id="2918186562541064499">Je wijzigingen worden toegepast wanneer je Palmium opnieuw start.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Tabblad delen met Zoeken}other{# tabbladen delen met Zoeken}}</translation>
+<translation id="564746517175975729">De volgende keer dat je Palmium opent op je <ph name="DEVICE_TYPE" />, zie je een prompt om de beste beveiligingsfuncties van Palmium te krijgen.</translation>
+<translation id="2136789135984234672">Palmium wordt nu gestart als Windows wordt opgestart, zodat je meteen kunt beginnen met browsen. Je kunt dit uitzetten via de instellingen.</translation>
+<translation id="6644846457769259194">Je apparaat updaten (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium heeft camerarechten nodig om een 3D-kaart van je omgeving te maken</translation>
+<translation id="2675031341604170225">Als je je bookmarks ook opslaat in je Google-account, kun je productprijzen in Palmium bijhouden en een melding krijgen als de prijs daalt</translation>
+<translation id="6676384891291319759">Verbinding maken met internet</translation>
+<translation id="3264020891225803735">De gegevens van deze app verwijderen uit Palmium</translation>
+<translation id="5461911209461389707">Palmium heeft microfoonrechten nodig voor deze site</translation>
+<translation id="6712881677154121168">Downloadfout: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">Je profiel kan niet worden gebruikt, omdat dit is gemaakt in een recentere versie van Palmium.
+
+Sommige functies zijn mogelijk niet beschikbaar. Geef een andere profieldirectory op of gebruik een recentere versie van Palmium.</translation>
+<translation id="5975433119549248358">Als je personalisatie en andere functies wilt krijgen, neem je Palmium op in Web- en app-activiteit en gekoppelde Google-services</translation>
+<translation id="1180857353545743870">Palmium is al geïnstalleerd voor alle gebruikers op je computer.</translation>
+<translation id="6737759643107005803">Terugschakelen naar Gemini die niet wordt beheerd door <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">Log in bij Palmium om onder andere je bookmarks op al je apparaten te gebruiken Deze bookmark wordt opgeslagen in je Google-account nadat je bent ingelogd.</translation>
+<translation id="674891594898436429">Actieve zoekopdracht in dit tabblad sluiten</translation>
+<translation id="8114651479569997652">Versnelt sites met de V8-engine van Palmium, maar maakt Palmium iets minder goed bestand tegen aanvallen. Deze instelling staat aan.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Sommige van je Palmium-gegevens zijn nog niet opgeslagen in je Google-account. Wacht een paar minuten voordat je uitlogt. Als je nu uitlogt, worden deze gegevens (1 item) verwijderd.}other{Sommige van je Palmium-gegevens zijn nog niet opgeslagen in je Google-account. Wacht een paar minuten voordat je uitlogt. Als je nu uitlogt, worden deze gegevens ({count} items) verwijderd.}}</translation>
+<translation id="6804256634866838775">Actieve zoekopdracht sluiten</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Lidmaatschap.</translation>
+<translation id="6831043979455480757">Vertalen</translation>
+<translation id="684888714667046800">Kan geen verbinding maken met internet. Als je een firewall gebruikt, zorg je dat <ph name="PRODUCT_EXE_NAME" /> op de toelatingslijst staat.</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Druk op Tab om door te gaan</translation>
+<translation id="6862030660799253820">Deze afbeelding doorzoeken met Zoeken met afbeelding</translation>
+<translation id="6869568587896659271">Makkelijke toegang tot websites onder de adresbalk</translation>
+<translation id="1946907811751136785">Palmium heeft vastgesteld dat <ph name="EXTENSION_NAME" /> malware bevat</translation>
+<translation id="6877155553248388166">rechterbenedenhoek van zoekgebied: rechts <ph name="RIGHT" />%, onder <ph name="BOTTOM" />%</translation>
+<translation id="6896758677409633944">Kopiëren</translation>
+<translation id="6898028264630240901">Je kunt contextuele taken vastzetten om vragen te stellen terwijl je browst</translation>
+<translation id="9102322220158797274">Stel Palmium in als je standaardbrowser en zet deze vast op je taakbalk</translation>
+<translation id="5608135499596741793">&amp;Palmium-profielen beheren</translation>
+<translation id="1457881726409764318">Door deze actie gebeurt het volgende:
+          <ph name="LINE_BREAKS" />
+            • Je startpagina, pagina Nieuw tabblad, zoekmachine en vastgezette tabbladen worden gereset
+            <ph name="LINE_BREAK" />
+            • Extensies worden uitgezet
+            <ph name="LINE_BREAK" />
+            • Cookies en andere tijdelijke sitegegevens worden verwijderd
+            <ph name="LINE_BREAK" />
+            • Palmium-snelkoppelingen worden gereset
+            <ph name="LINE_BREAKS" />
+            Dit heeft geen gevolgen voor bookmarks, geschiedenis en opgeslagen wachtwoorden.</translation>
+<translation id="6399091052567910179">Je hebt de limiet van Palmium van <ph name="BOOKMARK_LIMIT" /> bookmarks bereikt. Sommige van je bookmarks zijn daarom nog niet opgeslagen in je Google-account.
+
+Je kunt pas nieuwe bookmarks opslaan in je account als je er een paar hebt verwijderd. Als je nu uitlogt, worden niet-opgeslagen bookmarks verwijderd.</translation>
+<translation id="3936186492393401632">Link openen in een Palmium-inco&amp;gnitovenster</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3038140799900171787">Voer je wachtwoordzin in om Palmium-gegevens in je account <ph name="ACCOUNT_EMAIL" /> te gebruiken en op te slaan</translation>
+<translation id="7011190694940573312">De installatie is mislukt omdat deze versie van het besturingssysteem niet wordt ondersteund.</translation>
+<translation id="7024536598735240744">Fout bij uitpakken: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{Voor Geavanceerde beveiliging moet je Palmium herstarten om een update toe te passen. Je geïsoleerde venster wordt niet opnieuw geopend.}other{Voor Geavanceerde beveiliging moet je Palmium herstarten om een update toe te passen. Je # geïsoleerde vensters worden niet opnieuw geopend.}}</translation>
+<translation id="286544598618473130">Palmium personaliseren</translation>
+<translation id="7047386856539490735">Zijn deze resultaten nuttig?</translation>
+<translation id="7056949952597412593">Via de knop Zoeken in zijvenster op de werkbalk kun je Zoeken opnieuw openen in het zijvenster om vragen te stellen terwijl je browst</translation>
+<translation id="2406823738168803522">Palmium updaten</translation>
+<translation id="9215841637163999238">Als een afbeelding geen nuttige beschrijving bevat, probeert Palmium je er een te geven. Afbeeldingen worden naar Google verzonden om beschrijvingen te maken.</translation>
+<translation id="7141270731789036260">Chrome for Testing aanpassen</translation>
+<translation id="5986153100782225340">Je kunt Palmium gebruiken als je op links in berichten, documenten en andere apps klikt</translation>
+<translation id="7230944915342005178"><ph name="EXTENSION_NAME" /> verwijderen uit Palmium</translation>
+<translation id="3495782167951821428">Je organisatie verwijdert Palmium-gegevens als deze <ph name="TIMEOUT_DURATION" /> niet worden gebruikt. Dit kunnen onder andere de geschiedenis, gegevens voor automatisch invullen en downloads zijn.</translation>
+<translation id="2527605795710606511">Palmium heeft camerarechten nodig voor deze site</translation>
+<translation id="734193633904114621">Kan Palmium niet starten. Probeer het opnieuw.</translation>
+<translation id="6147147319904114789">Stel een vraag met Gemini in Palmium, zonder je tabblad te verlaten</translation>
+<translation id="8942857356951103327">Houd Palmium in je Dock om er op elk moment snel toegang toe te hebben</translation>
+<translation id="6605188800836262628">Palmium gebruiken als je op links in berichten, documenten en andere apps klikt</translation>
+<translation id="7216228761061470870">Als je Zoeken met afbeelding gebruikt, worden de paginatitel, URL en content, waaronder pdf's, naar de server gestuurd</translation>
+<translation id="3417088917117379270">Taakbeheer - Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> is al ingelogd. Als je je browsegegevens gescheiden wilt houden, log je in Palmium in op je eigen profiel bij als <ph name="USER_EMAIL_ADDRESS" />. Je kunt ook onder andere je opgeslagen informatie op al je apparaten gebruiken.</translation>
+<translation id="2190205855137977443">Begin meteen met browsen: Palmium kan nu worden gestart als Windows wordt opgestart.</translation>
+<translation id="7274695763216404502">Vastgezet. Gebruik Zoeken met afbeelding opnieuw via de werkbalk.</translation>
+<translation id="7288567540154601580">Tabbladen en extensies</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium raadt je aan deze te verwijderen}other{Palmium raadt je aan deze te verwijderen}}</translation>
+<translation id="1655492945336029856">Als je systeemgeluid wilt delen, open je Systeeminstellingen en sta je Alleen systeemgeluid opnemen toe voor Palmium. Start Palmium daarna opnieuw op.</translation>
+<translation id="7299899569525778554">Zoeken vanaf desktop</translation>
+<translation id="7747338438560604638">Palmium updaten</translation>
+<translation id="6506095677350297935">Je bestand met voorkeuren is beschadigd of ongeldig.
+
+Palmium kan je instellingen niet herstellen.</translation>
+<translation id="7324051657739063017">Je kunt contextuele taken opnieuw openen om vragen te stellen terwijl je browst</translation>
+<translation id="8869199280922037906">Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtwoordzin wordt niet gestuurd naar of opgeslagen door Google. Als je je wachtwoordzin bent vergeten of deze instelling wilt wijzigen, moet je <ph name="BEGIN_LINK" />de Palmium-gegevens in je account verwijderen<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Je systeembeheerder heeft Palmium geconfigureerd om <ph name="ALTERNATIVE_BROWSER_NAME" /> te openen voor toegang tot <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">Er is iets misgegaan</translation>
+<translation id="9036028031492470677">Als je toekomstige Palmium-updates wilt krijgen, heb je macOS 13 of hoger nodig. Deze computer gebruikt macOS 12.</translation>
+<translation id="7845859396844826566">Je bent hier niet recent geweest. Palmium heeft <ph name="PERMISSION_1" /> en <ph name="PERMISSION_2" /> verwijderd.</translation>
+<translation id="73786666777299047">Open de Chrome Web Store</translation>
+<translation id="6885886824944526229">Gemini in Palmium tonen in het systeemvak</translation>
+<translation id="7401687852903179959">Deze video doorzoeken met Afbeeldingen zoeken</translation>
+<translation id="11844896663604401">Palmium is nu je standaardbrowser</translation>
+<translation id="4462051100596722389">Ga verder waar je gebleven was: Palmium herstelt je tabbladen elke keer dat je opnieuw opstart. Als je dit wilt uitzetten, ga je naar</translation>
+<translation id="5001708458823944412">Wachtwoorden importeren in Palmium</translation>
+<translation id="1656708950845133734">1. Klik op <ph name="BUTTON_LABEL" /> hieronder
+2. Klik op <ph name="BUTTON_2" /> in je Windows-instellingen
+3. Klik op <ph name="BUTTON_3" /> in de Windows-melding om Palmium vast te zetten op je taakbalk voor snelle toegang</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium voor ontwikkelaars</translation>
+<translation id="7450541714075000668">Tekst gekopieerd</translation>
+<translation id="1147541248444547710">Geef Palmium toegang via de <ph name="BEGIN_LINK" />systeeminstellingen<ph name="END_LINK" /> om je microfoon te gebruiken</translation>
+<translation id="8921438205957254993">Als je toekomstige Palmium-updates wilt krijgen, heb je Windows 10 of hoger nodig. Deze computer gebruikt Windows 7.</translation>
+<translation id="9047554974848937088">Palmium opnieuw starten?</translation>
+<translation id="8031652644903219045">Kan niet dezelfde Palmium-versie installeren, omdat deze versie nu actief is. Sluit Palmium en probeer het opnieuw.</translation>
+<translation id="941953408202738693">Sites werken waarschijnlijk zoals verwacht. Je wordt uitgelogd van de meeste sites als je alle Palmium-vensters sluit, behalve van je Google-account als je bent ingelogd bij Palmium.</translation>
+<translation id="7527373353833064142">Je kunt het Zoeken-deelvenster opnieuw openen om vragen te stellen terwijl je browst</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium wordt over één minuut opnieuw gestart}other{Palmium wordt over # minuten opnieuw gestart}}</translation>
+<translation id="8150098122755216466">Ter bescherming van je gegevens kun je Palmium de rechten laten verwijderen voor sites die je niet recent hebt bezocht.</translation>
+<translation id="7582826101081069259">Zoeken in Chrome opnieuw openen</translation>
+<translation id="6882688304003395967">Start Palmium automatisch om meteen te browsen.</translation>
+<translation id="7583399374488819119"><ph name="COMPANY_NAME" />-installatieprogramma</translation>
+<translation id="7583487342282700781">Nieuw icoon, dezelfde sneltoets: klik om vragen te stellen terwijl je browst met Zoeken in het zijvenster.</translation>
+<translation id="7603292664535326725">Gelukt. Je kunt nu makkelijk vragen stellen terwijl je browst met het Zoeken-zijvenster</translation>
+<translation id="6124704637939804381">Palmium gebruikt je camera en microfoon.</translation>
+<translation id="4321504047429774438">Er zijn nu meer functies beschikbaar voor je in Palmium</translation>
+<translation id="7624307931717240213">We gebruiken informatie om deze service te verbeteren. Bekijk het Privacybeleid en de Servicevoorwaarden.</translation>
+<translation id="7649070708921625228">Hulp</translation>
+<translation id="6395761762418797020">De Palmium-app downloaden</translation>
+<translation id="7658239707568436148">Annuleren</translation>
+<translation id="325855049525176834">Palmium is niet je standaardbrowser</translation>
+<translation id="7092883459014437785">Palmium synchroniseren en personaliseren op al je apparaten</translation>
+<translation id="6450215060345577738">Palmium-update</translation>
+<translation id="4530258745022841229">Je werk beveiligd in Palmium</translation>
+<translation id="7716950018788545737">Taak/taken beëindigd.</translation>
+<translation id="77283119132245232">Biedt systeemtraceringsservices voor <ph name="BROWSER_NAME" />. Als deze service is uitgezet, bevatten prestatietraceringen die door de browser worden gemaakt geen systeemgebeurtenissen zoals contextwissels en ready-thread-gebeurtenissen.</translation>
+<translation id="6710277899425955001">Hiermee worden je browsegegevens verwijderd van dit apparaat. Als je je gegevens later wilt terughalen, log je in bij Palmium als <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Het installatieprogramma kan geen tijdelijke directory maken. Controleer of je nog schijfruimte hebt en of je rechten hebt om software te installeren.</translation>
+<translation id="6006818591831122987">Resetten naar standaard Palmium</translation>
+<translation id="5100326468841712286">Je organisatie kan bepaalde informatie bekijken of beheren als je bent ingelogd bij Palmium om je werk in Palmium te beveiligen.</translation>
+<translation id="2508707910604173603">Palmium instellen als standaardbrowser en vastzetten op de taakbalk</translation>
+<translation id="5388421040624610363">Maak Palmium sneller</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">Maak het moeilijker voor mensen met toegang tot je internetverkeer om te zien welke sites je bezoekt. Palmium gebruikt een beveiligde verbinding om het IP-adres van een site op te zoeken in het DNS (Domain Name System).</translation>
+<translation id="7810005234485217901">Je kunt Zoeken met afbeelding vastzetten voor snelle toegang</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Er is een nieuwe update voor Palmium beschikbaar die wordt uitgevoerd zodra je het programma opnieuw start. Er is een incognito- of geïsoleerd venster geopend. Het wordt niet opnieuw geopend na de herstart.}other{Er is een nieuwe update voor Palmium beschikbaar die wordt uitgevoerd zodra je het programma opnieuw start. Er zijn # incognito- en geïsoleerde vensters geopend in verschillende profielen. Ze worden niet opnieuw geopend na de herstart.}}</translation>
+<translation id="306615031947363982">Kiezen wat je wilt delen met Palmium</translation>
+<translation id="6763536503146961867">Er bestaat op dit apparaat al een Palmium-profiel met dit account</translation>
+<translation id="7845233973568007926">Bedankt voor het installeren. Je moet de computer opnieuw opstarten voordat je <ph name="BUNDLE_NAME" /> kunt gebruiken.</translation>
+<translation id="5177003232695934371">Je zoekmachine is gewijzigd buiten Palmium om. Palmium heeft deze gereset naar de oorspronkelijke standaardinstelling om je te beschermen. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Pas Palmium aan om de browser een nieuwe look te geven</translation>
+<translation id="4485096745123412951">Als je in de adresbalk of het zoekvak typt, stuurt Palmium wat je typt naar je standaard zoekmachine om betere suggesties te krijgen. Dit staat uit in de incognitomodus.</translation>
+<translation id="9113305324930002859">Palmium kan niet worden geüpdatet naar de nieuwste versie, dus je loopt nieuwe functies en beveiligingsoplossingen mis.</translation>
+<translation id="7080496186229737402">Als je je wachtwoordzin bent vergeten of deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Palmium-gegevens in je account<ph name="END_LINK" />.</translation>
+<translation id="3198439630284901649">Gemini snel openen in Palmium wanneer je het nodig hebt</translation>
+<translation id="8987148478038659602">Palmium upgradet niet-beveiligde verbindingen automatisch naar HTTPS als dat mogelijk is</translation>
+<translation id="3524904970962670834">Je bent ingelogd bij Palmium als <ph name="USER_EMAIL_ADDRESS" />. Gebruik hetzelfde account om opnieuw in te loggen.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> is al ingelogd. Als je je browsegegevens gescheiden wilt houden, log je in Palmium in op je eigen profiel bij als <ph name="USER_EMAIL_ADDRESS" />. Je kunt ook onder andere je bookmarks op al je apparaten gebruiken.</translation>
+<translation id="7947655529129620297">Je kunt Zoeken vastzetten in het zijvenster om vragen te stellen terwijl je browst</translation>
+<translation id="3385743281462714709">Dit is een tweede installatie van Palmium en kan niet als standaardbrowser worden ingesteld.</translation>
+<translation id="6424896781661393954">Extensies, apps en thema's van onbekende bronnen kunnen schadelijk zijn voor je apparaat. Palmium raadt je aan ze alleen te installeren vanuit de <ph name="IDS_EXTENSION_WEB_STORE_TITLE" />.</translation>
+<translation id="8004582292198964060">Browser</translation>
+<translation id="8008233848513969696">Zijvenster van Zoeken sluiten</translation>
+<translation id="4060785981053476752">Zodra Palmium toegang heeft, kunnen websites je om toegang vragen.</translation>
+<translation id="8014387184082426885">Gelukt. Je kunt nu makkelijk vragen stellen terwijl je browst met het Zoeken-deelvenster</translation>
+<translation id="8194972480256291557">Zet Palmium vast op je taakbalk om er op elk moment snel toegang toe te hebben</translation>
+<translation id="80471789339884597">Bedankt voor het installeren. Je moet alle browsers opnieuw opstarten voordat je <ph name="BUNDLE_NAME" /> kunt gebruiken.</translation>
+<translation id="8054112667659782652">Snelkoppeling voor Zoeken met afbeelding altijd tonen</translation>
+<translation id="6450005762681017061">Palmium niet uitvoeren op de achtergrond voor apps</translation>
+<translation id="80790299200510644">Zoeken met afbeelding</translation>
+<translation id="8086881907087796310">De installatie is mislukt omdat je computer niet voldoet aan de minimale hardwarevereisten.</translation>
+<translation id="8095439028686936591">ChromeOS is up-to-date</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome for Testing</translation>
+<translation id="33502160916260248">Palmium heeft locatierechten nodig voor deze site</translation>
+<translation id="3884066561243940133">De volgende keer dat je Palmium op je <ph name="DEVICE_TYPE" /> opent, zie je een prompt om meldingen voor prijzen volgen aan te zetten.</translation>
+<translation id="8118331347066725040">Stuur feedback voor zoeken met Lens</translation>
+<translation id="5497210688611368026">Palmium personaliseren</translation>
+<translation id="813913629614996137">Starten...</translation>
+<translation id="8158143604667288086">Je kunt Zoeken vastzetten in Chrome om vragen te stellen terwijl je browst</translation>
+<translation id="2094668033289052069">Open Gemini in Palmium met een sneltoets.</translation>
+<translation id="8632911735094327442">Aanvullende Servicevoorwaarden van Palmium</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{Je beheerder vereist dat je Palmium opnieuw start om een update uit te voeren. Er is een incognito- of geïsoleerd venster geopend. Het wordt niet opnieuw geopend na de herstart.}other{Je beheerder vereist dat je Palmium opnieuw start om een update uit te voeren. Er zijn # incognito- en geïsoleerde vensters geopend in verschillende profielen. Ze worden niet opnieuw geopend na de herstart.}}</translation>
+<translation id="4658474365904969853">Dit bestand is gevaarlijk en is daarom door Palmium geblokkeerd.</translation>
+<translation id="8177472873527554730">Kan content niet vinden op pagina</translation>
+<translation id="5484505586165211562">Voer je wachtwoordzin in om Palmium-gegevens in je account <ph name="USER_EMAIL" /> te gebruiken en op te slaan</translation>
+<translation id="820759916613250543">Deze afbeelding doorzoeken met Afbeeldingen zoeken</translation>
+<translation id="8221491193165283816">Meestal blokkeer je meldingen. Klik hier om toe te staan dat deze site meldingen stuurt.</translation>
+<translation id="4063013401578121302">Geef Palmium toegang via de <ph name="BEGIN_LINK" />systeeminstellingen<ph name="END_LINK" /> om je camera te gebruiken</translation>
+<translation id="2152340993770284445">Palmium kan niet verifiëren waar deze extensie vandaan komt en de extensie is misschien onveilig. Verwijder de extensie uit Palmium zodat deze je gegevens (waaronder je persoonlijke informatie) niet meer kan bekijken en wijzigen op sites die je bezoekt.</translation>
+<translation id="9116008463278067715">Als een afbeelding geen nuttige beschrijving bevat, probeert Palmium je er een te geven. Afbeeldingen worden naar Google gestuurd om beschrijvingen te maken. Je kunt dit op elk gewenst moment uitzetten in Instellingen.</translation>
+<translation id="2634281200242673564">Inloggen bij Palmium in een nieuw profiel?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> is al ingelogd. Als je je browsegegevens gescheiden wilt houden, log je in Palmium in op je eigen profiel bij als <ph name="USER_EMAIL_ADDRESS" />. Je kunt ook onder andere je wachtwoorden van <ph name="DEVICE" /> gebruiken.</translation>
+<translation id="7524246484666400912">Gemini tonen in Palmium in het systeemvak en de sneltoets aanzetten</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Palmium waarschuwt je<ph name="END_LINK" /> voor onveilige sites en downloads</translation>
+<translation id="6080118495041811514">Je bent hier niet recent geweest. Palmium heeft <ph name="PERMISSION" /> verwijderd.</translation>
+<translation id="8583495636962581606">Winkel, vertaal en herken wat je ziet met je camera in de Palmium iOS-app</translation>
+<translation id="7832982059260682929">QR-code om in te loggen bij Palmium als <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Opstartfout: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Je organisatie sluit Palmium als deze <ph name="TIMEOUT_DURATION" /> niet wordt gebruikt.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> maakte eerder gebruik van Palmium</translation>
+<translation id="4276863832506443737">Vaardigheden aanzetten in Palmium</translation>
+<translation id="6888006510771994722">Update Palmium om de Palmium-gegevens in je Google-account <ph name="ACCOUNT_EMAIL" /> te blijven gebruiken</translation>
+<translation id="3672229950015641955">Als je toekomstige Palmium-updates wilt krijgen, heb je Windows 10 of hoger nodig. Deze computer gebruikt Windows 8.</translation>
+<translation id="8362914115861174987">Vertalen naar het</translation>
+<translation id="8370517070665726704">Copyright <ph name="YEAR" /> Google LLC. Alle rechten voorbehouden.</translation>
+<translation id="8321143991757396514">Log in bij Palmium om onder andere je wachtwoorden te gebruiken op al je apparaten. Dit wachtwoord wordt opgeslagen in je Google-account nadat je bent ingelogd.</translation>
+<translation id="6808783695842417224">Start Palmium daarna opnieuw op.</translation>
+<translation id="4323483622495858135">Palmium raadt je aan deze extensie te verwijderen. <ph name="BEGIN_LINK" />Meer informatie over ondersteunde extensies<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">De publicatie van deze extensie is ongedaan gemaakt door de ontwikkelaar en deze is mogelijk onveilig. Verwijder de extensie van Palmium zodat deze je gegevens (waaronder je persoonlijke informatie) niet meer kan bekijken en wijzigen op sites die je bezoekt.</translation>
+<translation id="7630231338255126729">Palmium moet verifiëren dat jij het bent voordat bepaalde gegevens kunnen worden opgeslagen in je Google-account en op al je apparaten kunnen worden gebruikt. Als je nu uitlogt, worden deze gegevens verwijderd.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Start Palmium binnen een dag opnieuw}other{Start Palmium binnen # dagen opnieuw}}</translation>
+<translation id="8438543370129609977">Als je Zoeken met afbeelding gebruikt, worden de paginatitel, URL en content, waaronder pdf's, naar de server gestuurd. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Meer informatie over zoeken met Afbeeldingen zoeken in Palmium</translation>
+<translation id="5516617604849689653">Het archief van het installatieprogramma is beschadigd of ongeldig. Download Palmium opnieuw.</translation>
+<translation id="3386233691435729932">Laat verifiëren dat jij het bent om Palmium-gegevens te gebruiken en op te slaan in je Google-account</translation>
+<translation id="3435896282098175010">Toont prompts om in te loggen bij Palmium</translation>
+<translation id="8453092983182409025">Palmium is verouderd</translation>
+<translation id="8444773607735186206">Bedankt dat je Palmium hebt gekozen als je standaardbrowser.</translation>
+<translation id="796271389415847698">Palmium kan je wachtwoorden checken als je deze hebt opgeslagen</translation>
+<translation id="8525579356836940628">Installatie gestopt</translation>
+<translation id="8555465886620020932">Servicefout: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Sommige Palmium-functies en -extensies hebben snelkoppelingen. Je kunt deze weer aanzetten.</translation>
+<translation id="8556420416730706394">Je kunt Zoeken met afbeelding vastzetten voor snelle toegang. Klik op de knop Vastzetten bovenaan het zijvenster.</translation>
+<translation id="856656450041460113">Zoeken in lijst met talen</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Tabblad niet meer delen met Zoeken}other{# tabbladen niet meer delen met Zoeken}}</translation>
+<translation id="7226244058000744270">Meerdere organisaties beheren Palmium</translation>
+<translation id="4504998224608851642">Copyright <ph name="YEAR" /> De auteurs van Palmium. Alle rechten voorbehouden.</translation>
+<translation id="3463340428823828233">Palmium starten…</translation>
+<translation id="8624541899164515475">Instellingen, wordt geopend in een nieuw tabblad.</translation>
+<translation id="8647316383949836607">Gelukt. Je kunt nu makkelijk vragen stellen terwijl je browst met Zoeken in het zijvenster</translation>
+<translation id="8648201657708811153">Google Chrome for Testing kan niet worden ingesteld als je standaardbrowser.</translation>
+<translation id="9187461114829553968">Overal zoeken met Palmium</translation>
+<translation id="6651461791506678925">Hiermee wordt ook gecontroleerd welke pagina wordt getoond wanneer je Palmium start of vanuit de omnibox zoekt.</translation>
+<translation id="8111170194247160453">Als je dit tabblad naar een ander apparaat wilt sturen, log je daar in bij Palmium</translation>
+<translation id="8712637175834984815">Begrepen</translation>
+<translation id="3522691147191055069">Inloggen bij Palmium?</translation>
+<translation id="8747073452963259673">linkerbovenhoek van zoekgebied: links <ph name="LEFT" />%, onder <ph name="BOTTOM" />%</translation>
+<translation id="878572486461146056">Installatiefout: Je netwerkbeheerder heeft een groepsbeleid toegepast waardoor er niet kan worden geïnstalleerd: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Later herinneren</translation>
+<translation id="140326903541506178">Deel dit document met Gemini in Palmium om een snel overzicht te krijgen en follow-upvragen te stellen</translation>
+<translation id="2315160957161499899">Inloggen bij Palmium?</translation>
+<translation id="8826492472752484139">Klik op Wachtwoordmanager</translation>
+<translation id="6110922425759985730">Deze taal wordt gebruikt om menu's, instellingen, meldingen en andere tekst in Palmium weer te geven</translation>
+<translation id="8862326446509486874">Je hebt geen rechten om op systeemniveau te installeren. Meld je aan als beheerder en voer het installatieprogramma opnieuw uit.</translation>
+<translation id="459697287046455122">Palmium-profiel toevoegen</translation>
+<translation id="8877356488331771056">Je organisatie vereist dat je inlogt bij Palmium</translation>
+<translation id="1260155842005522312">Voor Palmium is Windows 10 versie 1809 of hoger vereist.</translation>
+<translation id="3062316551843994384">Palmium probeert wachtwoorden te bekijken. Geef je Windows-wachtwoord op om dit toe te staan.</translation>
+<translation id="8910309838319708610">Je kunt nu makkelijk vragen stellen terwijl je browst met de AI-modus van Zoeken</translation>
+<translation id="7305798420253638380">Palmium is niet meer je standaardbrowser. Palmium als standaardbrowser instellen?</translation>
+<translation id="1160803317511087087">Gebruik de beste beveiligingsfuncties van Palmium onderweg met Palmium</translation>
+<translation id="6538232599498082671">Kan Palmium niet updaten</translation>
+<translation id="8944232836376404813">Door deze actie gebeurt het volgende:
+          <ph name="LINE_BREAKS" />
+            • Je startpagina, nieuwe tabbladpagina, zoekmachine en vastgezette tabbladen worden gereset
+            <ph name="LINE_BREAK" />
+            • Extensies worden uitgezet
+            <ph name="LINE_BREAK" />
+            • Cookies en andere tijdelijke sitegegevens worden verwijderd
+            <ph name="LINE_BREAKS" />
+            Dit heeft geen gevolgen voor bookmarks, geschiedenis en opgeslagen wachtwoorden.</translation>
+<translation id="5860722776805881787">Palmium-sitesnelkoppelingen tonen</translation>
+<translation id="7758321269794959630">Palmium Enterprise-logo</translation>
+<translation id="8131576766982600760">Kan Palmium niet starten omdat er iets is misgegaan bij het openen van je profiel. Start Palmium opnieuw op.</translation>
+<translation id="1972660498221404619">om te zoeken met Palmium of aan te passen in <ph name="BEGIN_LINK" />Instellingen<ph name="END_LINK" /></translation>
+<translation id="3714014884132476326">Palmium-profielen beheren</translation>
+<translation id="6941856280007952447">Gebruik je toetsenbord om te navigeren tussen Gemini in Palmium en je geopende tabblad.</translation>
+<translation id="8604418696101213069">Palmium verwijdert AI-modellen van dit apparaat. Sommige sites en Palmium-functies werken misschien niet.</translation>
+<translation id="9018218886431812662">De installatie is voltooid</translation>
+<translation id="4300413597523191664">Inloggen bij Palmium</translation>
+<translation id="324191384463093711">Zoeken met Palmium tonen in de Mac-menubalk en sneltoets aanzetten</translation>
+<translation id="4291394931808183649">Palmium heeft deze download geblokkeerd, omdat het archiefbestand andere bestanden bevat die misschien malware verbergen</translation>
+<translation id="7429268694491198187">Houd je wachtwoorden, bookmarks en geschiedenis perfect gesynchroniseerd op al je apparaten. Krijg makkelijk toegang tot de functies die je kent en gebruikt door je standaardbrowser te updaten naar Palmium. Palmium wordt vastgezet op je taakbalk voor snelle toegang.</translation>
+<translation id="5797466852857490868">Log in bij Palmium om onder andere je wachtwoorden van <ph name="DEVICE" /> te gebruiken</translation>
+<translation id="4124039689795095170">Inloggen bij Palmium als je inlogt bij andere Google-services</translation>
+<translation id="7828666643859957442">Palmium is automatisch gesloten</translation>
+<translation id="8923506168840037038">Palmium is verouderd</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium wordt over een uur opnieuw gestart}other{Palmium wordt over # uur opnieuw gestart}}</translation>
+<translation id="9106236359747881194">Selecteer tekst om te zoeken</translation>
+<translation id="9167015158464985126">Als je toekomstige Palmium-updates wilt krijgen, heb je Windows 10 of hoger nodig. Deze computer gebruikt Windows 8.1.</translation>
+<translation id="4033425932095792193">Link openen op een nieuw Palmium-&amp;tabblad</translation>
+<translation id="911206726377975832">Ook browsegegevens wissen?</translation>
+<translation id="9118146721060781133">De knop Contextuele taken op de werkbalk heeft een nieuw icoon. Klik erop om vragen te stellen terwijl je browst met Contextuele taken.</translation>
+<translation id="9148058034647219655">Sluiten</translation>
+<translation id="4226949492302910588">Ga verder waar je gebleven was: Palmium kan je tabbladen herstellen elke keer dat je opnieuw opstart. Als je dit wilt aanzetten, ga je naar</translation>
+<translation id="4195536753490395096">Je systeembeheerder heeft geconfigureerd dat Palmium een alternatieve browser opent voor toegang tot <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Gelukt. Je kunt nu makkelijk vragen stellen terwijl je browst met Zoeken in Chrome</translation>
+<translation id="6734802041322504213">Opnieuw starten om &amp;Palmium te updaten</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Personaliseer Palmium</translation>
+<translation id="3259964120711196643">Palmium werkt mogelijk niet naar behoren omdat dit niet langer wordt ondersteund op Windows XP en Windows Vista</translation>
+<translation id="945522503751344254">Feedback sturen</translation>
+<translation id="7823791019608736074">Wie gebruikt Palmium?</translation>
+<translation id="1410512419599674994">Gebruik het hoogste beveiligingsniveau van Palmium</translation>
+<translation id="983803489796659991">De installatie is mislukt omdat de updateserver geen hash-gegevens voor de app heeft.</translation>
+<translation id="8109881444633318057">Palmium gebruiken zonder account</translation>
+<translation id="536045169224023982">De auteurs van Palmium</translation>
+<translation id="989970834842471429">Selecteer tekst of een afbeelding om te zoeken met Zoeken met afbeelding</translation>
+<translation id="6338927611600340594">Geef Palmium toegang via de <ph name="BEGIN_LINK" />systeeminstellingen<ph name="END_LINK" /> om je locatie te gebruiken</translation>
+</translationbundle>

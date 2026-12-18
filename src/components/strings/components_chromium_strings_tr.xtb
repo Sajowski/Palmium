@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="tr">
+<translation id="130631256467250065">Yaptığınız değişiklikler cihazı yeniden başlattığınızda etkinleşecektir.</translation>
+<translation id="5866853865299794537">Palmium İpucu: Şifreleri Kaydedin</translation>
+<translation id="8728644861134493146"><ph name="SETTINGS_TITLE" />Palmium menüsü &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          
+          
+          seçeneğine gidin ve yapılandırmanızın "proxy yok" veya "doğrudan" olarak ayarlandığından emin olun.</translation>
+<translation id="5090471771983986661">Palmium'da kilitlenmeyi raporlama özelliği yoktur.</translation>
+<translation id="6433641439080871078">Güvenli bir Palmium sayfasını görüntülüyorsunuz</translation>
+<translation id="3411556616828698986">Palmium, ödeme yöntemi girmeyle ilgili ayarları değiştirmeye çalışıyor.</translation>
+<translation id="5691779683018644365">Palmium logosu</translation>
+<translation id="5338717964701147409">Palmium İpucu: Gelişmiş Güvenli Tarama</translation>
+<translation id="8288191178049265036">Palmium ödeme yöntemlerini düzenlemeye çalışıyor.</translation>
+<translation id="3949281740780501811">Palmium, <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> açık kaynak projesi ve diğer <ph name="BEGIN_LINK_OSS" />açık kaynak yazılımlar<ph name="END_LINK_OSS" /> ile hazırlanmıştır.</translation>
+<translation id="6335021983138186734">Bu sayfa Palmium tarafından engellendi</translation>
+<translation id="9108320486734883830">Güvenlik duvarınızın veya virüsten korunma programınızın ayarlarından,
+        Palmium'un ağa erişmesine izin verin.</translation>
+<translation id="4949828774841497663">Uygulamalar &gt; Sistem Ayarları &gt; Ağ'a gidip etkin ağı seçin, Ayrıntılar... düğmesini tıklayın ve seçilmiş olabilecek tüm proxy'lerin seçimini kaldırın.</translation>
+<translation id="7711700899042200193">Hatırlatıcı: Palmium'un en iyi güvenlik özellikleri cebinizde</translation>
+<translation id="4824964725235646846">Palmium menüsü &gt; <ph name="SETTINGS_TITLE" /> &gt; <ph name="SYSTEM_TITLE" /> &gt; <ph name="PROXIES_TITLE" /> &gt; Ağ ve internet &gt; Proxy'ye gidip "Ayarları otomatik olarak algıla"nın seçimini kaldırın.</translation>
+<translation id="6266202460376462729">Bu sayfalar Palmium geliştiricilerinin kullanması için tasarlanmış olup etkin şekilde yönetilmiyor veya test edilmemiş olabilir. Bu özellikleri etkinleştirmek için <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" /> adresine giderek hata ayıklama sayfalarını etkinleştirme düğmesini tıklayın ve tekrar bu sayfaya gelin.</translation>
+<translation id="682387559912217736">Palmium ayrıca diğer <ph name="BEGIN_LINK_OSS" />açık kaynak yazılımlardan<ph name="END_LINK_OSS" /> yararlanılarak geliştirilmiştir.</translation>
+<translation id="2918186562541064499">Değişiklikleriniz, Palmium tekrar başlatıldığında geçerli olacak.</translation>
+<translation id="3296050609057494916">Palmium'un eşlemeye devam edebilmesi için Bluetooth'a erişmesi gerekiyor. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Hareket halindeyken Palmium'un güvenliğinden yararlanmak için Palmium uygulamasını kullanın</translation>
+<translation id="4112527199693317738">Palmium, <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" /> açık kaynak projesiyle hazırlanmıştır.</translation>
+<translation id="1958474597699735452">Palmium menüsü &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="ADVANCED_TITLE" /> öğesine gidin
+          ve "<ph name="NO_PREFETCH_DESCRIPTION" />" seçeneğinin işaretini kaldırın.
+          Bu işlem sorunu çözmezse performansın iyileşmesi için bu seçeneği tekrar işaretlemenizi öneririz.</translation>
+<translation id="8597726643333341451">Güvenli bir Chrome for Testing sayfasını görüntülüyorsunuz</translation>
+<translation id="2236459624890609252">Palmium düzgün bir şekilde kapatılmadı.</translation>
+<translation id="504289644307469760">Palmium İpucu: Lens ile Arama Yapın</translation>
+</translationbundle>

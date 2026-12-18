@@ -1,0 +1,821 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="hu">
+<translation id="1006344083777662909">Ön megosztja ezt a lapot a Keresővel</translation>
+<translation id="1026101648481255140">Telepítés folytatása</translation>
+<translation id="1029669172902658969">Indítsa újra a ChromiumOS frissítéséhez</translation>
+<translation id="1212342684164393946">A Palmium a bővítmény ellenőrzését javasolja</translation>
+<translation id="30572319798677473">Ha valamely webhely a linkek privát módon való előtöltését kéri az oldalán, a Palmium a Google szervereit használja. Ez a művelet elrejti az Ön személyazonosságát az előtöltött webhely elől, de a Google értesül arról, hogy mely webhelyek töltődnek be előre.</translation>
+<translation id="1065672644894730302">A beállításait nem sikerült olvasni. Egyes funkciókat esetleg nem ér el, és a beállításaiban végrehajtott módosításokat nem menti a rendszer.</translation>
+<translation id="8862444232193894917">Szülőd kikapcsolta a Palmium „Engedélyek webhelyek, alkalmazások és bővítmények számára” beállítását.</translation>
+<translation id="3335204906557594186">A Chromiumnak hozzáférésre van szüksége az Ön helyi hálózatához a közeli eszközök felfedezéséhez és használatához</translation>
+<translation id="2244894202325270176">Ha egy adott Palmium-funkcióra vagy -bővítményre szeretne rákeresni, gépelje be a kapcsolódó gyorsparancsot a címsávba, majd nyomja le a kiválasztott billentyűt.</translation>
+<translation id="5861852787073550258">A Keresés a Chromiummal szolgáltatás megjelenítése a tálcán, valamint a billentyűparancs bekapcsolása</translation>
+<translation id="3862332126513602992">A Palmium exportálni szeretné a jelszavakat. Ennek engedélyezéséhez írja be Windows-jelszavát.</translation>
+<translation id="112640046208448578">Azonosíthat dolgokat és helyeket, valamint szöveget másolhat vagy fordíthat le. A Képkereső használatakor a rendszer elküldi az oldal képernyőképét a szervernek. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Ha ellenőrizni szeretné, hogy jelszavai biztonságban vannak-e az adatvédelmi incidensektől és más biztonsági problémáktól, <ph name="BEGIN_LINK" />jelentkezzen be a Chromiumba<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{Rendszergazdája arra kéri, hogy indítsa újra a Chromiumot a frissítés alkalmazásához. Van megnyitott inkognitó vagy izolált ablak. Az újraindítás után nem fog újra megnyílni.}other{Rendszergazdája arra kéri, hogy indítsa újra a Chromiumot a frissítés alkalmazásához. # inkognitó és izolált ablak van megnyitva a profilokban. Az újraindítás után nem fognak újra megnyílni.}}</translation>
+<translation id="730909258670031082">Kattintson a Palmium-menüre</translation>
+<translation id="1157985233335035034">A legutóbbi nyelvek</translation>
+<translation id="1184145431117212167">A telepítés meghiúsult, mert az Ön által használt Windows-verzió nem támogatott.</translation>
+<translation id="1049718968647108359">A Palmium névjegye</translation>
+<translation id="798942346149724070">Árfigyelési értesítések fogadása a Chromiummal telefonon</translation>
+<translation id="1203500561924088507">Köszönjük, hogy elvégezte a telepítést. A(z) <ph name="BUNDLE_NAME" /> használata előtt újra kell indítania a böngészőt.</translation>
+<translation id="1208896746806402915">Új ikon, ugyanaz a gyorsparancs: kattintson rá, ha kérdéseket szeretne feltenni böngészés közben az oldalsó panelen lévő Keresővel.</translation>
+<translation id="1232234696885483911">A képkereső megnyitásakor a rendszer automatikusan elküldi az oldal címét, URL-jét és tartalmát (beleértve a PDF-eket is) a szervernek. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Amíg be van jelentkezve, használhatja a Google-fiókjában tárolt jelszavait és egyéb tartalmait a Chromiumban. A módosításhoz lépjen „Az Ön fiókja a Chromiumban” részhez.</translation>
+<translation id="8666847504472159798">A Gemini a Chromiumban szolgáltatás megjelenítése a Mac menüsorán</translation>
+<translation id="7436873351472871881">Billentyűparancs használata a képernyő egy részének kiválasztásához a Gemini a Chromiumban szolgáltatásban.</translation>
+<translation id="4750865994508677323">Amíg ez a lap inaktív volt, a rendszer memóriát szabadított fel, hogy a Palmium gyors maradjon. Dönthet úgy, hogy mindig kizárja ezt a webhelyet az inaktív állapotból.</translation>
+<translation id="7653218612663713903">A Palmium letiltotta ezt a letöltést, mert a fájl veszélyes</translation>
+<translation id="6962919913588330171">Amikor <ph name="USER_EMAIL" /> fiókjával bejelentkezik a Google-szolgáltatásokba (például a Gmailbe vagy a YouTube-ba), ugyanazzal a fiókkal automatikusan bejelentkezhet a Chromiumba is.</translation>
+<translation id="1290883685122687410">Beállítási hiba: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" />.</translation>
+<translation id="1304670607231413751">Az eszköztáron található „Keresés a Chrome-ban” gomb új ikont kapott. Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Keresővel a Chrome-ban.</translation>
+<translation id="4146240425133989113">Új Palmium-profil beállítása</translation>
+<translation id="7984507288819656954">Kipróbálás a Gemini a Chromiumban funkcióval</translation>
+<translation id="3168013029572869169">A Chromiumnak Bluetooth-hozzáférésre van szüksége a 
+ Bluetooth-eszközök felfedezéséhez. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Jelentkezzen be a Chromiumba a telefonján</translation>
+<translation id="1330562121671411446">Nyelvfelismerés</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{A Speciális védelemhez újra kell indítania a Chromiumot a frissítés alkalmazásához. Van megnyitott inkognitó vagy izolált ablak. Az újraindítás után nem fog újra megnyílni.}other{A Speciális védelemhez újra kell indítania a Chromiumot a frissítés alkalmazásához. # inkognitó és izolált ablak van megnyitva a profilokban. Az újraindítás után nem fognak újra megnyílni.}}</translation>
+<translation id="1345251407431278948">Sikeres kitűzés. A Képkereső funkcióhoz az eszköztár új gombjával is hozzáférhet</translation>
+<translation id="1383876407941801731">Keresés</translation>
+<translation id="141901961143729572">Ossza meg gondolatait</translation>
+<translation id="5839584811397946618">Az ablak megosztásához engedélyezze a Palmium számára a képernyőrögzítést a Rendszerbeállításokban.</translation>
+<translation id="1478370723027452770">Segítség kérése a Chrome for Testing verzióval kapcsolatban</translation>
+<translation id="3152048277597403385">Ha hozzá szeretne férni a(z) <ph name="DEVICE" /> eszközön lévő mentett adataihoz és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="1497802159252041924">Telepítési hiba: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Ez az oldal védett</translation>
+<translation id="8432550259098780043">Palmium-lap megosztása</translation>
+<translation id="9156870081198575192">Bejelentkezés a Chromiumba</translation>
+<translation id="1547469039832541117">Befejezi a kiemelt feladatot.</translation>
+<translation id="5948154267086811356">A Palmium kitűzése</translation>
+<translation id="1572572333538561328">A Kereső AI-módjának újbóli megnyitása</translation>
+<translation id="2731484147516183917">A Palmium biztonsági eszközei</translation>
+<translation id="7163305647199462649">A Palmium törölni szeretné a Jelszókezelőhöz tartozó adatait. Az engedélyezéshez adja meg Windows-jelszavát.</translation>
+<translation id="4772778110901011756">Ha ki van kapcsolva, a Palmium eltávolítja az eszközalapú AI-modelleket, és nem tölti le őket újra. Előfordulhat, hogy egyes webhelyek és Palmium-funkciók nem fognak működni.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{A rendszergazda előírta, hogy újra kell indítania a Chromiumot a frissítés alkalmazásához.}=1{A rendszergazda előírta, hogy újra kell indítania a Chromiumot a frissítés alkalmazásához. Az inkognitó ablak nem fog újra megnyílni.}other{A rendszergazda előírta, hogy újra kell indítania a Chromiumot a frissítés alkalmazásához. A(z) # inkognitó ablak nem fog újra megnyílni.}}</translation>
+<translation id="7688435517613930121">A legfontosabb adatvédelmi és biztonsági beállítások áttekintése a Chromiumban</translation>
+<translation id="1640672724030957280">Letöltés...</translation>
+<translation id="1648201623125974721">Új ikon, ugyanaz a gyorsparancs: Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Kontextuális feladatok segítségével.</translation>
+<translation id="1665602916345474427">Bejelentkezve mint <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, tagság. A fiók menüjének megnyitása</translation>
+<translation id="5183984802863888534">Mostantól bármikor használhatja a Chromiumot, amikor üzenetekben, dokumentumokban és más alkalmazásokban található linkekre kattint. A tálcára is ki lesz tűzve.</translation>
+<translation id="1709772298389099340">Magasabb szintű jogosultságokat biztosít a <ph name="BROWSER_NAME" /> számára.</translation>
+<translation id="1722488837206509557">Ez lehetővé teszi, hogy válasszon a rendelkezésre álló eszközök közül, és tartalmakat jelenítsen meg rajtuk.</translation>
+<translation id="8266804678239545063">A Palmium hamarosan törli a böngészési adatokat</translation>
+<translation id="4554501844800217359">A Palmium megpróbálja HTTPS-re frissíteni a navigációt</translation>
+<translation id="453292708136003964">A Palmium adatai törölve</translation>
+<translation id="4730990582465834381">A Palmium <ph name="REMAINING_TIME" /> múlva újraindul</translation>
+<translation id="3858385707619405215">Ha a HTTPS nem áll rendelkezésre, a Palmium nem biztonságos kapcsolatot fog használni anélkül, hogy figyelmeztetné Önt</translation>
+<translation id="4989543864136317270">A Palmium fusson a háttérben</translation>
+<translation id="553361173306834566">Ezeket bármikor eltávolíthatja. A Palmium automatikusan letöltheti őket újra, amikor egy webhelynek vagy funkciónak szüksége van rájuk.</translation>
+<translation id="7655694775332965131">Kattintson a Windows értesítésében található <ph name="BEGIN_BOLD" />Igen<ph name="END_BOLD" /> gombra, hogy kitűzhesse a Chromiumot a tálcára a gyors hozzáférés érdekében.</translation>
+<translation id="1961403768954973674">A Palmium újratelepítése</translation>
+<translation id="3853505549439010128">A telefonjára telepített Palmium alkalmazással útközben is használhatja a Palmium legjobb biztonsági funkcióit</translation>
+<translation id="5335819824434191622">A Palmium megpróbálja a következőt: <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Chromiumban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" />. Egyebek mellett a(z) <ph name="DEVICE" /> eszközön lévő bővítményeihez is hozzáférhet.</translation>
+<translation id="1128914849514450689">Amikor legközelebb megnyitja a Chromiumot <ph name="DEVICE_TYPE" /> eszközén, megjelenik egy üzenet a Google Jelszókezelő használatával kapcsolatban.</translation>
+<translation id="8357731539021632185">Olvassa be a QR-kódot telefonja kamerájával a Chromiumba való bejelentkezéshez, hogy bármikor visszatérhessen a könyvjelzővel megjelölt webhelyekre.</translation>
+<translation id="1838374766361614909">Keresett kifejezés törlése</translation>
+<translation id="7597825297141495181">Ha csak erről az eszközről szeretné törölni böngészési adatait, Google-fiókjából azonban nem, <ph name="BEGIN_LINK" />jelentkezzen ki a Chromiumból<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Töltse le a Chromiumot a telefonjára, hogy útközben is megnyithasson vagy létrehozhasson új lapcsoportokat.</translation>
+<translation id="1858576284142106424">A Kereső AI-módjának bezárása</translation>
+<translation id="1862852878885210965">Keresés a Képkeresővel</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Chromiumban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" />. Egyebek mellett a(z) <ph name="DEVICE" /> eszközön lévő könyvjelzőihez is hozzáférhet.</translation>
+<translation id="1871615898038944731"><ph name="DEVICE_TYPE" />-eszköze naprakész</translation>
+<translation id="1880495786739455486">Újra megnyithatja a Keresőt az oldalsó panelen, hogy böngészés közben kérdéseket tehessen fel</translation>
+<translation id="1880677175115548835">Szöveg kijelölése</translation>
+<translation id="188102464690227119">Az eszköztáron található „Kereső az oldalsó panelen” gomb új ikont kapott. Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben az oldalsó panelen lévő Keresővel.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> – Ön megosztja ezt a lapot a Keresővel</translation>
+<translation id="45725385048793062">A Palmium kíméli az akkumulátort: korlátozza a háttértevékenységeket és a vizuális effekteket, például a finomgörgetést és a videók képkockasebességét. <ph name="BEGIN_LINK" />További információ az Energiatakarékos módról<ph name="END_LINK" />.</translation>
+<translation id="8121939178003045865">Palmium-frissítési szolgáltatás</translation>
+<translation id="8461448267830941433">A Palmium nem válaszol. Újraindítja most?</translation>
+<translation id="5238378406175795666">Szervezete (<ph name="MANAGER" />) megköveteli a Chromiumba történő bejelentkezést</translation>
+<translation id="193439633299369377">A frissítés alkalmazásához újra kell indítani a Chromium OS-t.</translation>
+<translation id="4090789713002558959">A Palmium letiltotta ezt a letöltést, mert ezt a fájltípust nem töltik le gyakran, és veszélyes lehet</translation>
+<translation id="992271353824719123">A Palmium problémába ütközött az alapértelmezett böngésző megállapításakor vagy beállításakor</translation>
+<translation id="197326043290947695">Intelligensebb böngészés a Képkeresővel</translation>
+<translation id="616294648674050398">További információ arról, hogy miért tilt le bizonyos fájlokat a Palmium (új lapon nyílik meg)</translation>
+<translation id="7438164279072543094">Naprakészen tartja a Palmium szoftvert. Ha ez a szolgáltatás le van tiltva vagy le van állítva, a Palmium szoftver nem lesz naprakészen tartva, ami azt jelenti, hogy az esetlegesen felmerülő biztonsági rések nem lesznek kijavítva, és előfordulhat, egyes funkciók nem fognak működni. Ez a szolgáltatás automatikusan eltávolítja magát, ha nincs olyan Palmium szoftver, amely használja.</translation>
+<translation id="2896659996514315043">Ezzel egyetlen elemet töröl erről az eszközről. Az adatok későbbi lekéréséhez jelentkezzen be a Chromiumba a következő e-mail-címmel: <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Sikertelen telepítés. Próbálja újra.</translation>
+<translation id="2039417478970545937">Beállítások.</translation>
+<translation id="6690587196086001987">Válassza ki, hogy szeretné-e használni a Palmium-előzményeket személyre szabott élmények biztosításához a Google-szolgáltatásokban.</translation>
+<translation id="908844380438849716">A Palmium beépített funkciója, amely segít erős jelszavak létrehozásában, mentésében és automatikus kitöltésében. Adja hozzá a gyorsparancsot a könnyű hozzáférés érdekében.</translation>
+<translation id="7185146601191758335">Az Új lap oldalon található A Palmium személyre szabása gombra kattintva új megjelenést adhat a Chromiumnak</translation>
+<translation id="6299294193216325644">A Palmium letiltotta ezt a letöltést, mert a fájl megtévesztő, és váratlan módosításokat végezhet az eszközön</translation>
+<translation id="4675706238844233962">A Palmium iOS következő megnyitásakor megjelenik egy üzenet, amely a(z) <ph name="FEATURE_NAME" /> funkció kipróbálását javasolja.</translation>
+<translation id="568391022148719943">A Google-fiókjába mentett jelszavai és egyéb Palmium-adatai el lesznek távolítva erről az eszközről. Ha újra használni szeretné őket a Chromiumban, jelentkezzen be újra.</translation>
+<translation id="2043426085014798530">Átválthat a saját Google-fiókjához eredetileg társított, nem a(z) <ph name="DOMAIN" /> által kezelt Geminire. A váltáshoz újra kell indítani a Chromiumot.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{Szervezete automatikusan törli a böngészési adatokat, ha a Palmium 1 percig nincs használatban. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltések. A lapok nyitva maradnak.}other{Szervezete automatikusan törli a böngészési adatokat, ha a Palmium # percig nincs használatban. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltések. A lapok nyitva maradnak.}}</translation>
+<translation id="2126108037660393668">A letöltött fájl az ellenőrzés során hibásnak bizonyult.</translation>
+<translation id="2135919691573380097">Webhely bejelentése</translation>
+<translation id="2137162749895930932">Fordítási képernyő bezárása</translation>
+<translation id="2147218225094845757">Oldalsó panel elrejtése</translation>
+<translation id="7963575734250491182">A Palmium letiltotta ezt a letöltést, mert a webhely nem használ biztonságos kapcsolatot, és előfordulhat, hogy a fájlt illetéktelenül módosították</translation>
+<translation id="2170098639895543546">Jelöljön ki bármit az oldalon</translation>
+<translation id="4624697697132223527">A Palmium személyre szabása</translation>
+<translation id="2174917724755363426">A telepítés még nem fejeződött be. Biztosan megszakítja a műveletet?</translation>
+<translation id="8107752888237638984">Palmium – Hálózati bejelentkezés – <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Frissítés-ellenőrzési hiba: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Ha az összes eszközén ugyanazt a fiókot használja a Chromiumban, több adathoz férhet hozzá, és ott folytathatja, ahol abbahagyta.</translation>
+<translation id="3465266614541325031">Fiók eltávolítása a Chromiumból</translation>
+<translation id="2199625713624030299">A Keresés a Chrome-ban bezárása</translation>
+<translation id="3783315973609502830">A Palmium elkülönítése más alkalmazásoktól</translation>
+<translation id="3872017341665317285">A Biztonságos Böngészés fokozott védelemmel funkcióval biztonságosabban böngészhet útközben is az iOS rendszeren működő Chromiummal.</translation>
+<translation id="6653303899121853696">Veszélyes webhely. A Palmium eltávolította az értesítéseket.</translation>
+<translation id="2236949375853147973">Saját tevékenységek</translation>
+<translation id="3612059984618432760">Ha az összes eszközén szeretne hozzáférni címeihez és egyebekhez, jelentkezzen be a Chromiumba. Ezt a címet a rendszer az Ön Google-fiókjába menti a bejelentkezés után.</translation>
+<translation id="5473874153454040486">Készségek a Chromiumban</translation>
+<translation id="2283803047247799269">Keresés ezen a lapon a képkereső használatával</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{A Palmium a böngészőt lassító lap szüneteltetését javasolja}other{A Palmium a böngészőt lassító lapok szüneteltetését javasolja}}</translation>
+<translation id="2307973900865360088">Megtartás a Dockban</translation>
+<translation id="8108987106557374138">Ellenőrzi az URL-eket a Chromiumban a nem biztonságos webhelyekről tárolt lista alapján. Ha valamelyik webhely megpróbálja ellopni az Ön jelszavát, illetve ha Ön kártékony fájlt tölt le, akkor a Palmium elküldheti az URL-eket is (az oldal tartalmának részeivel együtt) a Biztonságos Böngészésnek.</translation>
+<translation id="2356070529366658676">Kérés</translation>
+<translation id="2359808026110333948">Tovább</translation>
+<translation id="2026834574071173464">A(z) „<ph name="EXTENSION_NAME" />” bővítmény arra kéri, hogy jelentkezzen be a Chromiumba</translation>
+<translation id="5773971577583472002">A Palmium háttérben való futtatásának letiltása az alkalmazásoknál</translation>
+<translation id="5126136205991240824">Ha ezt a bővítményt a(z) <ph name="USER_EMAIL_ADDRESS" /> fiókban szeretné használni, jelentkezzen be a Chromiumba.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Valamelyik (akár több is) Palmium-bővítmény hozzáfért 1 HID-eszközhöz}=1{Valamelyik (akár több is) Palmium-bővítmény éppen hozzáfér 1 HID-eszközhöz}other{Valamelyik (akár több is) Palmium-bővítmény éppen hozzáfér # HID-eszközhöz}}</translation>
+<translation id="8309019375005771575">A Chromiumnak kamera- és mikrofonhasználati engedélyre van szüksége ehhez a webhelyhez</translation>
+<translation id="2403703063067034158">Indítási hiba: jelenleg a beállítás egy másik példánya fut; próbálkozzon újra később.</translation>
+<translation id="2239179777400912011">A Palmium alkalmazással útközben is élvezheti a Palmium által nyújtott biztonságot <ph name="DEVICE_TYPE" /> eszközén</translation>
+<translation id="4349028442332566577">Bármelyik alkalmazásból megnyithatja a linkeket a Chromiumban, és a böngésző a tálcán is hozzáférhető marad</translation>
+<translation id="5475772761858088798">A Összegzés gombra kattintva megoszthatja ezt a dokumentumot a Geminivel a Chromiumban, hogy gyors áttekintést kapjon, és utánkövető kérdéseket tehessen fel</translation>
+<translation id="8091331066662672906">A <ph name="BEGIN_LINK" />Palmium eszközeivel<ph name="END_LINK" /> biztonságosan böngészhet, és kézben tarthatja az irányítást</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Chromiumban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" />. Egyebek mellett a jelszavaihoz is hozzáférhet bármely eszközén.</translation>
+<translation id="7963719428526719510">Ha több eszközön is szeretné használni mentett jelszavait, olvassa be a QR-kódot telefonja kamerájával, és jelentkezzen be a Chromiumba.</translation>
+<translation id="2451727308784734061">Parancsikon segítségével gyorsan megnyithatja a Jelszókezelőt. A parancsikont áthelyezheti a számítógép kezdőképernyőjére vagy az alkalmazásindítóba.</translation>
+<translation id="2388018132715599552">A Palmium hamarosan bezáródik</translation>
+<translation id="6461397821597508176">A Chromiumban</translation>
+<translation id="2485422356828889247">Eltávolítás</translation>
+<translation id="2513154137948333830">Újraindításra van szükség: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">saját szervezet</translation>
+<translation id="2542968102051442371">Jelölje ki a szöveget a Képkeresővel</translation>
+<translation id="8157532219578165114">A Palmium lecserélni próbálja a meglévő jelszavakat. Az engedélyezéshez adja meg Windows-jelszavát.</translation>
+<translation id="3420073500580827974">Palmium Helper</translation>
+<translation id="2575822587468774919">Válasszon ki bármit a Képkeresővel való kereséshez</translation>
+<translation id="1575348754368353723">Ha az összes eszközén szeretne hozzáférni jelszavaihoz és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="5485505622354359202">Olvassa be a QR-kódot telefonjával a Palmium letöltéséhez, majd jelentkezzen be Google-fiókjába.</translation>
+<translation id="8957560572641711724">a Chromiummal való kereséshez.</translation>
+<translation id="4972278293435418914">A Palmium használatának folytatása</translation>
+<translation id="259935314519650377">A letöltött telepítő gyorsítótárazása sikertelen. Hiba: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Rendszer</translation>
+<translation id="7658863740940627836">Szervezete láthatja és kezelheti a böngészési adatokat (például a könyvjelzőket, az előzményeket és a jelszavakat). A többi Palmium-profilban lévő böngészési adatot viszont nem láthatja.</translation>
+<translation id="85141688877370772">Igazolja személyazonosságát, ha a Palmium-adatokat szeretné használni és tárolni a fiókjában (<ph name="ACCOUNT_EMAIL" />)</translation>
+<translation id="922755717763690903">{COUNT,plural, =0{A Speciális védelemhez újra kell indítania a Chromiumot a frissítés alkalmazásához}=1{A Speciális védelemhez újra kell indítania a Chromiumot a frissítés alkalmazásához. Az inkognitó ablak nem fog újra megnyílni.}other{A Speciális védelemhez újra kell indítania a Chromiumot a frissítés alkalmazásához. A(z) # inkognitóablak nem fog újra megnyílni.}}</translation>
+<translation id="4552382086660332825">A Palmium indítása</translation>
+<translation id="5000122221104477668">Az operációs rendszer hibát jelzett a telepítés során. Kérjük, töltse le újra a Chromiumot.</translation>
+<translation id="8114423324939697181">Könnyen hozzáférhet a Gemini a Chromiumban szolgáltatáshoz az eszközén, még akkor is, ha a Palmium kis méretre van állítva.</translation>
+<translation id="7411319795955704904">Palmium lap</translation>
+<translation id="5537563141121264002">A nagyobb biztonság érdekében a Palmium titkosítja az Ön adatait.</translation>
+<translation id="1554844167207961418">Ha az összes eszközén szeretne hozzáférni jelszavaihoz, könyvjelzőihez és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="2738871930057338499">Nem lehet csatlakozni az internethez. HTTP 403 tiltás. Ellenőrizze a proxybeállításokat.</translation>
+<translation id="2753623023919742414">Kattintson a kereséshez</translation>
+<translation id="5938092773438774340">A Palmium beállítása alapértelmezett PDF-megtekintőként</translation>
+<translation id="2250543796943018473">Ez a bővítmény rosszindulatú programot tartalmaz, és nem biztonságos. Távolítsa el a Chromiumból, így a továbbiakban már nem láthatja és módosíthatja az Ön felkeresett webhelyekkel kapcsolatos adatait, beleértve a személyes adatokat is.</translation>
+<translation id="2799223571221894425">Újraindítás</translation>
+<translation id="8048130832078713040">A Palmium</translation>
+<translation id="2816462166102338036">A videó megkeresése a Képkereső használatával</translation>
+<translation id="2461825800316126802">Figyelmeztetés: A Palmium nem tudja megakadályozni, hogy a bővítmények rögzítsék a böngészési előzményeit. A bővítmény Izolált módban való használatának letiltásához törölje e lehetőség bejelölését.</translation>
+<translation id="2841525013647267359">Fordítás a következő nyelvről:</translation>
+<translation id="2846251086934905009">Telepítési hiba: A telepítő nem fejezte be a folyamatot. A telepítés megszakadt.</translation>
+<translation id="5961794935730389610">Gondoskodik a biztonságáról a Chromiumban, és használható a biztonság növelésére más Google-alkalmazásokban olyankor, amikor Ön be van jelentkezve.</translation>
+<translation id="2885378588091291677">Feladatkezelő</translation>
+<translation id="7563184616512765925">A &amp;Palmium névjegye</translation>
+<translation id="2915996080311180594">Újraindítás később</translation>
+<translation id="376476821935849894">Adatai az összetett jelszavával vannak titkosítva. Adja meg, ha Google-fiókjában Palmium-adatokat szeretne használni és menteni.</translation>
+<translation id="2945997411976714835">Telepítési hiba: Nem sikerült elindítani a telepítést.</translation>
+<translation id="7437516810909560508">Gyorsabban bejelentkezhet a webhelyekre az iOS rendszeren működő Chromiumhoz mentett jelszavak használatával.</translation>
+<translation id="2962881353230064314">Az Ön szervezete kezeli a Chromiumot</translation>
+<translation id="7830813792418009722">A Palmium naprakész</translation>
+<translation id="7549285077705808153">Ha valamelyik webhely megpróbálja ellopni az Ön jelszavát, illetve ha Ön kártékony fájlt tölt le, akkor a Palmium elküldheti az URL-eket is (az oldal tartalmának részeivel együtt) a Biztonságos Böngészésnek.</translation>
+<translation id="2336245069466860431">Ha szeretnéd, hogy a szülőd által megadott beállításokkal nagyobb biztonságban lehess az interneten, jelentkezz be a Chromiumba.</translation>
+<translation id="2550546239153425738">Megvédi a Palmium memóriáját a számítógépen lévő más alkalmazásoktól.</translation>
+<translation id="3003694935412297923">Az összes feladat</translation>
+<translation id="5375047435208650017">{count,plural, =1{A Chromiumnak ellenőriznie kell az Ön személyazonosságát, mielőtt bizonyos adatokat menthetne az Ön Google-fiókjába, és minden eszközén használhatná őket. Ha most jelentkezik ki, akkor ezek az adatok (1 elem) törlődnek.}other{A Chromiumnak ellenőriznie kell az Ön személyazonosságát, mielőtt bizonyos adatokat menthetne az Ön Google-fiókjába, és minden eszközén használhatná őket. Ha most jelentkezik ki, akkor ezek az adatok ({count} elem) törlődnek.}}</translation>
+<translation id="4430432349883894505">A(z) <ph name="URL" /> megnyitása új Palmium-lapon.</translation>
+<translation id="4296053400819857447">Ha az összes eszközén hozzá szeretne férni a bővítményeihez és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="9069070985465476856">Hozzáadás a Chromiumhoz...</translation>
+<translation id="3038232873781883849">Várakozás a telepítésre…</translation>
+<translation id="3045032126857188731">Fordítás nyelve: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Visszajelzési párbeszédpanel bezárása</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Chromiumban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" />. Egyebek mellett a(z) <ph name="DEVICE" /> eszközön lévő olvasólistájához is hozzáférhet.</translation>
+<translation id="4304705075553041619">Egyéb Palmium-profilok</translation>
+<translation id="1242480846405860334">A bővítmények olyan kiegészítők, amelyekkel személyre szabhatja a Chromiumot. A bővítmények sok mindenben segítenek a rendszerezéstől kezdve a mindennapi feladatok egyszerűsítéséig, így a Chromiumot a saját igényeihez igazíthatja.</translation>
+<translation id="7242944517223596276">Segítse a Palmium fejlesztését azáltal, hogy elküldi a Google-nak a következőket: hibajelentések és <ph name="UMA_LINK" /></translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Valamelyik (akár több is) Palmium-bővítmény hozzáfért 1 USB-eszközhöz}=1{Valamelyik (akár több is) Palmium-bővítmény éppen hozzáfér 1 USB-eszközhöz}other{Valamelyik (akár több is) Palmium-bővítmény éppen hozzáfér # USB-eszközhöz}}</translation>
+<translation id="5339430930115142959">Ha hozzá szeretne férni a(z) <ph name="DEVICE" /> eszközön lévő olvasólistájához és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="6889775533171696129">Palmium-előzmények</translation>
+<translation id="5187795071973219862">Nem sikerült a telepítőnek kibontani a tömörített állományt. Kérjük, töltse le újra a Palmium böngészőt.</translation>
+<translation id="310459126943037700">A feladatok befejezése nem sikerült.</translation>
+<translation id="7399470163687276553">Jelszavai, könyvjelzői és előzményei tökéletesen szinkronizálódnak az eszközök között. Ha a Chromiumot állítja be alapértelmezett böngészőként, könnyen hozzáférhet a már ismert és szeretett funkciókhoz.</translation>
+<translation id="4952429329034228513">A Palmium használja a mikrofont.</translation>
+<translation id="3137969841538672700">Húzza a kereséshez</translation>
+<translation id="2652050825147322636">Ez a lap plusz erőforrásokat használ. A teljesítmény javítása érdekében engedélyezze, hogy a Palmium inaktiválhassa.</translation>
+<translation id="1744320842253034005">A képernyő megosztásához engedélyezze a Palmium számára a képernyőrögzítést a Rendszerbeállításokban.</translation>
+<translation id="906892221427279005">A Palmium újraindítása</translation>
+<translation id="3161522574479303604">Minden nyelv</translation>
+<translation id="5684611147227632156">Link megnyitása Palmium-inko&amp;gnitóablakban</translation>
+<translation id="3183555099201190073">Bármelyik lapról hozzáférhet a Keresőhöz</translation>
+<translation id="8211783566608406002">Szabja személyre az új Palmium-profilját</translation>
+<translation id="4833788557244961824">Lapváltás nélkül cseveghet az AI-móddal. A kezdéshez jelentkezzen be a Chromiumba. Egyebek mellett a jelszavaihoz is hozzáférhet bármely eszközén.</translation>
+<translation id="9057708113965048623">A Palmium később rákérdezhet, hogy szeretné-e a mentett adatokat űrlapok automatikus kitöltéséhez használni</translation>
+<translation id="1458607819314630043">A Palmium nem tudja olvasni és írni az adatkönyvtárát:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Ha hozzá szeretne férni a(z) <ph name="DEVICE" /> eszközön lévő bővítményeihez és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{Új Palmium-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép. Az izolált ablak nem fog újra megnyílni.}other{Új Palmium-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép. A(z) # izolált ablak nem fog újra megnyílni.}}</translation>
+<translation id="3286538390144397061">Újraindítás most</translation>
+<translation id="5689560907966713625">Hiányoznak Google API-kulcsok. A Palmium egyes funkciói kikapcsolnak.</translation>
+<translation id="8045706734604709639">A háttéralkalmazások továbbfuttatása, ha a Chromiumot bezárják</translation>
+<translation id="5708482748810004241">A Palmium figyelmezteti Önt a nem biztonságos kapcsolatot használó webhelyek betöltése előtt</translation>
+<translation id="3352986031709923790">keresési terület jobb felső sarka: jobb <ph name="RIGHT" />%, fent <ph name="TOP" />%</translation>
+<translation id="8371249343834135171">A fiókjában lévő Palmium-adatok</translation>
+<translation id="4683147183249363260">Jelszavai használata a Chromiummal a telefonján</translation>
+<translation id="3387527074123400161">ChromiumOS</translation>
+<translation id="4844651274121304647">Szeretne a meglévő Palmium-profilra váltani?</translation>
+<translation id="3412460710772753638">Az eszközön található Jelszókezelőben</translation>
+<translation id="1333095197731121321">Ha hozzá szeretne férni a(z) <ph name="DEVICE" /> eszközön lévő könyvjelzőihez és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="3438772217992559640">Keresés ezen a lapon a képkereső használatával</translation>
+<translation id="2918910015954873935">A Biztonságos Böngészés fokozott védelemmel funkció használatának kiterjesztésre a telefonra a Chromiummal</translation>
+<translation id="1022416759872968143">A Palmium személyre szabása…</translation>
+<translation id="6122835720162939453">Ezzel <ph name="ITEMS_COUNT" /> elemet töröl erről az eszközről. Az adatok későbbi lekéréséhez jelentkezzen be a Chromiumba a következő e-mail-címmel: <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699">A(z) <ph name="SHORTCUT" /> billentyűkombinációval válthat a Palmium-profilok között</translation>
+<translation id="2189224521941278934">Zárjon be minden Palmium-ablakot, és próbálkozzon újra.</translation>
+<translation id="6366485004461902914">Az ablak megosztásához engedélyezze a Palmium számára a képernyőrögzítést a Rendszerbeállításokban.</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> már bejelentkezett.  Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Chromiumban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">QR-kód a Palmium böngésző mobileszközökre való letöltéséhez</translation>
+<translation id="1475955140266922866">A képernyő megosztásához engedélyezze a Palmium számára a képernyőrögzítést a Rendszerbeállításokban.</translation>
+<translation id="3597003331831379823">Nem sikerült futtatni a beállítást emelt szintű jogosultságokkal. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Bejelentkezés a Chromiumba</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Tagság.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{Új Palmium-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép.}=1{Új Palmium-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép. Az inkognitó ablak nem fog újra megnyílni.}other{Új Palmium-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép. A(z) # inkognitó ablak nem fog újra megnyílni.}}</translation>
+<translation id="3667616615096815454">A telepítés sikertelen volt, mert az alkalmazás ismeretlen a szerver számára.</translation>
+<translation id="2592631185022220603"><ph name="BEGIN_LINK" />Saját összetett jelszó<ph name="END_LINK" /> használata a Google-fiókjában tárolt Chrome-adatok mindegyikének titkosításához. A Google Payből származó fizetési módok és címek nem lesznek titkosítva. A Palmium böngészési előzményei nem lesznek szinkronizálva.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{Rendszergazdája arra kéri, hogy indítsa újra a Chromiumot a frissítés alkalmazásához.}=1{Rendszergazdája arra kéri, hogy indítsa újra a Chromiumot a frissítés alkalmazásához. Az inkognitó ablak nem fog újra megnyílni.}other{Rendszergazdája arra kéri, hogy indítsa újra a Chromiumot a frissítés alkalmazásához. A(z) # inkognitó ablak nem fog újra megnyílni.}}</translation>
+<translation id="9105329835194926078">Link megnyi&amp;tása új Palmium-lapon</translation>
+<translation id="1069386781518580628">A Palmium és más Google-szolgáltatások összekapcsolása személyre szabási és egyéb célokból</translation>
+<translation id="3729187154190517324">A „Lap és egyebek hozzáadása” gombbal több lapot, fájlt és eszközt is hozzáadhat a keresés elmélyítése céljából.</translation>
+<translation id="3751920144677881410">Az eszköztáron található „Kereső oldalsó panelje” gombbal újra megnyithatja a Kereső oldalsó paneljét, hogy kérdéseket tehessen fel böngészés közben</translation>
+<translation id="7325647638910334224">Palmium-profilok kezelése</translation>
+<translation id="7070318679549502902">További információ arról, hogy miért tilt le bizonyos letöltéseket a Palmium</translation>
+<translation id="4243883931158755970">Az eszköz tárhelyét használja. A Palmium 45 nap elteltével vagy kevés tárhely esetén eltávolítja a nem használt AI-modelleket.</translation>
+<translation id="6183691849931238734">A Palmium értesíti Önt, ha bármit érdemes áttekintenie</translation>
+<translation id="1007177658746978651">A Palmium előtölt olyan oldalakat, amelyeket Ön valószínűsíthetően fel fog keresni, így amikor valóban felkeresi őket, gyorsabban töltődnek be</translation>
+<translation id="3810973564298564668">Kezelés</translation>
+<translation id="3350959600560316525">Ha szeretné használni a mentett jelszavait, kövesse a QR-kódot, töltse le a Palmium iOS-verzióját, és jelentkezzen be Google-fiókjába</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> -- Palmium</translation>
+<translation id="6256574627302468924">Ha az összes eszközén szeretne hozzáférni könyvjelzőihez és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{Rendszergazdája arra kéri, hogy indítsa újra a Chromiumot a frissítés alkalmazásához. Az izolált ablak nem fog újra megnyílni.}other{Rendszergazdája arra kéri, hogy indítsa újra a Chromiumot a frissítés alkalmazásához. A(z) # izolált ablak nem fog újra megnyílni.}}</translation>
+<translation id="3885770153807205175">Nyelvválasztó</translation>
+<translation id="5438641917123119957">Személyre szabhatja a Palmium működését. Figyelmet kell fordítania valamire – a részletekért kattintson.</translation>
+<translation id="3892148308691398805">Szöveg másolása</translation>
+<translation id="7597124231375932832">Ez a bővítmény sérti a Chrome Webáruház irányelveit, és előfordulhat, hogy nem biztonságos. Távolítsa el a Chromiumból, így a továbbiakban már nem láthatja és módosíthatja az Ön felkeresett webhelyekkel kapcsolatos adatait, beleértve a személyes adatokat is.</translation>
+<translation id="3909954316701345612">Új ikon, ugyanaz a gyorsparancs: kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Kereső panelen.</translation>
+<translation id="3941890832296813527">Telepítési hiba: A telepítő fájlneve érvénytelen vagy nem támogatott.</translation>
+<translation id="6934998570581940167">A Palmium megpróbálkozik a jelszavak másolásával. Ennek engedélyezéséhez írja be Windows-jelszavát.</translation>
+<translation id="6841685446500667235">Ha az összes eszközén szeretne hozzáférni mentett adataihoz és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="4756732825496694392">Ez a felügyelt böngésző használhatja a(z) <ph name="DOMAIN" /> által munkához beállított Geminit. A Gemini információkat kereshet, és a szervezet fájljain és szolgáltatásain alapuló válaszokat adhat. A váltáshoz újra kell indítani a Chromiumot.</translation>
+<translation id="395904275706073188">A védett oldalakat nem lehet olvasni. Próbálkozzon másik oldallal.</translation>
+<translation id="50522737614405408">További információ arról, hogy miként gondoskodik a Palmium az Ön biztonságáról</translation>
+<translation id="3967822245660637423">A letöltés sikeres</translation>
+<translation id="4041943699064589987">Amikor beír valamit a címsávba vagy a keresőmezőbe, a Palmium elküldi a beírt szöveget a szervezet keresési, AI- és ügynökeszközeinek javaslatok biztosítása érdekében.</translation>
+<translation id="3975724895399328945">A Google Chrome for Testing névjegye</translation>
+<translation id="399788104667917863">Rögzítés az eszköztárra</translation>
+<translation id="4016217212818346953">A Jelszókezelő gondoskodik a biztonságáról</translation>
+<translation id="4022972681110646219">Képernyőtartalom lefordítása</translation>
+<translation id="4023601594785368013">Eredeti nyelv: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">A Chromiumban bármely alkalmazásból megnyithatja a linkeket. A Palmium a tálcára is ki lesz tűzve, így könnyen hozzáférhet.</translation>
+<translation id="2199137660439493979">Segítsen a Palmium fejlesztésében a <ph name="BEGIN_LINK" />jelenlegi beállítások<ph name="END_LINK" /> elküldésével</translation>
+<translation id="4055805654398742145">J&amp;elszókezelő</translation>
+<translation id="4062925381179797083">Az eszköztáron található „Kereső panel” gomb új ikont kapott. Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Kereső panelen.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{Szervezete automatikusan bezárja a Chromiumot, ha 1 percig nincs használatban. A böngészési adatok ekkor törlődnek. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltések.}other{Szervezete automatikusan bezárja a Chromiumot, ha # percig nincs használatban. A böngészési adatok ekkor törlődnek. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltések.}}</translation>
+<translation id="2641961338888505895">Palmium inkognitó mód</translation>
+<translation id="8716902718265206914">Ugrás A Palmium névjegye oldalra</translation>
+<translation id="3554572761023068435">A Palmium személyre szabásával új megjelenést adhat böngészőjének</translation>
+<translation id="6941190101307085482">A Palmium s&amp;zemélyre szabása</translation>
+<translation id="4148957013307229264">Telepítés...</translation>
+<translation id="217893966900810684">A biztonság fenntartása érdekében frissítse a Chromiumot</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> – Hálózati bejelentkezés – Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Chromiumban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" />. Egyebek mellett az olvasólistájához is hozzáférhet bármely eszközén.</translation>
+<translation id="3059853877264695647">Fedezzen fel nagyszerű alkalmazásokat, játékokat, bővítményeket és témákat a Chromiumhoz.</translation>
+<translation id="8686751416993226147">Ha az összes számítógépén hozzá szeretne férni ehhez a bővítményhez és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="3665214559474788589">Ha szeretnéd, hogy a szülőd által kiválasztott beállításokkal nagyobb biztonságban legyél az interneten, válts a Palmium-profilodra, amelybe már be vagy jelentkezve a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Visszavonás…</translation>
+<translation id="4224210481850767180">A telepítés meg lett szakítva.</translation>
+<translation id="227632721731765680">Figyelmezteti Önt a veszélyes webhelyekre (még azokra is, amelyekről a Google korábban nem tudott), azáltal hogy több, webhelyekről származó adatot elemez, mint a normál védelem. Beállíthatja a Palmium figyelmeztetéseinek kihagyását.</translation>
+<translation id="3586460993310254111">Kijelentkezés a Chromiumból</translation>
+<translation id="7774309839910581890">Segítség a Palmium használatával kapcsolatban</translation>
+<translation id="4275788652681621337">Oldalsó panel bezárása</translation>
+<translation id="4281844954008187215">Általános Szerződési Feltételek</translation>
+<translation id="4943279465965632256">A telepítés váratlan hiba miatt nem sikerült. Ha a Palmium jelenleg fut, zárja be, majd próbálkozzon újra.</translation>
+<translation id="8931885680059909919">Jelszavak exportálása a Chromiumból</translation>
+<translation id="4304713468139749426">Jelszókezelő</translation>
+<translation id="4334241893986177674">Keresés ezen a képernyőképen</translation>
+<translation id="2051286056370035389">A Palmium indítása a Windows indulásakor</translation>
+<translation id="4400772909124543403">Nincs rendelkezésre álló frissítés</translation>
+<translation id="4091009494289408250">Biztosan kilép a Chromiumból?</translation>
+<translation id="4413205837991854510">A Képkereső parancsikonja mindig jelenjen meg</translation>
+<translation id="5300829196783627106">A Palmium futhat a háttérben</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{A Palmium az eltávolítását javasolja. <ph name="BEGIN_LINK" />További információ a támogatott bővítményekről.<ph name="END_LINK" />}other{A Palmium az eltávolításukat javasolja. <ph name="BEGIN_LINK" />További információ a támogatott bővítményekről.<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">A Palmium személyre szabása és beállításai</translation>
+<translation id="4427306783828095590">A Speciális védelem még többet tesz annak érdekében, hogy letiltsa az adathalászatot és a rosszindulatú programokat</translation>
+<translation id="4434353761996769206">Telepítőhiba: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679">A(z) <ph name="MANAGER" /> kezeli a Chromiumot</translation>
+<translation id="6032272551790004249">Palmium-profil hozzáadása</translation>
+<translation id="4447409407328223819">A Chrome for Testing névjegye</translation>
+<translation id="7874088410016171551">Ha Palmium-adatokat szeretne használni és tárolni Google-fiókjában, adja meg összetett jelszavát</translation>
+<translation id="4493028449971051158">Indítási hiba: rendszergazdaként futtassa a telepítőt.</translation>
+<translation id="4501471624619070934">A telepítés sikertelen volt, mivel a hozzáférés korlátozott ebben az országban.</translation>
+<translation id="731053094999079895">Ez a bővítmény nem tett közzé adatvédelmi gyakorlatokat például arra vonatkozóan, hogy hogyan gyűjti és használja fel az adatokat. A Palmium az eltávolítását javasolja.</translation>
+<translation id="8482300576768671898">Üdvözöljük a Chromiumban; új böngészőablak megnyitva</translation>
+<translation id="657143840785194846">A Chromiumnak engedélyre van szüksége ahhoz, hogy feltérképezhesse az Ön környezetét, és nyomon követhesse a kezét</translation>
+<translation id="7180717229705289927">Már be van jelentkezve a(z) <ph name="USER_EMAIL_ADDRESS" /> fiókkal egy másik Palmium-profilban.</translation>
+<translation id="3376043311072692508">A Palmium előre betölti az oldalakat, ami felgyorsítja a böngészést és a keresést. <ph name="BEGIN_LINK" />További információ az oldalak előtöltéséről<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Ha bejelent egy olyan webhelyet, amelyről úgy gondolja, hogy káros, azzal mindenki számára biztonságosabbá teszi az internetezést.</translation>
+<translation id="4685167152901227508">A Palmium letiltotta ezt a letöltést, mert Ön kikapcsolta a Biztonságos Böngészést, és a fájl nem ellenőrizhető</translation>
+<translation id="837046808146321306">A Google Lens kipróbálása a Chromiummal telefonon</translation>
+<translation id="4594305310729380060">Az eszközön található Jelszókezelőbe</translation>
+<translation id="8531609781506152707">Palmium-alkalmazások</translation>
+<translation id="4598116752460667024">Keressen rá a listában található bármelyik folyamatra.</translation>
+<translation id="4602691126289526388">Egyszerűen tehet fel kérdéseket böngészés közben a Keresővel</translation>
+<translation id="8883519958864278220">Már majdnem naprakész! Indítsa újra a Chromiumot a frissítés befejezéséhez.</translation>
+<translation id="2652654057922545981">A Palmium V8 motorjával felgyorsítja a webhelyeket, de kissé kevésbé ellenállóvá teszi a Chromiumot a támadásokkal szemben.</translation>
+<translation id="5071634228547930914">A Keresés a Chromiummal megnyitása</translation>
+<translation id="3156921360899701787">Megoszthatja a Chromiumon kívüli tartalmakról (például más alkalmazásokról vagy fájlokról) készült képernyőképeket.</translation>
+<translation id="7265189865720829226">Palmium-profil</translation>
+<translation id="1506934227031967323">Figyelmeztetés: A Palmium nem tudja megakadályozni, hogy a bővítmények rögzítsék a böngészési előzményeit. A bővítmény inkognitó módban való használatának letiltásához törölje e lehetőség bejelölését.</translation>
+<translation id="5339020387324163558">Ha a Palmium használati jelentéseit is megosztja, ezek a jelentések tartalmazzák az Ön által felkeresett URL-eket.</translation>
+<translation id="4673710618874938871">Bejelentkezve mint <ph name="USER_NAME" />, tagság. A fiók menüjének megnyitása</translation>
+<translation id="7086592261613625686">Úgy tűnik, a profilt egy másik Palmium-folyamat (<ph name="PROCESS_ID" />) használja egy másik számítógépen (<ph name="HOST_NAME" />). A Palmium zárolta a profilt, hogy az ne sérülhessen. Ha biztos benne, hogy nem használja másik folyamat a profilt, feloldhatja azt, és újraindíthatja a Chromiumot.</translation>
+<translation id="4680828127924988555">Telepítés megszakítása</translation>
+<translation id="4897771579543566410">Az Ön egyes Palmium-adatait még nem mentette a rendszer a Google-fiókjába. A kijelentkezés előtt várjon néhány percet. Ha most jelentkezik ki, akkor ezek az adatok törlődnek.</translation>
+<translation id="6248586637307962933">Amíg be van jelentkezve, használhatja a Google-fiókjában tárolt jelszavait és egyéb tartalmait a Chromiumban. A(z) <ph name="SHORTCUT" /> billentyűparancs módosíthatja a Google-szolgáltatásokra vonatkozó beállításait.</translation>
+<translation id="4997289944109770229">Valaki korábban <ph name="ACCOUNT_EMAIL_LAST" /> néven bejelentkezett a Chromiumba erről a számítógépről. Az adatai elkülönítéséhez hozzon létre új Palmium-felhasználót.</translation>
+<translation id="4724676981607797757">A telepítés nem támogatott protokoll hiba miatt nem sikerült.</translation>
+<translation id="8938444507138936949">Biztosan kilép a Chromiumból?</translation>
+<translation id="1895086907945363627">A rendszer egy speciális biztonsági frissítést alkalmazott a Chromiumon. Indítsa újra a számítógépet, a lapokat majd mi visszaállítjuk.</translation>
+<translation id="5053385582857922150">Nem látogatta meg mostanában. A Palmium eltávolította a következőket: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> és további <ph name="COUNT" />.</translation>
+<translation id="5757212851943526685">Hozzáférés több mentett Palmium-adathoz</translation>
+<translation id="4328015424016809483">Ha a Gemini a Chromiumban szolgáltatás meg van nyitva, az oldalsó panel megnyitva marad új lapok létrehozásakor</translation>
+<translation id="479167709087336770">A szolgáltatás ugyanazt a helyesírás-ellenőrzést használja, mint a Google Kereső. A begépelt szöveget a böngésző elküldi a Google-nak. A beállítások között ezt bármikor módosíthatja.</translation>
+<translation id="8298245384002091028">Palmium használata fiók nélkül</translation>
+<translation id="8988254613395963981">Bejövő szabály a Chromiumhoz az mDNS forgalom engedélyezése céljából.</translation>
+<translation id="8437485778839007030">Indítsa újra a Palmium frissítéshez</translation>
+<translation id="4918086044614829423">Elfogadás</translation>
+<translation id="4918844574251943176">Kép másolva</translation>
+<translation id="5833662412264369132">Ha az összes eszközén szeretne hozzáférni az olvasólistájához és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="710124261407378233">A Palmium háttérmódban van.</translation>
+<translation id="6934567985562009988">Kattintson a Palmium bejelentkezési párbeszédpaneljének bezárásához</translation>
+<translation id="4722808109278964469">A Palmium-profilokkal különválaszthatja minden Palmium-anyagát. Létrehozhat profilokat ismerőseinek és családtagjainak, vagy elkülönítheti egymástól a munkát és a szórakozást.</translation>
+<translation id="786305628139259996">Az Ön fiókja a Chromiumban</translation>
+<translation id="5088350632679445418">Új témaszál indítása a Keresővel</translation>
+<translation id="3969441003959538528">A Chromiumnak engedélyre van szüksége ahhoz, hogy követhesse az Ön kézmozgását</translation>
+<translation id="3875192529481659055">Nem látogatta meg mostanában. A Palmium eltávolította a következőket: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> és <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Bejelentkezés a Chromiumba</translation>
+<translation id="5174969993834422967">Ön általában letiltja az értesítéseket. Ha azt szeretné, hogy ez a webhely küldjön értesítéseket, kattintson a helysáv jobb sarkában lévő értesítési ikonra.</translation>
+<translation id="5174983315706567306">Nincs elég lemezterület.</translation>
+<translation id="5184662919967270437">Az eszköz frissítése folyamatban van</translation>
+<translation id="757144376348739809">A Palmium-fiókot újból hitelesíteni kell</translation>
+<translation id="5281702434122122863">Kijelentkezés a Chromiumból</translation>
+<translation id="5234764350956374838">Elvetés</translation>
+<translation id="5248765037108226189">Újra megnyithatja a Keresőt a Chrome-ban, hogy kérdéseket tehessen fel böngészés közben</translation>
+<translation id="6587936506145169787">Link megnyitása Palmium-inkognitóablakban</translation>
+<translation id="5251599664870628153">Az eszköztáron található „Kereső oldalsó panelje” gomb új ikont kapott. Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Kereső oldalsó paneljével.</translation>
+<translation id="5254294706894496832">Kitűzheti a Kereső panelt, hogy kérdéseket tehessen fel böngészés közben</translation>
+<translation id="8697852987467208136">A módosítások alkalmazásához indítsa újra a Chromiumot</translation>
+<translation id="5543923311628719254">A Palmium app letöltése</translation>
+<translation id="2435044898079596687">Inkognitó módban való böngészéskor a Palmium figyelmezteti Önt a nem biztonságos kapcsolatot használó webhelyek betöltése előtt</translation>
+<translation id="5151684973545053425">Keresés a Chromiummal</translation>
+<translation id="6339850892211393282">Palmium-frissítési belső szolgáltatás</translation>
+<translation id="174692767520998286">Használhatja őket a Chromiumban a Gemini egyéb funkcióival együtt</translation>
+<translation id="5346389065299425353">Több lap, fájl és eszköz hozzáadásával elmélyítheti a keresést</translation>
+<translation id="7550917462094337362">A Palmium talált néhány áttekintésre érdemes biztonsági javaslatot</translation>
+<translation id="9212387038391158351">Egyéb Palmium-profilok</translation>
+<translation id="5368118228313795342">Extra kód: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">A személyre szabáshoz vegye fel a Chromiumot az Internetes és alkalmazástevékenységek közé</translation>
+<translation id="6869286830892088401">A Keresés a Chromiummal megnyitása</translation>
+<translation id="7450109793569277856">További információ arról, hogy miért tilt le bizonyos fájlokat a Palmium</translation>
+<translation id="4957507339522639359">A Palmium frissítése (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Chromiumban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" />. Egyebek mellett a bővítményeihez is hozzáférhet bármely eszközén.</translation>
+<translation id="473075723386853953">Palmium-bejelentkezés engedélyezése</translation>
+<translation id="1860940193181666878">Eltávolítás a Chromiumból</translation>
+<translation id="997828403528461908">Csökkenti a teljesítményt, de ellenállóbbá teszi a Chromiumot a támadásokkal szemben</translation>
+<translation id="3935983898452616050">A Palmium beállítása alapértelmezett böngészőként</translation>
+<translation id="7677409128428576240">A Keresés a Chromiummal szolgáltatás megjelenítése a Windows tálcáján, valamint a billentyűparancs bekapcsolása</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> – Palmium Béta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{A Palmium a böngészőt lassító lap szüneteltetését javasolja}other{A Palmium a böngészőt lassító lapok szüneteltetését javasolja}}</translation>
+<translation id="705624258461821366">Előfordulhat, hogy a Palmium nem fog megfelelően működni, mert a továbbiakban már nem támogatja ezt a Linux-verziót.</translation>
+<translation id="7399509196779622548">A Palmium letiltotta ezt a letöltést, mert a fájl károkat okozhat az Ön személyes és közösségi fiókjaiban</translation>
+<translation id="2362159680446094728">A Palmium szerkeszteni próbálja a jelszavakat. Az engedélyezéshez adja meg Windows-jelszavát.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Lap Keresővel való megosztásának visszavonása}other{# lap Keresővel való megosztásának visszavonása}}</translation>
+<translation id="5524890928877629608">keresési terület bal felső sarka: bal <ph name="LEFT" />%, fent <ph name="TOP" />%</translation>
+<translation id="5933740370146969032">PDF-fájlok megnyitása a Chromiumban</translation>
+<translation id="5557035028197464376">A Keresés a Chrome-ban funkció kitűzve az eszköztárra!</translation>
+<translation id="1045848378452297948">Biztonsági okokból a Palmium kikapcsolja a JavaScript-optimalizálást, amikor Ön első alkalommal keres fel egy webhelyet.
+
+Ha ez az oldal nem a várt módon működik, próbálkozzon az optimalizálás engedélyezésével.</translation>
+<translation id="1252311418781409204">A Gemini a Chromiumban szolgáltatás megjelenítése a Mac menüsorán, valamint a billentyűparancs bekapcsolása</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Chromiumban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" />. Egyebek mellett a(z) <ph name="DEVICE" /> eszközön lévő mentett adataihoz is hozzáférhet.</translation>
+<translation id="5579324208890605088">Indítási hiba: normál felhasználóként futtassa a telepítőt, ne rendszergazdaként.</translation>
+<translation id="7392265148889706300">Használja a Chromiumot alapértelmezett böngészőként, és tűzze ki a tálcára</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Lap megosztása a Keresővel}other{# lap megosztása a Keresővel}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{A rendszergazda előírta, hogy újra kell indítania a Chromiumot a frissítés alkalmazásához. Az izolált ablak nem fog újra megnyílni.}other{A rendszergazda előírta, hogy újra kell indítania a Chromiumot a frissítés alkalmazásához. A(z) # izolált ablak nem fog újra megnyílni.}}</translation>
+<translation id="5596627076506792578">További lehetőségek</translation>
+<translation id="5264296171710514730">Lemarad az új funkciókról és biztonsági javításokról. A Palmium frissítéséhez használja csomagkezelőjét.</translation>
+<translation id="5608863008645990586">Váltás a(z) <ph name="DOMAIN" /> által kezelt Gemini Enterprise szolgáltatásra</translation>
+<translation id="3521656661035433866">Egy <ph name="IMPORTANT_UPDATE" /> készen áll. Most is újraindíthatja a Chromiumot, vagy beállíthatja, hogy akkor frissüljön, amikor a képernyő legközelebb bekapcsolva marad, és Ön nem használja <ph name="IDLE_DURATION" /> időtartamon át.</translation>
+<translation id="5901125437686870184">{0,plural, =0{Rendelkezésre áll egy Palmium-frissítés}=1{Rendelkezésre áll egy Palmium-frissítés}other{# napja rendelkezésre áll egy Palmium-frissítés}}</translation>
+<translation id="6275953940135035004">Mindig törölje a webhelyadatokat az eszközről a Palmium bezárásakor</translation>
+<translation id="4306508601727269448">Indítsa újra a Chromiumot most</translation>
+<translation id="7238541526204041837">Ha a jövőben Palmium-frissítéseket szeretne kapni, akkor a Windows 10 1809-es vagy újabb verziójára lesz szüksége. Ezen a számítógépen a Windows 10 régebbi verziója fut.</translation>
+<translation id="5669863904928111203">A ChromeOS elavult</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">A Palmium megjelenítése ezen a nyelven</translation>
+<translation id="569897634095159764">Nem lehet csatlakozni az internethez. A proxyszerver hitelesítést igényel.</translation>
+<translation id="2043740853217512299">A webhelyek és a Palmium használhatnak közvetlenül az eszközön futó AI-t az olyan funkciókhoz, mint az összefoglalók, a lektorálás, a feliratok és egyebek. Ez elkülönül a Gemini a Chromiumban funkciótól. <ph name="BEGIN_LINK" />További információ az eszközalapú AI-ról<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Az eszköztáron található „Kereső panel” gombbal újra megnyithatja a Kereső panelt, hogy kérdéseket tehessen fel böngészés közben</translation>
+<translation id="3856838563509735913">A Palmium memóriát szabadít fel az inaktív lapokból. Így az aktív lapok és más alkalmazások több számítógépes erőforrást kapnak, és a Palmium gyors marad. Az inaktív lapok automatikusan ismét aktívak lesznek, amikor visszalép rájuk. <ph name="BEGIN_LINK" />További információ a Memóriatakarékos funkcióról<ph name="END_LINK" />.</translation>
+<translation id="7791948104812136129">Ha elfelejtette az összetett jelszavát, vagy módosítani szeretné ezt a beállítást, <ph name="SETTINGS_LINK" /> törölje a fiókjában lévő Palmium-adatokat.</translation>
+<translation id="8663488237959884890">Ha a Chromiumot állítja be alapértelmezett böngészőként, jelszavai, könyvjelzői és előzményei tökéletesen szinkronizálódnak az eszközök között.</translation>
+<translation id="5809516625706423866">Nem lehet csatlakozni az internethez. „HTTP 401 Unauthorized” hiba. Ellenőrizze a proxybeállításokat.</translation>
+<translation id="7944597049356281904">A Palmium V8 motorjával felgyorsítja a webhelyeket, de kissé kevésbé ellenállóvá teszi a Chromiumot a támadásokkal szemben. Ez a beállítás ki van kapcsolva.</translation>
+<translation id="4019890053075867702">Ha Palmium-adatokat szeretne használni és tárolni Google-fiókjában, frissítse a Chromiumot</translation>
+<translation id="5824893331272123205">Nem sikerült betölteni ezt a panelt. Próbálja újra.</translation>
+<translation id="5840880340010374616">Kereső panel bezárása</translation>
+<translation id="3852711243735797625">Üdvözli a Palmium!</translation>
+<translation id="5871205389137001634">Kattintson a Képkeresőből való kilépéshez</translation>
+<translation id="8643680963487546153">A Palmium rosszindulatú programot talált a következő elemekben:</translation>
+<translation id="7098299033940389725">A Palmium rendszeresen ellenőrzi, hogy a böngészője a legbiztonságosabb beállításokkal rendelkezik-e. Tudatni fogjuk, ha bármit felül kell vizsgálni.</translation>
+<translation id="5895138241574237353">Újraindítás</translation>
+<translation id="7691803537092338912">Gemini Enterprise a Chromiumban</translation>
+<translation id="2323169954492044898">Az olyan funkciók működtetéséhez, mint a csalásészlelés, a Palmium használhat közvetlenül az eszközön futó AI-modelleket. Ha az eszközalapú AI ki van kapcsolva, akkor előfordulhat, hogy ezek a funkciók nem működnek. <ph name="BEGIN_LINK" />További információ az eszközalapú AI-ról<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> – Hálózati bejelentkezés</translation>
+<translation id="5906655207909574370">Már majdnem naprakész! Indítsa újra az eszközt a frissítés befejezéséhez.</translation>
+<translation id="5924017743176219022">Kapcsolódás az internethez…</translation>
+<translation id="5941711191222866238">Kis méret</translation>
+<translation id="7651370407280893439">Tegye személyessé a Chromiumot</translation>
+<translation id="6277931832968299466">Ebben a menüben bármikor kezelheti a Chromiumban használt fiókját.</translation>
+<translation id="5960071705175224773">A beállításokat egy ismeretlen alkalmazás módosította</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{Szervezete automatikusan bezárja a Chromiumot, ha 1 percig nincs használatban.}other{Szervezete automatikusan bezárja a Chromiumot, ha # percig nincs használatban.}}</translation>
+<translation id="5990360079535151574">Az eszköztár „Kontextuális feladatok” gombjával újra megnyithatja a Kontextuális feladatok panelt, hogy böngészés közben tehessen fel kérdéseket.</translation>
+<translation id="5996342273201332056">Kitűzheti a Kereső oldalsó paneljét, hogy kérdéseket tehessen fel böngészés közben</translation>
+<translation id="6009821354356307391">Kiegészítő keresés kérése</translation>
+<translation id="6040143037577758943">Bezárás</translation>
+<translation id="4172029727358238119">Adatainak védelme érdekében engedélyezze, hogy a Palmium eltávolítsa azoknak a webhelyeknek az engedélyeit, amelyeket Ön nem keresett fel mostanában. Ez nem állítja le az értesítéseket.</translation>
+<translation id="4375273321505146083">Megnyitás Chromiumban</translation>
+<translation id="6069027071882229820">Másolás képként</translation>
+<translation id="8693673068248119706">A(z) <ph name="EXTENSION_NAME" /> hozzá lett adva a Chromiumhoz</translation>
+<translation id="6076631285161795690">Az eszköztáron található „Keresés a Chrome-ban” gombbal újra megnyithatja a Keresés a Chrome-ban funkciót, hogy kérdéseket tehessen fel böngészés közben</translation>
+<translation id="6090632163254655665">A Kereső oldalsó paneljének újbóli megnyitása</translation>
+<translation id="7545551634133705370">A Palmium személyre szabása és vezérlése. Van rendelkezésre álló frissítés.</translation>
+<translation id="1164436487951295754">Be • A Palmium nem tudja ellenőrizni a bővítmény forrását</translation>
+<translation id="3426052592268723901">Az Ön fiókja a Chromiumban</translation>
+<translation id="6114975763361458436">Az oldalsó panelen való keresés bezárása</translation>
+<translation id="2262449475839034873">A bővítmény megjeleníthet hozzáférési kérelmeket a Palmium eszköztárán</translation>
+<translation id="4731754711455144646">A(z) <ph name="FILE_NAME" /> veszélyes, ezért a Palmium letiltotta.</translation>
+<translation id="4796456269204917087">A Palmium hamarosan bezáródik, és törli az adatokat</translation>
+<translation id="4360021047686515788">Itt válthat a Palmium-profilok között</translation>
+<translation id="7357257660446028722">Ha engedélyezi a cookie-kat, előfordulhat, hogy a Palmium előtöltéskor felhasználja őket.</translation>
+<translation id="6165508094623778733">További információ</translation>
+<translation id="4170442367982750000">Törölje a fiókjában lévő Palmium-adatokat</translation>
+<translation id="599392126206868214">Ez a fájl veszélyes lehet<ph name="LINE_BREAK" />A Palmium ellenőrizni tudja ezt a letöltést Ön helyett, ha megadja a jelszót. A rendszer elküldi a fájlról szóló információkat a Google Biztonságos Böngészésnek, de a fájl tartalma és a jelszó továbbra is az eszközén marad.</translation>
+<translation id="6182736845697986886">A telepítés a frissítési szerver belső hibája miatt nem sikerült.</translation>
+<translation id="5426985200647333671">Ellenőrizze, hogy bejelentkezett-e a Chromiumba <ph name="TARGET_DEVICE_NAME" /> eszközén, majd próbálja meg újraküldeni.</translation>
+<translation id="5021896125801501824">Bárhonnan kereshet és kérdezhet, még akkor is, ha a Palmium kis méretre van állítva. Lehetővé teszi, hogy a Palmium a háttérben fusson.</translation>
+<translation id="6210269448287455102">Az oldalsó panelen való keresés újbóli megnyitása</translation>
+<translation id="5148842560021953932">A számítógépen már megtalálható a Palmium újabb verziója. Ha a szoftver nem működik, kérjük, távolítsa el a Chromiumot, majd próbálkozzon újra.</translation>
+<translation id="7416838900257341625">{0,plural, =0{A Palmium most újraindul}=1{A Palmium 1 másodpercen belül újraindul}other{A Palmium # másodpercen belül újraindul}}</translation>
+<translation id="7128297303619644849">A Palmium akkor frissül, amikor a képernyő nincs használatban</translation>
+<translation id="5964827785551827365">Ellenőrzi az URL-eket a Chromiumban a nem biztonságos webhelyekről tárolt lista alapján.</translation>
+<translation id="1856068737357069473">Legyen a Palmium az alapértelmezett böngészőm</translation>
+<translation id="6248988683584659830">Keresés a beállításokban</translation>
+<translation id="3189253672808684335">A Palmium automatikusan letölti és frissíti ezeket az AI-modelleket</translation>
+<translation id="6869647767229086056">Kijelentkezik a Chromiumból?</translation>
+<translation id="4307506800840801355">Ezek a lapok plusz erőforrásokat használnak. A teljesítmény javítása érdekében engedélyezze, hogy a Palmium inaktiválhassaa őket.</translation>
+<translation id="5461251569339895355">A Palmium-profil személyre szabása</translation>
+<translation id="8433301445908135191">Nevezze el Palmium-profilját</translation>
+<translation id="2336777918528015984">Egy bővítmény arra kéri, hogy jelentkezzen be a Chromiumba</translation>
+<translation id="6347784541005925125">A(z) <ph name="FILE_NAME" /> veszélyes lehet, ezért a Palmium letiltotta.</translation>
+<translation id="1104191532580568101">A Palmium használja a kamerát.</translation>
+<translation id="3223158023596286565">Egy másik Palmium-művelet is folyamatban van. Próbálkozzon újra később.</translation>
+<translation id="5255193928036766466">A Palmium alapértelmezett böngészőként való beállításával könnyen hozzáférhet a már ismert, szeretett és megbízható funkciókhoz.</translation>
+<translation id="4040111786670456030">Palmium-parancsikon</translation>
+<translation id="3292861845055998933">A Palmium letiltotta ezt a letöltést, mert ezt a fájlt nem töltik le gyakran, és veszélyes lehet</translation>
+<translation id="4501417169847314923">Biztos, hogy el szeretné távolítani a Chromiumot?</translation>
+<translation id="6375219077595103062">Parancsikon hozzáadása a Jelszókezelőhöz</translation>
+<translation id="9107266137951955898">A folytatáshoz jelentkezzen be a Chromiumba a következő fiókkal: <ph name="EMAIL" />. Ezzel biztosíthatja, hogy megfeleljen a szervezete házirendjeinek.</translation>
+<translation id="2439884965056228673">A Palmium logója egy számítógép képernyőjén.</translation>
+<translation id="4815198138119043408">A Palmium olyan böngésző, amely villámgyorsan futtatja a weboldalakat és az alkalmazásokat. Gyors, stabil és könnyen használható. A beépített, adathalászat és kártékony programok elleni védelemmel biztonságosabban böngészhet az interneten.</translation>
+<translation id="8350094170552990309">A Palmium gyorsabban fut, a JavaScriptet használó funkcióknak pedig a tervezett módon kell működniük</translation>
+<translation id="6434631832954028336">A Kereső panel újbóli megnyitása</translation>
+<translation id="6436260184216827876">A Képkereső nem áll rendelkezésre. Próbálja újra később.</translation>
+<translation id="6436991218539695041">Új ikon, ugyanaz a gyorsparancs: kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Keresővel a Chrome-ban</translation>
+<translation id="6442900851116057561">A ChromiumOS újraindítása</translation>
+<translation id="999136507359686556">A Palmium még több olyan oldalt előtölt, amelyeket Ön valószínűsíthetően fel fog keresni, így amikor valóban felkeresi őket, gyorsabban töltődnek be.</translation>
+<translation id="1096906674970488582">Töltse le a Chromiumot a telefonjára, hogy nyomon követhesse az árakat, és értesítést kapjon, ha valamelyik webhelyen csökkennek az árak.</translation>
+<translation id="4884043838149206873">Ki • A Palmium nem tudja ellenőrizni a bővítmény forrását</translation>
+<translation id="5804611920841974363">Üdvözöljük a Palmium-profilokban!</translation>
+<translation id="8311636502080627437">Amikor legközelebb megnyitja a Chromiumot <ph name="DEVICE_TYPE" /> eszközén, megjelenik a lapcsoportok használatával kapcsolatos üzenet.</translation>
+<translation id="5283866842436025690">Fiók eltávolítása a Chromiumból</translation>
+<translation id="6475125381371849386">Új témaszál indítása a Keresővel</translation>
+<translation id="6685272175842769866">Továbbá azt is szabályozza, hogy melyik oldal jelenik meg a Palmium indításakor.</translation>
+<translation id="6738012355078948648">Palmium eltávolítása</translation>
+<translation id="7046644336157404926">A parancsikonok a Chromiumban nyílnak meg</translation>
+<translation id="6534946732446042463">Újra megnyithatja a Kereső oldalsó paneljét, hogy kérdéseket tehessen fel böngészés közben</translation>
+<translation id="2342325774552117926">Szervezete bezárja a Chromiumot, ha nem használja a böngészőt ennyi ideig:<ph name="TIMEOUT_DURATION" />. A böngészési adatok törlődtek. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltött tartalom is.</translation>
+<translation id="6556755379298048869">Keresés billentyűparancs használatával.</translation>
+<translation id="4246132858597079796">További információ arról, <ph name="BEGIN_LINK" />hogyan gondoskodik az Ön adatainak védelméről a Palmium<ph name="END_LINK" />.</translation>
+<translation id="4395261842556218770">A beállítás módosításai a Palmium újraindítása után lépnek érvénybe.</translation>
+<translation id="3644830890733282605">Bővítményeit a Palmium főmenüjének Bővítmények elemére kattintva kezelheti.</translation>
+<translation id="7072553514713704499">Átválthat másik Palmium-profilra, ha meg szeretné nézni annak jelszavait</translation>
+<translation id="6152883885608030170">A nyelvtani hibák javítása érdekében a Palmium elküldi a szövegmezőkbe gépelt szöveget a Google-nak</translation>
+<translation id="2970920454314043018">A Palmium értesítési beállításainak megnyitása</translation>
+<translation id="6600016381025017075">Bármire rákereshet ezen az oldalon</translation>
+<translation id="2918186562541064499">Módosításai a Palmium újraindítása után lépnek érvénybe.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Lap megosztása a Keresővel}other{# lap megosztása a Keresővel}}</translation>
+<translation id="564746517175975729">Amikor legközelebb megnyitja a Chromiumot <ph name="DEVICE_TYPE" /> eszközén, megjelenik egy üzenet, amely a Palmium legjobb biztonsági funkcióinak használatát javasolja.</translation>
+<translation id="2136789135984234672">A Palmium mostantól elindul a Windows indításakor, így azonnal elkezdheti a böngészést. Ezt a funkciót a beállítások között lehet kikapcsolni.</translation>
+<translation id="6644846457769259194">Eszköz frissítése (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">A Chromiumnak kamerahasználati engedélyre van szüksége, hogy 3D-s térképet készíthessen az Ön környezetéről</translation>
+<translation id="2675031341604170225">Ha Google-fiókjába is menti könyvjelzőit, a Chromiumban nyomon követheti a termékek árait, és értesítést kaphat, amikor az árak csökkennek.</translation>
+<translation id="6676384891291319759">Internetelérés</translation>
+<translation id="3264020891225803735">Az alkalmazás adatainak eltávolítása a Chromiumból</translation>
+<translation id="5461911209461389707">A Chromiumnak mikrofonhasználati engedélyre van szüksége ehhez a webhelyhez</translation>
+<translation id="6712881677154121168">Letöltési hiba: <ph name="DOWNLOAD_ERROR" />.</translation>
+<translation id="6668658528703900813">A profilja nem használható, mert az a Palmium egy újabb verziójából származik. Előfordulhat, hogy egyes funkciók nem érhetők el. Kérjük, adjon meg egy másik profilmappát, vagy használja a Palmium újabb verzióját.</translation>
+<translation id="5975433119549248358">A személyre szabás és az egyéb funkciók használatához vegye fel a Chromiumot az Internetes és alkalmazástevékenységek közé, valamint az összekapcsolt Google-szolgáltatásokba</translation>
+<translation id="1180857353545743870">A Palmium már telepítve van az összes felhasználó számára a számítógépen.</translation>
+<translation id="6737759643107005803">Visszaváltás a(z) <ph name="DOMAIN" /> által nem kezelt Geminire</translation>
+<translation id="1162114343902805181">Ha az összes eszközén szeretne hozzáférni könyvjelzőihez és egyebekhez, jelentkezzen be a Chromiumba. Ezt a könyvjelzőt a rendszer az Ön Google-fiókjába menti a bejelentkezés után.</translation>
+<translation id="674891594898436429">Aktív keresés elvetése ezen a lapon</translation>
+<translation id="8114651479569997652">A Palmium V8 motorjával felgyorsítja a webhelyeket, de kissé kevésbé ellenállóvá teszi a Chromiumot a támadásokkal szemben. Ez a beállítás be van kapcsolva.</translation>
+<translation id="7591495256109208897">{count,plural, =1{A Palmium egyes adatait még nem mentette a rendszer a Google-fiókjába. A kijelentkezés előtt várjon néhány percet. Ha most jelentkezik ki, akkor ezek az adatok (1 elem) törlődnek.}other{A Palmium egyes adatait még nem mentette a rendszer a Google-fiókjába. A kijelentkezés előtt várjon néhány percet. Ha most jelentkezik ki, akkor ezek az adatok ({count} elem) törlődnek.}}</translation>
+<translation id="6804256634866838775">Aktív keresés elvetése</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Tagság.</translation>
+<translation id="6831043979455480757">Fordítás</translation>
+<translation id="684888714667046800">Nem lehet kapcsolódni az internethez. Ha tűzfalat használ, győződjön meg arról, hogy a(z) <ph name="PRODUCT_EXE_NAME" /> szerepel az engedélyezőlistán.</translation>
+<translation id="3907197399650119456">Palmium – <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Nyomja meg a Tab billentyűt a folytatáshoz</translation>
+<translation id="6862030660799253820">A kép megkeresése a Képkereső használatával</translation>
+<translation id="6869568587896659271">Könnyű hozzáférés a webhelyekhez a címsáv alatt</translation>
+<translation id="1946907811751136785">A Palmium kártékony programot talált a következőben: „<ph name="EXTENSION_NAME" />”</translation>
+<translation id="6877155553248388166">keresési terület jobb alsó sarka: jobb <ph name="RIGHT" />%, lent <ph name="BOTTOM" />%</translation>
+<translation id="6896758677409633944">Másolás</translation>
+<translation id="6898028264630240901">Kitűzheti a Kontextuális feladatok panelt, hogy böngészés közben tehessen fel kérdéseket.</translation>
+<translation id="9102322220158797274">Állítsa be a Chromiumot alapértelmezett böngészőként, és rögzítse a tálcán</translation>
+<translation id="5608135499596741793">&amp;Palmium-profilok kezelése</translation>
+<translation id="1457881726409764318">Ez a művelet:
+          <ph name="LINE_BREAKS" />
+            • visszaállítja a kezdőoldalt, az új lap oldalt, a keresőmotort és a rögzített lapokat;
+            <ph name="LINE_BREAK" />
+            • letiltja a bővítményeket;
+            <ph name="LINE_BREAK" />
+            • törli a cookie-kat és az egyéb ideiglenes webhelyadatokat;
+            <ph name="LINE_BREAK" />
+            • visszaállítja a Palmium-billentyűparancsokat.
+            <ph name="LINE_BREAKS" />
+            Nem lesz hatással a könyvjelzőkre, az előzményekre és a mentett jelszavakra.</translation>
+<translation id="6399091052567910179">Elérte a Palmium <ph name="BOOKMARK_LIMIT" /> könyvjelzős korlátját, ezért egyes könyvjelzőit még nem mentette a rendszer a Google-fiókjába.
+
+Új könyvjelzőket nem lehet menteni a fiókjába, amíg nem töröl néhányat. Ha most jelentkezik ki, a nem mentett könyvjelzők törlődnek.</translation>
+<translation id="3936186492393401632">Link megnyitása Palmium-inko&amp;gnitóablakban</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3038140799900171787">Adja meg összetett jelszavát, ha a Palmium-adatokat szeretné használni és tárolni a fiókjában (<ph name="ACCOUNT_EMAIL" />)</translation>
+<translation id="7011190694940573312">A telepítés sikertelen volt, mert az operációs rendszer aktuális verziója nem támogatott.</translation>
+<translation id="7024536598735240744">Kicsomagolási hiba: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{A Speciális védelemhez újra kell indítania a Chromiumot a frissítés alkalmazásához. Az izolált ablak nem fog újra megnyílni.}other{A Speciális védelemhez újra kell indítania a Chromiumot a frissítés alkalmazásához. A(z) # izolált ablak nem fog újra megnyílni.}}</translation>
+<translation id="286544598618473130">Tegye személyessé a Chromiumot</translation>
+<translation id="7047386856539490735">Hasznosak ezek a találatok?</translation>
+<translation id="7056949952597412593">Az eszköztáron található „Kereső az oldalsó panelen” gombbal újra megnyithatja a Keresőt az oldalsó panelen, hogy kérdéseket tehessen fel böngészés közben</translation>
+<translation id="2406823738168803522">A Palmium frissítése</translation>
+<translation id="9215841637163999238">Ha valamelyik kép nem rendelkezik hasznos leírással, akkor a Palmium igyekszik leírást adni róla. A Google automatikusan megkapja a leírások létrehozásához szükséges képeket.</translation>
+<translation id="7141270731789036260">A Chrome for Testing személyre szabása</translation>
+<translation id="5986153100782225340">Mostantól bármikor használhatja a Chromiumot, amikor üzenetekben, dokumentumokban és más alkalmazásokban található linkekre kattint</translation>
+<translation id="7230944915342005178">A következő eltávolítása a Chromiumból: <ph name="EXTENSION_NAME" /></translation>
+<translation id="3495782167951821428">Szervezete törli a Palmium-adatokat, ha nem használja a böngészőt ennyi ideig: <ph name="TIMEOUT_DURATION" />. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltött tartalom is.</translation>
+<translation id="2527605795710606511">A Chromiumnak kamerahasználati engedélyre van szüksége ehhez a webhelyhez</translation>
+<translation id="734193633904114621">Nem sikerült a Palmium elindítása. Próbálkozzon újra.</translation>
+<translation id="6147147319904114789">Bármit megkérdezhet, közvetlenül a Gemini a Chromiumban segítségével</translation>
+<translation id="8942857356951103327">Tartsa a Chromiumot a Dockban, hogy bármikor gyorsan hozzáférhessen</translation>
+<translation id="6605188800836262628">Mostantól bármikor használhatja a Chromiumot, amikor üzenetekben, dokumentumokban és más alkalmazásokban található linkekre kattint</translation>
+<translation id="7216228761061470870">Amikor számítógépen használja a Képkeresőt, a rendszer elküldi az oldal címét, URL-jét és tartalmát (beleértve a PDF-eket is) a szervernek.</translation>
+<translation id="3417088917117379270">Feladatkezelő -- Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Chromiumban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" />. Egyebek mellett a mentett adataihoz is hozzáférhet bármely eszközén.</translation>
+<translation id="2190205855137977443">Azonnal elkezdheti a böngészést: a Palmium mostantól a Windows indításakor is elindulhat.</translation>
+<translation id="7274695763216404502">Sikeres kitűzés. Ha megint használni szeretné a Képkeresőt, megteheti az eszköztárból</translation>
+<translation id="7288567540154601580">Lapok és bővítmények</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{A Palmium az eltávolítását javasolja}other{A Palmium az eltávolításukat javasolja}}</translation>
+<translation id="1655492945336029856">A rendszerhang megosztásához nyissa meg a Rendszerbeállításokat, és engedélyezze a „System Audio Recording Only” (Csak a rendszerhang rögzítése) beállítást a Chromiumra vonatkozóan. Ezután újra kell indítania a Chromiumot.</translation>
+<translation id="7299899569525778554">Keresés az asztalról</translation>
+<translation id="7747338438560604638">A Palmium frissítése</translation>
+<translation id="6506095677350297935">A beállításait tartalmazó fájl hibás vagy érvénytelen.
+
+A Palmium nem tudja visszaállítani a beállításait.</translation>
+<translation id="7324051657739063017">Újra megnyithatja a Kontextuális feladatok panelt, hogy böngészés közben tehessen fel kérdéseket.</translation>
+<translation id="8869199280922037906">Csak az összetett jelszava ismeretében tudja bárki is megtekinteni az Ön titkosított adatait. Az összetett jelszót nem kapja meg, és nem is tárolja a Google. Ha elfelejti az összetett jelszavát, vagy módosítani szeretné ezt a beállítást, <ph name="BEGIN_LINK" />törölnie kell a fiókjában lévő Palmium-adatokat<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">Rendszergazdája úgy állította be a Chromiumot, hogy a(z) <ph name="ALTERNATIVE_BROWSER_NAME" /> böngészőt nyissa meg a(z) <ph name="TARGET_URL_HOSTNAME" /> eléréséhez.</translation>
+<translation id="7352651011704765696">Valami nem működik</translation>
+<translation id="9036028031492470677">Ha a jövőben Palmium-frissítéseket szeretne kapni, akkor a macOS 13-as vagy újabb verziójára lesz szüksége. Ezen a számítógépen a macOS 12 fut.</translation>
+<translation id="7845859396844826566">Nem látogatta meg mostanában. A Palmium eltávolította a következőket: <ph name="PERMISSION_1" /> és <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">A Chrome Webáruház megnyitása</translation>
+<translation id="6885886824944526229">A Gemini a Chromiumban szolgáltatás megjelenítése a tálcán</translation>
+<translation id="7401687852903179959">A videó megkeresése a Képkereső használatával</translation>
+<translation id="11844896663604401">Mostantól a Palmium az alapértelmezett böngésző</translation>
+<translation id="4462051100596722389">Ott folytathatja, ahol abbahagyta: a Palmium minden újraindításkor visszaállítja a lapokat. A kikapcsoláshoz lépjen ide:</translation>
+<translation id="5001708458823944412">Jelszavak importálása a Chromiumba</translation>
+<translation id="1656708950845133734">1. Kattintson az alábbi <ph name="BUTTON_LABEL" /> gombra.
+2. Kattintson a Windows beállításaiban megtalálható <ph name="BUTTON_2" /> elemre.
+3. Kattintson a Windows értesítésében megtalálható <ph name="BUTTON_3" /> lehetőségre, hogy kitűzhesse a Chromiumot a tálcára a gyors hozzáférés érdekében.</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> – Palmium Dev</translation>
+<translation id="7450541714075000668">Szöveg vágólapra másolva</translation>
+<translation id="1147541248444547710">A mikrofon használatához adjon hozzáférést a Chromiumnak a <ph name="BEGIN_LINK" />rendszerbeállításokban<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Ha a jövőben Palmium-frissítéseket szeretne kapni, akkor a Windows 10 vagy újabb rendszerre lesz szüksége. Ezen a számítógépen a Windows 7 operációs rendszer fut.</translation>
+<translation id="9047554974848937088">Újraindítja a Chromiumot?</translation>
+<translation id="8031652644903219045">Nem lehet ugyanazt a Palmium-verziót telepíteni, amely jelenleg is fut. Zárja be a Chromiumot, és próbálja újra.</translation>
+<translation id="941953408202738693">A webhelyek valószínűleg a várt módon fognak működni. Az összes Palmium-ablak bezárásakor a legtöbb webhelyről kijelentkezteti a rendszer, kivéve a Google-fiókját, ha bejelentkezett a Chromiumba.</translation>
+<translation id="7527373353833064142">Újra megnyithatja a Kereső panelt, hogy kérdéseket tehessen fel böngészés közben</translation>
+<translation id="3844440667855128425">{0,plural, =1{A Palmium 1 percen belül újraindul}other{A Palmium # percen belül újraindul}}</translation>
+<translation id="8150098122755216466">Adatainak védelme érdekében engedélyezze, hogy a Palmium eltávolítsa azoknak a webhelyeknek az engedélyeit, amelyeket Ön nem keresett fel mostanában.</translation>
+<translation id="7582826101081069259">A Kereső újbóli megnyitása a Chrome-ban</translation>
+<translation id="6882688304003395967">A Palmium automatikus elindítása a böngészés azonnali elkezdéséhez.</translation>
+<translation id="7583399374488819119"><ph name="COMPANY_NAME" />-telepítő</translation>
+<translation id="7583487342282700781">Új ikon, ugyanaz a gyorsparancs: kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Kereső oldalsó paneljével.</translation>
+<translation id="7603292664535326725">Sikerült! Mostantól egyszerűen tehet fel kérdéseket böngészés közben az oldalsó panelen lévő Keresővel.</translation>
+<translation id="6124704637939804381">A Palmium használja a kamerát és a mikrofont.</translation>
+<translation id="4321504047429774438">Mostantól több funkció áll rendelkezésre a Chromiumban</translation>
+<translation id="7624307931717240213">Ezeket az információkat a szolgáltatás továbbfejlesztésére használjuk fel. Lásd: Adatvédelmi irányelvek és Általános Szerződési Feltételek.</translation>
+<translation id="7649070708921625228">Súgó</translation>
+<translation id="6395761762418797020">A Palmium app letöltése</translation>
+<translation id="7658239707568436148">Mégse</translation>
+<translation id="325855049525176834">A Palmium nem az alapértelmezett böngésző</translation>
+<translation id="7092883459014437785">Szinkronizálhatja és személyre szabhatja a Chromiumot minden eszközén</translation>
+<translation id="6450215060345577738">Palmium-frissítés</translation>
+<translation id="4530258745022841229">A munkája biztonságban van a Chromiumban</translation>
+<translation id="7716950018788545737">Feladatok befejezve.</translation>
+<translation id="77283119132245232">Rendszerkövetési szolgáltatásokat biztosít a(z) <ph name="BROWSER_NAME" /> böngészőhöz. Ha ez a szolgáltatás le van tiltva, a böngésző által létrehozott teljesítménynyomok nem tartalmazzák a rendszerszintű eseményeket, például a kontextusváltási és a ready thread-eseményeket.</translation>
+<translation id="6710277899425955001">Ezzel az eszközön lévő összes böngészési adat törlődik. Az adatok későbbi lekéréséhez jelentkezzen be a Chromiumba a következő e-mail-címmel: <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">A telepítőnek nem sikerült létrehoznia az ideiglenes könyvtárat. Kérjük ellenőrizze, hogy van-e elegendő hely a lemezen, és rendelkezik-e engedéllyel a szoftvertelepítésre.</translation>
+<translation id="6006818591831122987">Visszaállítás az alapértelmezett Chromiumra</translation>
+<translation id="5100326468841712286">A Chromiumban végzett munka biztonsága érdekében a szervezete képes lehet bizonyos információk megtekintésére vagy kezelésére, amikor Ön be van jelentkezve a Chromiumba.</translation>
+<translation id="2508707910604173603">Állítsa be a Chromiumot alapértelmezettként, és tűzze ki a tálcára</translation>
+<translation id="5388421040624610363">A Palmium felgyorsítása</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> – Palmium Canary</translation>
+<translation id="2575186814117627039">Megnehezítheti az internetes forgalmához hozzáférő személyek számára, hogy lássák, milyen webhelyeket keres fel. A Palmium biztonságos kapcsolatot használ a webhelyek IP-címének DNS-ben (domainnévrendszerben) való megkereséséhez.</translation>
+<translation id="7810005234485217901">Az egyszerű hozzáférés érdekében kitűzheti a Képkeresőt</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{Új Palmium-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép. Van megnyitott inkognitó vagy izolált ablak. Az újraindítás után nem fog újra megnyílni.}other{Új Palmium-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép. # inkognitó és izolált ablak van megnyitva a profilokban. Az újraindítás után nem fognak újra megnyílni.}}</translation>
+<translation id="306615031947363982">Válassza ki, hogy mit szeretne megosztani a Chromiummal</translation>
+<translation id="6763536503146961867">Már létezik Palmium-profil ezzel a fiókkal ezen az eszközön.</translation>
+<translation id="7845233973568007926">Köszönjük, hogy elvégezte a telepítést. A(z) <ph name="BUNDLE_NAME" /> használata előtt újra kell indítania a számítógépet.</translation>
+<translation id="5177003232695934371">A keresőmotor a Chromiumon kívülről lett módosítva. A Palmium visszaállította az eredeti, alapértelmezett motort az Ön biztonsága érdekében. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Tegye egyedivé a Chromiumot: adjon neki új megjelenést</translation>
+<translation id="4485096745123412951">Amikor Ön beír valamit a címsávba vagy a keresőmezőbe, a Palmium a beírt szöveget elküldi az alapértelmezett keresőmotornak, hogy jobb javaslatokat biztosítson. Inkognitóban ki van kapcsolva ez a funkció.</translation>
+<translation id="9113305324930002859">Nem sikerült a Palmium frissítése a legújabb verzióra, így Ön lemarad az új funkciókról és biztonsági javításokról.</translation>
+<translation id="7080496186229737402">Ha elfelejtette az összetett jelszavát, vagy módosítani szeretné ezt a beállítást, <ph name="BEGIN_LINK" />törölje a fiókjában lévő Palmium-adatokat<ph name="END_LINK" />.</translation>
+<translation id="3198439630284901649">Gyorsan megnyithatja a Gemini a Chromiumban szolgáltatást, amikor szüksége van rá</translation>
+<translation id="8987148478038659602">A Palmium automatikusan frissíti a nem biztonságos kapcsolatokat HTTPS-re, amikor lehetséges.</translation>
+<translation id="3524904970962670834"><ph name="USER_EMAIL_ADDRESS" /> néven volt bejelentkezve a Chromiumba. Kérjük, ugyanazzal a fiókkal jelentkezzen be újra.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Chromiumban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" />. Egyebek mellett a könyvjelzőihez is hozzáférhet bármely eszközén.</translation>
+<translation id="7947655529129620297">Kitűzheti a Keresőt az oldalsó panelen, hogy böngészés közben kérdéseket tehessen fel</translation>
+<translation id="3385743281462714709">Ez a Palmium második telepítése, amelyet nem állíthat be az alapértelmezett böngészővé.</translation>
+<translation id="6424896781661393954">Az ismeretlen forrásból származó bővítmények, alkalmazások és témák károsíthatják az eszközt. A Palmium azt javasolja, hogy csak a következő helyről telepítse őket: <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /></translation>
+<translation id="8004582292198964060">Böngésző</translation>
+<translation id="8008233848513969696">A Kereső oldalsó paneljének bezárása</translation>
+<translation id="4060785981053476752">Miután hozzáférést biztosított a Chromiumnak, a webhelyek is hozzáférést kérhetnek.</translation>
+<translation id="8014387184082426885">Sikerült! Mostantól egyszerűen tehet fel kérdéseket böngészés közben a Kereső panelen.</translation>
+<translation id="8194972480256291557">Tűzze ki a Chromiumot a tálcára, hogy bármikor gyorsan hozzáférhessen</translation>
+<translation id="80471789339884597">Köszönjük, hogy elvégezte a telepítést. A(z) <ph name="BUNDLE_NAME" /> használata előtt minden böngészőt újra kell indítania.</translation>
+<translation id="8054112667659782652">A Képkereső parancsikonja mindig jelenjen meg</translation>
+<translation id="6450005762681017061">A Palmium háttérben való futtatásának letiltása az alkalmazásoknál</translation>
+<translation id="80790299200510644">Képkereső</translation>
+<translation id="8086881907087796310">A telepítés sikertelen volt, mert a számítógép nem felel meg a minimális hardverkövetelményeknek.</translation>
+<translation id="8095439028686936591">A Chrome OS naprakész</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> – Google Chrome for Testing</translation>
+<translation id="33502160916260248">A Chromiumnak helymeghatározási jogosultságra van szüksége ehhez a webhelyhez</translation>
+<translation id="3884066561243940133">Amikor legközelebb megnyitja a Chromiumot <ph name="DEVICE_TYPE" /> eszközén, megjelenik az árfigyelési értesítések engedélyezésével kapcsolatos üzenet.</translation>
+<translation id="8118331347066725040">Visszajelzés küldése a Lens segítségével való keresésről</translation>
+<translation id="5497210688611368026">Tegye személyessé a Chromiumot</translation>
+<translation id="813913629614996137">Indítás…</translation>
+<translation id="8158143604667288086">Kitűzheti a Keresőt a Chrome-ban, hogy kérdéseket tehessen fel böngészés közben</translation>
+<translation id="2094668033289052069">A Gemini a Chromiumban szolgáltatás megnyitása billentyűparancs használatával.</translation>
+<translation id="8632911735094327442">A Palmium kiegészítő szerződési feltételei</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{A rendszergazda előírta, hogy újra kell indítania a Chromiumot a frissítés alkalmazásához. Van megnyitott inkognitó vagy izolált ablak. Az újraindítás után nem fog újra megnyílni.}other{A rendszergazda előírta, hogy újra kell indítania a Chromiumot a frissítés alkalmazásához. # inkognitó és izolált ablak van megnyitva a profilokban. Az újraindítás után nem fognak újra megnyílni.}}</translation>
+<translation id="4658474365904969853">Ez a fájl veszélyes, ezért a Palmium letiltotta.</translation>
+<translation id="8177472873527554730">Nem található tartalom az oldalon</translation>
+<translation id="5484505586165211562">Adja meg összetett jelszavát, ha a Palmium-adatokat szeretné használni és tárolni a fiókjában (<ph name="USER_EMAIL" />)</translation>
+<translation id="820759916613250543">A kép megkeresése a Képkereső használatával</translation>
+<translation id="8221491193165283816">Ön általában letiltja az értesítéseket. Ha azt szeretné, hogy ez a webhely küldjön értesítéseket, kattintson ide.</translation>
+<translation id="4063013401578121302">A kamera használatához adjon hozzáférést a Chromiumnak a <ph name="BEGIN_LINK" />rendszerbeállításokban<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">A Palmium nem tudja ellenőrizni, hogy honnan származik a bővítmény, amely lehet, hogy nem biztonságos. Távolítsa el a Chromiumból, hogy a bővítmény a továbbiakban már ne láthassa és módosíthassa az Ön adatait a felkeresett webhelyeken (a személyes adatokat is beleértve).</translation>
+<translation id="9116008463278067715">Ha valamelyik kép nem rendelkezik hasznos leírással, akkor a Palmium igyekszik leírást adni róla. A Google automatikusan megkapja a leírások létrehozásához szükséges képeket. A funkciót a beállítások között bármikor kikapcsolhatja.</translation>
+<translation id="2634281200242673564">Új profilban jelentkezik be a Chromiumba?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Chromiumban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS" />. Egyebek mellett a(z) <ph name="DEVICE" /> eszközön lévő jelszavaihoz is hozzáférhet.</translation>
+<translation id="7524246484666400912">A Gemini a Chromiumban szolgáltatás megjelenítése a tálcán, valamint a billentyűparancs bekapcsolása</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />A Palmium figyelmezteti<ph name="END_LINK" /> a nem biztonságos webhelyekre és letöltésekre</translation>
+<translation id="6080118495041811514">Nem látogatta meg mostanában. A Palmium eltávolította a következőt: <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Vásárolhat, fordíthat, és azonosíthatja a látott dolgokat a kamera segítségével a Palmium iOS-alkalmazásban</translation>
+<translation id="7832982059260682929">QR-kód a Chromiumba való bejelentkezéshez a következő fiókkal: <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Indítási hiba: <ph name="STARTUP_ERROR" />.</translation>
+<translation id="1305964223412753795">Szervezete bezárja a Chromiumot, ha nem használja a böngészőt ennyi ideig:<ph name="TIMEOUT_DURATION" />.</translation>
+<translation id="4539799275371668656"><ph name="USER_EMAIL_ADDRESS" /> előzőleg Chromiumot használt</translation>
+<translation id="4276863832506443737">Készségek engedélyezése a Chromiumban</translation>
+<translation id="6888006510771994722">Frissítse a Chromiumot, hogy továbbra is használhassa a Google-fiókjában (<ph name="ACCOUNT_EMAIL" />) lévő Palmium-adatokat</translation>
+<translation id="3672229950015641955">Ha a jövőben Palmium-frissítéseket szeretne kapni, akkor a Windows 10 vagy újabb rendszerre lesz szüksége. Ezen a számítógépen a Windows 8 operációs rendszer fut.</translation>
+<translation id="8362914115861174987">Fordítás a következő nyelvre:</translation>
+<translation id="8370517070665726704">Copyright <ph name="YEAR" /> Google LLC. Minden jog fenntartva.</translation>
+<translation id="8321143991757396514">Ha az összes eszközén szeretne hozzáférni jelszavaihoz és egyebekhez, jelentkezzen be a Chromiumba. Ezt a jelszót a rendszer az Ön Google-fiókjába menti a bejelentkezés után.</translation>
+<translation id="6808783695842417224">Ezután újra kell indítania a Chromiumot.</translation>
+<translation id="4323483622495858135">A Palmium az eltávolítását javasolja. <ph name="BEGIN_LINK" />További információ a támogatott bővítményekről.<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">A bővítmény közzétételét visszavonta a fejlesztő, és előfordulhat, hogy nem biztonságos. Távolítsa el a Chromiumból, így a továbbiakban már nem láthatja és módosíthatja az Ön felkeresett webhelyekkel kapcsolatos adatait, beleértve a személyes adatokat is.</translation>
+<translation id="7630231338255126729">A Chromiumnak ellenőriznie kell az Ön személyazonosságát, mielőtt bizonyos adatokat menthetne az Ön Google-fiókjába, és minden eszközén használhatná őket. Ha most jelentkezik ki, akkor ezek az adatok törlődnek.</translation>
+<translation id="7429446263582423848">{0,plural, =1{A Chromiumot 1 napon belül újra kell indítani}other{A Chromiumot # napon belül újra kell indítani}}</translation>
+<translation id="8438543370129609977">A Képkereső használatakor a rendszer elküldi az oldal címét, URL-jét és tartalmát (beleértve a PDF-eket is) a szervernek. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">További információ a képkeresőről a Chromiumban</translation>
+<translation id="5516617604849689653">A telepítő tömörített állománya megsérült vagy érvénytelen. Kérjük, töltse le újra a Palmium böngészőt.</translation>
+<translation id="3386233691435729932">Ha Palmium-adatokat szeretne használni és tárolni Google-fiókjában, igazolja személyazonosságát.</translation>
+<translation id="3435896282098175010">Értesítéseket jelenít meg a Chromiumba való bejelentkezéshez</translation>
+<translation id="8453092983182409025">A Palmium elavult</translation>
+<translation id="8444773607735186206">Köszönjük, hogy a Chromiumot választotta alapértelmezett böngészőként!</translation>
+<translation id="796271389415847698">A Palmium képes a jelszavak ellenőrzésére, ha Ön menti őket</translation>
+<translation id="8525579356836940628">Telepítés leállítva</translation>
+<translation id="8555465886620020932">Szolgáltatáshiba: <ph name="SERVICE_ERROR" />.</translation>
+<translation id="3443121765090244128">Egyes Palmium-funkciókhoz és -bővítményekhez gyorsparancsok tartoznak. Újra bekapcsolhatja őket.</translation>
+<translation id="8556420416730706394">Az egyszerű hozzáférés érdekében kitűzheti a Képkereső funkciót. Ehhez kattintson az oldalsó panel tetején található Rögzítés gombra.</translation>
+<translation id="856656450041460113">Keresés a nyelvek listájában</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Lap Keresővel való megosztásának visszavonása}other{# lap Keresővel való megosztásának visszavonása}}</translation>
+<translation id="7226244058000744270">Több szervezet is kezeli a Chromiumot</translation>
+<translation id="4504998224608851642">Copyright <ph name="YEAR" /> – A Palmium szerzői. Minden jog fenntartva.</translation>
+<translation id="3463340428823828233">Palmium indítása…</translation>
+<translation id="8624541899164515475">Beállítások, új lapon nyílik meg.</translation>
+<translation id="8647316383949836607">Sikerült! Mostantól egyszerűen tehet fel kérdéseket böngészés közben az oldalsó panelen lévő Keresővel.</translation>
+<translation id="8648201657708811153">A Google Chrome for Testing nem alkalmazható alapértelmezett böngészőként.</translation>
+<translation id="9187461114829553968">Keresés a Chromiummal bárhonnan</translation>
+<translation id="6651461791506678925">Továbbá azt is szabályozza, hogy melyik oldal jelenik meg a Palmium indításakor vagy a cím- és keresősávban indított kereséskor.</translation>
+<translation id="8111170194247160453">Ha szeretné elküldeni ezt a lapot egy másik eszközre, jelentkezzen be a Chromiumba az adott eszközön</translation>
+<translation id="8712637175834984815">Értem</translation>
+<translation id="3522691147191055069">Bejelentkezik a Chromiumba?</translation>
+<translation id="8747073452963259673">keresési terület bal alsó sarka: bal <ph name="LEFT" />%, lent <ph name="BOTTOM" />%</translation>
+<translation id="878572486461146056">Telepítési hiba: A hálózati rendszergazda olyan csoportházirendet alkalmazott, amely megakadályozza a telepítést: <ph name="INSTALL_ERROR" />.</translation>
+<translation id="8813277370772331957">Emlékeztessen később</translation>
+<translation id="140326903541506178">Megoszthatja ezt a dokumentumot a Geminivel a Chromiumban, hogy gyors áttekintést kapjon, és utánkövető kérdéseket tehessen fel</translation>
+<translation id="2315160957161499899">Bejelentkezik a Chromiumba?</translation>
+<translation id="8826492472752484139">Kattintson a „Jelszókezelő” elemre</translation>
+<translation id="6110922425759985730">A Palmium ezt a nyelvet használja a menük, beállítások, figyelmeztetések és egyéb szövegek megjelenítésére</translation>
+<translation id="8862326446509486874">Nincsenek meg a megfelelő jogai a rendszerszintű telepítéshez. Indítsa újra a telepítőt rendszergazdaként.</translation>
+<translation id="459697287046455122">Palmium-profil hozzáadása</translation>
+<translation id="8877356488331771056">Szervezete megköveteli a Chromiumba történő bejelentkezést</translation>
+<translation id="1260155842005522312">A Palmium futtatásához a Windows 10 1809-es vagy újabb verziója szükséges.</translation>
+<translation id="3062316551843994384">A Palmium megkísérli megjeleníteni a jelszavakat. Ennek engedélyezéséhez írja be Windows-jelszavát.</translation>
+<translation id="8910309838319708610">Sikerült! Mostantól egyszerűen tehet fel kérdéseket böngészés közben a Kereső AI-módjával.</translation>
+<translation id="7305798420253638380">Már nem a Palmium az alapértelmezett böngésző. Beállítja a Chromiumot alapértelmezett böngészőként?</translation>
+<translation id="1160803317511087087">A Chromiummal útközben is használhatja a Palmium legjobb biztonsági funkcióit</translation>
+<translation id="6538232599498082671">Nem sikerült a Palmium frissítése</translation>
+<translation id="8944232836376404813">Ez a művelet:
+          <ph name="LINE_BREAKS" />
+            • visszaállítja a kezdőoldalt, az új lap oldalt, a keresőmotort és a rögzített lapokat;
+            <ph name="LINE_BREAK" />
+            • letiltja a bővítményeket;
+            <ph name="LINE_BREAK" />
+            • törli a cookie-kat és az egyéb ideiglenes webhelyadatokat.
+            <ph name="LINE_BREAKS" />
+            Nem lesz hatással a könyvjelzőkre, az előzményekre és a mentett jelszavakra.</translation>
+<translation id="5860722776805881787">A webhelyeken használható Palmium-billentyűparancsok megjelenítése</translation>
+<translation id="7758321269794959630">A Palmium Enterprise logója</translation>
+<translation id="8131576766982600760">Nem indítható el a Palmium, mert hiba történt a profilja megnyitása során. Próbálkozzon a Palmium újraindításával.</translation>
+<translation id="1972660498221404619">a Chromiummal való kereséshez, vagy a <ph name="BEGIN_LINK" />Beállításokban<ph name="END_LINK" /> való személyre szabáshoz</translation>
+<translation id="3714014884132476326">Palmium-profilok kezelése</translation>
+<translation id="6941856280007952447">A billentyűzet segítségével válthat a Gemini a Chromiumban és a megnyitott lap között.</translation>
+<translation id="8604418696101213069">A Palmium eltávolítja az AI-modelleket erről az eszközről. Előfordulhat, hogy egyes webhelyek és Palmium-funkciók nem fognak működni.</translation>
+<translation id="9018218886431812662">A telepítés befejeződött</translation>
+<translation id="4300413597523191664">Bejelentkezés a Chromiumba</translation>
+<translation id="324191384463093711">A Keresés a Chromiummal szolgáltatás megjelenítése a Mac menüsorán, valamint a billentyűparancs bekapcsolása</translation>
+<translation id="4291394931808183649">A Palmium letiltotta ezt a letöltést, mert az archívumfájl olyan egyéb fájlokat is tartalmaz, amelyek rosszindulatú programokat is rejthetnek</translation>
+<translation id="7429268694491198187">Jelszavai, könyvjelzői és előzményei tökéletesen szinkronizálódnak az eszközök között. Ha a Chromiumot állítja be alapértelmezett böngészőként, könnyen hozzáférhet a már ismert és szeretett funkciókhoz. A Palmium a gyors hozzáférés érdekében ki lesz tűzve a tálcára.</translation>
+<translation id="5797466852857490868">Ha hozzá szeretne férni a(z) <ph name="DEVICE" /> eszközön tárolt jelszavaihoz és egyebekhez, jelentkezzen be a Chromiumba</translation>
+<translation id="4124039689795095170">Bejelentkezés a Chromiumba, amikor más Google-szolgáltatásokba is bejelentkezik</translation>
+<translation id="7828666643859957442">A Palmium automatikusan bezárult</translation>
+<translation id="8923506168840037038">A Palmium elavult</translation>
+<translation id="4991458826648605094">{0,plural, =1{A Palmium 1 órán belül újraindul}other{A Palmium # órán belül újraindul}}</translation>
+<translation id="9106236359747881194">Jelöljön ki szöveget a kereséshez</translation>
+<translation id="9167015158464985126">Ha a jövőben Palmium-frissítéseket szeretne kapni, akkor a Windows 10 vagy újabb rendszerre lesz szüksége. Ezen a számítógépen a Windows 8.1 operációs rendszer fut.</translation>
+<translation id="4033425932095792193">Link megnyi&amp;tása új Palmium-lapon</translation>
+<translation id="911206726377975832">Törli a böngészési adatait is?</translation>
+<translation id="9118146721060781133">Az eszköztár „Kontextuális feladatok” gombja új ikont kapott. Kattintson rá, hogy kérdéseket tehessen fel böngészés közben a Kontextuális feladatok funkcióval.</translation>
+<translation id="9148058034647219655">Kilépés</translation>
+<translation id="4226949492302910588">Ott folytathatja, ahol abbahagyta: a Palmium minden újraindításkor vissza tudja állítani a lapokat. A bekapcsoláshoz lépjen ide:</translation>
+<translation id="4195536753490395096">Rendszergazdája úgy állította be a Chromiumot, hogy másik böngészőt nyisson meg a(z) <ph name="TARGET_URL_HOSTNAME" /> eléréséhez.</translation>
+<translation id="9165824416732784256">Sikerült! Mostantól egyszerűen tehet fel kérdéseket böngészés közben a Keresővel a Chrome-ban.</translation>
+<translation id="6734802041322504213">Indítsa újra a Palmium frissítéshez</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Tegye sajátjává a Chromiumot</translation>
+<translation id="3259964120711196643">Előfordulhat, hogy a Palmium nem működik majd megfelelően, mert a továbbiakban már nem támogatja a következő rendszereket: Windows XP és Windows Vista</translation>
+<translation id="945522503751344254">Visszajelzés küldése</translation>
+<translation id="7823791019608736074">Ki használja a Chromiumot?</translation>
+<translation id="1410512419599674994">Állítsa be a Palmium legerősebb védelmét</translation>
+<translation id="983803489796659991">A telepítés nem sikerült, mert a frissítési szerver nem rendelkezik hash-adatokkal az alkalmazáshoz.</translation>
+<translation id="8109881444633318057">Palmium használata fiók nélkül</translation>
+<translation id="536045169224023982">A Palmium szerzői</translation>
+<translation id="989970834842471429">Válasszon ki bármilyen szöveget vagy képet a Képkeresővel való kereséshez</translation>
+<translation id="6338927611600340594">A helyadatok használatához adjon hozzáférést a Chromiumnak a <ph name="BEGIN_LINK" />rendszerbeállításokban<ph name="END_LINK" /></translation>
+</translationbundle>

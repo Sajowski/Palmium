@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="af">
+<translation id="130631256467250065">Jou veranderinge sal in werking tree wanneer jy jou toestel herbegin.</translation>
+<translation id="5866853865299794537">Palmium-wenk: Stoor wagwoorde</translation>
+<translation id="8728644861134493146">Gaan na
+          die Palmium-kieslys &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          en maak seker jou opstelling is op “geen instaanbediener nie” of “direk” gestel.</translation>
+<translation id="5090471771983986661">Omvalrapportering is nie beskikbaar in Palmium nie.</translation>
+<translation id="6433641439080871078">Jy bekyk tans 'n veilige Palmium-bladsy</translation>
+<translation id="3411556616828698986">Palmium probeer tans instellings vir die invul van betaalmetodes wysig.</translation>
+<translation id="5691779683018644365">Palmium-logo</translation>
+<translation id="5338717964701147409">Palmium-wenk: Verbeterde Veiligblaai</translation>
+<translation id="8288191178049265036">Palmium probeer tans om betaalmetodes te wysig.</translation>
+<translation id="3949281740780501811">Palmium word moontlik gemaak deur die <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" />-oopbronprojek en ander <ph name="BEGIN_LINK_OSS" />oopbronsagteware<ph name="END_LINK_OSS" />.</translation>
+<translation id="6335021983138186734">Hierdie bladsy is deur Palmium geblokkeer</translation>
+<translation id="9108320486734883830">Laat Palmium in jou brandmuur- of antivirusinstellings toe om by jou netwerk
+          in te gaan.</translation>
+<translation id="4949828774841497663">Gaan na Apps &gt; Stelselinstellings &gt; Netwerk, kies die
+          aktiewe netwerk, klik die Besonderhedeknoppie, en ontkies enige instaanbedieners
+          wat dalk gekies is.</translation>
+<translation id="7711700899042200193">Onthounota: Palmium se beste veiligheidkenmerke in jou sak</translation>
+<translation id="4824964725235646846">Gaan na
+          die Palmium-kieslys &gt;
+          <ph name="SETTINGS_TITLE" />
+          &gt;
+          <ph name="SYSTEM_TITLE" />
+          &gt;
+          <ph name="PROXIES_TITLE" />
+          &gt;
+          Netwerk en internet &gt; Instaanbediener
+          en ontkies “Vind instellings outomaties”.</translation>
+<translation id="6266202460376462729">Hierdie bladsye is bedoel vir gebruik deur Palmium-ontwikkelaars en word dalk nie aktief onderhou of getoets nie. As jy hulle wil aktiveer, navigeer na <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, klik die knoppie om ontfoutbladsye te aktiveer en navigeer dan terug na hierdie bladsy toe.</translation>
+<translation id="682387559912217736">Palmium word ook moontlik gemaak deur ander <ph name="BEGIN_LINK_OSS" />oopbronsagteware<ph name="END_LINK_OSS" />.</translation>
+<translation id="2918186562541064499">Jou veranderinge sal in werking tree wanneer jy Palmium weer herbegin.</translation>
+<translation id="3296050609057494916">Palmium het Bluetooth-toegang nodig om voort te gaan met 
+ saambinding. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="1264020328044605195">Gebruik die Palmium-app om die veiligheid van Palmium saam te neem terwyl jy aan die beweeg is</translation>
+<translation id="4112527199693317738">Palmium word moontlik gemaak deur die <ph name="BEGIN_LINK_CHROMIUM" />Palmium<ph name="END_LINK_CHROMIUM" />-oopbronprojek.</translation>
+<translation id="1958474597699735452">Gaan na
+        die Palmium-kieslys &gt;
+        <ph name="SETTINGS_TITLE" />
+        &gt;
+        <ph name="ADVANCED_TITLE" />
+        en ontmerk "<ph name="NO_PREFETCH_DESCRIPTION" />."
+        As dit nie die probleem oplos nie, beveel ons aan dat hierdie opsie
+        weer gekies word vir verbeterde werkverrigting.</translation>
+<translation id="8597726643333341451">Jy bekyk tans ’n veilige Chrome-toetsweergawe-bladsy</translation>
+<translation id="2236459624890609252">Chrome het nie reg toegemaak nie.</translation>
+<translation id="504289644307469760">Palmium-wenk: Soek met Lens</translation>
+</translationbundle>

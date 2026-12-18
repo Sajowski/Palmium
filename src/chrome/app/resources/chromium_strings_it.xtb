@@ -1,0 +1,821 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="it">
+<translation id="1006344083777662909">Stai condividendo questa scheda con la Ricerca</translation>
+<translation id="1026101648481255140">Riprendi l'installazione</translation>
+<translation id="1029669172902658969">Riavvia per aggiornare &amp;Chromium OS</translation>
+<translation id="1212342684164393946">Palmium ti consiglia di esaminare questa estensione</translation>
+<translation id="30572319798677473">Quando un sito chiede di precaricare privatamente i link nella sua pagina, Palmium usa i server di Google. In questo modo la tua identità rimane nascosta al sito precaricato, ma Google impara quali siti vengono precaricati.</translation>
+<translation id="1065672644894730302">Impossibile leggere le preferenze. Alcune funzioni potrebbero non essere disponibili e le modifiche alle preferenze non verranno salvate.</translation>
+<translation id="8862444232193894917">Uno dei tuoi genitori ha disattivato l'impostazione "Autorizzazioni per siti, app ed estensioni" per Palmium</translation>
+<translation id="3335204906557594186">Palmium deve avere l'accesso alla tua rete locale per rilevare e utilizzare i dispositivi nelle vicinanze</translation>
+<translation id="2244894202325270176">Per cercare una funzionalità o un'estensione specifica di Palmium, digita la relativa scorciatoia nella barra degli indirizzi, seguita dal tasto della tastiera selezionato</translation>
+<translation id="5861852787073550258">Mostra la ricerca con Palmium nella barra delle applicazioni e attiva la scorciatoia da tastiera</translation>
+<translation id="3862332126513602992">Palmium vuole esportare le password. Per consentire l'esportazione, digita la tua password Windows.</translation>
+<translation id="112640046208448578">Identifica cose o luoghi e copia o traduci testi. Quando utilizzi la ricerca immagini, al server viene inviato uno screenshot della pagina. <ph name="LEARN_MORE" /></translation>
+<translation id="946058995076557631">Per controllare che le tue password siano protette da violazioni dei dati e altri problemi di sicurezza, <ph name="BEGIN_LINK" />accedi a Palmium<ph name="END_LINK" />.</translation>
+<translation id="6959720399652084315">{COUNT,plural, =1{L'amministratore richiede il riavvio di Palmium per applicare questo aggiornamento. C'è una finestra Incognito o isolata aperta. Non verrà riaperta dopo il riavvio.}other{L'amministratore richiede il riavvio di Palmium per applicare questo aggiornamento. Ci sono # finestre Incognito e finestre isolate aperte nei profili. Non verranno riaperte dopo il riavvio.}}</translation>
+<translation id="730909258670031082">Fai clic sul menu Palmium</translation>
+<translation id="1157985233335035034">Lingue recenti</translation>
+<translation id="1184145431117212167">Installazione non riuscita perché la versione di Windows non è supportata.</translation>
+<translation id="1049718968647108359">Informazioni su Palmium</translation>
+<translation id="798942346149724070">Ricevi avvisi per il monitoraggio dei prezzi con Palmium sullo smartphone</translation>
+<translation id="1203500561924088507">L'installazione è terminata. Dovrai riavviare il browser per poter utilizzare <ph name="BUNDLE_NAME" />.</translation>
+<translation id="1208896746806402915">Nuova icona, stessa scorciatoia: fai clic per fare domande mentre navighi con la Ricerca nel riquadro laterale.</translation>
+<translation id="1232234696885483911">Quando apri la ricerca immagini, il titolo della pagina, l'URL e i contenuti, inclusi i PDF, verranno inviati automaticamente al server. <ph name="LEARN_MORE" /></translation>
+<translation id="7519773098600948873">Se hai eseguito l'accesso, puoi usare le password e altri dati del tuo Account Google in Palmium. Per modificare questa impostazione, vai a "Il tuo account in Palmium".</translation>
+<translation id="8666847504472159798">Mostra Gemini in Palmium nella barra dei menu del Mac</translation>
+<translation id="7436873351472871881">Usa la scorciatoia da tastiera per selezionare una parte dello schermo in Gemini in Palmium.</translation>
+<translation id="4750865994508677323">Mentre questa scheda non era attiva, la memoria è stata liberata per mantenere Palmium veloce. Puoi scegliere di escludere sempre il sito dall'inattività.</translation>
+<translation id="7653218612663713903">Palmium ha bloccato questo download perché il file è pericoloso</translation>
+<translation id="6962919913588330171">Quando accedi a servizi Google come Gmail o YouTube con <ph name="USER_EMAIL" />, puoi accedere automaticamente a Palmium con lo stesso account</translation>
+<translation id="1290883685122687410">Errore di configurazione: <ph name="METAINSTALLER_EXIT_CODE" />. <ph name="WINDOWS_ERROR" /></translation>
+<translation id="1304670607231413751">Il pulsante "Ricerca in Chrome" sulla barra degli strumenti ha una nuova icona. Fai clic per fare domande mentre navighi con la Ricerca in Chrome.</translation>
+<translation id="4146240425133989113">Configura il tuo nuovo profilo di Palmium</translation>
+<translation id="7984507288819656954">Prova con Gemini in Palmium</translation>
+<translation id="3168013029572869169">Palmium richiede l'accesso al Bluetooth per individuare i dispositivi Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
+<translation id="5544720702863301174">Accedi a Palmium dallo smartphone</translation>
+<translation id="1330562121671411446">Rileva lingua</translation>
+<translation id="960228988386001100">{COUNT,plural, =1{La protezione avanzata richiede il riavvio di Palmium per applicare un aggiornamento. C'è una finestra Incognito o isolata aperta. Non verrà riaperta dopo il riavvio.}other{La protezione avanzata richiede il riavvio di Palmium per applicare un aggiornamento. Ci sono # finestre Incognito e finestre isolate aperte nei profili. Non verranno riaperte dopo il riavvio.}}</translation>
+<translation id="1345251407431278948">Riquadro fissato. Puoi accedere nuovamente alla ricerca immagini dal nuovo pulsante sulla barra degli strumenti</translation>
+<translation id="1383876407941801731">Cerca</translation>
+<translation id="141901961143729572">Condividi le tue opinioni</translation>
+<translation id="5839584811397946618">Per condividere la finestra, consenti la Registrazione dello schermo per Palmium nelle Impostazioni di sistema.</translation>
+<translation id="1478370723027452770">Richiedi assistenza per Chrome for Testing</translation>
+<translation id="3152048277597403385">Accedi a Palmium per trovare le informazioni salvate e altri dati dal <ph name="DEVICE" /></translation>
+<translation id="1497802159252041924">Errore di installazione: <ph name="INSTALL_ERROR" /></translation>
+<translation id="1518627427551567882">Questa pagina è protetta</translation>
+<translation id="8432550259098780043">Condividi una scheda di Palmium</translation>
+<translation id="9156870081198575192">Accedi a Palmium</translation>
+<translation id="1547469039832541117">Termina l'attività evidenziata.</translation>
+<translation id="5948154267086811356">Fissa Palmium</translation>
+<translation id="1572572333538561328">Riapri AI Mode nella Ricerca</translation>
+<translation id="2731484147516183917">Strumenti per la sicurezza di Palmium</translation>
+<translation id="7163305647199462649">Palmium vuole eliminare i tuoi dati del Gestore delle password. Digita la tua password di Windows per consentire l'operazione.</translation>
+<translation id="4772778110901011756">Se l'opzione è disattivata, Palmium rimuove i modelli di AI on-device e non li scarica di nuovo. Alcuni siti e funzionalità di Palmium potrebbero non funzionare.</translation>
+<translation id="8291318603902268449">{COUNT,plural, =0{L'amministratore richiede il riavvio di Palmium per installare un aggiornamento}=1{L'amministratore richiede il riavvio di Palmium per installare un aggiornamento. La finestra Incognito non verrà riaperta.}other{L'amministratore richiede il riavvio di Palmium per installare un aggiornamento. Le # finestre Incognito non verranno riaperte.}}</translation>
+<translation id="7688435517613930121">Esamina i controlli per la privacy e la sicurezza più importanti in Palmium</translation>
+<translation id="1640672724030957280">Download in corso...</translation>
+<translation id="1648201623125974721">Nuova icona, stessa scorciatoia: fai clic per fare domande mentre navighi con Attività contestuali.</translation>
+<translation id="1665602916345474427">Hai fatto l'accesso come <ph name="USER_NAME" />, <ph name="USER_EMAIL" />, abbonamento. Apri il menu dell'account</translation>
+<translation id="5183984802863888534">Puoi usare Palmium ogni volta che fai clic sui link in messaggi, documenti e altre app. Verrà anche fissato sulla barra delle app.</translation>
+<translation id="1709772298389099340">Fornisce privilegi elevati per <ph name="BROWSER_NAME" />.</translation>
+<translation id="1722488837206509557">In questo modo potrai selezionare i dispositivi disponibili su cui visualizzare i contenuti.</translation>
+<translation id="8266804678239545063">A breve Palmium eliminerà i dati di navigazione</translation>
+<translation id="4554501844800217359">Palmium proverà a fare l'upgrade delle navigazioni a HTTPS</translation>
+<translation id="453292708136003964">Dati di Palmium cancellati</translation>
+<translation id="4730990582465834381">Palmium verrà riavviato tra <ph name="REMAINING_TIME" /></translation>
+<translation id="3858385707619405215">Quando HTTPS non è disponibile, Palmium utilizza una connessione non sicura senza avvisarti</translation>
+<translation id="4989543864136317270">Lascia Palmium in esecuzione in background</translation>
+<translation id="553361173306834566">Puoi rimuoverli in qualsiasi momento. Palmium potrebbe scaricarli di nuovo automaticamente quando un sito o una funzionalità ne ha bisogno.</translation>
+<translation id="7655694775332965131">Fai clic su <ph name="BEGIN_BOLD" />Sì<ph name="END_BOLD" /> nella notifica di Windows per fissare Palmium alla barra delle app per un accesso rapido.</translation>
+<translation id="1961403768954973674">Reinstalla Palmium</translation>
+<translation id="3853505549439010128">Porta con te le migliori funzionalità di sicurezza di Palmium, con l'app Palmium sul tuo smartphone</translation>
+<translation id="5335819824434191622">Palmium sta cercando di <ph name="AUTHENTICATION_PURPOSE" /></translation>
+<translation id="2239584359732990931"><ph name="EXISTING_USER" /> ha già fatto l’accesso. Per mantenere separata la tua attività di navigazione, accedi a Palmium con il tuo profilo personale come <ph name="USER_EMAIL_ADDRESS" />. Potrai anche accedere alle estensioni e molto altro da <ph name="DEVICE" />.</translation>
+<translation id="1128914849514450689">La prossima volta che aprirai Palmium sul tuo <ph name="DEVICE_TYPE" />, ti verrà chiesto se vuoi utilizzare Gestore delle password di Google.</translation>
+<translation id="8357731539021632185">Per tornare sempre ai siti che hai aggiunto ai preferiti, scansiona il codice QR con la fotocamera dello smartphone per accedere a Palmium.</translation>
+<translation id="1838374766361614909">Cancella ricerca</translation>
+<translation id="7597825297141495181">Per eliminare i dati di navigazione solo da questo dispositivo e conservarli nel tuo Account Google, <ph name="BEGIN_LINK" />esci da Palmium<ph name="END_LINK" />.</translation>
+<translation id="7608769236013312624">Scarica Palmium sullo smartphone per aprire o creare nuovi gruppi di schede ovunque ti trovi.</translation>
+<translation id="1858576284142106424">Chiudi AI Mode nella Ricerca</translation>
+<translation id="1862852878885210965">Cerca con la ricerca immagini</translation>
+<translation id="1313072889340615612"><ph name="EXISTING_USER" /> ha già eseguito l’accesso. Per tenere separata la tua navigazione, accedi a Palmium nel tuo profilo per <ph name="USER_EMAIL_ADDRESS" />. Potrai anche accedere ai preferiti e ad altri dati del <ph name="DEVICE" />.</translation>
+<translation id="1871615898038944731">Il dispositivo <ph name="DEVICE_TYPE" /> è aggiornato</translation>
+<translation id="1880495786739455486">Puoi riaprire la Ricerca nel riquadro laterale per fare domande mentre navighi</translation>
+<translation id="1880677175115548835">Seleziona testo</translation>
+<translation id="188102464690227119">Il pulsante "Ricerca nel riquadro laterale" sulla barra degli strumenti ha una nuova icona. Fai clic per fare domande mentre navighi con la Ricerca nel riquadro laterale.</translation>
+<translation id="1888946382735994145"><ph name="WINDOW_TITLE" /> - Stai condividendo questa scheda con la Ricerca</translation>
+<translation id="45725385048793062">Palmium risparmia carica della batteria limitando l'attività in background e gli effetti visivi, ad esempio lo scorrimento fluido e le frequenze fotogrammi dei video. <ph name="BEGIN_LINK" />Scopri di più sulla modalità Risparmio energetico<ph name="END_LINK" /></translation>
+<translation id="8121939178003045865">Servizio di Palmium Updater</translation>
+<translation id="8461448267830941433">Palmium non risponde. Riavviarlo ora?</translation>
+<translation id="5238378406175795666">La tua organizzazione, <ph name="MANAGER" />, richiede l'accesso a Palmium</translation>
+<translation id="193439633299369377">Per applicare l'aggiornamento è necessario riavviare Chromium OS.</translation>
+<translation id="4090789713002558959">Palmium ha bloccato questo download perché il tipo di file non viene scaricato comunemente e potrebbe essere pericoloso</translation>
+<translation id="992271353824719123">Palmium non è in grado di determinare o impostare il browser predefinito</translation>
+<translation id="197326043290947695">Naviga in modo più intelligente con la Ricerca immagini</translation>
+<translation id="616294648674050398">Scopri perché Palmium blocca alcuni file (si apre in una nuova scheda)</translation>
+<translation id="7438164279072543094">Mantiene aggiornato il software di Palmium. Se questo servizio viene disattivato o interrotto, il software di Palmium non verrà aggiornato, il che significa che le vulnerabilità di sicurezza che potrebbero verificarsi non potranno essere corrette e le funzionalità potrebbero non essere eseguite correttamente. Questo servizio si disinstalla autonomamente quando non viene utilizzato da nessun software di Palmium.</translation>
+<translation id="2896659996514315043">Verrà eliminato 1 elemento da questo dispositivo. Per recuperare i dati in un secondo momento, accedi a Palmium come <ph name="USER_EMAIL" />.</translation>
+<translation id="2018879682492276940">Installazione non riuscita. Riprova.</translation>
+<translation id="2039417478970545937">Impostazioni.</translation>
+<translation id="6690587196086001987">Scegli se includere la cronologia di Palmium per esperienze ancora più personalizzate nei servizi Google</translation>
+<translation id="908844380438849716">Integrato in Palmium per aiutarti a creare, salvare e compilare automaticamente password efficaci. Aggiungi la scorciatoia per accedere facilmente.</translation>
+<translation id="7185146601191758335">Fai clic sul pulsante Personalizza Palmium nella pagina Nuova scheda per dare un nuovo aspetto a Palmium</translation>
+<translation id="6299294193216325644">Palmium ha bloccato questo download perché il file è ingannevole e potrebbe apportare modifiche impreviste al tuo dispositivo</translation>
+<translation id="4675706238844233962">La prossima volta che aprirai Palmium su iOS, ti verrà chiesto di provare <ph name="FEATURE_NAME" />.</translation>
+<translation id="568391022148719943">Le tue password e altri dati di Palmium salvati nel tuo Account Google verranno rimossi da questo dispositivo. Per usarli di nuovo in Palmium, accedi nuovamente.</translation>
+<translation id="2043426085014798530">Puoi passare a Gemini associato in origine al tuo Account Google e non gestito tramite <ph name="DOMAIN" />. Per procedere con il passaggio è necessario riavviare Palmium.</translation>
+<translation id="7888836551712543978">{COUNT,plural, =1{La tua organizzazione elimina automaticamente i dati di navigazione quando Palmium non viene utilizzato per 1 minuto. Potrebbero essere inclusi cronologia, compilazione automatica e download. Le schede rimarranno aperte.}other{La tua organizzazione elimina automaticamente i dati di navigazione quando Palmium non viene utilizzato per # minuti. Potrebbero essere inclusi cronologia, compilazione automatica e download. Le schede rimarranno aperte.}}</translation>
+<translation id="2126108037660393668">Il file scaricato non ha superato la verifica.</translation>
+<translation id="2135919691573380097">Segnala questo sito</translation>
+<translation id="2137162749895930932">Chiudi la schermata di traduzione</translation>
+<translation id="2147218225094845757">Nascondi riquadro laterale</translation>
+<translation id="7963575734250491182">Palmium ha bloccato questo download perché il sito non utilizza una connessione sicura e il file potrebbe essere stato manomesso</translation>
+<translation id="2170098639895543546">Seleziona qualsiasi elemento sulla pagina</translation>
+<translation id="4624697697132223527">Personalizza Palmium</translation>
+<translation id="2174917724755363426">Installazione non completata. Vuoi annullarla?</translation>
+<translation id="8107752888237638984">Palmium - Accesso rete - <ph name="PAGE_TITLE" /></translation>
+<translation id="2190166659037789668">Errore controllo aggiornamenti: <ph name="UPDATE_CHECK_ERROR" />.</translation>
+<translation id="6349090818573058210">Se usi lo stesso account in Palmium su tutti i tuoi dispositivi, puoi recuperare più dati e riprendere da dove avevi interrotto.</translation>
+<translation id="3465266614541325031">Rimuovi account da Palmium</translation>
+<translation id="2199625713624030299">Chiudi Ricerca in Chrome</translation>
+<translation id="3783315973609502830">Isola Palmium da altre app</translation>
+<translation id="3872017341665317285">Maggiore sicurezza ovunque ti trovi con la Navigazione sicura avanzata su Palmium per iOS</translation>
+<translation id="6653303899121853696">Sito pericoloso. Palmium ha rimosso le notifiche.</translation>
+<translation id="2236949375853147973">Le mie attività</translation>
+<translation id="3612059984618432760">Accedi a Palmium per trovare gli indirizzi e altri dati su tutti i dispositivi Questo indirizzo verrà salvato nel tuo Account Google dopo l'accesso.</translation>
+<translation id="5473874153454040486">Skill in Palmium</translation>
+<translation id="2283803047247799269">Cerca in questa scheda con la ricerca immagini</translation>
+<translation id="7157323857180172612">{NUM_TABS,plural, =1{Palmium consiglia di mettere in pausa la scheda che rallenta il browser}other{Palmium consiglia di mettere in pausa le schede che rallentano il browser}}</translation>
+<translation id="2307973900865360088">Mantieni nel dock</translation>
+<translation id="8108987106557374138">Controlla gli URL confrontandoli con un elenco di siti non sicuri memorizzato in Palmium. Se un sito cerca di rubare la tua password o se scarichi un file dannoso, Palmium potrebbe anche inviare gli URL, inclusi frammenti dei contenuti delle pagine, a Navigazione sicura.</translation>
+<translation id="2356070529366658676">Chiedi</translation>
+<translation id="2359808026110333948">Continua</translation>
+<translation id="2026834574071173464">L'estensione "<ph name="EXTENSION_NAME" />" richiede l'accesso a Palmium</translation>
+<translation id="5773971577583472002">Disattiva l'esecuzione di Palmium in background per le app</translation>
+<translation id="5126136205991240824">Per usare questa estensione con l'account <ph name="USER_EMAIL_ADDRESS" />, accedi a Palmium.</translation>
+<translation id="5795716738072629465">{NUM_DEVICES,plural, =0{Una o più estensioni di Palmium stavano accedendo a 1 dispositivo HID}=1{Una o più estensioni di Palmium stanno accedendo a 1 dispositivo HID}other{Una o più estensioni di Palmium stanno accedendo a # dispositivi HID}}</translation>
+<translation id="8309019375005771575">Palmium deve avere le autorizzazioni di accesso al microfono e alla fotocamera per questo sito</translation>
+<translation id="2403703063067034158">Errore di avvio: è in esecuzione un'altra istanza di configurazione. Riprova più tardi.</translation>
+<translation id="2239179777400912011">Porta con te la sicurezza di Palmium con l'app Palmium sul tuo <ph name="DEVICE_TYPE" /></translation>
+<translation id="4349028442332566577">Apri i link in Palmium da qualsiasi app e mantieni il browser accessibile sulla barra delle app</translation>
+<translation id="5475772761858088798">Fai clic sul pulsante Riassumi per condividere questo documento con Gemini in Palmium per ottenere una rapida panoramica e porre domande aggiuntive</translation>
+<translation id="8091331066662672906">Con gli <ph name="BEGIN_LINK" />strumenti di Palmium<ph name="END_LINK" />, puoi navigare in sicurezza e mantenere il controllo</translation>
+<translation id="5309434951679919950"><ph name="EXISTING_USER" /> ha già eseguito l’accesso. Per tenere separata la tua navigazione, accedi a Palmium nel tuo profilo per <ph name="USER_EMAIL_ADDRESS" />. Potrai anche accedere alle password e ad altri dati su tutti i tuoi dispositivi.</translation>
+<translation id="7963719428526719510">Per usare le password salvate su più dispositivi, scansiona il codice QR con la fotocamera dello smartphone per accedere a Palmium.</translation>
+<translation id="2451727308784734061">Usa la scorciatoia per accedere rapidamente a Gestore delle password. Puoi spostare la scorciatoia nella schermata Home del computer o in Avvio applicazioni.</translation>
+<translation id="2388018132715599552">Palmium verrà chiuso a breve</translation>
+<translation id="6461397821597508176">In Palmium</translation>
+<translation id="2485422356828889247">Disinstalla</translation>
+<translation id="2513154137948333830">È richiesto il riavvio: <ph name="INSTALL_SUCCESS" /></translation>
+<translation id="251329670120169391">la tua organizzazione</translation>
+<translation id="2542968102051442371">Seleziona testo con la ricerca immagini</translation>
+<translation id="8157532219578165114">Palmium sta cercando di sostituire le password esistenti. Digita la tua password di Windows per consentire l'operazione.</translation>
+<translation id="3420073500580827974">Supporto Palmium</translation>
+<translation id="2575822587468774919">Seleziona un elemento da cercare con la ricerca immagini</translation>
+<translation id="1575348754368353723">Accedi a Palmium per trovare le password e altri dati su tutti i dispositivi</translation>
+<translation id="5485505622354359202">Scansiona il codice QR con lo smartphone per scaricare Palmium e accedere al tuo Account Google.</translation>
+<translation id="8957560572641711724">per fare ricerche con Palmium.</translation>
+<translation id="4972278293435418914">Continua a utilizzare Palmium</translation>
+<translation id="259935314519650377">Impossibile memorizzare nella cache il programma di installazione scaricato. Errore: <ph name="UNPACK_CACHING_ERROR_CODE" />.</translation>
+<translation id="2620436844016719705">Sistema</translation>
+<translation id="7658863740940627836">La tua organizzazione può vedere e gestire i dati di navigazione, ad esempio i preferiti, la cronologia e le password. Non può vedere i dati di navigazione in altri profili Palmium.</translation>
+<translation id="85141688877370772">Verifica la tua identità per usare e salvare i dati di Palmium nel tuo account, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="922755717763690903">{COUNT,plural, =0{La protezione avanzata richiede il riavvio di Palmium per installare un aggiornamento}=1{La protezione avanzata richiede il riavvio di Palmium per installare un aggiornamento. La finestra Incognito non verrà riaperta.}other{La protezione avanzata richiede il riavvio di Palmium per installare un aggiornamento. # finestre Incognito non verranno riaperte.}}</translation>
+<translation id="4552382086660332825">Avvia Palmium</translation>
+<translation id="5000122221104477668">Durante l'installazione si è verificato un errore del sistema operativo. Scarica di nuovo Palmium.</translation>
+<translation id="8114423324939697181">Accedi facilmente a Gemini in Palmium sul tuo dispositivo, anche se Palmium è ridotto a icona.</translation>
+<translation id="7411319795955704904">Scheda Palmium</translation>
+<translation id="5537563141121264002">Per maggiore sicurezza, Palmium cripterà i tuoi dati.</translation>
+<translation id="1554844167207961418">Accedi a Palmium per trovare le password, i preferiti e altri dati su tutti i dispositivi</translation>
+<translation id="2738871930057338499">Impossibile connettersi a internet. HTTP 403 Accesso negato. Controlla la configurazione del proxy.</translation>
+<translation id="2753623023919742414">Fai clic per cercare</translation>
+<translation id="5938092773438774340">Imposta Palmium come visualizzatore PDF predefinito</translation>
+<translation id="2250543796943018473">Questa estensione contiene malware e non è sicura. Rimuovila da Palmium in modo che non possa più vedere e modificare i tuoi dati sui siti che visiti, incluse le tue informazioni personali.</translation>
+<translation id="2799223571221894425">Riavvia</translation>
+<translation id="8048130832078713040">Il tuo Palmium</translation>
+<translation id="2816462166102338036">Cerca in questo video con la Ricerca immagini</translation>
+<translation id="2461825800316126802">Avviso: Palmium non è in grado di impedire alle estensioni di registrare la tua cronologia di navigazione. Per disattivare questa estensione in modalità isolata, deseleziona questa opzione.</translation>
+<translation id="2841525013647267359">Traduci da</translation>
+<translation id="2846251086934905009">Errore di installazione: il programma di installazione non è stato completato. L'installazione è stata interrotta.</translation>
+<translation id="5961794935730389610">Ti protegge su Palmium e potrebbe essere utilizzata per migliorare la tua sicurezza in altre app Google se hai eseguito l'accesso</translation>
+<translation id="2885378588091291677">Task Manager</translation>
+<translation id="7563184616512765925">Informazioni su &amp;Palmium</translation>
+<translation id="2915996080311180594">Riavvia in seguito</translation>
+<translation id="376476821935849894">I dati sono criptati con la tua passphrase. Inseriscila per utilizzare e salvare i dati di Palmium nel tuo Account Google.</translation>
+<translation id="2945997411976714835">Errore di installazione: impossibile avviare il processo di installazione.</translation>
+<translation id="7437516810909560508">Accedi più rapidamente ai siti utilizzando le password salvate per Palmium su iOS</translation>
+<translation id="2962881353230064314">La tua organizzazione gestisce Palmium</translation>
+<translation id="7830813792418009722">Palmium è aggiornato</translation>
+<translation id="7549285077705808153">Se un sito cerca di rubare la tua password o se scarichi un file dannoso, Palmium potrebbe anche inviare gli URL, inclusi frammenti dei contenuti delle pagine, a Navigazione sicura</translation>
+<translation id="2336245069466860431">Per navigare online in modo più sicuro con le scelte del tuo genitore, accedi a Palmium</translation>
+<translation id="2550546239153425738">Protegge la memoria di Palmium da altre applicazioni sul computer.</translation>
+<translation id="3003694935412297923">Tutte le attività</translation>
+<translation id="5375047435208650017">{count,plural, =1{Palmium deve verificare la tua identità per poter salvare alcuni dati nel tuo Account Google e utilizzarli su tutti i tuoi dispositivi. Se esci ora, questi dati (1 elemento) verranno eliminati.}other{Palmium deve verificare la tua identità per poter salvare alcuni dati nel tuo Account Google e utilizzarli su tutti i tuoi dispositivi. Se esci ora, questi dati ({count} elementi) verranno eliminati.}}</translation>
+<translation id="4430432349883894505">Apri <ph name="URL" /> in una nuova scheda in Palmium.</translation>
+<translation id="4296053400819857447">Accedi a Palmium per trovare le tue estensioni e altri dati su tutti i dispositivi</translation>
+<translation id="9069070985465476856">Aggiunta a Palmium in corso...</translation>
+<translation id="3038232873781883849">In attesa dell'installazione…</translation>
+<translation id="3045032126857188731">Lingua di destinazione: <ph name="LANGUAGE" /></translation>
+<translation id="3047590466164881923">Chiudi finestra di dialogo di feedback</translation>
+<translation id="3762769592007797070"><ph name="EXISTING_USER" /> ha già fatto l’accesso. Per mantenere separata la tua attività di navigazione, accedi a Palmium con il tuo profilo personale come <ph name="USER_EMAIL_ADDRESS" />. Potrai anche accedere all'elenco di lettura e molto altro dal <ph name="DEVICE" />.</translation>
+<translation id="4304705075553041619">Altri profili Palmium</translation>
+<translation id="1242480846405860334">Le estensioni sono componenti aggiuntivi che ti consentono di personalizzare Palmium. Le estensioni ti aiutano a personalizzare Palmium, ad esempio tenendo tutto organizzato e semplificando le attività quotidiane.</translation>
+<translation id="7242944517223596276">Aiutaci a migliorare Palmium inviando a Google report sugli arresti anomali e <ph name="UMA_LINK" /></translation>
+<translation id="2507227611482994273">{NUM_DEVICES,plural, =0{Una o più estensioni di Palmium stavano accedendo a 1 dispositivo USB}=1{Una o più estensioni di Palmium stanno accedendo a 1 dispositivo USB}other{Una o più estensioni di Palmium stanno accedendo a # dispositivi USB}}</translation>
+<translation id="5339430930115142959">Accedi a Palmium per trovare il tuo elenco di lettura e altri dati dal <ph name="DEVICE" /></translation>
+<translation id="6889775533171696129">Cronologia di Palmium</translation>
+<translation id="5187795071973219862">Il programma di installazione non è riuscito a decomprimere l'archivio. Scarica di nuovo Palmium.</translation>
+<translation id="310459126943037700">Impossibile terminare le attività.</translation>
+<translation id="7399470163687276553">Mantieni password, preferiti e cronologia perfettamente sincronizzati tra i dispositivi. Accedi facilmente alle funzionalità che conosci e che ami aggiornando il browser predefinito su Palmium.</translation>
+<translation id="4952429329034228513">Palmium sta utilizzando il microfono.</translation>
+<translation id="3137969841538672700">Trascina per cercare</translation>
+<translation id="2652050825147322636">Questa scheda utilizza risorse aggiuntive. Per migliorare le prestazioni, consenti a Palmium di renderla inattiva.</translation>
+<translation id="1744320842253034005">Per condividere lo schermo, consenti la Registrazione dello schermo per Palmium nelle Impostazioni di sistema</translation>
+<translation id="906892221427279005">Riavvia Palmium</translation>
+<translation id="3161522574479303604">Tutte le lingue</translation>
+<translation id="5684611147227632156">Apri link in una finestra di navigazione in inco&amp;gnito di Palmium</translation>
+<translation id="3183555099201190073">Accedi alla Ricerca da qualsiasi scheda</translation>
+<translation id="8211783566608406002">Personalizza il tuo nuovo profilo Palmium</translation>
+<translation id="4833788557244961824">Puoi continuare a chattare con AI Mode senza cambiare schede. Per iniziare, accedi a Palmium. Potrai anche usare le password e altri dati su tutti i tuoi dispositivi.</translation>
+<translation id="9057708113965048623">In un secondo momento, Palmium può chiederti se vuoi usare le informazioni salvate per compilare automaticamente i moduli per te</translation>
+<translation id="1458607819314630043">Palmium non è in grado di leggere e scrivere nella directory dei dati:
+
+<ph name="USER_DATA_DIRECTORY" /></translation>
+<translation id="2503479379120028703">Accedi a Palmium per trovare le tue estensioni e altri dati dal <ph name="DEVICE" /></translation>
+<translation id="3740637465649494352">{COUNT,plural, =1{È disponibile un nuovo aggiornamento di Palmium che verrà applicato al prossimo riavvio. La finestra isolata non verrà riaperta.}other{È disponibile un nuovo aggiornamento di Palmium che verrà applicato al prossimo riavvio. # finestre isolate non verranno riaperte.}}</translation>
+<translation id="3286538390144397061">Riavvia adesso</translation>
+<translation id="5689560907966713625">Mancano le chiavi dell'API di Google. Alcune funzionalità di Palmium verranno disattivate.</translation>
+<translation id="8045706734604709639">Continua a eseguire applicazioni in background dopo la chiusura di Palmium</translation>
+<translation id="5708482748810004241">Palmium ti avvisa prima di caricare qualsiasi sito che utilizza una connessione non sicura</translation>
+<translation id="3352986031709923790">angolo in alto a destra dell'area di ricerca: destra <ph name="RIGHT" />%, in alto <ph name="TOP" />%</translation>
+<translation id="8371249343834135171">Dati di Palmium nel tuo account</translation>
+<translation id="4683147183249363260">Usa le tue password con Palmium sullo smartphone</translation>
+<translation id="3387527074123400161">Chromium OS</translation>
+<translation id="4844651274121304647">Vuoi passare a un profilo Palmium esistente?</translation>
+<translation id="3412460710772753638">In Gestore delle password su questo dispositivo</translation>
+<translation id="1333095197731121321">Accedi a Palmium per trovare i tuoi preferiti e altri dati dal <ph name="DEVICE" /></translation>
+<translation id="3438772217992559640">Cerca in questa scheda con la Ricerca immagini</translation>
+<translation id="2918910015954873935">Estendi la Navigazione sicura avanzata con Palmium sul tuo smartphone</translation>
+<translation id="1022416759872968143">Personalizzazione di Palmium in corso…</translation>
+<translation id="6122835720162939453">Verranno eliminati <ph name="ITEMS_COUNT" /> elementi da questo dispositivo. Per recuperare i dati in un secondo momento, accedi a Palmium come <ph name="USER_EMAIL" />.</translation>
+<translation id="5756419452506986699">La scorciatoia <ph name="SHORTCUT" /> consente di passare da un profilo Palmium all'altro</translation>
+<translation id="2189224521941278934">Chiudi tutte le finestre di Palmium e riprova.</translation>
+<translation id="6366485004461902914">Per condividere la finestra, consenti la Registrazione dello schermo per Palmium nelle Impostazioni di sistema.</translation>
+<translation id="8677051342198911413"><ph name="EXISTING_USER" /> ha già eseguito l’accesso.  Per tenere separata la tua navigazione, accedi a Palmium nel tuo profilo per <ph name="USER_EMAIL_ADDRESS" />.</translation>
+<translation id="213965623288951612">Codice QR per scaricare il browser Palmium sui dispositivi mobili</translation>
+<translation id="1475955140266922866">Per condividere lo schermo, consenti la Registrazione dello schermo per Palmium nelle Impostazioni di sistema.</translation>
+<translation id="3597003331831379823">Impossibile eseguire la configurazione con privilegi elevati. <ph name="METAINSTALLER_ERROR" /></translation>
+<translation id="3379521504314844498">Accedi a Palmium</translation>
+<translation id="36205707939705218"><ph name="USER_NAME" />, <ph name="EMAIL" />. Abbonamento.</translation>
+<translation id="1819685182397671812">{COUNT,plural, =0{È disponibile un nuovo aggiornamento di Palmium che verrà installato appena eseguirai il riavvio.}=1{È disponibile un nuovo aggiornamento di Palmium che verrà installato appena eseguirai il riavvio. La finestra Incognito non verrà riaperta.}other{È disponibile un nuovo aggiornamento di Palmium che verrà installato appena eseguirai il riavvio. Le # finestre Incognito non verranno riaperte.}}</translation>
+<translation id="3667616615096815454">Impossibile installare l'applicazione. Applicazione sconosciuta al server.</translation>
+<translation id="2592631185022220603">Usa la <ph name="BEGIN_LINK" />tua passphrase<ph name="END_LINK" /> per criptare tutti i dati di Palmium nel tuo Account Google. I metodi di pagamento e gli indirizzi memorizzati su Google Pay non verranno criptati. La cronologia di navigazione di Palmium non verrà sincronizzata.</translation>
+<translation id="7260608704374867215">{COUNT,plural, =0{L'amministratore richiede il riavvio di Palmium per installare questo aggiornamento}=1{L'amministratore richiede il riavvio di Palmium per installare questo aggiornamento. La finestra Incognito non verrà riaperta.}other{L'amministratore richiede il riavvio di Palmium per installare questo aggiornamento. Le # finestre Incognito non verranno riaperte.}}</translation>
+<translation id="9105329835194926078">Apri link in una nuova &amp;scheda di Palmium</translation>
+<translation id="1069386781518580628">Collega Palmium e altri servizi Google per la personalizzazione e altri scopi</translation>
+<translation id="3729187154190517324">Approfondisci la ricerca aggiungendo più schede, file e strumenti utilizzando il pulsante "Aggiungi una scheda e altro".</translation>
+<translation id="3751920144677881410">Dal pulsante "Riquadro laterale della Ricerca" sulla barra degli strumenti, puoi riaprire il riquadro laterale della Ricerca per fare domande mentre navighi</translation>
+<translation id="7325647638910334224">Gestisci i profili Palmium</translation>
+<translation id="7070318679549502902">Scopri perché Palmium blocca alcuni download</translation>
+<translation id="4243883931158755970">Utilizza lo spazio sul dispositivo. Palmium rimuove i modelli di AI non utilizzati dopo 45 giorni o quando lo spazio di archiviazione è insufficiente</translation>
+<translation id="6183691849931238734">Palmium ti avviserà qualora fosse necessario un controllo da parte tua</translation>
+<translation id="1007177658746978651">Palmium precarica le pagine che è probabile che visiterai, in modo che vengano caricate più rapidamente quando lo farai</translation>
+<translation id="3810973564298564668">Gestisci</translation>
+<translation id="3350959600560316525">Per usare le password salvate, segui il codice QR, scarica Palmium per iOS e accedi al tuo Account Google</translation>
+<translation id="4597624813316782151"><ph name="PAGE_TITLE" /> - Palmium</translation>
+<translation id="6256574627302468924">Accedi a Palmium per trovare i tuoi preferiti e altri dati su tutti i dispositivi</translation>
+<translation id="6353076587224996218">{COUNT,plural, =1{L'amministratore richiede il riavvio di Palmium per applicare questo aggiornamento. La finestra isolata non verrà riaperta.}other{L'amministratore richiede il riavvio di Palmium per applicare questo aggiornamento. # finestre isolate non verranno riaperte.}}</translation>
+<translation id="3885770153807205175">Selettore lingua</translation>
+<translation id="5438641917123119957">Personalizza e controlla Palmium. C'è qualcosa che richiede la tua attenzione. Fai clic per avere informazioni dettagliate.</translation>
+<translation id="3892148308691398805">Copia testo</translation>
+<translation id="7597124231375932832">Questa estensione viola le norme del Chrome Web Store e potrebbe non essere sicura. Rimuovila da Palmium in modo che non possa più vedere e modificare i tuoi dati sui siti che visiti, incluse le tue informazioni personali.</translation>
+<translation id="3909954316701345612">Nuova icona, stessa scorciatoia: fai clic per fare domande mentre navighi con il riquadro della Ricerca.</translation>
+<translation id="3941890832296813527">Errore di installazione: il nome file del programma di installazione non è valido o non è supportato.</translation>
+<translation id="6934998570581940167">Palmium sta cercando di copiare le password. Per consentire l'operazione, digita la tua password Windows.</translation>
+<translation id="6841685446500667235">Accedi a Palmium per trovare le tue informazioni salvate e altri dati su tutti i dispositivi</translation>
+<translation id="4756732825496694392">Questo browser gestito può utilizzare Gemini configurato per il lavoro tramite <ph name="DOMAIN" />. Può trovare informazioni e fornire risposte fondate su file e servizi dell'organizzazione. Per procedere con il passaggio è necessario riavviare Palmium.</translation>
+<translation id="395904275706073188">Le pagine protette non possono essere lette. Prova con un'altra pagina.</translation>
+<translation id="50522737614405408">Scopri in che modo Palmium ti protegge</translation>
+<translation id="3967822245660637423">Download completato</translation>
+<translation id="4041943699064589987">Quando digiti nella barra degli indirizzi o nella casella di ricerca, Palmium invia ciò che digiti agli strumenti di ricerca, all'AI e all'agente della tua organizzazione per ricevere suggerimenti.</translation>
+<translation id="3975724895399328945">Informazioni su &amp;Google Chrome for Testing</translation>
+<translation id="399788104667917863">Fissa sulla barra degli strumenti</translation>
+<translation id="4016217212818346953">Stai al sicuro con Gestore delle password</translation>
+<translation id="4022972681110646219">Traduci schermata</translation>
+<translation id="4023601594785368013">Lingua originale: <ph name="LANGUAGE" /></translation>
+<translation id="5803649252138471327">Apri i link in Palmium da qualsiasi app. Inoltre, per un accesso più facile, l'app viene fissata sulla barra delle applicazioni.</translation>
+<translation id="2199137660439493979">Contribuisci a migliorare Palmium indicando le <ph name="BEGIN_LINK" />impostazioni attuali<ph name="END_LINK" /></translation>
+<translation id="4055805654398742145">Gestore delle p&amp;assword</translation>
+<translation id="4062925381179797083">Il pulsante "Riquadro della Ricerca" sulla barra degli strumenti ha una nuova icona. Fai clic per fare domande mentre navighi con il riquadro della Ricerca.</translation>
+<translation id="4906512233390385926">{COUNT,plural, =1{La tua organizzazione chiude automaticamente Palmium quando non viene utilizzato per 1 minuto. I dati di navigazione vengono eliminati. Potrebbero essere inclusi cronologia, compilazione automatica e download.}other{La tua organizzazione chiude automaticamente Palmium quando non viene utilizzato per # minuti. I dati di navigazione vengono eliminati. Potrebbero essere inclusi cronologia, compilazione automatica e download.}}</translation>
+<translation id="2641961338888505895">Modalità Incognito di Palmium</translation>
+<translation id="8716902718265206914">Vai alla pagina Informazioni su Palmium</translation>
+<translation id="3554572761023068435">Personalizza Palmium per dare un nuovo look al tuo browser</translation>
+<translation id="6941190101307085482">Personalizza Palmium</translation>
+<translation id="4148957013307229264">Installazione...</translation>
+<translation id="217893966900810684">Aggiorna Palmium per navigare in sicurezza</translation>
+<translation id="8648692186291635242"><ph name="PAGE_TITLE" /> - Accesso rete - Palmium</translation>
+<translation id="2582270770185719026"><ph name="EXISTING_USER" /> ha già fatto l’accesso. Per mantenere separata la tua attività di navigazione, accedi a Palmium con il tuo profilo personale come <ph name="USER_EMAIL_ADDRESS" />. Potrai anche accedere all'elenco di lettura e molto altro su tutti i tuoi dispositivi.</translation>
+<translation id="3059853877264695647">Scopri app, giochi, estensioni e temi straordinari per Palmium.</translation>
+<translation id="8686751416993226147">Accedi a Palmium per trovare questa estensione e altro su tutti i tuoi computer</translation>
+<translation id="3665214559474788589">Per navigare online in modo più sicuro con le scelte del tuo genitore, passa al tuo profilo Palmium dove hai già eseguito l'accesso come <ph name="USER_EMAIL_ADDRESS" /></translation>
+<translation id="4222932583846282852">Annullamento…</translation>
+<translation id="4224210481850767180">L'installazione è stata annullata.</translation>
+<translation id="227632721731765680">Ricevi un avviso in caso di siti pericolosi, inclusi quelli di cui Google non era a conoscenza, in base all'analisi di più dati provenienti dai siti rispetto al livello Protezione standard. Puoi scegliere di ignorare gli avvisi di Palmium.</translation>
+<translation id="3586460993310254111">Uscita da Palmium</translation>
+<translation id="7774309839910581890">Ricevi assistenza per Palmium</translation>
+<translation id="4275788652681621337">Chiudi riquadro laterale</translation>
+<translation id="4281844954008187215">Termini di servizio</translation>
+<translation id="4943279465965632256">Installazione non riuscita a causa di un errore imprecisato. Se Palmium è in esecuzione, chiudilo e riprova.</translation>
+<translation id="8931885680059909919">Esporta password da Palmium</translation>
+<translation id="4304713468139749426">Gestore delle password</translation>
+<translation id="4334241893986177674">Cerca questo screenshot</translation>
+<translation id="2051286056370035389">Avvia Palmium all'avvio di Windows</translation>
+<translation id="4400772909124543403">Nessun aggiornamento disponibile</translation>
+<translation id="4091009494289408250">Vuoi uscire comunque da Palmium?</translation>
+<translation id="4413205837991854510">Mostra sempre la scorciatoia per la ricerca immagini</translation>
+<translation id="5300829196783627106">Lascia Palmium in esecuzione in background</translation>
+<translation id="1692571426448967063">{NUM_EXTENSIONS,plural, =1{Palmium consiglia di rimuoverla. <ph name="BEGIN_LINK" />Scopri di più sulle estensioni supportate<ph name="END_LINK" />}other{Palmium ti consiglia di rimuoverle. <ph name="BEGIN_LINK" />Scopri di più sulle estensioni supportate<ph name="END_LINK" />}}</translation>
+<translation id="1730089639661549106">Personalizza e controlla Palmium</translation>
+<translation id="4427306783828095590">La protezione avanzata blocca malware e tentativi di phishing con maggiore efficacia</translation>
+<translation id="4434353761996769206">Errore del programma di installazione: <ph name="INSTALLER_ERROR" /></translation>
+<translation id="2066960838607390679"><ph name="MANAGER" /> gestisce Palmium</translation>
+<translation id="6032272551790004249">Aggiungi profilo Palmium</translation>
+<translation id="4447409407328223819">Informazioni su Chrome for Testing</translation>
+<translation id="7874088410016171551">Per usare e salvare i dati di Palmium nel tuo Account Google, inserisci la passphrase</translation>
+<translation id="4493028449971051158">Errore di avvio: esegui il programma di installazione come amministratore.</translation>
+<translation id="4501471624619070934">Installazione non riuscita perché l'accesso in questo paese è sottoposto a limitazioni.</translation>
+<translation id="731053094999079895">Per questa estensione non sono state pubblicate Norme di tutela della privacy, ad esempio la modalità di raccolta e utilizzo dei dati. Palmium consiglia di rimuoverla.</translation>
+<translation id="8482300576768671898">Ti diamo il benvenuto in Palmium; nuova finestra del browser aperta</translation>
+<translation id="657143840785194846">Palmium deve avere l'autorizzazione per mappare l'ambiente circostante e monitorare le tue mani</translation>
+<translation id="7180717229705289927">Hai già eseguito l'accesso come <ph name="USER_EMAIL_ADDRESS" /> in un altro profilo Palmium</translation>
+<translation id="3376043311072692508">Palmium precarica le pagine per velocizzare la navigazione e la ricerca. <ph name="BEGIN_LINK" />Scopri di più sul precaricamento delle pagine<ph name="END_LINK" /></translation>
+<translation id="4549180975214802957">Migliora la sicurezza online per tutti segnalando un sito che ritieni dannoso.</translation>
+<translation id="4685167152901227508">Palmium ha bloccato questo download perché hai disattivato Navigazione sicura e non è possibile verificare il file</translation>
+<translation id="837046808146321306">Prova Google Lens con Palmium sul tuo smartphone</translation>
+<translation id="4594305310729380060">In Gestore delle password su questo dispositivo</translation>
+<translation id="8531609781506152707">Applicazioni Palmium</translation>
+<translation id="4598116752460667024">Cerca qualsiasi procedura nell'elenco.</translation>
+<translation id="4602691126289526388">Fai domande in tutta semplicità mentre navighi con la Ricerca</translation>
+<translation id="8883519958864278220">Aggiornamento quasi completato. Riavvia Palmium per terminare l'aggiornamento.</translation>
+<translation id="2652654057922545981">Consente di accelerare i siti con il motore V8 di Palmium, ma rende Palmium leggermente meno resistente agli attacchi</translation>
+<translation id="5071634228547930914">Apri la ricerca con Palmium</translation>
+<translation id="3156921360899701787">Condividi uno screenshot di contenuti esterni a Palmium, come altre app o altri file</translation>
+<translation id="7265189865720829226">Profilo Palmium</translation>
+<translation id="1506934227031967323">Avviso: Palmium non è in grado di impedire alle estensioni di registrare la tua cronologia di navigazione. Per disattivare questa estensione in modalità Incognito, deseleziona questa opzione.</translation>
+<translation id="5339020387324163558">Se condividi anche report sull'utilizzo di Palmium, questi report includono gli URL visitati</translation>
+<translation id="4673710618874938871">Hai fatto l'accesso come <ph name="USER_NAME" />, abbonamento. Apri il menu dell'account</translation>
+<translation id="7086592261613625686">Sembra che il profilo sia in uso in un altro processo Palmium (<ph name="PROCESS_ID" />) su un altro computer (<ph name="HOST_NAME" />). Palmium ha bloccato il profilo affinché non venga danneggiato. Se sei sicuro che nessun altro processo stia utilizzando questo profilo, puoi sbloccare il profilo e riavviare Palmium.</translation>
+<translation id="4680828127924988555">Annulla l'installazione</translation>
+<translation id="4897771579543566410">Alcuni dati di Palmium non sono ancora stati salvati nel tuo Account Google. Prova ad attendere qualche minuto prima di uscire. Se esci ora, questi dati verranno eliminati.</translation>
+<translation id="6248586637307962933">Se hai eseguito l'accesso, puoi usare le password e altri dati del tuo Account Google in Palmium. <ph name="SHORTCUT" /> può modificare le impostazioni dei servizi Google.</translation>
+<translation id="4997289944109770229">Qualcuno ha già eseguito l'accesso a Palmium su questo computer come <ph name="ACCOUNT_EMAIL_LAST" />. Crea un nuovo utente Palmium per tenere separate le tue informazioni.</translation>
+<translation id="4724676981607797757">Installazione non riuscita a causa di un errore di protocollo non supportato.</translation>
+<translation id="8938444507138936949">Vuoi chiudere comunque Palmium?</translation>
+<translation id="1895086907945363627">È stato appena applicato un aggiornamento di sicurezza speciale per Palmium. Riavvia ora e le schede verranno ripristinate.</translation>
+<translation id="5053385582857922150">Non hai visitato il sito di recente. Palmium ha rimosso <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> e altre <ph name="COUNT" /> autorizzazioni.</translation>
+<translation id="5757212851943526685">Recupera più informazioni salvate in Palmium</translation>
+<translation id="4328015424016809483">Se Gemini in Palmium è aperto, il riquadro laterale rimane aperto quando crei nuove schede</translation>
+<translation id="479167709087336770">Viene usato lo stesso controllo ortografico utilizzato nella Ricerca Google. Il testo che digiti nel browser viene inviato a Google. Puoi modificare questo comportamento in qualsiasi momento nelle impostazioni.</translation>
+<translation id="8298245384002091028">Utilizza Palmium senza un account</translation>
+<translation id="8988254613395963981">Regola inbound per consentire il traffico mDNS in Palmium.</translation>
+<translation id="8437485778839007030">Riavvia per aggiornare &amp;Palmium</translation>
+<translation id="4918086044614829423">Accetto</translation>
+<translation id="4918844574251943176">Immagine copiata</translation>
+<translation id="5833662412264369132">Accedi a Palmium per trovare il tuo elenco di lettura e altri dati su tutti i dispositivi</translation>
+<translation id="710124261407378233">Palmium è in modalità background.</translation>
+<translation id="6934567985562009988">Fai clic per chiudere la finestra di dialogo di accesso a Palmium</translation>
+<translation id="4722808109278964469">Con i profili Palmium puoi separare tutti i tuoi contenuti di Palmium. Crea profili per amici e familiari oppure dividi i dati di lavoro e i contenuti di svago.</translation>
+<translation id="786305628139259996">Il tuo account in Palmium</translation>
+<translation id="5088350632679445418">Avvia un nuovo thread con la Ricerca</translation>
+<translation id="3969441003959538528">Palmium deve avere l'autorizzazione per monitorare le tue mani</translation>
+<translation id="3875192529481659055">Non hai visitato il sito di recente. Palmium ha rimosso <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> e <ph name="PERMISSION_3" />.</translation>
+<translation id="958566272473231400">Accedi a Palmium</translation>
+<translation id="5174969993834422967">Di solito blocchi le notifiche. Per ricevere notifiche da questo sito, fai clic sull'icona delle notifiche nell'angolo destro della barra degli indirizzi.</translation>
+<translation id="5174983315706567306">Spazio su disco insufficiente.</translation>
+<translation id="5184662919967270437">Aggiornamento del dispositivo in corso</translation>
+<translation id="757144376348739809">L'account Palmium richiede la ri-autenticazione</translation>
+<translation id="5281702434122122863">Uscita da Palmium</translation>
+<translation id="5234764350956374838">Ignora</translation>
+<translation id="5248765037108226189">Puoi riaprire la Ricerca in Chrome per fare domande mentre navighi</translation>
+<translation id="6587936506145169787">Apri link in una finestra Inco&amp;gnito di Palmium</translation>
+<translation id="5251599664870628153">Il pulsante "Riquadro laterale della Ricerca" sulla barra degli strumenti ha una nuova icona. Fai clic per fare domande mentre navighi con il riquadro laterale della Ricerca.</translation>
+<translation id="5254294706894496832">Puoi fissare il riquadro della Ricerca per fare domande mentre navighi</translation>
+<translation id="8697852987467208136">Riavvia Palmium per applicare le modifiche</translation>
+<translation id="5543923311628719254">Scarica l'app Palmium</translation>
+<translation id="2435044898079596687">Quando navighi in modalità Incognito, Palmium ti avvisa prima di caricare un sito utilizzando una connessione non sicura</translation>
+<translation id="5151684973545053425">Cerca con Palmium</translation>
+<translation id="6339850892211393282">Servizio interno di Palmium Updater</translation>
+<translation id="174692767520998286">Usale insieme ad altre funzionalità di Gemini in Palmium</translation>
+<translation id="5346389065299425353">Approfondisci la ricerca aggiungendo più schede, file e strumenti</translation>
+<translation id="7550917462094337362">Palmium ha trovato alcuni consigli per la sicurezza da farti esaminare</translation>
+<translation id="9212387038391158351">Altri profili Palmium</translation>
+<translation id="5368118228313795342">Codice aggiuntivo: <ph name="EXTRA_CODE" />.</translation>
+<translation id="8537800214822177153">Per accedere alla personalizzazione, includi Palmium in Attività web e app</translation>
+<translation id="6869286830892088401">Apri la ricerca con Palmium</translation>
+<translation id="7450109793569277856">Scopri perché Palmium blocca alcuni file</translation>
+<translation id="4957507339522639359">Aggiornamento di Palmium in corso (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="1781715556589778835"><ph name="EXISTING_USER" /> ha già fatto l’accesso. Per mantenere separata la tua attività di navigazione, accedi a Palmium con il tuo profilo personale come <ph name="USER_EMAIL_ADDRESS" />. Potrai anche accedere alle estensioni e molto altro su tutti i tuoi dispositivi.</translation>
+<translation id="473075723386853953">Consenti l'accesso a Palmium</translation>
+<translation id="1860940193181666878">Rimuovi da Palmium</translation>
+<translation id="997828403528461908">Riduce le prestazioni, ma rende Palmium più resistente agli attacchi</translation>
+<translation id="3935983898452616050">Imposta Palmium come browser predefinito</translation>
+<translation id="7677409128428576240">Mostra la ricerca con Palmium nella barra delle app di Windows e attiva la scorciatoia da tastiera</translation>
+<translation id="1073540804177630269"><ph name="PAGE_TITLE" /> - Palmium beta</translation>
+<translation id="5090620615908156117">{NUM_TABS,plural, =1{Palmium consiglia di mettere in pausa la scheda che rallenta il browser}other{Palmium consiglia di mettere in pausa le schede che rallentano il browser}}</translation>
+<translation id="705624258461821366">Palmium potrebbe non funzionare correttamente perché non è più supportato su questa distribuzione Linux</translation>
+<translation id="7399509196779622548">Palmium ha bloccato questo download perché il file può danneggiare i tuoi account personali e dei social network</translation>
+<translation id="2362159680446094728">Palmium sta cercando di modificare le password. Per consentire la modifica, digita la tua password Windows.</translation>
+<translation id="550687958592841318">{NUM_TABS,plural, =1{Annulla la condivisione della scheda con la Ricerca}other{Annulla la condivisione di # schede con la Ricerca}}</translation>
+<translation id="5524890928877629608">angolo in alto a sinistra dell'area di ricerca: sinistra <ph name="LEFT" />%, in alto <ph name="TOP" />%</translation>
+<translation id="5933740370146969032">Apri PDF in Palmium</translation>
+<translation id="5557035028197464376">La Ricerca in Chrome è stata fissata alla barra degli strumenti!</translation>
+<translation id="1045848378452297948">Per motivi di sicurezza, Palmium disattiva l'ottimizzazione di JavaScript quando visiti un sito per la prima volta.
+
+Se questa pagina non funziona come previsto, prova a consentire l'ottimizzazione.</translation>
+<translation id="1252311418781409204">Mostra Gemini in Palmium nella barra dei menu del Mac e attiva la scorciatoia da tastiera</translation>
+<translation id="2168480286083009370"><ph name="EXISTING_USER" /> ha già eseguito l’accesso. Per tenere separata la tua navigazione, accedi a Palmium nel tuo profilo per <ph name="USER_EMAIL_ADDRESS" />. Potrai anche accedere alle informazioni salvate e ad altri dati del <ph name="DEVICE" />.</translation>
+<translation id="5579324208890605088">Errore di avvio: esegui il programma di installazione come utente normale, non come amministratore.</translation>
+<translation id="7392265148889706300">Usa Palmium per impostazione predefinita e fissalo</translation>
+<translation id="5595526984151073167">{NUM_TABS,plural, =1{Condividi scheda con la Ricerca}other{Condividi # schede con la Ricerca}}</translation>
+<translation id="1458744364391824992">{COUNT,plural, =1{L'amministratore richiede il riavvio di Palmium per applicare un aggiornamento. La finestra isolata non verrà riaperta.}other{L'amministratore richiede il riavvio di Palmium per applicare un aggiornamento. # finestre isolate non verranno riaperte.}}</translation>
+<translation id="5596627076506792578">Altre opzioni</translation>
+<translation id="5264296171710514730">Ti stai perdendo nuove funzionalità e correzioni di sicurezza. Per aggiornare Palmium, utilizza il gestore di pacchetti.</translation>
+<translation id="5608863008645990586">Passa a Gemini Enterprise gestito da <ph name="DOMAIN" /></translation>
+<translation id="3521656661035433866">È disponibile un <ph name="IMPORTANT_UPDATE" />. Puoi riavviare ora o impostare Palmium in modo che si aggiorni la prossima volta che lo schermo rimane acceso e inutilizzato per <ph name="IDLE_DURATION" />.</translation>
+<translation id="5901125437686870184">{0,plural, =0{È disponibile un aggiornamento di Palmium}=1{È disponibile un aggiornamento di Palmium}other{È disponibile un aggiornamento di Palmium da # giorni}}</translation>
+<translation id="6275953940135035004">Elimina sempre i dati dei siti dal dispositivo alla chiusura di Palmium</translation>
+<translation id="4306508601727269448">Riavvia subito Palmium</translation>
+<translation id="7238541526204041837">Per ricevere gli aggiornamenti futuri di Palmium, devi avere Windows 10 versione 1809 o successive. Questo computer utilizza una versione meno recente di Windows 10.</translation>
+<translation id="5669863904928111203">ChromeOS non è aggiornato</translation>
+<translation id="5690427481109656848">Google LLC</translation>
+<translation id="6021315452276422674">Visualizza Palmium in questa lingua</translation>
+<translation id="569897634095159764">Impossibile connettersi a internet. Il server proxy richiede l'autenticazione.</translation>
+<translation id="2043740853217512299">I siti e Palmium possono utilizzare l'AI che viene eseguita direttamente sul tuo dispositivo per funzionalità come riepiloghi, correzione di bozze, sottotitoli codificati e altro ancora. Questa funzionalità è separata da Gemini in Palmium. <ph name="BEGIN_LINK" />Scopri di più sull'AI on-device<ph name="END_LINK" /></translation>
+<translation id="5762954990778294910">Dal pulsante "Riquadro della Ricerca" sulla barra degli strumenti, puoi riaprire il riquadro della Ricerca per fare domande mentre navighi</translation>
+<translation id="3856838563509735913">Palmium libera la memoria dalle schede non attive. In questo modo le schede attive e altre app hanno più risorse per il computer e mantengono Palmium veloce. Le schede inattive si riattivano automaticamente quando ci torni. <ph name="BEGIN_LINK" />Scopri di più sulla modalità Risparmio memoria<ph name="END_LINK" /></translation>
+<translation id="7791948104812136129">Se dimentichi la passphrase o vuoi modificare questa impostazione, <ph name="SETTINGS_LINK" /> i dati di Palmium nel tuo account.</translation>
+<translation id="8663488237959884890">Mantieni password, preferiti e cronologia perfettamente sincronizzati tra i dispositivi impostando Palmium come browser predefinito.</translation>
+<translation id="5809516625706423866">Impossibile connettersi a internet. HTTP 401 Autorizzazione assente. Controlla la configurazione del proxy.</translation>
+<translation id="7944597049356281904">Consente di accelerare i siti con il motore V8 di Palmium, ma rende Palmium leggermente meno resistente agli attacchi. Questa impostazione non è attiva.</translation>
+<translation id="4019890053075867702">Aggiorna Palmium per usare e salvare i dati di Palmium nel tuo Account Google</translation>
+<translation id="5824893331272123205">Impossibile caricare questo riquadro. Riprova.</translation>
+<translation id="5840880340010374616">Chiudi riquadro della Ricerca</translation>
+<translation id="3852711243735797625">Benvenuto in Palmium</translation>
+<translation id="5871205389137001634">Fai clic per uscire dalla ricerca immagini</translation>
+<translation id="8643680963487546153">Palmium ha rilevato che i seguenti elementi contengono malware:</translation>
+<translation id="7098299033940389725">Palmium esegue controlli regolari per verificare che il browser disponga delle impostazioni più sicure. Ti informeremo qualora fosse necessario un controllo da parte tua.</translation>
+<translation id="5895138241574237353">Riavvia</translation>
+<translation id="7691803537092338912">Gemini Enterprise in Palmium</translation>
+<translation id="2323169954492044898">Per supportare funzionalità come la protezione antifrode, Palmium può utilizzare modelli di AI che vengono eseguiti direttamente sul tuo dispositivo. Se questa opzione è disattivata, queste funzionalità potrebbero non funzionare. <ph name="BEGIN_LINK" />Scopri di più sull'AI on-device<ph name="END_LINK" /></translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE" /> - Accesso rete</translation>
+<translation id="5906655207909574370">Aggiornamento quasi completato. Riavvia il dispositivo per terminare l'aggiornamento.</translation>
+<translation id="5924017743176219022">Connessione a Internet in corso…</translation>
+<translation id="5941711191222866238">Riduci a icona</translation>
+<translation id="7651370407280893439">Rendi Palmium personale</translation>
+<translation id="6277931832968299466">Puoi sempre gestire il tuo account in Palmium da questo menu.</translation>
+<translation id="5960071705175224773">Le tue impostazioni sono state modificate da un'app sconosciuta</translation>
+<translation id="2821397997448190567">{COUNT,plural, =1{La tua organizzazione chiude automaticamente Palmium quando non viene utilizzato per 1 minuto.}other{La tua organizzazione chiude automaticamente Palmium quando non viene utilizzato per # minuti.}}</translation>
+<translation id="5990360079535151574">Dal pulsante "Attività contestuali" sulla barra degli strumenti, puoi riaprire Attività contestuali per fare domande mentre navighi</translation>
+<translation id="5996342273201332056">Puoi fissare il riquadro laterale della Ricerca per fare domande mentre navighi</translation>
+<translation id="6009821354356307391">Fai una domanda aggiuntiva</translation>
+<translation id="6040143037577758943">Chiudi</translation>
+<translation id="4172029727358238119">Per proteggere i tuoi dati, consenti a Palmium di rimuovere le autorizzazioni dai siti che non hai visitato di recente. Le notifiche non vengono interrotte.</translation>
+<translation id="4375273321505146083">&amp;Apri in Palmium</translation>
+<translation id="6069027071882229820">Copia come immagine</translation>
+<translation id="8693673068248119706">L'estensione <ph name="EXTENSION_NAME" /> è stata aggiunta a Palmium</translation>
+<translation id="6076631285161795690">Dal pulsante "Ricerca in Chrome" sulla barra degli strumenti, puoi riaprire Ricerca in Chrome per fare domande mentre navighi</translation>
+<translation id="6090632163254655665">Riapri riquadro laterale della Ricerca</translation>
+<translation id="7545551634133705370">È disponibile un nuovo aggiornamento.</translation>
+<translation id="1164436487951295754">On • Palmium non può verificare la provenienza dell'estensione</translation>
+<translation id="3426052592268723901">Il tuo account in Palmium</translation>
+<translation id="6114975763361458436">Chiudi Ricerca nel riquadro laterale</translation>
+<translation id="2262449475839034873">Consenti all'estensione di mostrare le richieste di accesso nella barra degli strumenti di Palmium</translation>
+<translation id="4731754711455144646"><ph name="FILE_NAME" /> è pericoloso, pertanto è stato bloccato da Palmium.</translation>
+<translation id="4796456269204917087">A breve Palmium chiuderà ed eliminerà i dati</translation>
+<translation id="4360021047686515788">Puoi passare da un profilo Palmium all'altro qui</translation>
+<translation id="7357257660446028722">Se consenti i cookie, Palmium potrebbe usarli durante il precaricamento</translation>
+<translation id="6165508094623778733">Scopri di più</translation>
+<translation id="4170442367982750000">Cancella i dati di Palmium nel tuo account</translation>
+<translation id="599392126206868214">Questo file potrebbe essere pericoloso<ph name="LINE_BREAK" />Palmium può controllare il download per te se fornisci la password. Le informazioni sul file vengono inviate a Google Navigazione sicura, ma i contenuti e la password del file rimangono sul dispositivo.</translation>
+<translation id="6182736845697986886">Installazione non riuscita a causa di un errore interno del server di aggiornamento.</translation>
+<translation id="5426985200647333671">Assicurati di aver effettuato l'accesso a Palmium sul tuo dispositivo <ph name="TARGET_DEVICE_NAME" /> e prova a ripetere l'invio.</translation>
+<translation id="5021896125801501824">Cerca e fai domande ovunque ti trovi, anche se Palmium è ridotto a icona. Consente l'esecuzione di Palmium in background.</translation>
+<translation id="6210269448287455102">Riapri Ricerca nel riquadro laterale</translation>
+<translation id="5148842560021953932">Questo computer ha già una versione più recente di Palmium. Se il software non funziona, disinstalla Palmium e riprova.</translation>
+<translation id="7416838900257341625">{0,plural, =0{Palmium verrà riavviato ora}=1{Palmium verrà riavviato tra 1 secondo}other{Palmium verrà riavviato tra # secondi}}</translation>
+<translation id="7128297303619644849">Palmium si aggiornerà quando lo schermo non sarà in uso</translation>
+<translation id="5964827785551827365">Controlla gli URL confrontandoli con un elenco di siti non sicuri memorizzato in Palmium</translation>
+<translation id="1856068737357069473">Imposta Palmium come browser predefinito</translation>
+<translation id="6248988683584659830">Cerca nelle impostazioni</translation>
+<translation id="3189253672808684335">Palmium scarica e aggiorna automaticamente questi modelli di AI</translation>
+<translation id="6869647767229086056">Uscire da Palmium?</translation>
+<translation id="4307506800840801355">Queste schede utilizzano risorse aggiuntive. Per migliorare le prestazioni, consenti a Palmium di renderle inattive.</translation>
+<translation id="5461251569339895355">Personalizza il tuo profilo Palmium</translation>
+<translation id="8433301445908135191">Assegna un nome al tuo profilo Palmium</translation>
+<translation id="2336777918528015984">Un'estensione richiede l'accesso a Palmium</translation>
+<translation id="6347784541005925125"><ph name="FILE_NAME" /> potrebbe essere pericoloso, pertanto è stato bloccato da Palmium.</translation>
+<translation id="1104191532580568101">Palmium sta utilizzando la videocamera.</translation>
+<translation id="3223158023596286565">C'è un'altra operazione in corso su Palmium. Riprova più tardi.</translation>
+<translation id="5255193928036766466">Accedi facilmente alle funzionalità che conosci, che ami e di cui ti fidi impostando Palmium come browser predefinito.</translation>
+<translation id="4040111786670456030">Scorciatoia Palmium</translation>
+<translation id="3292861845055998933">Palmium ha bloccato questo download perché il file non viene scaricato comunemente e potrebbe essere pericoloso</translation>
+<translation id="4501417169847314923">Vuoi disinstallare Palmium?</translation>
+<translation id="6375219077595103062">Aggiungi una scorciatoia a Gestore delle password</translation>
+<translation id="9107266137951955898">Per continuare, accedi a Palmium come <ph name="EMAIL" />. In questo modo, avrai la certezza di rispettare i criteri della tua organizzazione.</translation>
+<translation id="2439884965056228673">Logo di Palmium sullo schermo di un computer.</translation>
+<translation id="4815198138119043408">Palmium è un browser web che esegue le pagine web e le applicazioni alla velocità della luce. È veloce, stabile e facile da utilizzare. Naviga su Internet in modo più sicuro grazie alla protezione da malware e phishing integrata in Palmium.</translation>
+<translation id="8350094170552990309">Palmium funziona più velocemente e le funzionalità che utilizzano JavaScript dovrebbero avere il comportamento previsto</translation>
+<translation id="6434631832954028336">Riapri riquadro della Ricerca</translation>
+<translation id="6436260184216827876">La ricerca immagini non è disponibile. Riprova più tardi.</translation>
+<translation id="6436991218539695041">Nuova icona, stessa scorciatoia: fai clic per fare domande mentre navighi con la Ricerca in Chrome.</translation>
+<translation id="6442900851116057561">Riavvia Chromium OS</translation>
+<translation id="999136507359686556">Palmium precarica ancora più pagine che è probabile che visiterai, in modo che vengano caricate più rapidamente quando lo farai</translation>
+<translation id="1096906674970488582">Scarica Palmium sullo smartphone per monitorare i prezzi e ricevere avvisi quando il prezzo cala su qualsiasi sito</translation>
+<translation id="4884043838149206873">Off • Palmium non può verificare la provenienza dell'estensione</translation>
+<translation id="5804611920841974363">Ti diamo il benvenuto nei profili Palmium</translation>
+<translation id="8311636502080627437">La prossima volta che aprirai Palmium sul tuo <ph name="DEVICE_TYPE" />, ti verrà chiesto se vuoi utilizzare i gruppi di schede.</translation>
+<translation id="5283866842436025690">Rimuovi account da Palmium</translation>
+<translation id="6475125381371849386">Avvia un nuovo thread con la Ricerca</translation>
+<translation id="6685272175842769866">Controlla anche la pagina visualizzata all'avvio di Palmium.</translation>
+<translation id="6738012355078948648">Disinstalla Palmium</translation>
+<translation id="7046644336157404926">Le scorciatoie si aprono in Palmium</translation>
+<translation id="6534946732446042463">Puoi riaprire il riquadro laterale della Ricerca per fare domande mentre navighi</translation>
+<translation id="2342325774552117926">La tua organizzazione chiude Palmium quando non viene utilizzato per <ph name="TIMEOUT_DURATION" />. I dati di navigazione sono stati eliminati. Potrebbero essere inclusi cronologia, compilazione automatica e download.</translation>
+<translation id="6556755379298048869">Cerca con una scorciatoia da tastiera.</translation>
+<translation id="4246132858597079796">Scopri di più su <ph name="BEGIN_LINK" />come Palmium mantiene privati i tuoi dati<ph name="END_LINK" /></translation>
+<translation id="4395261842556218770">Le modifiche a questa impostazione verranno applicate al riavvio di Palmium.</translation>
+<translation id="3644830890733282605">Gestisci le tue estensioni facendo clic su Estensioni nel menu principale di Palmium.</translation>
+<translation id="7072553514713704499">Puoi cambiare per vedere le password di un altro profilo Palmium</translation>
+<translation id="6152883885608030170">Per correggere gli errori ortografici, Palmium invia a Google il testo digitato nei campi di testo</translation>
+<translation id="2970920454314043018">Vai alle impostazioni di notifica di Palmium</translation>
+<translation id="6600016381025017075">Cerca qualsiasi cosa in questa pagina</translation>
+<translation id="2918186562541064499">Le modifiche verranno applicate al prossimo riavvio di Palmium.</translation>
+<translation id="6614182654067789793">{NUM_TABS,plural, =1{Condividi scheda con la Ricerca}other{Condividi # schede con la Ricerca}}</translation>
+<translation id="564746517175975729">La prossima volta che aprirai Palmium sul tuo <ph name="DEVICE_TYPE" />, ti verrà chiesto se vuoi attivare le migliori funzionalità di sicurezza di Palmium.</translation>
+<translation id="2136789135984234672">Ora Palmium si avvia all'avvio di Windows, così puoi iniziare a navigare all'istante. Puoi disattivare questo comportamento nelle impostazioni.</translation>
+<translation id="6644846457769259194">Aggiornamento del dispositivo in corso (<ph name="PROGRESS_PERCENT" />)</translation>
+<translation id="5214087306400055081">Palmium deve avere l'autorizzazione di accesso alla fotocamera per creare una mappa 3D dell'ambiente circostante</translation>
+<translation id="2675031341604170225">Se salvi anche i preferiti nel tuo Account Google, puoi monitorare i prezzi dei prodotti in Palmium e ricevere notifiche quando il prezzo scende</translation>
+<translation id="6676384891291319759">Accesso a Internet</translation>
+<translation id="3264020891225803735">Rimuovi i dati di questa app da Palmium</translation>
+<translation id="5461911209461389707">Palmium deve avere l'autorizzazione di accesso al microfono per questo sito</translation>
+<translation id="6712881677154121168">Errore di download: <ph name="DOWNLOAD_ERROR" /></translation>
+<translation id="6668658528703900813">Impossibile utilizzare il tuo profilo perché proviene da una versione più recente di Palmium.
+
+Alcune funzioni potrebbero non essere disponibili. Specifica un'altra directory per il profilo o utilizza una versione più recente di Palmium.</translation>
+<translation id="5975433119549248358">Per accedere alla personalizzazione e ad altre funzionalità, includi Palmium in Attività web e app e nei servizi Google collegati</translation>
+<translation id="1180857353545743870">Palmium è già installato per tutti gli utenti sul computer.</translation>
+<translation id="6737759643107005803">Torna a Gemini non gestito da <ph name="DOMAIN" /></translation>
+<translation id="1162114343902805181">Accedi a Palmium per vedere i tuoi preferiti e altro ancora su tutti i dispositivi. Questo preferito verrà salvato nel tuo Account Google dopo che avrai eseguito l'accesso.</translation>
+<translation id="674891594898436429">Chiudi la ricerca attiva in questa scheda</translation>
+<translation id="8114651479569997652">Consente di accelerare i siti con il motore V8 di Palmium, ma rende Palmium leggermente meno resistente agli attacchi. Questa impostazione è attiva.</translation>
+<translation id="7591495256109208897">{count,plural, =1{Alcuni dati di Palmium non sono ancora stati salvati nel tuo Account Google. Prova ad attendere qualche minuto prima di uscire. Se esci ora, questi dati (1 elemento) verranno eliminati.}other{Alcuni dati di Palmium non sono ancora stati salvati nel tuo Account Google. Prova ad attendere qualche minuto prima di uscire. Se esci ora, questi dati ({count} elementi) verranno eliminati.}}</translation>
+<translation id="6804256634866838775">Chiudi la ricerca attiva</translation>
+<translation id="6818170431027022139"><ph name="USER_NAME_OR_EMAIL" />. Abbonamento.</translation>
+<translation id="6831043979455480757">Traduci</translation>
+<translation id="684888714667046800">Impossibile connettersi a internet. Se utilizzi un firewall, assicurati che <ph name="PRODUCT_EXE_NAME" /> sia nella lista consentita.</translation>
+<translation id="3907197399650119456">Palmium - <ph name="PAGE_TITLE" /></translation>
+<translation id="6859580922007887573">Tocca per continuare</translation>
+<translation id="6862030660799253820">Cerca in questa immagine con la Ricerca immagini</translation>
+<translation id="6869568587896659271">Accedi facilmente ai siti web sotto la barra degli indirizzi</translation>
+<translation id="1946907811751136785">Palmium ha rilevato che l'estensione "<ph name="EXTENSION_NAME" />" contiene malware</translation>
+<translation id="6877155553248388166">angolo in basso a destra dell'area di ricerca: destra <ph name="RIGHT" />%, in basso <ph name="BOTTOM" />%</translation>
+<translation id="6896758677409633944">Copia</translation>
+<translation id="6898028264630240901">Puoi fissare le Attività contestuali per fare domande mentre navighi</translation>
+<translation id="9102322220158797274">Imposta Palmium come browser predefinito e aggiungilo alla barra delle applicazioni</translation>
+<translation id="5608135499596741793">&amp;Gestisci i profili Palmium</translation>
+<translation id="1457881726409764318">L'azione avrà l'effetto di:
+          <ph name="LINE_BREAKS" />
+            • Reimpostare la pagina iniziale, la pagina Nuova scheda, il motore di ricerca e le schede fissate
+            <ph name="LINE_BREAK" />
+            • Disattivare le estensioni
+            <ph name="LINE_BREAK" />
+            • Eliminare i cookie e gli altri dati temporanei dei siti
+            <ph name="LINE_BREAK" />
+            • Reimpostare le scorciatoie di Palmium
+            <ph name="LINE_BREAKS" />
+            Non avrà effetto su preferiti, cronologia e password salvate.</translation>
+<translation id="6399091052567910179">Hai raggiunto il limite di <ph name="BOOKMARK_LIMIT" /> preferiti di Palmium, quindi alcuni dei tuoi preferiti non sono ancora stati salvati nel tuo Account Google.
+
+Non è possibile salvare nuovi preferiti nel tuo account finché non ne elimini alcuni. Se esci ora, i preferiti non salvati verranno eliminati.</translation>
+<translation id="3936186492393401632">Apri link in una finestra di navigazione in inco&amp;gnito di Palmium</translation>
+<translation id="6965382102122355670">Ok</translation>
+<translation id="3038140799900171787">Inserisci la tua passphrase per usare e salvare i dati di Palmium nel tuo Account Google, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="7011190694940573312">Installazione non riuscita perché questa versione del sistema operativo non è supportata.</translation>
+<translation id="7024536598735240744">Errore decompressione: <ph name="UNPACK_ERROR" />.</translation>
+<translation id="5530154885488805780">{COUNT,plural, =1{La protezione avanzata richiede il riavvio di Palmium per applicare un aggiornamento. La finestra isolata non verrà riaperta.}other{La protezione avanzata richiede il riavvio di Palmium per applicare un aggiornamento. # finestre isolate non verranno riaperte.}}</translation>
+<translation id="286544598618473130">Personalizza Palmium</translation>
+<translation id="7047386856539490735">Questi risultati sono utili?</translation>
+<translation id="7056949952597412593">Dal pulsante "Ricerca nel riquadro laterale" sulla barra degli strumenti, puoi riaprire la Ricerca nel riquadro laterale per fare domande mentre navighi</translation>
+<translation id="2406823738168803522">Aggiorna Palmium</translation>
+<translation id="9215841637163999238">Se un'immagine è senza descrizione utile, Palmium proverà a fornirne una. Per la creazione delle descrizioni, le immagini vengono inviate a Google.</translation>
+<translation id="7141270731789036260">Personalizza Chrome for Testing</translation>
+<translation id="5986153100782225340">Puoi usare Palmium ogni volta che fai clic sui link in messaggi, documenti e altre app</translation>
+<translation id="7230944915342005178">Rimuovi <ph name="EXTENSION_NAME" /> da Palmium</translation>
+<translation id="3495782167951821428">La tua organizzazione elimina i dati di Palmium quando non vengono utilizzati per <ph name="TIMEOUT_DURATION" />. Potrebbero essere inclusi cronologia, compilazione automatica e download.</translation>
+<translation id="2527605795710606511">Palmium deve avere l'autorizzazione di accesso alla fotocamera per questo sito</translation>
+<translation id="734193633904114621">Impossibile avviare Palmium. Riprova.</translation>
+<translation id="6147147319904114789">Chiedi qualsiasi cosa, ovunque ti trovi, con Gemini in Palmium</translation>
+<translation id="8942857356951103327">Mantieni Palmium nel dock per accedervi rapidamente in qualsiasi momento</translation>
+<translation id="6605188800836262628">Usa Palmium ogni volta che fai clic sui link in messaggi, documenti e altre app</translation>
+<translation id="7216228761061470870">Quando utilizzi la Ricerca immagini su desktop, il titolo della pagina, l'URL e i contenuti, inclusi i PDF, vengono inviati al server</translation>
+<translation id="3417088917117379270">Task Manager - Palmium</translation>
+<translation id="3120814476060922521"><ph name="EXISTING_USER" /> ha già eseguito l’accesso. Per tenere separata la tua navigazione, accedi a Palmium nel tuo profilo per <ph name="USER_EMAIL_ADDRESS" />. Potrai anche accedere alle informazioni salvate e ad altri dati su tutti i tuoi dispositivi.</translation>
+<translation id="2190205855137977443">Inizia subito a navigare: ora Palmium può essere avviato all'avvio di Windows.</translation>
+<translation id="7274695763216404502">Riquadro fissato. Usa di nuovo la ricerca immagini dalla barra degli strumenti</translation>
+<translation id="7288567540154601580">Schede ed estensioni</translation>
+<translation id="3241821759788294950">{NUM_EXTENSIONS,plural, =1{Palmium ti consiglia di rimuoverla}other{Palmium ti consiglia di rimuoverle}}</translation>
+<translation id="1655492945336029856">Per condividere l'audio di sistema, apri Impostazioni di sistema e consenti "Registrazione solo audio di sistema" per Palmium. Dovrai quindi riavviare Palmium.</translation>
+<translation id="7299899569525778554">Ricerca dal desktop</translation>
+<translation id="7747338438560604638">Aggiornamento di Palmium in corso</translation>
+<translation id="6506095677350297935">Il file delle preferenze è danneggiato o non valido.
+
+Palmium non è in grado di recuperare le impostazioni.</translation>
+<translation id="7324051657739063017">Puoi riaprire Attività contestuali per fare domande mentre navighi</translation>
+<translation id="8869199280922037906">Solo chi conosce la tua passphrase può leggere i tuoi dati criptati. La passphrase non viene inviata a Google o memorizzata da Google. Se dimentichi la passphrase o vuoi modificare questa impostazione, dovrai <ph name="BEGIN_LINK" />eliminare i dati di Palmium nel tuo account<ph name="END_LINK" />.</translation>
+<translation id="8570724900551272676">L'amministratore di sistema ha configurato Palmium per l'apertura di <ph name="ALTERNATIVE_BROWSER_NAME" /> per accedere a <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="7352651011704765696">Si è verificato un problema</translation>
+<translation id="9036028031492470677">Per ricevere gli aggiornamenti futuri di Palmium, devi avere macOS 13 o versioni successive. Su questo computer è installato macOS 12.</translation>
+<translation id="7845859396844826566">Non hai visitato il sito di recente. Palmium ha rimosso <ph name="PERMISSION_1" /> e <ph name="PERMISSION_2" />.</translation>
+<translation id="73786666777299047">Apri Chrome Web Store.</translation>
+<translation id="6885886824944526229">Mostra Gemini in Palmium nella barra delle applicazioni</translation>
+<translation id="7401687852903179959">Cerca in questo video con la Ricerca immagini</translation>
+<translation id="11844896663604401">Palmium è ora il browser predefinito</translation>
+<translation id="4462051100596722389">Continua da dove avevi interrotto: Palmium ripristina le schede ogni volta che ricominci. Per disattivare questa opzione, vai a</translation>
+<translation id="5001708458823944412">Importa password in Palmium</translation>
+<translation id="1656708950845133734">1. Fai clic su <ph name="BUTTON_LABEL" /> qui sotto 2. Fai clic su <ph name="BUTTON_2" /> nelle impostazioni di Windows
+3. Fai clic su <ph name="BUTTON_3" /> nella notifica di Windows per fissare Palmium alla barra delle app per un accesso rapido</translation>
+<translation id="4175221207555765256"><ph name="PAGE_TITLE" /> - Palmium per gli sviluppatori</translation>
+<translation id="7450541714075000668">Testo copiato</translation>
+<translation id="1147541248444547710">Per usare il microfono, consenti l'accesso a Palmium nelle <ph name="BEGIN_LINK" />impostazioni di sistema<ph name="END_LINK" /></translation>
+<translation id="8921438205957254993">Per ricevere gli aggiornamenti futuri di Palmium, devi avere Windows 10 o versioni successive. Su questo computer è installato Windows 7.</translation>
+<translation id="9047554974848937088">Vuoi riavviare Palmium?</translation>
+<translation id="8031652644903219045">Impossibile installare una versione di Palmium uguale a quella in esecuzione. Chiudi Palmium e riprova.</translation>
+<translation id="941953408202738693">È probabile che i siti funzionino come previsto. Quando chiudi tutte le finestre di Palmium, uscirai dalla maggior parte dei siti, ma se hai eseguito l'accesso a Palmium non uscirai dal tuo Account Google.</translation>
+<translation id="7527373353833064142">Puoi riaprire il riquadro della Ricerca per fare domande mentre navighi</translation>
+<translation id="3844440667855128425">{0,plural, =1{Palmium verrà riavviato tra 1 minuto}other{Palmium verrà riavviato tra # minuti}}</translation>
+<translation id="8150098122755216466">Per proteggere i tuoi dati, consenti a Palmium di rimuovere le autorizzazioni dai siti che non hai visitato di recente.</translation>
+<translation id="7582826101081069259">Riapri Ricerca in Chrome</translation>
+<translation id="6882688304003395967">Avvia Palmium automaticamente per iniziare subito a navigare.</translation>
+<translation id="7583399374488819119">Programma di installazione di <ph name="COMPANY_NAME" /></translation>
+<translation id="7583487342282700781">Nuova icona, stessa scorciatoia: fai clic per fare domande mentre navighi con il riquadro laterale della Ricerca.</translation>
+<translation id="7603292664535326725">Operazione riuscita. Ora puoi fare domande in tutta semplicità mentre navighi con il riquadro laterale della Ricerca</translation>
+<translation id="6124704637939804381">Palmium sta utilizzando videocamera e microfono.</translation>
+<translation id="4321504047429774438">Ora hai a disposizione più funzionalità in Palmium</translation>
+<translation id="7624307931717240213">Utilizziamo le informazioni per migliorare questo servizio. Consulta le Norme sulla privacy e i Termini di servizio.</translation>
+<translation id="7649070708921625228">Guida</translation>
+<translation id="6395761762418797020">Scarica l'app Palmium</translation>
+<translation id="7658239707568436148">Annulla</translation>
+<translation id="325855049525176834">Palmium non è il browser predefinito</translation>
+<translation id="7092883459014437785">Sincronizza e personalizza Palmium sui tuoi dispositivi</translation>
+<translation id="6450215060345577738">Aggiornamento di Palmium</translation>
+<translation id="4530258745022841229">Il tuo lavoro al sicuro su Palmium</translation>
+<translation id="7716950018788545737">Attività terminate.</translation>
+<translation id="77283119132245232">Fornisce servizi di tracciamento del sistema per <ph name="BROWSER_NAME" />. Se questo servizio viene disattivato, le tracce delle prestazioni create dal browser non includeranno eventi a livello di sistema, ad esempio eventi di commutazione di contesto e di thread pronti.</translation>
+<translation id="6710277899425955001">Verranno eliminati i tuoi dati di navigazione da questo dispositivo. Per recuperare i dati in un secondo momento, accedi a Palmium come <ph name="USER_EMAIL" />.</translation>
+<translation id="7747138024166251722">Il programma di installazione non ha creato una directory temporanea. Verifica di disporre di spazio libero sul disco e dell'autorizzazione per l'installazione del software.</translation>
+<translation id="6006818591831122987">Ripristina Palmium predefinito</translation>
+<translation id="5100326468841712286">Per proteggere il tuo lavoro su Palmium, la tua organizzazione potrà visualizzare o gestire determinate informazioni quando accedi a Palmium.</translation>
+<translation id="2508707910604173603">Imposta Palmium come browser predefinito e fissalo alla barra delle app</translation>
+<translation id="5388421040624610363">Rendi Palmium più veloce</translation>
+<translation id="3612197374263692667"><ph name="PAGE_TITLE" /> - Palmium Canary</translation>
+<translation id="2575186814117627039">Rendi più difficile vedere quali siti visiti alle persone che hanno accesso al tuo traffico internet. Palmium utilizza una connessione sicura per cercare l'indirizzo IP di un sito nel DNS (Domain Name System).</translation>
+<translation id="7810005234485217901">Puoi bloccare la ricerca immagini per un facile accesso</translation>
+<translation id="750214184324053804">{COUNT,plural, =1{È disponibile un nuovo aggiornamento di Palmium che verrà applicato al prossimo riavvio. C'è una finestra Incognito o isolata aperta. Non verrà riaperta dopo il riavvio.}other{È disponibile un nuovo aggiornamento di Palmium che verrà applicato al prossimo riavvio. Ci sono # finestre Incognito e finestre isolate aperte nei profili. Non verranno riaperte dopo il riavvio.}}</translation>
+<translation id="306615031947363982">Scegli cosa condividere con Palmium</translation>
+<translation id="6763536503146961867">Esiste già un profilo Palmium con questo account su questo dispositivo</translation>
+<translation id="7845233973568007926">L'installazione è terminata. Dovrai riavviare il computer per poter utilizzare <ph name="BUNDLE_NAME" />.</translation>
+<translation id="5177003232695934371">Il tuo motore di ricerca è stato modificato dall'esterno di Palmium. Per proteggerti, Palmium l'ha reimpostato al valore predefinito originale. <ph name="LEARN_MORE_LINK" /></translation>
+<translation id="1241784151907925682">Personalizza Palmium per dargli un nuovo aspetto</translation>
+<translation id="4485096745123412951">Quando digiti nella barra degli indirizzi o nella casella di ricerca, Palmium invia ciò che digiti al tuo motore di ricerca predefinito per ricevere suggerimenti migliori. Questa opzione è disattivata nella modalità Incognito.</translation>
+<translation id="9113305324930002859">Non è stato possibile aggiornare Palmium alla versione più recente, quindi non potrai utilizzare le nuove funzioni e gli aggiornamenti di sicurezza.</translation>
+<translation id="7080496186229737402">Se dimentichi la passphrase o vuoi modificare questa impostazione, <ph name="BEGIN_LINK" />elimina i dati di Palmium nel tuo account<ph name="END_LINK" /></translation>
+<translation id="3198439630284901649">Apri rapidamente Gemini in Palmium quando ti serve</translation>
+<translation id="8987148478038659602">Quando possibile, Palmium esegue automaticamente l'upgrade delle connessioni non sicure a HTTPS</translation>
+<translation id="3524904970962670834">Hai eseguito l'accesso a Palmium come <ph name="USER_EMAIL_ADDRESS" />. Utilizza lo stesso account per eseguire di nuovo l'accesso.</translation>
+<translation id="193293044336142700"><ph name="EXISTING_USER" /> ha già eseguito l’accesso. Per tenere separata la tua navigazione, accedi a Palmium nel tuo profilo per <ph name="USER_EMAIL_ADDRESS" />. Potrai anche accedere ai preferiti e ad altri dati su tutti i tuoi dispositivi.</translation>
+<translation id="7947655529129620297">Puoi fissare la Ricerca nel riquadro laterale per fare domande mentre navighi</translation>
+<translation id="3385743281462714709">Questa è un'installazione secondaria, di conseguenza Palmium non può essere impostato come browser predefinito.</translation>
+<translation id="6424896781661393954">Estensioni, app e temi da origini sconosciute possono danneggiare il tuo dispositivo. Palmium consiglia di installare questi elementi soltanto dal <ph name="IDS_EXTENSION_WEB_STORE_TITLE" /></translation>
+<translation id="8004582292198964060">Browser</translation>
+<translation id="8008233848513969696">Chiudi riquadro laterale della Ricerca</translation>
+<translation id="4060785981053476752">Dopo che Palmium avrà ottenuto l'accesso, i siti web potranno chiederti l'accesso.</translation>
+<translation id="8014387184082426885">Operazione riuscita. Ora puoi fare domande in tutta semplicità mentre navighi con il riquadro della Ricerca</translation>
+<translation id="8194972480256291557">Fissa Palmium alla barra delle app per accedervi rapidamente in qualsiasi momento</translation>
+<translation id="80471789339884597">L'installazione è terminata. Dovrai riavviare tutti i browser per poter utilizzare <ph name="BUNDLE_NAME" />.</translation>
+<translation id="8054112667659782652">Mostra sempre la scorciatoia per la ricerca immagini</translation>
+<translation id="6450005762681017061">Disattiva l'esecuzione di Palmium in background per le app</translation>
+<translation id="80790299200510644">Ricerca immagini</translation>
+<translation id="8086881907087796310">Installazione non riuscita perché il computer non soddisfa i requisiti hardware minimi.</translation>
+<translation id="8095439028686936591">ChromeOS è aggiornato</translation>
+<translation id="8096472344908884505"><ph name="PAGE_TITLE" /> - Google Chrome for Testing</translation>
+<translation id="33502160916260248">Palmium deve avere l'autorizzazione di accesso alla posizione per questo sito</translation>
+<translation id="3884066561243940133">La prossima volta che aprirai Palmium sul tuo <ph name="DEVICE_TYPE" />, ti verrà chiesto se vuoi attivare gli avvisi di monitoraggio del prezzo.</translation>
+<translation id="8118331347066725040">Invia feedback per la ricerca con Lens</translation>
+<translation id="5497210688611368026">Personalizza Palmium</translation>
+<translation id="813913629614996137">Inizializzazione...</translation>
+<translation id="8158143604667288086">Puoi fissare la Ricerca in Chrome per fare domande mentre navighi</translation>
+<translation id="2094668033289052069">Apri Gemini in Palmium con una scorciatoia da tastiera.</translation>
+<translation id="8632911735094327442">Termini di servizio aggiuntivi di Palmium</translation>
+<translation id="8705765004521466800">{COUNT,plural, =1{L'amministratore richiede il riavvio di Palmium per applicare un aggiornamento. C'è una finestra Incognito o isolata aperta. Non verrà riaperta dopo il riavvio.}other{L'amministratore richiede il riavvio di Palmium per applicare un aggiornamento. Ci sono # finestre Incognito e finestre isolate aperte nei profili. Non verranno riaperte dopo il riavvio.}}</translation>
+<translation id="4658474365904969853">Questo file è pericoloso, pertanto è stato bloccato da Palmium.</translation>
+<translation id="8177472873527554730">Impossibile trovare contenuti nella pagina</translation>
+<translation id="5484505586165211562">Inserisci la tua passphrase per usare e salvare i dati di Palmium nel tuo Account Google, <ph name="USER_EMAIL" /></translation>
+<translation id="820759916613250543">Cerca in questa immagine con la Ricerca immagini</translation>
+<translation id="8221491193165283816">Di solito blocchi le notifiche. Per ricevere notifiche da questo sito, fai clic qui.</translation>
+<translation id="4063013401578121302">Per usare la fotocamera, consenti l'accesso a Palmium nelle <ph name="BEGIN_LINK" />impostazioni di sistema<ph name="END_LINK" /></translation>
+<translation id="2152340993770284445">Palmium non può verificare la provenienza dell'estensione. Potrebbe non essere sicura. Rimuovila da Palmium in modo che non possa più vedere e modificare i tuoi dati sui siti che visiti, incluse le informazioni personali.</translation>
+<translation id="9116008463278067715">Se un'immagine è senza descrizione utile, Palmium proverà a fornirne una. Per la creazione delle descrizioni, le immagini vengono inviate a Google. Puoi disattivare questa funzionalità in qualsiasi momento nelle Impostazioni.</translation>
+<translation id="2634281200242673564">Accedere a Palmium in un nuovo profilo?</translation>
+<translation id="3142503539315053582"><ph name="EXISTING_USER" /> ha già eseguito l’accesso. Per tenere separata la tua navigazione, accedi a Palmium nel tuo profilo per <ph name="USER_EMAIL_ADDRESS" />. Potrai anche accedere alle password e ad altri dati del <ph name="DEVICE" />.</translation>
+<translation id="7524246484666400912">Mostra Gemini in Palmium nella barra delle applicazioni e attiva la scorciatoia da tastiera</translation>
+<translation id="8529894337423005624"><ph name="BEGIN_LINK" />Palmium ti avvisa<ph name="END_LINK" /> in caso di siti e download non sicuri</translation>
+<translation id="6080118495041811514">Non hai visitato il sito di recente. Palmium ha rimosso <ph name="PERMISSION" />.</translation>
+<translation id="8583495636962581606">Acquista, traduci e identifica ciò che vedi con la fotocamera sull'app Palmium per iOS</translation>
+<translation id="7832982059260682929">Codice QR per accedere a Palmium come <ph name="USER_NAME" /></translation>
+<translation id="8313851650939857356">Errore di avvio: <ph name="STARTUP_ERROR" /></translation>
+<translation id="1305964223412753795">La tua organizzazione chiude Palmium quando non viene utilizzato per <ph name="TIMEOUT_DURATION" />.</translation>
+<translation id="4539799275371668656">L'indirizzo <ph name="USER_EMAIL_ADDRESS" /> utilizzava in precedenza Palmium</translation>
+<translation id="4276863832506443737">Attiva le skill in Palmium</translation>
+<translation id="6888006510771994722">Aggiorna Palmium per continuare a usare i dati di Palmium nel tuo Account Google, <ph name="ACCOUNT_EMAIL" /></translation>
+<translation id="3672229950015641955">Per ricevere gli aggiornamenti futuri di Palmium, devi avere Windows 10 o versioni successive. Su questo computer è installato Windows 8.</translation>
+<translation id="8362914115861174987">Traduci in</translation>
+<translation id="8370517070665726704">Copyright <ph name="YEAR" /> Google LLC. Tutti i diritti riservati.</translation>
+<translation id="8321143991757396514">Accedi a Palmium per trovare le password e altri dati su tutti i dispositivi. Questa password verrà salvata nel tuo Account Google dopo l'accesso.</translation>
+<translation id="6808783695842417224">Dovrai quindi riavviare Palmium.</translation>
+<translation id="4323483622495858135">Palmium consiglia di rimuoverla. <ph name="BEGIN_LINK" />Scopri di più sulle estensioni supportate<ph name="END_LINK" /></translation>
+<translation id="7324416280426156490">La pubblicazione di questa estensione è stata annullata dallo sviluppatore e potrebbe non essere sicura. Rimuovila da Palmium in modo che non possa più vedere e modificare i tuoi dati sui siti che visiti, incluse le tue informazioni personali.</translation>
+<translation id="7630231338255126729">Palmium deve verificare la tua identità per poter salvare alcuni dati nel tuo Account Google e utilizzarli su tutti i tuoi dispositivi. Se esci ora, questi dati verranno eliminati.</translation>
+<translation id="7429446263582423848">{0,plural, =1{Riavvia Palmium entro un giorno}other{Riavvia Palmium entro # giorni}}</translation>
+<translation id="8438543370129609977">Quando utilizzi la ricerca immagini, il titolo della pagina, l'URL e i contenuti, inclusi i PDF, vengono inviati al server. <ph name="LEARN_MORE" /></translation>
+<translation id="406433165782056053">Scopri di più sulla ricerca con la ricerca immagini in Palmium</translation>
+<translation id="5516617604849689653">L'archivio di installazione è danneggiato o non valido. Scarica di nuovo Palmium.</translation>
+<translation id="3386233691435729932">Per usare e salvare i dati di Palmium nel tuo Account Google, verifica la tua identità</translation>
+<translation id="3435896282098175010">Mostra le richieste di accesso a Palmium</translation>
+<translation id="8453092983182409025">Palmium non è aggiornato</translation>
+<translation id="8444773607735186206">Grazie per aver scelto Palmium come browser predefinito.</translation>
+<translation id="796271389415847698">Palmium può controllare le password quando le salvi</translation>
+<translation id="8525579356836940628">Installazione interrotta</translation>
+<translation id="8555465886620020932">Errore del servizio: <ph name="SERVICE_ERROR" /></translation>
+<translation id="3443121765090244128">Alcune funzionalità ed estensioni di Palmium sono dotate di scorciatoie. Puoi scegliere di riattivarle.</translation>
+<translation id="8556420416730706394">Puoi bloccare la ricerca immagini per un facile accesso; fai clic sul pulsante Blocca nella parte superiore del riquadro laterale</translation>
+<translation id="856656450041460113">Elenco di ricerca delle lingue</translation>
+<translation id="8570178520132427425">{NUM_TABS,plural, =1{Annulla la condivisione della scheda con la Ricerca}other{Annulla la condivisione di # schede con la Ricerca}}</translation>
+<translation id="7226244058000744270">Più organizzazioni gestiscono Palmium</translation>
+<translation id="4504998224608851642">Copyright <ph name="YEAR" /> Palmoland. Tutti i diritti riservati.</translation>
+<translation id="3463340428823828233">Avvio di Palmium...</translation>
+<translation id="8624541899164515475">Impostazioni, si apre in una nuova scheda.</translation>
+<translation id="8647316383949836607">Operazione riuscita. Ora puoi fare domande in tutta semplicità mentre navighi con la Ricerca nel riquadro laterale</translation>
+<translation id="8648201657708811153">Google Chrome for Testing non può essere impostato come browser predefinito.</translation>
+<translation id="9187461114829553968">Cerca con Palmium ovunque ti trovi</translation>
+<translation id="6651461791506678925">Controlla anche la pagina visualizzata all'avvio di Palmium o quando esegui ricerche dalla Omnibox.</translation>
+<translation id="8111170194247160453">Per inviare questa scheda a un altro dispositivo, accedi a Palmium su quel dispositivo</translation>
+<translation id="8712637175834984815">Ok</translation>
+<translation id="3522691147191055069">Accedere a Palmium?</translation>
+<translation id="8747073452963259673">angolo in basso a sinistra dell'area di ricerca: sinistra <ph name="LEFT" />%, in basso <ph name="BOTTOM" />%</translation>
+<translation id="878572486461146056">Errore di installazione: l'amministratore di rete ha applicato una policy di gruppo che impedisce l'installazione: <ph name="INSTALL_ERROR" /></translation>
+<translation id="8813277370772331957">Ricordamelo dopo</translation>
+<translation id="140326903541506178">Condividi questo documento con Gemini in Palmium per ottenere una rapida panoramica e fare domande aggiuntive</translation>
+<translation id="2315160957161499899">Accedere a Palmium?</translation>
+<translation id="8826492472752484139">Fai clic su "Gestore delle password"</translation>
+<translation id="6110922425759985730">Questa lingua è utilizzata per visualizzare menu, impostazioni, avvisi e altro testo in Palmium</translation>
+<translation id="8862326446509486874">Non disponi dei diritti appropriati per l'installazione a livello di sistema. Prova a eseguire nuovamente il programma di installazione come Amministratore.</translation>
+<translation id="459697287046455122">Aggiungi profilo Palmium</translation>
+<translation id="8877356488331771056">La tua organizzazione richiede l'accesso a Palmium</translation>
+<translation id="1260155842005522312">Palmium richiede Windows 10 versione 1809 o successive.</translation>
+<translation id="3062316551843994384">Palmium sta cercando di visualizzare le password. Per consentire la visualizzazione, digita la tua password Windows.</translation>
+<translation id="8910309838319708610">Operazione riuscita. Ora puoi fare domande in tutta semplicità mentre navighi con AI Mode nella Ricerca</translation>
+<translation id="7305798420253638380">Palmium non è più il browser predefinito. Impostare Palmium come browser predefinito?</translation>
+<translation id="1160803317511087087">Ottieni le migliori funzionalità di sicurezza di Palmium ovunque ti trovi con Palmium</translation>
+<translation id="6538232599498082671">Impossibile aggiornare Palmium</translation>
+<translation id="8944232836376404813">L'azione avrà l'effetto di:
+          <ph name="LINE_BREAKS" />
+            • Reimpostare la pagina iniziale, la pagina Nuova scheda, il motore di ricerca e le schede fissate
+            <ph name="LINE_BREAK" />
+            • Disattivare le estensioni
+            <ph name="LINE_BREAK" />
+            • Eliminare i cookie e gli altri dati temporanei dei siti
+            <ph name="LINE_BREAKS" />
+            Non avrà effetto su preferiti, cronologia e password salvate.</translation>
+<translation id="5860722776805881787">Mostra scorciatoie per i siti su Palmium</translation>
+<translation id="7758321269794959630">Logo di Palmium Enterprise</translation>
+<translation id="8131576766982600760">Impossibile avviare Palmium perché si è verificato un problema durante l'apertura del tuo profilo. Prova a riavviare Palmium.</translation>
+<translation id="1972660498221404619">per fare ricerche con Palmium o personalizzare in <ph name="BEGIN_LINK" />Impostazioni<ph name="END_LINK" /></translation>
+<translation id="3714014884132476326">Gestisci i profili Palmium</translation>
+<translation id="6941856280007952447">Usa la tastiera per spostarti tra Gemini in Palmium e la scheda aperta.</translation>
+<translation id="8604418696101213069">Palmium rimuoverà i modelli di AI da questo dispositivo. Alcuni siti e funzionalità di Palmium potrebbero non funzionare.</translation>
+<translation id="9018218886431812662">Installazione completata</translation>
+<translation id="4300413597523191664">Accedi a Palmium</translation>
+<translation id="324191384463093711">Mostra la ricerca con Palmium nella barra dei menu di Mac e attiva la scorciatoia da tastiera</translation>
+<translation id="4291394931808183649">Palmium ha bloccato questo download perché il file di archivio include altri file che potrebbero nascondere malware</translation>
+<translation id="7429268694491198187">Mantieni password, preferiti e cronologia perfettamente sincronizzati tra i dispositivi. Accedi facilmente alle funzionalità che conosci e che ami aggiornando il browser predefinito su Palmium. Palmium verrà fissato sulla barra delle app per un accesso rapido.</translation>
+<translation id="5797466852857490868">Accedi a Palmium per trovare le tue password e altri dati dal <ph name="DEVICE" /></translation>
+<translation id="4124039689795095170">Accedi a Palmium quando accedi ad altri servizi Google</translation>
+<translation id="7828666643859957442">Palmium è stato chiuso automaticamente</translation>
+<translation id="8923506168840037038">Palmium non è aggiornato</translation>
+<translation id="4991458826648605094">{0,plural, =1{Palmium verrà riavviato tra un'ora}other{Palmium verrà riavviato tra # ore}}</translation>
+<translation id="9106236359747881194">Seleziona il testo da cercare</translation>
+<translation id="9167015158464985126">Per ricevere gli aggiornamenti futuri di Palmium, devi avere Windows 10 o versioni successive. Su questo computer è installato Windows 8.1.</translation>
+<translation id="4033425932095792193">Apri link in una nuova &amp;scheda di Palmium</translation>
+<translation id="911206726377975832">Eliminare anche i tuoi dati di navigazione?</translation>
+<translation id="9118146721060781133">Il pulsante "Attività contestuali" sulla barra degli strumenti ha una nuova icona. Fai clic per fare domande mentre navighi con Attività contestuali.</translation>
+<translation id="9148058034647219655">Esci</translation>
+<translation id="4226949492302910588">Continua da dove avevi interrotto: Palmium può ripristinare le schede ogni volta che ricominci. Per attivare questa opzione, vai a</translation>
+<translation id="4195536753490395096">L'amministratore di sistema ha configurato Palmium per l'apertura di un browser alternativo per accedere a <ph name="TARGET_URL_HOSTNAME" />.</translation>
+<translation id="9165824416732784256">Operazione riuscita. Ora puoi fare domande in tutta semplicità mentre navighi con la Ricerca in Chrome</translation>
+<translation id="6734802041322504213">Riavvia per aggiornare &amp;Palmium</translation>
+<translation id="4543936956728180270">Palmium (mDNS-In)</translation>
+<translation id="3937073970260633980">Personalizza Palmium</translation>
+<translation id="3259964120711196643">Palmium potrebbe non funzionare correttamente perché non è più supportato su Windows XP o Windows Vista</translation>
+<translation id="945522503751344254">Invia feedback</translation>
+<translation id="7823791019608736074">Chi usa Palmium?</translation>
+<translation id="1410512419599674994">Usa la funzionalità di sicurezza più efficace di Palmium</translation>
+<translation id="983803489796659991">Installazione non riuscita perché il server di aggiornamento non dispone di dati di hashing per l'applicazione.</translation>
+<translation id="8109881444633318057">Utilizza Palmium senza un account</translation>
+<translation id="536045169224023982">Palmoland</translation>
+<translation id="989970834842471429">Seleziona un testo o un'immagine da cercare con la ricerca immagini</translation>
+<translation id="6338927611600340594">Per usare la posizione, consenti l'accesso a Palmium nelle <ph name="BEGIN_LINK" />impostazioni di sistema<ph name="END_LINK" /></translation>
+</translationbundle>
