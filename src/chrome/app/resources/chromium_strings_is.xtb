@@ -66,7 +66,6 @@ Sumir eiginleikar kunna að vera óaðgengilegir og breytingar á kjörstillingu
 <translation id="1722488837206509557">Þetta gerir þér kleift að velja á milli tiltækra tækja og efnis á skjá þeirra.</translation>
 <translation id="8266804678239545063">Palmium mun eyða vefskoðunargögnum bráðlega</translation>
 <translation id="4554501844800217359">Palmium mun reyna að uppfæra flettingar þínar í HTTPS</translation>
-<translation id="453292708136003964">Hreinsaði gögn Palmium</translation>
 <translation id="4730990582465834381">Palmium endurræsist eftir <ph name="REMAINING_TIME" /></translation>
 <translation id="3858385707619405215">Ef HTTPS er ekki í boði mun Palmium notast við ótrygga tengingu án þess að vara þig við</translation>
 <translation id="4989543864136317270">Leyfa Palmium að keyra í bakgrunni</translation>
@@ -120,7 +119,6 @@ Sumir eiginleikar kunna að vera óaðgengilegir og breytingar á kjörstillingu
 <translation id="2174917724755363426">Uppsetningunni er ekki lokið. Ertu viss um að þú viljir hætta við?</translation>
 <translation id="8107752888237638984">Palmium – innskráning á net – <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Villa við uppfærsluleit: <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">Þegar þú notar sama reikning í Palmium í öllum tækjunum þínum færðu meiri gögn og getur haldið áfram þaðan sem frá var horfið.</translation>
 <translation id="3465266614541325031">Fjarlægja reikning úr Palmium</translation>
 <translation id="2199625713624030299">Loka leit í Chrome</translation>
 <translation id="3783315973609502830">Einangra Palmium frá öðrum forritum</translation>
@@ -352,14 +350,12 @@ Sumir eiginleikar kunna að vera óaðgengilegir og breytingar á kjörstillingu
 <translation id="4673710618874938871">Skráð(ur) inn sem <ph name="USER_NAME" />, aðild. Opna reikningsvalmyndina</translation>
 <translation id="7086592261613625686">Annað Palmium-ferli (<ph name="PROCESS_ID" />) virðist vera að nota þennan prófíl í annarri tölvu (<ph name="HOST_NAME" />). Palmium hefur læst prófílnum svo að hann skemmist ekki. Ef þú ert viss um að engin önnur ferli séu að nota þennan prófíl geturðu tekið hann úr lás og endurræst Palmium.</translation>
 <translation id="4680828127924988555">Hætta við uppsetningu</translation>
-<translation id="4897771579543566410">Einhver Palmium-gögn hafa ekki enn verið vistuð á Google-reikningnum þínum. Prófaðu að bíða í nokkrar mínútur áður en þú skráir þig út. Ef þú skráir þig út núna verður þessum gögnum eytt.</translation>
 <translation id="6248586637307962933">Á meðan þú ert innskráð(ur) geturðu notað aðgangsorðin þín og fleira af Google-reikningnum þínum í Palmium. <ph name="SHORTCUT" /> getur breytt stillingum þínum fyrir Google-þjónustur.</translation>
 <translation id="4997289944109770229">Einhver skráði sig inn á Palmium úr þessari tölvu sem <ph name="ACCOUNT_EMAIL_LAST" />. Stofnaðu nýjan notanda í Palmium til að halda þínum upplýsingum aðskildum frá hinum notandanum.</translation>
 <translation id="4724676981607797757">Uppsetning mistókst vegna villu sem tengist óstuddri samskiptareglu.</translation>
 <translation id="8938444507138936949">Viltu samt loka Palmium?</translation>
 <translation id="1895086907945363627">Sérstök öryggisuppfærsla fyrir Palmium var tekin í notkun. Endurræstu núna og við opnum flipana þína aftur.</translation>
 <translation id="5053385582857922150">Þú hefur ekki skoðað vefsvæðið nýlega. Palmium fjarlægði <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> og <ph name="COUNT" /> til viðbótar.</translation>
-<translation id="5757212851943526685">Fáðu meira af vistuðum Palmium-upplýsingum</translation>
 <translation id="4328015424016809483">Ef Gemini í Palmium er opið verður hliðarglugginn áfram opinn þegar nýir flipar eru búnir til</translation>
 <translation id="479167709087336770">Þetta notar sömu ritvilluleit og er notuð í Google-leit. Textinn sem þú skrifar í vafranum er sendur til Google. Þú getur alltaf breytt þessu í stillingunum.</translation>
 <translation id="8298245384002091028">Nota Palmium án reiknings</translation>
@@ -440,6 +436,7 @@ Ef þessi síða virkar ekki sem skyldi skaltu prófa að leyfa fínstillingu.</
 <translation id="5762954990778294910">Með hnappinum „Leitargluggi“ á tækjastikunni getur þú opnað leitargluggann aftur til að spyrja spurninga á meðan þú vafrar</translation>
 <translation id="3856838563509735913">Palmium endurheimtir minni úr óvirkum flipum. Þetta veitir virkum flipum og öðrum forritum meiri tölvugögn og heldur Palmium hröðum. Óvirkir flipar virkjast aftur sjálfkrafa þegar þú opnar þá. <ph name="BEGIN_LINK" />Nánar um minnissparnað<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129">Ef þú gleymdir aðgangsorðinu þínu eða vilt breyta þessari stillingu skaltu <ph name="SETTINGS_LINK" /> Palmium-gögnin á reikningnum þínum.</translation>
+<translation id="9082580120150770793">Sýna flýtileiðir á Palmium-vefsvæði</translation>
 <translation id="8663488237959884890">Samstilltu aðgangsorðin þín, bókamerki og feril á milli tækja með því að velja Palmium sem sjálfgefinn vafra.</translation>
 <translation id="5809516625706423866">Ekki er hægt að tengjast internetinu. HTTP 403 óheimilt. Kannaðu uppsetningu staðgengilsþjóna.</translation>
 <translation id="7944597049356281904">Styttir hleðslutíma vefsvæða með V8-vél Palmium en gerir Palmium örlítið berskjaldaðri gagnvart árásum. Slökkt er á þessari stillingu.</translation>
@@ -705,6 +702,7 @@ Palmium getur ekki endurheimt stillingarnar þínar.</translation>
 <translation id="8632911735094327442">Viðbótarþjónustuskilmálar Palmium</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Palmium til að setja upp uppfærslu. Huliðsgluggi eða einangraður gluggi er opinn. Hann opnast ekki aftur að endurræsingu lokinni.}one{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Palmium til að setja upp uppfærslu. # gluggi (huliðsgluggar og einangraðir gluggar) er opinn á prófílum. Þessi gluggar opnast ekki aftur eftir endurræsingu.}other{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Palmium til að setja upp uppfærslu. # huliðsgluggar og einangraðir gluggar eru opnir á prófílum. Þessi gluggar opnast ekki aftur eftir endurræsingu.}}</translation>
 <translation id="4658474365904969853">Þessi skrá er hættuleg og þess vegna útilokaði Palmium hana.</translation>
+<translation id="4112060472782095168">Opnaðu Palmium og skráðu þig inn til að nota þennan prófíl með „Leita með Palmium“</translation>
 <translation id="8177472873527554730">Ekki tókst að finna efni á síðu</translation>
 <translation id="5484505586165211562">Sláðu inn aðgangsorðið þitt til að nota og vista Palmium-gögn á reikningnum þínum, <ph name="USER_EMAIL" /></translation>
 <translation id="820759916613250543">Leita að þessari mynd með myndaleit</translation>

@@ -65,7 +65,6 @@ Niektoré funkcie nemusia byť k dispozícii a zmeny vykonané v predvoľbách s
 <translation id="1722488837206509557">Budete si môcť vybrať z dostupných zariadení a zobraziť v nich obsah.</translation>
 <translation id="8266804678239545063">Palmium čoskoro odstráni dáta prehliadania</translation>
 <translation id="4554501844800217359">Palmium sa pokúsi inovovať navigácie na HTTPS</translation>
-<translation id="453292708136003964">Vymazanie údajov prehliadača Palmium</translation>
 <translation id="4730990582465834381">Palmium sa reštartuje o <ph name="REMAINING_TIME" /></translation>
 <translation id="3858385707619405215">Keď HTTPS nie je k dispozícii, Palmium bude bez upozornenia používať nezabezpečené pripojenie</translation>
 <translation id="4989543864136317270">Povoliť prehliadaču Palmium spustenie na pozadí</translation>
@@ -119,7 +118,6 @@ Niektoré funkcie nemusia byť k dispozícii a zmeny vykonané v predvoľbách s
 <translation id="2174917724755363426">Inštalácia nie je dokončená. Naozaj ju chcete zrušiť?</translation>
 <translation id="8107752888237638984">Palmium – prihlásenie do siete – <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Chyba kontroly aktualizácií: <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">Keď budete vo všetkých svojich zariadeniach používať v prehliadači Palmium rovnaký účet, budete mať k dispozícii viac svojich údajov a budete môcť pokračovať tam, kde ste prestali.</translation>
 <translation id="3465266614541325031">Odstrániť účet z prehliadača Palmium</translation>
 <translation id="2199625713624030299">Zavrieť vyhľadávanie v Chrome</translation>
 <translation id="3783315973609502830">Izolovať Palmium od iných aplikácií</translation>
@@ -351,14 +349,12 @@ Niektoré funkcie nemusia byť k dispozícii a zmeny vykonané v predvoľbách s
 <translation id="4673710618874938871">Prihlásili ste sa ako <ph name="USER_NAME" />, členstvo. Otvoriť ponuku účtu</translation>
 <translation id="7086592261613625686">Zdá sa, že profil používa ďalší proces prehliadača Palmium (<ph name="PROCESS_ID" />) na inom počítači (<ph name="HOST_NAME" />). Prehliadač Palmium daný profil uzamkol, aby sa nepoškodil. Ak s istotou viete, že tento profil nepoužívajú žiadne iné procesy, môžete ho odomknúť a prehliadač Palmium znova spustiť.</translation>
 <translation id="4680828127924988555">Zrušiť inštaláciu</translation>
-<translation id="4897771579543566410">Niektoré údaje prehliadača Palmium zatiaľ neboli vo vašom účte Google uložené. Pred odhlásením skúste počkať niekoľko minút. Ak sa odhlásite teraz, tieto údaje budú odstránené.</translation>
 <translation id="6248586637307962933">Kým máte aktívne prihlásenie, môžete v prehliadači Palmium používať svoje heslá a ďalší obsah zo svojho účtu Google. Pomocou skratky <ph name="SHORTCUT" /> môžete zmeniť nastavenia svojich služieb Googlu.</translation>
 <translation id="4997289944109770229">Do prehliadača Palmium sa už na tomto počítači niekto prihlásil pomocou účtu <ph name="ACCOUNT_EMAIL_LAST" />. Ak chcete ponechať svoje informácie oddelené, vytvorte v prehliadači Palmium nového používateľa.</translation>
 <translation id="4724676981607797757">Nepodarilo sa nainštalovať pre chybu nepodporovaného protokolu.</translation>
 <translation id="8938444507138936949">Chcete Palmium napriek tomu ukončiť?</translation>
 <translation id="1895086907945363627">Práve bola použitá mimoriadna bezpečnostná aktualizácia pre prehliadač Palmium. Zmeny sa prejavia až po jeho reštartovaní (vaše karty sa automaticky obnovia).</translation>
 <translation id="5053385582857922150">Tento web ste v poslednom čase nenavštívili. Palmium odstránil povolenia <ph name="PERMISSION_1" /> a <ph name="PERMISSION_2" /> a ďalšie (<ph name="COUNT" />).</translation>
-<translation id="5757212851943526685">Získajte viac uložených informácií z prehliadača Palmium</translation>
 <translation id="4328015424016809483">Ak je Gemini v prehliadači Palmium otvorený, bočný panel zostane otvorený aj pri vytváraní nových kariet</translation>
 <translation id="479167709087336770">Využíva rovnaký nástroj na kontrolu pravopisu, aký sa používa vo Vyhľadávaní Google. Text zadaný do prehliadača sa odošle Googlu. Toto správanie môžete zmeniť v nastaveniach.</translation>
 <translation id="8298245384002091028">Použiť Palmium bez účtu</translation>
@@ -439,6 +435,7 @@ Ak stránka nefunguje podľa očakávaní, skúste optimalizáciu povoliť.</tra
 <translation id="5762954990778294910">Tlačidlom Panel vyhľadávania na paneli s nástrojmi môžete znova otvoriť panel Vyhľadávania a klásť otázky počas prehliadania</translation>
 <translation id="3856838563509735913">Palmium uvoľňuje pamäť z neaktívnych kariet. Aktívne karty a ďalšie aplikácie tak získajú viac zdrojov počítača a prehliadač Palmium zostane rýchly. Neaktívne karty sa automaticky znova aktivujú, keď na ne prejdete. <ph name="BEGIN_LINK" />Ďalšie informácie o šetriči pamäte<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129">Ak ste zabudli prístupovú frázu alebo chcete toto nastavenie zmeniť, <ph name="SETTINGS_LINK" /> údaje prehliadača Palmium vo svojom účte</translation>
+<translation id="9082580120150770793">Zobrazovať odkazy na weby v prehliadači Palmium</translation>
 <translation id="8663488237959884890">Nastavte si Palmium ako predvolený prehliadač a heslá, záložky a históriu môžete mať dokonale synchronizované v rôznych zariadeniach.</translation>
 <translation id="5809516625706423866">Nepodarilo sa pripojiť k internetu. Chyba autorizácie HTTP 401. Skontrolujte konfiguráciu servera proxy.</translation>
 <translation id="7944597049356281904">Zrýchľuje weby pomocou nástroja V8 prehliadača Palmium, ale mierne zníži odolnosť prehliadača voči útokom. Toto nastavenie je vypnuté.</translation>
@@ -705,6 +702,7 @@ Prehliadač Palmium nedokáže obnoviť vaše nastavenia.</translation>
 <translation id="8632911735094327442">Dodatočné zmluvné podmienky prehliadača Palmium</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{Správca požaduje, aby ste na použitie aktualizácie znova spustili Palmium. Je otvorené okno inkognito alebo izolované okno. Po opätovnom spustení sa znova neotvorí.}few{Správca požaduje, aby ste na použitie aktualizácie znova spustili Palmium. V rámci profilov sú otvorené # okná inkognito a izolované okná. Po opätovnom spustení sa znova neotvoria.}many{Your administrator requires that you relaunch Palmium to apply an update. There are # Incognito and Isolated windows open across profiles. They won't reopen after you relaunch.}other{Správca požaduje, aby ste na použitie aktualizácie znova spustili Palmium. V rámci profilov je otvorených # okien inkognito a izolovaných okien. Po opätovnom spustení sa znova neotvoria.}}</translation>
 <translation id="4658474365904969853">Tento súbor je nebezpečný, a preto ho prehliadač Palmium zablokoval.</translation>
+<translation id="4112060472782095168">Ak chcete používať tento profil s funkciou Vyhľadávanie pomocou prehliadača Palmium, otvorte Palmium a prihláste sa</translation>
 <translation id="8177472873527554730">Obsah na stránke sa nepodarilo nájsť</translation>
 <translation id="5484505586165211562">Ak chcete používať a ukladať údaje prehliadača Palmium vo svojom účte <ph name="USER_EMAIL" />, zadajte prístupovú frázu</translation>
 <translation id="820759916613250543">Vyhľadať tento obrázok pomocou vyhľadávania podľa obrázkov</translation>

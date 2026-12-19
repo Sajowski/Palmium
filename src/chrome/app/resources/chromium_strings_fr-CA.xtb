@@ -65,7 +65,6 @@ Certaines fonctionnalités ne seront peut-être pas disponibles et les modificat
 <translation id="1722488837206509557">Cela vous permettra de sélectionner parmi les appareils accessibles et d'y afficher du contenu.</translation>
 <translation id="8266804678239545063">Palmium va bientôt supprimer les données de navigation</translation>
 <translation id="4554501844800217359">Palmium tentera de mettre à niveau les navigations vers le protocole HTTPS</translation>
-<translation id="453292708136003964">Données Palmium effacées</translation>
 <translation id="4730990582465834381">Palmium redémarrera dans <ph name="REMAINING_TIME" /></translation>
 <translation id="3858385707619405215">Lorsque le protocole HTTPS n'est pas accessible, Palmium utilisera une connexion non sécurisée sans vous avertir</translation>
 <translation id="4989543864136317270">Laisser Palmium fonctionner en arrière-plan</translation>
@@ -119,7 +118,6 @@ Certaines fonctionnalités ne seront peut-être pas disponibles et les modificat
 <translation id="2174917724755363426">L'installation n'est pas terminée. Voulez-vous vraiment annuler?</translation>
 <translation id="8107752888237638984">Palmium – Connexion au réseau – <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Erreur de vérification de la mise à jour : <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">Lorsque vous utilisez le même compte dans Palmium sur tous vos appareils, vous pouvez accéder à plus de vos données et reprendre là où vous en étiez.</translation>
 <translation id="3465266614541325031">Retirer le compte de Palmium</translation>
 <translation id="2199625713624030299">Fermer Recherche dans Chrome</translation>
 <translation id="3783315973609502830">Isoler Palmium des autres applis</translation>
@@ -351,14 +349,12 @@ Certaines fonctionnalités ne seront peut-être pas disponibles et les modificat
 <translation id="4673710618874938871">Connecté en tant que <ph name="USER_NAME" />, avec abonnement. Ouvrir le menu du compte</translation>
 <translation id="7086592261613625686">Le profil semble être utilisé par un autre processus de Palmium (<ph name="PROCESS_ID" />) sur un autre ordinateur (<ph name="HOST_NAME" />). Palmium a verrouillé ce profil pour éviter qu'il ne soit endommagé. Si vous êtes sûr qu'aucun autre processus n'utilise ce profil, vous pouvez le déverrouiller et relancer Palmium.</translation>
 <translation id="4680828127924988555">Annuler l'installation</translation>
-<translation id="4897771579543566410">Certaines de vos données Palmium n'ont pas encore été enregistrées dans votre compte Google. Essayez d'attendre quelques minutes avant de vous déconnecter. Si vous vous déconnectez maintenant, ces données seront supprimées.</translation>
 <translation id="6248586637307962933">Pendant que vous êtes connecté, vous pouvez utiliser vos mots de passe et bien plus encore à partir de votre compte Google dans Palmium. <ph name="SHORTCUT" /> peut modifier les paramètres de vos services Google.</translation>
 <translation id="4997289944109770229">Un utilisateur s'est récemment connecté à Palmium sur cet ordinateur en tant que <ph name="ACCOUNT_EMAIL_LAST" />. Veuillez créer un autre utilisateur Palmium pour séparer vos données.</translation>
 <translation id="4724676981607797757">Échec de l'installation en raison d'une erreur de protocole non pris en charge.</translation>
 <translation id="8938444507138936949">Quitter Palmium quand même?</translation>
 <translation id="1895086907945363627">Une mise à jour de sécurité spéciale pour Palmium vient d'être effectuée. Redémarrez maintenant, et nous restaurerons vos onglets.</translation>
 <translation id="5053385582857922150">Vous n'avez pas effectué de visite récemment. Palmium a retiré <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> et <ph name="COUNT" /> autres.</translation>
-<translation id="5757212851943526685">Accédez à davantage de vos données Palmium enregistrées</translation>
 <translation id="4328015424016809483">Si Gemini dans Palmium est ouvert, le panneau latéral reste ouvert lors de la création de nouveaux onglets</translation>
 <translation id="479167709087336770">Cela fait appel au même correcteur orthographique que celui qui est utilisé dans la recherche Google. Le texte que vous tapez dans le navigateur est envoyé à Google. Vous pouvez toujours modifier ce comportement dans les paramètres.</translation>
 <translation id="8298245384002091028">Utiliser Palmium sans compte</translation>
@@ -439,6 +435,7 @@ Si cette page ne fonctionne pas comme prévu, essayez d'autoriser l'optimisation
 <translation id="5762954990778294910">Grâce au bouton « Panneau Recherche » de la barre d'outils, vous pouvez rouvrir le panneau Recherche pour poser des questions pendant votre navigation</translation>
 <translation id="3856838563509735913">Palmium libère de la mémoire à partir des onglets inactifs. Cela donne aux onglets actifs et aux autres applis plus de ressources informatiques, et assure la rapidité de Palmium. Vos onglets inactifs redeviennent automatiquement actifs lorsque vous y revenez. <ph name="BEGIN_LINK" />En savoir plus sur l'Économiseur de mémoire<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129">Si vous avez oublié votre phrase de passe ou si vous souhaitez modifier ce paramètre, <ph name="SETTINGS_LINK" /> les données Palmium de votre compte</translation>
+<translation id="9082580120150770793">Afficher les raccourcis de sites Palmium</translation>
 <translation id="8663488237959884890">Gardez vos mots de passe, vos favoris et votre historique parfaitement synchronisés sur tous vos appareils en définissant Palmium comme navigateur par défaut.</translation>
 <translation id="5809516625706423866">Impossible de se connecter à Internet. HTTP 401 Unauthorized. Veuillez vérifier la configuration de votre mandataire.</translation>
 <translation id="7944597049356281904">Accélère les sites avec le moteur V8 de Palmium, mais rend Palmium légèrement moins résistant aux attaques. Ce paramètre est désactivé.</translation>
@@ -705,6 +702,7 @@ Palmium est incapable de récupérer vos paramètres.</translation>
 <translation id="8632911735094327442">Conditions d'utilisation supplémentaires de Palmium</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{Votre administrateur exige que vous relanciez Palmium pour appliquer une mise à jour. Une fenêtre de navigation privée ou isolée est ouverte. Elle ne se rouvrira pas après la relance.}one{Votre administrateur exige que vous relanciez Palmium pour appliquer une mise à jour. Il y a # fenêtre de navigation privée ou une fenêtre isolée ouverte dans les profils. Elles ne se rouvriront pas après la relance.}other{Votre administrateur exige que vous relanciez Palmium pour appliquer une mise à jour. Il y a # fenêtres de navigation privée et isolées ouvertes dans les profils. Elles ne se rouvriront pas après la relance.}}</translation>
 <translation id="4658474365904969853">Palmium a bloqué ce fichier, car il est dangereux.</translation>
+<translation id="4112060472782095168">Pour utiliser ce profil avec Recherche avec Palmium, ouvrez Palmium et connectez-vous</translation>
 <translation id="8177472873527554730">Impossible de trouver du contenu sur la page</translation>
 <translation id="5484505586165211562">Entrez votre phrase de passe pour utiliser et enregistrer les données Palmium dans votre compte, <ph name="USER_EMAIL" /></translation>
 <translation id="820759916613250543">Rechercher cette image avec la recherche d'images</translation>

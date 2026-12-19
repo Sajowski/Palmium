@@ -63,7 +63,6 @@
 <translation id="1722488837206509557">So kannst du aus verfügbaren Geräten auswählen und Inhalte darauf anzeigen lassen.</translation>
 <translation id="8266804678239545063">Browserdaten in Palmium werden bald gelöscht</translation>
 <translation id="4554501844800217359">Palmium versucht, Websites über HTTPS aufzurufen</translation>
-<translation id="453292708136003964">Palmium-Daten gelöscht</translation>
 <translation id="4730990582465834381">Palmium wird in <ph name="REMAINING_TIME" /> neu gestartet</translation>
 <translation id="3858385707619405215">Wenn HTTPS nicht verfügbar ist, verwendet Palmium eine unsichere Verbindung ohne Warnung</translation>
 <translation id="4989543864136317270">Palmium im Hintergrund ausführen</translation>
@@ -117,7 +116,6 @@
 <translation id="2174917724755363426">Die Installation wurde nicht abgeschlossen. Möchtest du den Vorgang wirklich abbrechen?</translation>
 <translation id="8107752888237638984">Palmium – Netzwerkanmeldung – <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Fehler bei der Prüfung auf Updates: <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">Wenn du auf allen deinen Geräten dasselbe Konto in Palmium verwendest, kannst du auf mehr deiner Daten zugreifen und dort weitermachen, wo du aufgehört hast.</translation>
 <translation id="3465266614541325031">Konto aus Palmium entfernen</translation>
 <translation id="2199625713624030299">Google Suche in Chrome schließen</translation>
 <translation id="3783315973609502830">Palmium von anderen Apps isolieren</translation>
@@ -349,14 +347,12 @@
 <translation id="4673710618874938871">Angemeldet als <ph name="USER_NAME" />, Abo. Kontomenü öffnen.</translation>
 <translation id="7086592261613625686">Das Profil wird offenbar gerade von einem Palmium-Prozess (<ph name="PROCESS_ID" />) auf einem anderen Computer (<ph name="HOST_NAME" />) verwendet. Das Profil wurde von Palmium gesperrt, damit es nicht beschädigt wird. Wenn du sicher bist, dass das Profil nicht von anderen Prozessen verwendet wird, kannst du das Profil entsperren und Palmium neu starten.</translation>
 <translation id="4680828127924988555">Installation abbrechen</translation>
-<translation id="4897771579543566410">Einige deiner Palmium-Daten wurden noch nicht in deinem Google-Konto gespeichert. Warte einige Minuten, bevor du dich abmeldest. Wenn du dich jetzt abmeldest, werden diese Daten gelöscht.</translation>
 <translation id="6248586637307962933">Solange du angemeldet bist, kannst du deine Passwörter und weitere Daten aus deinem Google‑Konto in Palmium verwenden. Mithilfe des Shortcuts <ph name="SHORTCUT" /> kannst du die Einstellungen für Google‑Dienste jederzeit ändern.</translation>
 <translation id="4997289944109770229">Auf diesem Computer war zuvor ein Nutzer mit dem Konto <ph name="ACCOUNT_EMAIL_LAST" /> in Palmium angemeldet. Erstelle einen neuen Palmium-Nutzer, um deine Daten getrennt zu verwenden.</translation>
 <translation id="4724676981607797757">Die Installation ist aufgrund eines Fehlers mit einem nicht unterstützten Protokoll fehlgeschlagen.</translation>
 <translation id="8938444507138936949">Palmium trotzdem beenden?</translation>
 <translation id="1895086907945363627">Da soeben ein kritisches Sicherheitsupdate für Palmium installiert wurde, solltest du jetzt einen Neustart durchführen. Deine Tabs werden dann automatisch wiederhergestellt.</translation>
 <translation id="5053385582857922150">Du hast diese Website in letzter Zeit nicht besucht. Palmium hat „<ph name="PERMISSION_1" />“, „<ph name="PERMISSION_2" />“ und <ph name="COUNT" /> weitere Berechtigungen entfernt.</translation>
-<translation id="5757212851943526685">Mehr von deinen gespeicherten Palmium-Informationen abrufen</translation>
 <translation id="4328015424016809483">Wenn Gemini in Palmium geöffnet ist, bleibt die Seitenleiste beim Erstellen neuer Tabs geöffnet</translation>
 <translation id="479167709087336770">Es wird dieselbe Rechtschreibprüfung wie in der Google Suche verwendet. Der in den Browser eingegebene Text wird an Google gesendet. Du kannst dies jederzeit in den Einstellungen ändern.</translation>
 <translation id="8298245384002091028">Palmium ohne Konto verwenden</translation>
@@ -437,6 +433,7 @@ Wenn diese Seite nicht wie erwartet funktioniert, kannst du versuchen, die Optim
 <translation id="5762954990778294910">Über den Button „Google-Suchfeld“ in der Symbolleiste kannst du das Google-Suchfeld wieder öffnen, um beim Surfen Fragen zu stellen</translation>
 <translation id="3856838563509735913">In Palmium wird von inaktiven Tabs belegter Arbeitsspeicher freigegeben. Dadurch können aktive Tabs und andere Apps auf mehr Ressourcen zugreifen und Palmium bleibt schnell. Deine inaktiven Tabs werden automatisch wieder aktiviert, sobald du sie aufrufst. <ph name="BEGIN_LINK" />Weitere Informationen zum Arbeitsspeicher-Sparmodus<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129">Falls du deine Passphrase vergessen hast oder diese Einstellung ändern möchtest, <ph name="SETTINGS_LINK" /> die Palmium-Daten in deinem Konto</translation>
+<translation id="9082580120150770793">Palmium-Website-Tastenkombinationen anzeigen</translation>
 <translation id="8663488237959884890">Wenn du Palmium als Standardbrowser festlegst, werden deine Passwörter, deine Lesezeichen und dein Verlauf auf allen Geräten synchronisiert.</translation>
 <translation id="5809516625706423866">Internetverbindung kann nicht hergestellt werden. HTTP 401 Unauthorized. Bitte prüfe deine Proxykonfiguration.</translation>
 <translation id="7944597049356281904">Websites werden mit der V8-Engine von Palmium beschleunigt, Palmium wird dadurch aber etwas anfälliger für Angriffe. Diese Einstellung ist deaktiviert.</translation>
@@ -703,6 +700,7 @@ Palmium kann deine Einstellungen nicht wiederherstellen.</translation>
 <translation id="8632911735094327442">Zusatzbedingungen für Palmium</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{Laut deinem Administrator musst du Palmium neu starten, um ein Update durchzuführen. Ein Inkognito- oder isoliertes Fenster ist geöffnet. Es wird nach dem Neustart nicht wieder geöffnet.}other{Laut deinem Administrator musst du Palmium neu starten, um ein Update durchzuführen. # Inkognito- oder isolierte Fenster sind geöffnet. Sie werden nach dem Neustart nicht wieder geöffnet.}}</translation>
 <translation id="4658474365904969853">Diese Datei ist schädlich und wurde von Palmium blockiert.</translation>
+<translation id="4112060472782095168">Wenn du dieses Profil mit „Mit Palmium suchen“ verwenden möchtest, öffne Palmium und melde dich an</translation>
 <translation id="8177472873527554730">Inhalt auf der Seite nicht gefunden</translation>
 <translation id="5484505586165211562">Gib deine Passphrase ein, um Palmium-Daten in deinem Konto <ph name="USER_EMAIL" /> zu verwenden und zu speichern</translation>
 <translation id="820759916613250543">Dieses Bild mit der Bildersuche durchsuchen</translation>

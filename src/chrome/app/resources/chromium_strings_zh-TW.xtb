@@ -63,7 +63,6 @@
 <translation id="1722488837206509557">這樣你就能選取可用裝置，並在這些裝置上顯示內容。</translation>
 <translation id="8266804678239545063">Palmium 即將刪除瀏覽資料</translation>
 <translation id="4554501844800217359">Palmium 會嘗試將瀏覽方式升級為 HTTPS</translation>
-<translation id="453292708136003964">已清除 Palmium 資料</translation>
 <translation id="4730990582465834381">Palmium 將於 <ph name="REMAINING_TIME" /> 後重新啟動</translation>
 <translation id="3858385707619405215">如果無法使用 HTTPS，Palmium 將使用不安全的連線，且不會發出警告</translation>
 <translation id="4989543864136317270">讓 Palmium 在背景執行</translation>
@@ -117,7 +116,6 @@
 <translation id="2174917724755363426">安裝作業尚未完成，確定要取消安裝嗎？</translation>
 <translation id="8107752888237638984">Palmium - 網路登入 - <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">更新檢查錯誤：<ph name="UPDATE_CHECK_ERROR" />。</translation>
-<translation id="6349090818573058210">在所有裝置上登入同一個 Palmium 帳戶，就能存取更多資料，並接續上次的進度。</translation>
 <translation id="3465266614541325031">從 Palmium 中移除帳戶</translation>
 <translation id="2199625713624030299">關閉「在 Chrome 中搜尋」</translation>
 <translation id="3783315973609502830">將 Palmium 與其他應用程式隔離</translation>
@@ -349,14 +347,12 @@
 <translation id="4673710618874938871">目前登入的帳戶是<ph name="USER_NAME" />，會員。開啟帳戶選單</translation>
 <translation id="7086592261613625686">另一台電腦 (<ph name="HOST_NAME" />) 的 Palmium 處理程序 (<ph name="PROCESS_ID" />) 正在使用這個設定檔。Palmium 已鎖定此設定檔，確保其不致受損。如果你確定其他處理程序目前未使用此設定檔，請予以解除鎖定，然後重新啟動 Palmium。</translation>
 <translation id="4680828127924988555">取消安裝</translation>
-<translation id="4897771579543566410">部分 Palmium 資料尚未儲存到 Google 帳戶，請稍候幾分鐘後再登出。如果現在登出，系統將刪除這類資料。</translation>
 <translation id="6248586637307962933">登入帳戶就能在 Palmium 中使用 Google 帳戶儲存的密碼和其他資訊。按下 <ph name="SHORTCUT" /> 可變更 Google 服務設定。</translation>
 <translation id="4997289944109770229">先前已有其他使用者使用 <ph name="ACCOUNT_EMAIL_LAST" /> 在這部電腦上登入 Palmium。請建立新的 Palmium 使用者，以便另行保存你的資訊。</translation>
 <translation id="4724676981607797757">發生不支援的通訊協定錯誤，因此安裝失敗。</translation>
 <translation id="8938444507138936949">確定要關閉 Palmium 嗎？</translation>
 <translation id="1895086907945363627">Palmium 剛才套用了特殊的安全性更新。請立即重新啟動，系統會恢復你原先開啟的分頁。</translation>
 <translation id="5053385582857922150">由於近期並未造訪，Palmium 已移除<ph name="PERMISSION_1" />、<ph name="PERMISSION_2" />和另外 <ph name="COUNT" /> 項權限。</translation>
-<translation id="5757212851943526685">取得更多 Palmium 儲存資訊</translation>
 <translation id="4328015424016809483">建立新分頁時，如果 Palmium 內建 Gemini 已開啟，側邊面板也會保持開啟狀態</translation>
 <translation id="479167709087336770">這會使用與 Google 搜尋相同的拼字檢查工具。系統會將你在瀏覽器中輸入的文字傳送給 Google。你隨時可以在設定中變更這項行為。</translation>
 <translation id="8298245384002091028">不登入帳戶使用 Palmium</translation>
@@ -435,6 +431,7 @@
 <translation id="5762954990778294910">你可以透過工具列的「『搜尋』面板」按鈕重新開啟面板，在瀏覽網頁時提問</translation>
 <translation id="3856838563509735913">Palmium 會釋出閒置分頁占用的記憶體，將更多電腦資源提供給使用中的分頁和其他應用程式，同時保持 Palmium 快速運作。當你切回閒置分頁時，這些分頁會自動恢復為「使用中」狀態。<ph name="BEGIN_LINK" />進一步瞭解記憶體節省模式<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129">如果忘記通關密語或想變更這項設定，請<ph name="SETTINGS_LINK" />帳戶中的 Palmium 資料</translation>
+<translation id="9082580120150770793">顯示 Palmium 網站捷徑</translation>
 <translation id="8663488237959884890">將 Palmium 設為預設瀏覽器，即可在各裝置完美同步密碼、書籤和歷史記錄。</translation>
 <translation id="5809516625706423866">無法連線至網際網路。發生 HTTP 401 未授權錯誤，請檢查 Proxy 設定。</translation>
 <translation id="7944597049356281904">使用 Palmium 的 V8 引擎加快網站速度，但 Palmium 防範攻擊的能力會稍微降低。這項設定已關閉。</translation>
@@ -701,6 +698,7 @@ Palmium 無法復原你的設定。</translation>
 <translation id="8632911735094327442">Palmium 的《附加服務條款》</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{系統管理員要求你重新啟動 Palmium，以套用更新。目前有開啟無痕或隔離視窗。重新啟動後，這個視窗不會重新開啟。}other{系統管理員要求你重新啟動 Palmium，以套用更新。各設定檔中目前共開啟 # 個無痕和隔離視窗。重新啟動後，這些視窗不會重新開啟。}}</translation>
 <translation id="4658474365904969853">這個檔案並不安全，因此遭到 Palmium 封鎖。</translation>
+<translation id="4112060472782095168">如要將這個設定檔與「使用 Palmium 搜尋」搭配使用，請開啟 Palmium 並登入帳戶</translation>
 <translation id="8177472873527554730">找不到網頁內容</translation>
 <translation id="5484505586165211562">請輸入通關密語，才能將 Palmium 資料儲存到帳戶 (<ph name="USER_EMAIL" />)，或使用帳戶中的 Palmium 資料</translation>
 <translation id="820759916613250543">使用「圖片搜尋」搜尋這張圖片</translation>

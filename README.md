@@ -1,6 +1,6 @@
 # Palmium Browser
 
-An open-source web browser by **Palmoland** based on Chromium (`160.0.8195.19`).
+An open-source web browser by **Palmoland** based on Chromium (`161.0.8219.4`).
 The `src/` directory contains all modified source files, translations, icons, and installer assets.
 
 ## Windows Installation (SmartScreen)
@@ -9,13 +9,13 @@ The `.exe` installer is not signed with a commercial Authenticode certificate, s
 
 ## Building from Source
 
-1. Fetch clean Chromium **160.0.8195.19** sources using `depot_tools`:
+1. Fetch clean Chromium **161.0.8219.4** sources using `depot_tools`:
 
        mkdir ~/chromium && cd ~/chromium
        fetch --nohooks chromium
        cd src
        git fetch --tags
-       git checkout -b palmium 160.0.8195.19
+       git checkout -b palmium 161.0.8219.4
        gclient sync -D --with_branch_heads --with_tags
 
 2. Clone this repository and apply Palmium files onto the Chromium source tree:

@@ -64,7 +64,6 @@
 <translation id="1722488837206509557">כך תהיה לך אפשרות לבחור מבין המכשירים הזמינים ולהציג בהם תוכן.</translation>
 <translation id="8266804678239545063">‏נתוני הגלישה ב-Palmium יימחקו בקרוב</translation>
 <translation id="4554501844800217359">‏Palmium ינסה לשדרג את הניווטים ל-HTTPS</translation>
-<translation id="453292708136003964">‏נתוני Palmium נמחקו</translation>
 <translation id="4730990582465834381">‏Palmium יופעל מחדש בעוד <ph name="REMAINING_TIME" /></translation>
 <translation id="3858385707619405215">‏כש-HTTPS לא יהיה זמין, Palmium ישתמש בחיבור לא מאובטח בלי להציג אזהרה</translation>
 <translation id="4989543864136317270">‏התרה ל-Palmium לפעול ברקע</translation>
@@ -118,7 +117,6 @@
 <translation id="2174917724755363426">ההתקנה לא הושלמה. להמשיך בביטול?</translation>
 <translation id="8107752888237638984">‏Palmium – כניסה לרשת – <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">השגיאה בבדיקת העדכון: <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">‏כדי לסנכרן את המידע ולהמשיך מאותה נקודה מכל המכשירים, כדאי להשתמש באותו חשבון ב-Palmium.</translation>
 <translation id="3465266614541325031">‏הסרת החשבון מ-Palmium</translation>
 <translation id="2199625713624030299">‏סגירת "חיפוש Google ב-Chrome"</translation>
 <translation id="3783315973609502830">‏בידוד Palmium מאפליקציות אחרות</translation>
@@ -348,14 +346,12 @@
 <translation id="4673710618874938871">נכנסת בתור <ph name="USER_NAME" />, עם מינוי. פתיחת תפריט החשבון</translation>
 <translation id="7086592261613625686">‏נראה שהפרופיל נמצא בשימוש על ידי תהליך Palmium אחר (<ph name="PROCESS_ID" />) במחשב אחר (<ph name="HOST_NAME" />)‏. Palmium נעל את הפרופיל כדי שלא ייפגם. אם וידאת שאף תהליך אחר אינו משתמש בפרופיל זה, אפשר את נעילת הפרופיל ולהפעיל את Palmium מחדש.</translation>
 <translation id="4680828127924988555">ביטול ההתקנה</translation>
-<translation id="4897771579543566410">‏חלק מהנתונים ב-Palmium עדיין לא נשמרו בחשבון Google. כדאי לחכות כמה דקות לפני היציאה מהחשבון. אם תתבצע יציאה מהחשבון, הנתונים האלה יימחקו.</translation>
 <translation id="6248586637307962933">‏כשמחוברים לחשבון, אפשר להשתמש בסיסמאות ובפרטים נוספים מחשבון Google ב-Palmium. אפשר לשנות את ההגדרות של שירותי Google באמצעות קיצור הדרך <ph name="SHORTCUT" />.</translation>
 <translation id="4997289944109770229">‏מישהו נכנס בעבר ל-Palmium מהמחשב הזה כ-<ph name="ACCOUNT_EMAIL_LAST" />. יש ליצור משתמש חדש ל-Palmium כדי לשמור על פרטיות המידע שלך.</translation>
 <translation id="4724676981607797757">ההתקנה נכשלה בגלל שגיאת פרוטוקול שלא נתמך.</translation>
 <translation id="8938444507138936949">‏לסגור את Palmium בכל זאת?</translation>
 <translation id="1895086907945363627">‏בוצע עדכון אבטחה מיוחד של Palmium. עכשיו עליך להפעיל מחדש ואנחנו נשחזר את הכרטיסיות.</translation>
 <translation id="5053385582857922150">‏לא נכנסת לאתר הזה בזמן האחרון. ההרשאות "<ph name="PERMISSION_1" />", "<ph name="PERMISSION_2" />" ועוד <ph name="COUNT" /> הרשאות הוסרו על ידי Palmium.</translation>
-<translation id="5757212851943526685">‏מעכשיו קל יותר להגיע לעוד מידע שנשמר ב-Palmium</translation>
 <translation id="4328015424016809483">‏אם Gemini פתוח ב-Palmium, החלונית הצדדית נשארת פתוחה כשיוצרים כרטיסיות חדשות</translation>
 <translation id="479167709087336770">‏נעשה כאן שימוש בבדיקת האיות של חיפוש Google. הטקסט המוקלד בדפדפן נשלח אל Google. אפשר לשנות את ההתנהגות הזו בכל שלב דרך ההגדרות.</translation>
 <translation id="8298245384002091028">‏שימוש ב-Palmium ללא חשבון</translation>
@@ -421,6 +417,7 @@
 <translation id="5595526984151073167">{NUM_TABS,plural, =1{‏שיתוף של הכרטיסייה עם חיפוש Google}one{‏שיתוף של # הכרטיסיות עם חיפוש Google}two{‏שיתוף של # הכרטיסיות עם חיפוש Google}other{‏שיתוף של # הכרטיסיות עם חיפוש Google}}</translation>
 <translation id="1458744364391824992">{COUNT,plural, =1{‏האדמין דורש להפעיל מחדש את Palmium כדי להחיל עדכון. החלון המבודד לא ייפתח מחדש.}one{‏האדמין דורש להפעיל מחדש את Palmium כדי להחיל עדכון. ‫# החלונות המבודדים לא ייפתחו מחדש.}two{‏האדמין דורש להפעיל מחדש את Palmium כדי להחיל עדכון. ‫# החלונות המבודדים לא ייפתחו מחדש.}other{‏האדמין דורש להפעיל מחדש את Palmium כדי להחיל עדכון. ‫# החלונות המבודדים לא ייפתחו מחדש.}}</translation>
 <translation id="5596627076506792578">אפשרויות נוספות</translation>
+<translation id="5264296171710514730">‏התכונות החדשות ותיקוני האבטחה מחכים לך. כדי לעדכן את Palmium, עליך להשתמש בכלי לניהול חבילות.</translation>
 <translation id="5608863008645990586">‏שימוש ב-Gemini Enterprise שמנוהל על ידי <ph name="DOMAIN" /></translation>
 <translation id="3521656661035433866">‏‫<ph name="IMPORTANT_UPDATE" /> מוכן. אפשר להפעיל עכשיו את Palmium מחדש, או להגדיר אותו כך שיתעדכן בפעם הבאה שהמסך יישאר דולק ולא יהיה בשימוש במשך <ph name="IDLE_DURATION" />.</translation>
 <translation id="5901125437686870184">{0,plural, =0{‏יש עדכון ל-Palmium}=1{‏יש עדכון ל-Palmium}one{‏עדכון של Palmium זמין כבר # ימים}two{‏עדכון של Palmium זמין כבר # ימים}other{‏עדכון של Palmium זמין כבר # ימים}}</translation>
@@ -435,6 +432,7 @@
 <translation id="5762954990778294910">‏כדי לפתוח מחדש את החלונית ולשאול שאלות בזמן הגלישה, אפשר ללחוץ על הכפתור "חלונית חיפוש Google" בסרגל הכלים</translation>
 <translation id="3856838563509735913">‏‫Palmium מפנה מקום בזיכרון שמוקצה לכרטיסיות לא פעילות. כך, לכרטיסיות הפעילות ולאפליקציות אחרות יש יותר משאבים מהמחשב ו-Palmium פועל מהר. כשחוזרים לכרטיסיות הלא פעילות, הן מופעלות מחדש באופן אוטומטי. <ph name="BEGIN_LINK" />מידע נוסף על מצב חיסכון בזיכרון<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129">‏אם שכחת את ביטוי הסיסמה או שברצונך לשנות את ההגדרה הזו, עליך <ph name="SETTINGS_LINK" /> את נתוני Palmium בחשבון</translation>
+<translation id="9082580120150770793">‏הצגת קיצורי דרך לאתרים ב-Palmium</translation>
 <translation id="8663488237959884890">‏רוצה סנכרון מושלם של הסיסמאות, הסימניות וההיסטוריה שלך בין מכשירים? כדאי להגדיר את Palmium כדפדפן ברירת המחדל.</translation>
 <translation id="5809516625706423866">‏לא ניתן להתחבר לאינטרנט. HTTP 401: אין הרשאה. צריך לבדוק את ההגדרה של שרת ה-proxy.</translation>
 <translation id="7944597049356281904">‏אפשר להאיץ ביצועים של אתרים באמצעות מנוע V8 של Palmium, אבל Palmium יהיה קצת פחות עמיד בפני מתקפות. ההגדרה הזו מושבתת.</translation>
@@ -701,6 +699,7 @@ Palmium לא יכול לשחזר את ההגדרות שלך.</translation>
 <translation id="8632911735094327442">‏תנאים והגבלות נוספים של Palmium</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{‏האדמין דורש להפעיל מחדש את Palmium כדי להחיל עדכון. יש חלון פרטי או חלון מבודד פתוח. הוא לא ייפתח שוב אחרי ההפעלה מחדש.}one{‏האדמין דורש להפעיל מחדש את Palmium כדי להחיל עדכון. יש # חלונות פרטיים וחלונות מבודדים פתוחים בפרופילים שונים. הם לא ייפתחו שוב אחרי ההפעלה מחדש.}two{‏האדמין דורש להפעיל מחדש את Palmium כדי להחיל עדכון. יש # חלונות פרטיים וחלונות מבודדים פתוחים בפרופילים שונים. הם לא ייפתחו שוב אחרי ההפעלה מחדש.}other{‏האדמין דורש להפעיל מחדש את Palmium כדי להחיל עדכון. יש # חלונות פרטיים וחלונות מבודדים פתוחים בפרופילים שונים. הם לא ייפתחו שוב אחרי ההפעלה מחדש.}}</translation>
 <translation id="4658474365904969853">‏Palmium‏ חסם את הקובץ הזה כי הוא מסוכן.</translation>
+<translation id="4112060472782095168">‏כדי להשתמש בפרופיל הזה לחיפוש באמצעות Palmium, צריך לפתוח את Palmium ולהיכנס לחשבון</translation>
 <translation id="8177472873527554730">לא נמצא תוכן בדף</translation>
 <translation id="5484505586165211562">‏כדי להשתמש בנתונים של Palmium ולשמור אותם בחשבון <ph name="USER_EMAIL" />, צריך להזין את ביטוי הסיסמה</translation>
 <translation id="820759916613250543">חיפוש בתמונה בעזרת "חיפוש תמונות"</translation>

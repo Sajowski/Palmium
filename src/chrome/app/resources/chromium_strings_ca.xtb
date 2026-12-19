@@ -64,7 +64,6 @@
 <translation id="1722488837206509557">Això et permetrà seleccionar un dels dispositius disponibles i mostrar-hi contingut.</translation>
 <translation id="8266804678239545063">Palmium suprimirà les dades de navegació aviat</translation>
 <translation id="4554501844800217359">Palmium provarà de navegar mitjançant HTTPS</translation>
-<translation id="453292708136003964">Dades de Palmium esborrades</translation>
 <translation id="4730990582465834381">Palmium es reiniciarà d'aquí a <ph name="REMAINING_TIME" /></translation>
 <translation id="3858385707619405215">Quan l'HTTPS no estigui disponible, Palmium utilitzarà una connexió no segura sense avisar-te</translation>
 <translation id="4989543864136317270">Permet que Palmium s'executi en segon pla</translation>
@@ -118,7 +117,6 @@
 <translation id="2174917724755363426">La instal·lació no s'ha completat. Confirmes que vols cancel·lar-la?</translation>
 <translation id="8107752888237638984">Palmium - Inici de sessió a la xarxa - <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Error de comprovació d'actualització: <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">Si utilitzes el mateix compte a Palmium en tots els teus dispositius, podràs accedir a més dades teves i reprendre el que estaves fent des d'on ho vas deixar.</translation>
 <translation id="3465266614541325031">Suprimeix el compte de Palmium</translation>
 <translation id="2199625713624030299">Tanca la funció Cerca a Chrome</translation>
 <translation id="3783315973609502830">Aïlla Palmium d'altres aplicacions</translation>
@@ -350,14 +348,12 @@
 <translation id="4673710618874938871">Has iniciat la sessió com a <ph name="USER_NAME" />, subscripció. Obre el menú del compte</translation>
 <translation id="7086592261613625686">Sembla que un altre procés de Palmium (<ph name="PROCESS_ID" />) està fent servir el perfil en un altre ordinador (<ph name="HOST_NAME" />). Palmium ha bloquejat el perfil perquè no es malmeti. Si esteu segur que no hi ha cap altre procés que utilitzi el perfil, podeu desbloquejar-lo i tornar a iniciar Palmium.</translation>
 <translation id="4680828127924988555">Cancel·la la instal·lació</translation>
-<translation id="4897771579543566410">Algunes dades de Palmium encara no s'han desat al teu Compte de Google. Prova d'esperar uns quants minuts abans de tancar la sessió. Si tanques la sessió ara, aquestes dades se suprimiran.</translation>
 <translation id="6248586637307962933">Mentre tinguis la sessió iniciada, pots utilitzar les teves contrasenyes i altres elements del teu Compte de Google a Palmium. Fes servir <ph name="SHORTCUT" /> per canviar la configuració dels serveis de Google.</translation>
 <translation id="4997289944109770229">Algú ha iniciat anteriorment la sessió a Palmium en aquest ordinador com a <ph name="ACCOUNT_EMAIL_LAST" />. Crea un usuari de Palmium per mantenir la informació separada.</translation>
 <translation id="4724676981607797757">La instal·lació ha fallat a causa d'un error de protocol no admès.</translation>
 <translation id="8938444507138936949">Vols sortir de Palmium igualment?</translation>
 <translation id="1895086907945363627">S'acaba d'aplicar una actualització de seguretat especial per a Palmium. Reinicia el navegador i restaurarem les pestanyes.</translation>
 <translation id="5053385582857922150">No l'has visitat recentment. Palmium ha suprimit <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> i <ph name="COUNT" /> més.</translation>
-<translation id="5757212851943526685">Accedeix a més informació que tens desada a Palmium</translation>
 <translation id="4328015424016809483">Si Gemini a Palmium està obert, el tauler lateral es manté obert quan es creen pestanyes noves</translation>
 <translation id="479167709087336770">Fa servir el mateix corrector ortogràfic que s'utilitza a la Cerca de Google. El text que escrius al navegador s'envia a Google. Pots canviar aquest comportament sempre que vulguis a la configuració.</translation>
 <translation id="8298245384002091028">Fes servir Palmium sense cap compte</translation>
@@ -438,6 +434,7 @@ Si aquesta pàgina no funciona de la manera prevista, prova de permetre l'optimi
 <translation id="5762954990778294910">Des del botó "Tauler de la Cerca" de la barra d'eines, pots tornar a obrir el tauler de la Cerca per fer preguntes mentre navegues</translation>
 <translation id="3856838563509735913">Palmium allibera memòria de les pestanyes inactives. Així, les pestanyes actives i altres aplicacions disposen de més recursos de l'ordinador i es manté l'agilitat de Palmium. Les pestanyes inactives s'activen de nou automàticament quan hi tornes. <ph name="BEGIN_LINK" />Obtén més informació sobre la funció Estalvi de memòria<ph name="END_LINK" />.</translation>
 <translation id="7791948104812136129">Si has oblidat la frase de contrasenya o vols canviar aquesta opció de configuració, <ph name="SETTINGS_LINK" /> les dades de Palmium del teu compte</translation>
+<translation id="9082580120150770793">Mostra les dreceres de llocs web de Palmium</translation>
 <translation id="8663488237959884890">Mantén les contrasenyes, les adreces d'interès i l'historial perfectament sincronitzats en tots els dispositius definint Palmium com a navegador predeterminat.</translation>
 <translation id="5809516625706423866">No es pot connectar a Internet. Error d'HTTP "401 Unauthorized". Comprova la configuració del servidor intermediari.</translation>
 <translation id="7944597049356281904">Agilitza els llocs web amb el motor V8 de Palmium, però fa que Palmium sigui una mica menys resistent als atacs. Aquesta opció de configuració està desactivada.</translation>
@@ -704,6 +701,7 @@ Palmium no pot recuperar la configuració.</translation>
 <translation id="8632911735094327442">Condicions del servei addicionals de Palmium</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{L'administrador necessita que reiniciïs Palmium per aplicar una actualització. Hi ha una finestra d'incògnit o aïllada oberta. No es tornarà a obrir després de reiniciar.}other{L'administrador necessita que reiniciïs Palmium per aplicar una actualització. Hi ha # finestres d'incògnit i aïllades obertes en tots els perfils. No es tornaran a obrir després de reiniciar.}}</translation>
 <translation id="4658474365904969853">Palmium ha bloquejat aquest fitxer perquè és perillós.</translation>
+<translation id="4112060472782095168">Per utilitzar aquest perfil amb Cerca amb Palmium, obre Palmium i inicia la sessió</translation>
 <translation id="8177472873527554730">No es troba contingut a la pàgina</translation>
 <translation id="5484505586165211562">Introdueix la frase de contrasenya per utilitzar i desar les dades de Palmium al teu compte, <ph name="USER_EMAIL" /></translation>
 <translation id="820759916613250543">Cerca en aquesta imatge amb la cerca d'imatges</translation>

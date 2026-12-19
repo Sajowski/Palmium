@@ -64,7 +64,6 @@
 <translation id="1722488837206509557">Ez lehetővé teszi, hogy válasszon a rendelkezésre álló eszközök közül, és tartalmakat jelenítsen meg rajtuk.</translation>
 <translation id="8266804678239545063">A Palmium hamarosan törli a böngészési adatokat</translation>
 <translation id="4554501844800217359">A Palmium megpróbálja HTTPS-re frissíteni a navigációt</translation>
-<translation id="453292708136003964">A Palmium adatai törölve</translation>
 <translation id="4730990582465834381">A Palmium <ph name="REMAINING_TIME" /> múlva újraindul</translation>
 <translation id="3858385707619405215">Ha a HTTPS nem áll rendelkezésre, a Palmium nem biztonságos kapcsolatot fog használni anélkül, hogy figyelmeztetné Önt</translation>
 <translation id="4989543864136317270">A Palmium fusson a háttérben</translation>
@@ -118,7 +117,6 @@
 <translation id="2174917724755363426">A telepítés még nem fejeződött be. Biztosan megszakítja a műveletet?</translation>
 <translation id="8107752888237638984">Palmium – Hálózati bejelentkezés – <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Frissítés-ellenőrzési hiba: <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">Ha az összes eszközén ugyanazt a fiókot használja a Chromiumban, több adathoz férhet hozzá, és ott folytathatja, ahol abbahagyta.</translation>
 <translation id="3465266614541325031">Fiók eltávolítása a Chromiumból</translation>
 <translation id="2199625713624030299">A Keresés a Chrome-ban bezárása</translation>
 <translation id="3783315973609502830">A Palmium elkülönítése más alkalmazásoktól</translation>
@@ -350,14 +348,12 @@
 <translation id="4673710618874938871">Bejelentkezve mint <ph name="USER_NAME" />, tagság. A fiók menüjének megnyitása</translation>
 <translation id="7086592261613625686">Úgy tűnik, a profilt egy másik Palmium-folyamat (<ph name="PROCESS_ID" />) használja egy másik számítógépen (<ph name="HOST_NAME" />). A Palmium zárolta a profilt, hogy az ne sérülhessen. Ha biztos benne, hogy nem használja másik folyamat a profilt, feloldhatja azt, és újraindíthatja a Chromiumot.</translation>
 <translation id="4680828127924988555">Telepítés megszakítása</translation>
-<translation id="4897771579543566410">Az Ön egyes Palmium-adatait még nem mentette a rendszer a Google-fiókjába. A kijelentkezés előtt várjon néhány percet. Ha most jelentkezik ki, akkor ezek az adatok törlődnek.</translation>
 <translation id="6248586637307962933">Amíg be van jelentkezve, használhatja a Google-fiókjában tárolt jelszavait és egyéb tartalmait a Chromiumban. A(z) <ph name="SHORTCUT" /> billentyűparancs módosíthatja a Google-szolgáltatásokra vonatkozó beállításait.</translation>
 <translation id="4997289944109770229">Valaki korábban <ph name="ACCOUNT_EMAIL_LAST" /> néven bejelentkezett a Chromiumba erről a számítógépről. Az adatai elkülönítéséhez hozzon létre új Palmium-felhasználót.</translation>
 <translation id="4724676981607797757">A telepítés nem támogatott protokoll hiba miatt nem sikerült.</translation>
 <translation id="8938444507138936949">Biztosan kilép a Chromiumból?</translation>
 <translation id="1895086907945363627">A rendszer egy speciális biztonsági frissítést alkalmazott a Chromiumon. Indítsa újra a számítógépet, a lapokat majd mi visszaállítjuk.</translation>
 <translation id="5053385582857922150">Nem látogatta meg mostanában. A Palmium eltávolította a következőket: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> és további <ph name="COUNT" />.</translation>
-<translation id="5757212851943526685">Hozzáférés több mentett Palmium-adathoz</translation>
 <translation id="4328015424016809483">Ha a Gemini a Chromiumban szolgáltatás meg van nyitva, az oldalsó panel megnyitva marad új lapok létrehozásakor</translation>
 <translation id="479167709087336770">A szolgáltatás ugyanazt a helyesírás-ellenőrzést használja, mint a Google Kereső. A begépelt szöveget a böngésző elküldi a Google-nak. A beállítások között ezt bármikor módosíthatja.</translation>
 <translation id="8298245384002091028">Palmium használata fiók nélkül</translation>
@@ -438,6 +434,7 @@ Ha ez az oldal nem a várt módon működik, próbálkozzon az optimalizálás e
 <translation id="5762954990778294910">Az eszköztáron található „Kereső panel” gombbal újra megnyithatja a Kereső panelt, hogy kérdéseket tehessen fel böngészés közben</translation>
 <translation id="3856838563509735913">A Palmium memóriát szabadít fel az inaktív lapokból. Így az aktív lapok és más alkalmazások több számítógépes erőforrást kapnak, és a Palmium gyors marad. Az inaktív lapok automatikusan ismét aktívak lesznek, amikor visszalép rájuk. <ph name="BEGIN_LINK" />További információ a Memóriatakarékos funkcióról<ph name="END_LINK" />.</translation>
 <translation id="7791948104812136129">Ha elfelejtette az összetett jelszavát, vagy módosítani szeretné ezt a beállítást, <ph name="SETTINGS_LINK" /> törölje a fiókjában lévő Palmium-adatokat.</translation>
+<translation id="9082580120150770793">A webhelyeken használható Palmium-billentyűparancsok megjelenítése</translation>
 <translation id="8663488237959884890">Ha a Chromiumot állítja be alapértelmezett böngészőként, jelszavai, könyvjelzői és előzményei tökéletesen szinkronizálódnak az eszközök között.</translation>
 <translation id="5809516625706423866">Nem lehet csatlakozni az internethez. „HTTP 401 Unauthorized” hiba. Ellenőrizze a proxybeállításokat.</translation>
 <translation id="7944597049356281904">A Palmium V8 motorjával felgyorsítja a webhelyeket, de kissé kevésbé ellenállóvá teszi a Chromiumot a támadásokkal szemben. Ez a beállítás ki van kapcsolva.</translation>
@@ -702,6 +699,7 @@ A Palmium nem tudja visszaállítani a beállításait.</translation>
 <translation id="8632911735094327442">A Palmium kiegészítő szerződési feltételei</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{A rendszergazda előírta, hogy újra kell indítania a Chromiumot a frissítés alkalmazásához. Van megnyitott inkognitó vagy izolált ablak. Az újraindítás után nem fog újra megnyílni.}other{A rendszergazda előírta, hogy újra kell indítania a Chromiumot a frissítés alkalmazásához. # inkognitó és izolált ablak van megnyitva a profilokban. Az újraindítás után nem fognak újra megnyílni.}}</translation>
 <translation id="4658474365904969853">Ez a fájl veszélyes, ezért a Palmium letiltotta.</translation>
+<translation id="4112060472782095168">Ha ezt a profilt szeretné használni a Keresés a Chromiummal szolgáltatással, nyissa meg a Chromiumot, és jelentkezzen be.</translation>
 <translation id="8177472873527554730">Nem található tartalom az oldalon</translation>
 <translation id="5484505586165211562">Adja meg összetett jelszavát, ha a Palmium-adatokat szeretné használni és tárolni a fiókjában (<ph name="USER_EMAIL" />)</translation>
 <translation id="820759916613250543">A kép megkeresése a Képkereső használatával</translation>

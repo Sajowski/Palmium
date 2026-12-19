@@ -63,7 +63,6 @@
 <translation id="1722488837206509557">Bu mavjud qurilmalardan birini tanlash va undagi kontentni chiqarish imkonini beradi.</translation>
 <translation id="8266804678239545063">Palmium tez orada brauzer maʼlumotlarini oʻchirib tashlaydi</translation>
 <translation id="4554501844800217359">Palmium navigatsiyalarni HTTPS protokoliga oʻzgartirishga urinadi.</translation>
-<translation id="453292708136003964">Palmium ma’lumotlari tozalandi</translation>
 <translation id="4730990582465834381">Palmium <ph name="REMAINING_TIME" />dan keyin qayta ishga tushadi</translation>
 <translation id="3858385707619405215">HTTPS mavjud boʻlmasa, Palmium sizni ogohlantirmasdan himoyalanmagan ulanishdan foydalanadi.</translation>
 <translation id="4989543864136317270">Palmium fonda ishlashiga ruxsat</translation>
@@ -117,7 +116,6 @@
 <translation id="2174917724755363426">Oʻrnatish yakunlanmadi. Haqiqatan ham bekor qilmoqchimisiz?</translation>
 <translation id="8107752888237638984">Palmium - Tarmoqqa kirish - <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Yangilanishni tekshirishda xato: <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">Barcha qurilmalaringizda Chromiumda bir xil hisobdan foydalansangiz, koʻproq maʼlumotlaringizni olishingiz va qolgan joyingizdan davom ettirishingiz mumkin.</translation>
 <translation id="3465266614541325031">Hisobni Chromiumdan chiqarish</translation>
 <translation id="2199625713624030299">Chrome ichida Qidiruvni yopish</translation>
 <translation id="3783315973609502830">Chromiumni boshqa ilovalardan ajratish</translation>
@@ -347,14 +345,12 @@
 <translation id="4673710618874938871"><ph name="USER_NAME" /> hisobidan kirilgan, obunasi bor. Hisob menyusini ochish</translation>
 <translation id="7086592261613625686">Profil boshqa kompyuterdagi (<ph name="HOST_NAME" />) boshqa Palmium jarayonida (<ph name="PROCESS_ID" />) foydalanilayotgan ko‘rinadi. Ishdan chiqishlarni oldini olish maqsadida profil qulflandi. Agar aniq o‘zingiz foydalanayotgan bo‘lsangiz, qulfdan yeching va Palmium‘ni qaytadan ishga tushiring.</translation>
 <translation id="4680828127924988555">Oʻrnatishni bekor qilish</translation>
-<translation id="4897771579543566410">Ayrim Palmium maʼlumotlari Google hisobingizga hali saqlanmagan. Hisobdan chiqishga shoshilmang. Hozir chiqsangiz, bu maʼlumotlar oʻchib ketadi.</translation>
 <translation id="6248586637307962933">Chromiumda hisobdan chiqmasangiz, Google hisobingizdagi parollar va boshqa maʼlumotlardan foydalana olasiz. <ph name="SHORTCUT" /> Google xizmatlari sozlamalarini oʻzgartirishi mumkin.</translation>
 <translation id="4997289944109770229">Oldinroq Chrome profiliga kimdir bu kompyuterdan <ph name="ACCOUNT_EMAIL_LAST" /> sifatida kirgan. Ma’lumotlaringizni alohida saqlash uchun yangi Palmium profilini yarating.</translation>
 <translation id="4724676981607797757">Notanish protokol xatosi sababli oʻrnatilmadi.</translation>
 <translation id="8938444507138936949">Palmium baribir yopilsinmi?</translation>
 <translation id="1895086907945363627">Palmium xavfsizlik tizimiga maxsus yangilanish oʻrnatildi. Qayta ishga tushiring va ochiq sahifalarni tiklang.</translation>
 <translation id="5053385582857922150">Yaqinda ochmagansiz. Palmium olib tashladi: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> va yana <ph name="COUNT" /> ta.</translation>
-<translation id="5757212851943526685">Saqlangan Palmium axborotidan koʻproq foydalaning</translation>
 <translation id="4328015424016809483">Palmium ichida Gemini ochiq boʻlsa, yangi varaq yaratishda yon panel ochiq qoladi</translation>
 <translation id="479167709087336770">Google qidiruvida ishlatiladigan imlo tekshiruvi vositasidan foydalanadi. Brauzerda kiritiladigan matn Google serverlariga yuboriladi. Buni istalgan vaqtda sozlamalar orqali oʻzgartirish mumkin.</translation>
 <translation id="8298245384002091028">Palmium brauzeridan hisobsiz foydalanish</translation>
@@ -435,6 +431,7 @@ Bu sahifa kutilganidek ishlamasa, optimallashga ruxsat bering.</translation>
 <translation id="5762954990778294910">Asboblar panelidagi “Qidiruv paneli” tugmasi orqali internetni kezish davomida savollar berish uchun Qidiruv panelini istalgan vaqtda qayta ochishingiz mumkin</translation>
 <translation id="3856838563509735913">Palmium nofaol varaqlar orqali xotirani boʻshatadi. Bunda faol varaqlar va boshqa ilovalar kompyuter resurslarini oshiradi va Palmium ishlashi tezlashadi. Nofaol varaqlar ularga qaytilganda avtomatik faollashadi. <ph name="BEGIN_LINK" />Operativ xotirani tejash haqida batafsil<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129">Agar kodli iborani unutsangiz yoki bu sozlamani oʻzgartirmoqchi boʻlsangiz, hisobingizda Palmium maʼlumotlarini <ph name="SETTINGS_LINK" /></translation>
+<translation id="9082580120150770793">Chromiumda sayt yorliqlarini chiqarish</translation>
 <translation id="8663488237959884890">Chromiumni birlamchi brauzer qilib belgilash orqali parollar, bukmarklar va tarixni qurilmalararo mukammal sinxronlashda davom eting.</translation>
 <translation id="5809516625706423866">Internetga ulanmadi. HTTP 401, ruxsat berilmagan. Proksi konfiguratsiyasini tekshiring.</translation>
 <translation id="7944597049356281904">Palmium V8 tizimi bilan saytlar ishlashini tezlashtiradi, ammo Palmium brauzerining hujumlardan himoyasini biroz pasaytiradi. Bu sozlama oʻchiq.</translation>
@@ -701,6 +698,7 @@ Palmium sozlamalaringizni qaytadan tiklay olmadi.</translation>
 <translation id="8632911735094327442">Palmium Qoʻshimcha xizmat shartlari</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{Administrator yangilishlarni oʻrnatish uchun Palmium brauzerini qayta ishga tushirishni talab qilmoqda Inkognito yoki izolyatsiyalangan oyna ochiq. Qayta ishga tushirilgandan keyin qayta ochilmaydi.}other{Administrator yangilishlarni oʻrnatish uchun Palmium brauzerini qayta ishga tushirishni talab qilmoqda Profillarda # ta inkognito va izolyatsiyalangan oyna ochiq. Brauzer qayta ishga tushirilganda ular qayta ochilmaydi.}}</translation>
 <translation id="4658474365904969853">Bu fayl xavfli edi va u Palmium tomonidan bloklandi.</translation>
+<translation id="4112060472782095168">Bu profildan Qidiruv xususiyatli Palmium orqali foydalanish uchun Palmium brauzerini oching va hisobga kiring</translation>
 <translation id="8177472873527554730">Sahifada kontent topilmadi</translation>
 <translation id="5484505586165211562"><ph name="USER_EMAIL" /> hisobingizda Palmium maʼlumotlaridan foydalanish va saqlash uchun kalit iborangizni kiriting</translation>
 <translation id="820759916613250543">Rasmli qidiruv orqali bu rasmni topish</translation>

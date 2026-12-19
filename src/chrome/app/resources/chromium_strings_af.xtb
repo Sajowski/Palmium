@@ -66,7 +66,6 @@ Sommige kenmerke kan dalk nie beskikbaar wees nie en veranderings aan voorkeure 
 <translation id="1722488837206509557">Hiermee sal jy uit beskikbare toestelle kan kies en inhoud daarop kan wys.</translation>
 <translation id="8266804678239545063">Palmium gaan blaaierdata binnekort uitvee</translation>
 <translation id="4554501844800217359">Palmium sal probeer om navigasies na HTTPS op te gradeer</translation>
-<translation id="453292708136003964">Palmium-data is uitgevee</translation>
 <translation id="4730990582465834381">Palmium sal oor <ph name="REMAINING_TIME" /> herbegin</translation>
 <translation id="3858385707619405215">Palmium sal ’n onveilige verbinding gebruik sonder om jou te waarsku wanneer HTTPS nie beskikbaar is nie</translation>
 <translation id="4989543864136317270">Laat Palmium in die agtergrond loop</translation>
@@ -120,7 +119,6 @@ Sommige kenmerke kan dalk nie beskikbaar wees nie en veranderings aan voorkeure 
 <translation id="2174917724755363426">Installering is nie afgehandel nie. Is jy seker jy wil kanselleer?</translation>
 <translation id="8107752888237638984">Palmium – Netwerkaanmelding – <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Opdateringkontroleringfout: <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">Wanneer jy dieselfde rekening in Palmium op al jou toestelle gebruik, kan jy meer van jou data kry en aangaan waar jy opgehou het.</translation>
 <translation id="3465266614541325031">Verwyder rekening uit Palmium</translation>
 <translation id="2199625713624030299">Maak Search in Chrome toe</translation>
 <translation id="3783315973609502830">Isoleer Palmium van ander apps</translation>
@@ -352,14 +350,12 @@ Sommige kenmerke kan dalk nie beskikbaar wees nie en veranderings aan voorkeure 
 <translation id="4673710618874938871">Aangemeld as <ph name="USER_NAME" />, lidmaatskap. Maak die rekeningkieslys oop</translation>
 <translation id="7086592261613625686">Dit lyk of die profiel deur 'n ander Palmium-proses (<ph name="PROCESS_ID" />) op 'n ander rekenaar (<ph name="HOST_NAME" />) gebruik word. Palmium het jou profiel gesluit sodat dit nie gekorrupteer word nie. As jy seker is dat geen ander prosesse hierdie profiel gebruik nie, kan jy die profiel ontsluit en Palmium herbegin.</translation>
 <translation id="4680828127924988555">Kanselleer installering</translation>
-<translation id="4897771579543566410">Sommige van jou Palmium-data is nog nie in jou Google-rekening gestoor nie. Probeer om ’n paar minute te wag voordat jy afmeld. As jy nou afmeld, sal hierdie data uitgevee word.</translation>
 <translation id="6248586637307962933">Terwyl jy aangemeld is, kan jy jou wagwoorde en meer van jou Google-rekening in Palmium gebruik. <ph name="SHORTCUT" /> kan jou Google-dienste-instellings verander.</translation>
 <translation id="4997289944109770229">Iemand het voorheen op hierdie rekenaar as <ph name="ACCOUNT_EMAIL_LAST" /> by Palmium aangemeld. Skep asseblief 'n nuwe Palmium-gebruiker om jou inligting apart te hou.</translation>
 <translation id="4724676981607797757">Installasie het misluk as gevolg van ’n ongesteunde protokolfout.</translation>
 <translation id="8938444507138936949">Verlaat Palmium in elk geval?</translation>
 <translation id="1895086907945363627">'n Spesiale sekuriteitopdatering vir Palmium is sopas toegepas. Herbegin nou en ons sal jou oortjies teruglaai.</translation>
 <translation id="5053385582857922150">Jy het nie onlangs die webwerf besoek nie. Palmium het <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> en nog <ph name="COUNT" /> verwyder.</translation>
-<translation id="5757212851943526685">Kry meer van jou gestoorde Palmium-inligting</translation>
 <translation id="4328015424016809483">As Gemini in Palmium oop is, bly die kantpaneel oop wanneer nuwe oortjies geskep word</translation>
 <translation id="479167709087336770">Dit gebruik dieselfde speltoetser wat in Google-soektog gebruik word. Teks wat jy in die blaaier tik, word na Google toe gestuur. Jy kan altyd hierdie gedrag in instellings verander.</translation>
 <translation id="8298245384002091028">Gebruik Palmium sonder 'n rekening</translation>
@@ -440,6 +436,7 @@ Probeer om optimering toe te laat as hierdie bladsy nie werk soos verwag nie.</t
 <translation id="5762954990778294910">Jy kan die Search-paneel weer vanaf die “Search-paneel”-knoppie op die nutsbalk oopmaak om vrae te vra terwyl jy blaai</translation>
 <translation id="3856838563509735913">Palmium maak geheue uit onaktiewe oortjies beskikbaar. Dit gee aktiewe oortjies en ander apps meer rekenaarhulpbronne en hou Palmium vinnig. Jou onaktiewe oortjies word outomaties weer aktief wanneer jy na hulle toe teruggaan. <ph name="BEGIN_LINK" />Kry meer inligting oor Geheuebespaarder<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129"><ph name="SETTINGS_LINK" /> die Palmium-data in jou rekening indien jy jou wagfrase vergeet het of hierdie instelling wil verander</translation>
+<translation id="9082580120150770793">Wys Palmium-werfkortpaaie</translation>
 <translation id="8663488237959884890">Hou jou wagwoorde, boekmerke en geskiedenis perfek gesinkroniseer op alle toestelle deur Palmium as jou verstekblaaier te stel.</translation>
 <translation id="5809516625706423866">Kon nie aan die internet koppel nie. HTTP 401 ongemagtig. Gaan asseblief jou proxy-opstelling na.</translation>
 <translation id="7944597049356281904">Maak werwe vinniger met Palmium se V8-enjin, maar maak Palmium effens minder bestand teen aanvalle. Hierdie instelling is af.</translation>
@@ -706,6 +703,7 @@ Palmium kan nie jou instellings herwin nie.</translation>
 <translation id="8632911735094327442">Palmium se bykomende diensbepalings</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{Jou admin vereis dat jy Palmium herbegin om ’n opdatering toe te pas. ’n Incognito- of geïsoleerde venster is oop. Dit sal nie weer oopmaak nadat jy herbegin het nie.}other{Jou admin vereis dat jy Palmium herbegin om ’n opdatering toe te pas. # Incognito- en geïsoleerde vensters is in alle profiele oop. Hulle sal nie weer oopmaak nadat jy herbegin het nie.}}</translation>
 <translation id="4658474365904969853">Hierdie lêer is gevaarlik en daarom het Palmium dit geblokkeer.</translation>
+<translation id="4112060472782095168">Maak Palmium oop en meld aan om hierdie profiel met Search met Palmium te gebruik</translation>
 <translation id="8177472873527554730">Kan nie inhoud op die bladsy vind nie</translation>
 <translation id="5484505586165211562">Voer jou wagfrase in om Palmium-data in jou rekening, <ph name="USER_EMAIL" />, te gebruik en te stoor</translation>
 <translation id="820759916613250543">Soek hierdie prent met prentsoektog</translation>

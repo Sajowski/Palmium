@@ -66,7 +66,6 @@ Neke funkcije možda neće biti dostupne i promjene postavki se neće sačuvati.
 <translation id="1722488837206509557">Ovo će vam dozvoliti da odaberete jedan od dostupnih uređaja i da se na njemu prikazuje sadržaj.</translation>
 <translation id="8266804678239545063">Palmium će uskoro izbrisati podatke o pregledanju</translation>
 <translation id="4554501844800217359">Palmium će pokušati nadograditi kretanja na HTTPS</translation>
-<translation id="453292708136003964">Palmium podaci su obrisani</translation>
 <translation id="4730990582465834381">Palmium će se ponovo pokrenuti za <ph name="REMAINING_TIME" /></translation>
 <translation id="3858385707619405215">Kada HTTPS nije dostupan, Palmium će koristiti nesigurnu vezu bez upozorenja</translation>
 <translation id="4989543864136317270">Palmium može raditi u pozadini</translation>
@@ -120,7 +119,6 @@ Neke funkcije možda neće biti dostupne i promjene postavki se neće sačuvati.
 <translation id="2174917724755363426">Instalacija nije završena. Jeste li sigurni da želite otkazati?</translation>
 <translation id="8107752888237638984">Palmium – prijava na mrežu – <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Greška provjere ažuriranja: <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">Kada koristite isti račun u Chromiumu na svim uređajima, možete pristupiti većoj količini svojih podataka i nastaviti tamo gdje ste stali.</translation>
 <translation id="3465266614541325031">Ukloni račun iz Chromiuma</translation>
 <translation id="2199625713624030299">Zatvori Pretraživanje u Chromeu</translation>
 <translation id="3783315973609502830">Izoliraj Palmium od drugih aplikacija</translation>
@@ -352,14 +350,12 @@ Neke funkcije možda neće biti dostupne i promjene postavki se neće sačuvati.
 <translation id="4673710618874938871">Prijavljeni ste kao <ph name="USER_NAME" />. Članstvo. Otvaranje menija računa</translation>
 <translation id="7086592261613625686">Izgleda da drugi Palmium proces (<ph name="PROCESS_ID" />) na drugom računaru (<ph name="HOST_NAME" />) koristi profil. Palmium je zaključao profil da se ne ošteti. Ako ste sigurni da nijedan drugi proces ne koristi ovaj profil, možete ga otključati i ponovo pokrenuti Palmium.</translation>
 <translation id="4680828127924988555">Otkaži instalaciju</translation>
-<translation id="4897771579543566410">Određeni podaci Chromiuma još uvijek nisu sačuvani na Google račun. Pričekajte nekoliko minuta prije odjave. Ako se sada odjavite, ti podaci će se izbrisati.</translation>
 <translation id="6248586637307962933">Dok ste prijavljeni, lozinke i drugo s Google računa možete koristiti u Chromiumu. Pritiskom na <ph name="SHORTCUT" /> možete mijenjati postavke Googleovih usluga.</translation>
 <translation id="4997289944109770229">Neko se prethodno prijavio na Palmium s ovog računara kao <ph name="ACCOUNT_EMAIL_LAST" />. Kreirajte novog korisnika za Palmium da odvojite svoje informacije.</translation>
 <translation id="4724676981607797757">Instalacija nije uspjela zbog greške s nepodržanim protokolom.</translation>
 <translation id="8938444507138936949">Ipak napustiti Palmium?</translation>
 <translation id="1895086907945363627">Posebno sigurnosno ažuriranje za Palmium je upravo primijenjeno. Sada ga ponovo pokrenite i vratićemo vaše kartice.</translation>
 <translation id="5053385582857922150">Niste je posjetili već neko vrijeme. Palmium je uklonio odobrenja "<ph name="PERMISSION_1" />", "<ph name="PERMISSION_2" />" i još <ph name="COUNT" />.</translation>
-<translation id="5757212851943526685">Pristupite većoj količini sačuvanih informacija iz Chromiuma</translation>
 <translation id="4328015424016809483">Ako je Gemini u Chromiumu otvoren, bočna ploča ostaje otvorena prilikom kreiranja novih kartica</translation>
 <translation id="479167709087336770">Ova usluga koristi isti alat za provjeru pravopisa koji se koristi u Google Pretraživanju. Tekst koji pišete u pregledniku šalje se Googleu. Ovo ponašanje možete uvijek promijeniti u postavkama.</translation>
 <translation id="8298245384002091028">Koristi Palmium bez računa</translation>
@@ -440,6 +436,7 @@ Ako ova stranica ne funkcionira kako se očekuje, pokušajte dozvoliti optimizac
 <translation id="5762954990778294910">Pomoću dugmeta "Ploča Pretraživanja" na alatnoj traci možete ponovo otvoriti ploču Pretraživanja da postavljate pitanja dok pregledate</translation>
 <translation id="3856838563509735913">Palmium oslobađa memoriju od neaktivnih kartica. Time se aktivnim karticama i drugim aplikacijama pruža više računarskih resursa i ubrzava rad Chromiuma. Neaktivne kartice se automatski ponovo aktiviraju kada se vratite na njih. <ph name="BEGIN_LINK" />Saznajte više o Uštedi memorije<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129">Ako ste zaboravili pristupni izraz ili želite promijeniti ovu postavku, <ph name="SETTINGS_LINK" /> podatke Chromiuma na računu</translation>
+<translation id="9082580120150770793">Prikazuj prečice web lokacija u Chromiumu</translation>
 <translation id="8663488237959884890">Održavajte lozinke, oznake i historiju savršeno sinhroniziranim na svim uređajima postavljanjem Chromiuma kao zadanog preglednika.</translation>
 <translation id="5809516625706423866">Nije moguće povezati se s internetom. HTTP 401 nije ovlašten. Provjerite konfiguraciju proksi servera.</translation>
 <translation id="7944597049356281904">Ubrzava web lokacije putem Chromiumovog pretraživača V8, ali čini da Palmium bude manje otporan na napade. Postavka je isključena.</translation>
@@ -706,6 +703,7 @@ Palmium ne može vratiti vaše postavke.</translation>
 <translation id="8632911735094327442">Dodatni uslovi korištenja usluge Palmium</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{Administrator traži da ponovo pokrenete Palmium radi primjene ažuriranja. Otvoren je anonimni ili izolirani prozor. Neće se ponovo otvoriti nakon ponovnog pokretanja.}one{Administrator traži da ponovo pokrenete Palmium radi primjene ažuriranja. Otvoren je # anonimni i izolirani prozor na svim profilima. Neće se ponovo otvoriti nakon ponovnog pokretanja.}few{Administrator traži da ponovo pokrenete Palmium radi primjene ažuriranja. Otvorena su # anonimna i izolirana prozora na svim profilima. Neće se ponovo otvoriti nakon ponovnog pokretanja.}other{Administrator traži da ponovo pokrenete Palmium radi primjene ažuriranja. Otvoreno je # anonimnih i izoliranih prozora na svim profilima. Neće se ponovo otvoriti nakon ponovnog pokretanja.}}</translation>
 <translation id="4658474365904969853">Ovaj fajl je opasan pa ga je Palmium blokirao.</translation>
+<translation id="4112060472782095168">Da koristite ovaj profil uz Pretraživanje putem Chromiuma, otvorite Palmium i prijavite se</translation>
 <translation id="8177472873527554730">Nije moguće pronaći sadržaj na stranici</translation>
 <translation id="5484505586165211562">Unesite pristupni izraz da koristite i sačuvate podatke Chromiuma na računu <ph name="USER_EMAIL" /></translation>
 <translation id="820759916613250543">Pretražite ovu sliku uz pretraživanje pomoću slika</translation>

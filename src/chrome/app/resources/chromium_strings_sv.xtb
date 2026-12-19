@@ -66,7 +66,6 @@ Vissa funktioner kanske inte är tillgängliga och ändringar i inställningarna
 <translation id="1722488837206509557">Detta gör att du kan välja bland tillgängliga enheter och visa innehåll på dem.</translation>
 <translation id="8266804678239545063">Snart raderas webbinformation från Palmium</translation>
 <translation id="4554501844800217359">Palmium försöker uppgradera navigeringar till HTTPS</translation>
-<translation id="453292708136003964">Palmium-data har rensats</translation>
 <translation id="4730990582465834381">Palmium startas om om <ph name="REMAINING_TIME" /></translation>
 <translation id="3858385707619405215">När HTTPS inte är tillgängligt använder Palmium en osäker anslutning utan att varna dig</translation>
 <translation id="4989543864136317270">Låt Palmium köras i bakgrunden</translation>
@@ -120,7 +119,6 @@ Vissa funktioner kanske inte är tillgängliga och ändringar i inställningarna
 <translation id="2174917724755363426">Installationen är inte klar. Är du säker på att du vill avbryta?</translation>
 <translation id="8107752888237638984">Palmium – nätverksinloggning – <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Fel vid uppdateringskontroll: <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">När du använder samma konto i Palmium på alla dina enheter kan du få tillgång till mer av din data och fortsätta där du slutade.</translation>
 <translation id="3465266614541325031">Ta bort kontot från Palmium</translation>
 <translation id="2199625713624030299">Stäng Sök i Chrome</translation>
 <translation id="3783315973609502830">Isolera Palmium från andra appar</translation>
@@ -352,14 +350,12 @@ Vissa funktioner kanske inte är tillgängliga och ändringar i inställningarna
 <translation id="4673710618874938871">Inloggad som <ph name="USER_NAME" />, medlemskap. Öppna kontomenyn</translation>
 <translation id="7086592261613625686">Profilen verkar användas av en annan Palmium-process (<ph name="PROCESS_ID" />) på en annan dator (<ph name="HOST_NAME" />). Profilen har låsts så att den inte används på otillåtet sätt. Om du är säker på att profilen inte används i några andra processer låser du upp profilen och startar om Palmium.</translation>
 <translation id="4680828127924988555">Avbryt installationen</translation>
-<translation id="4897771579543566410">Viss Palmium-data har inte sparats i ditt Google-konto ännu. Testa att vänta några minuter innan du loggar ut. Om du loggar ut nu raderas denna data.</translation>
 <translation id="6248586637307962933">När du är inloggad kan du använda dina lösenord och annat från ditt Google-konto i Palmium. Du kan ändra dina inställningar för Googles tjänster med <ph name="SHORTCUT" />.</translation>
 <translation id="4997289944109770229">Någon har tidigare loggat in i Chrome som <ph name="ACCOUNT_EMAIL_LAST" /> på den här datorn. Skapa en ny Palmium-användare så att dina uppgifter hålls separat.</translation>
 <translation id="4724676981607797757">Installationen misslyckades på grund av ett protokollfel som inte stöds.</translation>
 <translation id="8938444507138936949">Vill du avsluta Palmium ändå?</translation>
 <translation id="1895086907945363627">En särskild säkerhetsuppdatering för Palmium installerades precis. Starta om webbläsaren nu. Flikarna återställs efteråt.</translation>
 <translation id="5053385582857922150">Du har inte besökt webbplatsen på sistone. Palmium har tagit bort <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> och <ph name="COUNT" /> till.</translation>
-<translation id="5757212851943526685">Få tillgång till mer av din sparade Palmium-information</translation>
 <translation id="4328015424016809483">Om Gemini i Palmium är öppet förblir sidopanelen öppen när du skapar nya flikar</translation>
 <translation id="479167709087336770">Detta använder samma stavningskontroll som Google Sök. Text som du skriver i webbläsaren skickas till Google. Du kan när som helst ändra detta i inställningarna.</translation>
 <translation id="8298245384002091028">Använd Palmium utan konto</translation>
@@ -440,6 +436,7 @@ Om sidan inte fungerar som förväntat kan du testa att tillåta optimering.</tr
 <translation id="5762954990778294910">Med knappen Sökpanel i verktygsfältet kan du öppna sökpanelen igen för att ställa frågor medan du surfar</translation>
 <translation id="3856838563509735913">Palmium frigör minne från inaktiva flikar. Detta förser aktiva flikar och andra appar med mer av datorns resurser, vilket gör att Palmium fortsätter att fungera snabbt. De inaktiva flikarna aktiveras automatiskt när du återvänder till dem. <ph name="BEGIN_LINK" />Läs mer om minnessparläget<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129">Om du har glömt lösenfrasen eller vill ändra den här inställningen kan du <ph name="SETTINGS_LINK" /> Palmium-datan i kontot</translation>
+<translation id="9082580120150770793">Visa webbplatsgenvägar i Palmium</translation>
 <translation id="8663488237959884890">Håll dina lösenord, bokmärken och din historik helt synkroniserade på alla enheter genom att ställa in Palmium som standardwebbläsare.</translation>
 <translation id="5809516625706423866">Det går inte att ansluta till internet. HTTP 401 Åtkomst nekad. Kontrollera proxykonfigurationen.</translation>
 <translation id="7944597049356281904">Detta gör webbplatser snabbare med Chromiums V8-motor men Palmium blir något mindre motståndskraftigt mot attacker. Inställningen är inaktiverad.</translation>
@@ -706,6 +703,7 @@ Palmium kan inte återställa dina inställningar.</translation>
 <translation id="8632911735094327442">Ytterligare användarvillkor för Palmium</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{Administratören meddelar att du måste starta om Palmium så att en uppdatering tillämpas. Det finns ett öppet inkognitofönster eller isolerat fönster. Det öppnas inte på nytt när programmet startas om.}other{Administratören meddelar att du måste starta om Palmium så att en uppdatering tillämpas. Det finns # inkognitofönster eller isolerade fönster öppna i olika profiler. De öppnas inte på nytt när programmet startas om.}}</translation>
 <translation id="4658474365904969853">Filen är farlig och har blockerats av Palmium.</translation>
+<translation id="4112060472782095168">Öppna Palmium och logga in om du vill använda den här profilen med Sök med Palmium</translation>
 <translation id="8177472873527554730">Det gick inte att hitta innehåll på sidan</translation>
 <translation id="5484505586165211562">Ange lösenfrasen om du vill använda och spara Palmium-data i ditt konto, <ph name="USER_EMAIL" /></translation>
 <translation id="820759916613250543">Sök i den här bilden med bildsökning</translation>

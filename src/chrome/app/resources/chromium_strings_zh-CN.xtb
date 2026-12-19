@@ -63,7 +63,6 @@
 <translation id="1722488837206509557">这样，您就可以从可用设备中选择并在这些设备上显示内容。</translation>
 <translation id="8266804678239545063">Palmium 即将删除浏览数据</translation>
 <translation id="4554501844800217359">Palmium 会尝试将导航路径升级到 HTTPS</translation>
-<translation id="453292708136003964">已清除 Palmium 数据</translation>
 <translation id="4730990582465834381">Palmium 将在 <ph name="REMAINING_TIME" />后重启</translation>
 <translation id="3858385707619405215">如果 HTTPS 不可用，Palmium 会在不向您发出警告的情况下使用不安全的连接</translation>
 <translation id="4989543864136317270">让 Palmium 在后台运行</translation>
@@ -117,7 +116,6 @@
 <translation id="2174917724755363426">尚未完成安装，确定要取消吗？</translation>
 <translation id="8107752888237638984">Palmium - 网络登录 - <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">更新检查错误：<ph name="UPDATE_CHECK_ERROR" />。</translation>
-<translation id="6349090818573058210">在所有设备上使用同一账号登录 Palmium 后，您就可以获取更多个人数据，并从上次中断的位置继续浏览。</translation>
 <translation id="3465266614541325031">从 Palmium 中移除账号</translation>
 <translation id="2199625713624030299">关闭“在 Chrome 中搜索”</translation>
 <translation id="3783315973609502830">将 Palmium 与其他应用隔离</translation>
@@ -350,14 +348,12 @@
 <translation id="4673710618874938871">已登录身份为：<ph name="USER_NAME" />，会员。打开账号菜单</translation>
 <translation id="7086592261613625686">其他计算机 (<ph name="HOST_NAME" />) 的另一个 Palmium 进程 (<ph name="PROCESS_ID" />) 好像正在使用此个人资料。Palmium 已锁定此个人资料以防止其受损。如果您确定其他进程目前未使用此个人资料，请为其解锁并重新启动 Palmium。</translation>
 <translation id="4680828127924988555">取消安装</translation>
-<translation id="4897771579543566410">部分 Palmium 数据尚未保存到您的 Google 账号。建议等待几分钟，然后再尝试退出账号。如果现在就退出账号，这些数据将被删除。</translation>
 <translation id="6248586637307962933">登录后，您可以在 Palmium 中使用 Google 账号中的密码等信息。使用 <ph name="SHORTCUT" /> 可以更改 Google 服务设置。</translation>
 <translation id="4997289944109770229">之前已有人在此计算机上以 <ph name="ACCOUNT_EMAIL_LAST" /> 的身份登录了 Palmium。请新建一个 Palmium 用户来单独保存您的信息。</translation>
 <translation id="4724676981607797757">出现协议不受支持错误，因此安装失败。</translation>
 <translation id="8938444507138936949">仍要退出 Palmium？</translation>
 <translation id="1895086907945363627">Palmium 刚刚应用了一项特殊的安全更新。请立即重启，以便系统恢复您的标签页。</translation>
 <translation id="5053385582857922150">您近期未访问过该网站，因此 Palmium 撤消了该网站的<ph name="PERMISSION_1" />权限、<ph name="PERMISSION_2" />权限和另外 <ph name="COUNT" /> 项权限。</translation>
-<translation id="5757212851943526685">获取更多已保存的 Palmium 信息</translation>
 <translation id="4328015424016809483">如果 Palmium 中的 Gemini 已打开，则在创建新标签页时，侧边栏会保持打开状态</translation>
 <translation id="479167709087336770">这项服务会使用 Google 搜索所用的拼写检查工具。您在浏览器中输入的文字会被发送给 Google。您随时可在“设置”中更改此行为。</translation>
 <translation id="8298245384002091028">在不登录账号的情况下使用 Palmium</translation>
@@ -438,6 +434,7 @@
 <translation id="5762954990778294910">点击工具栏上的“‘搜索’面板”按钮，即可重新打开“搜索”面板，以便在浏览时随时提问</translation>
 <translation id="3856838563509735913">Palmium 会释放闲置标签页占用的内存。这可让活跃标签页和其他应用获得更多计算机资源，并让 Palmium 保持快速运行。当您返回到闲置标签页时，它们会自动重新变为活跃状态。<ph name="BEGIN_LINK" />详细了解省内存模式<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129">如果您忘记了口令或想更改此设置，请<ph name="SETTINGS_LINK" />您账号中的 Palmium 数据</translation>
+<translation id="9082580120150770793">显示 Palmium 网站快捷方式</translation>
 <translation id="8663488237959884890">将 Palmium 设为默认浏览器，让您的密码、书签和历史记录在所有设备上实时同步。</translation>
 <translation id="5809516625706423866">无法连接到互联网。发生 HTTP 401 Unauthorized 错误，请检查您的代理配置。</translation>
 <translation id="7944597049356281904">使用 Palmium 的 V8 引擎加速网站，但 Palmium 的防攻击能力会略微降低。此设置已关闭。</translation>
@@ -704,6 +701,7 @@ Palmium 无法恢复您的设置。</translation>
 <translation id="8632911735094327442">Palmium 附加服务条款</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{您的管理员要求您重新启动 Palmium 以应用一项更新。有无痕式窗口或隔离窗口处于打开状态。重新启动后，这个窗口不会重新打开。}other{您的管理员要求您重新启动 Palmium 以应用一项更新。有 # 个无痕式窗口和隔离窗口在多份个人资料中打开。重新启动后，这些窗口不会重新打开。}}</translation>
 <translation id="4658474365904969853">此文件存在危险，因此 Palmium 已将其拦截。</translation>
+<translation id="4112060472782095168">如需在“使用 Palmium 搜索”功能中使用此个人资料，请打开 Palmium 并登录</translation>
 <translation id="8177472873527554730">在页面中找不到内容</translation>
 <translation id="5484505586165211562">请输入您的口令，以便将 Palmium 数据保存在您的账号 <ph name="USER_EMAIL" /> 中并使用这些数据</translation>
 <translation id="820759916613250543">使用图片搜索功能搜索此图片</translation>

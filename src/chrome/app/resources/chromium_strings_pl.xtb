@@ -63,7 +63,6 @@
 <translation id="1722488837206509557">Umożliwi Ci to wybranie dostępnych urządzeń i wyświetlanie na nich treści.</translation>
 <translation id="8266804678239545063">Palmium usunie wkrótce dane przeglądania</translation>
 <translation id="4554501844800217359">Palmium spróbuje uaktualnić elementy nawigacyjne do HTTPS</translation>
-<translation id="453292708136003964">Wyczyszczono dane Palmium</translation>
 <translation id="4730990582465834381">Palmium uruchomi się ponownie za <ph name="REMAINING_TIME" /></translation>
 <translation id="3858385707619405215">Gdy protokół HTTPS będzie niedostępny, Palmium bez ostrzeżenia użyje połączenia niezabezpieczonego</translation>
 <translation id="4989543864136317270">Zezwól Palmium na działanie w tle</translation>
@@ -117,7 +116,6 @@
 <translation id="2174917724755363426">Instalacja nie została ukończona. Czy na pewno chcesz ją anulować?</translation>
 <translation id="8107752888237638984">Palmium – logowanie do sieci – <ph name="PAGE_TITLE" /></translation>
 <translation id="2190166659037789668">Błąd sprawdzania aktualizacji: <ph name="UPDATE_CHECK_ERROR" />.</translation>
-<translation id="6349090818573058210">Gdy używasz tego samego konta w Palmium na wszystkich urządzeniach, możesz uzyskać dostęp do większej ilości swoich danych i kontynuować przeglądanie tam, gdzie zostało przerwane.</translation>
 <translation id="3465266614541325031">Usuń konto z Palmium</translation>
 <translation id="2199625713624030299">Zamknij wyszukiwarkę w Chrome</translation>
 <translation id="3783315973609502830">Izoluj Palmium od innych aplikacji</translation>
@@ -347,14 +345,12 @@
 <translation id="4673710618874938871">Zalogowano jako <ph name="USER_NAME" />, subskrypcja. Otwórz menu konta</translation>
 <translation id="7086592261613625686">Wygląda na to, że profil jest używany przez inny proces Palmium (<ph name="PROCESS_ID" />) na innym komputerze (<ph name="HOST_NAME" />). Palmium zablokowało profil, by zapobiec jego uszkodzeniu. Jeśli masz pewność, że żadne inne procesy nie używają tego profilu, możesz go odblokować i ponownie uruchomić Palmium.</translation>
 <translation id="4680828127924988555">Anuluj instalację</translation>
-<translation id="4897771579543566410">Niektóre dane z Palmium nie zostały jeszcze zapisane na Twoim koncie Google. Odczekaj kilka minut, zanim się wylogujesz. Jeśli wylogujesz się teraz, te dane zostaną usunięte.</translation>
 <translation id="6248586637307962933">Po zalogowaniu się w Palmium możesz używać haseł i innych danych z konta Google. Aby zmienić swoje ustawienia usług Google, możesz nacisnąć <ph name="SHORTCUT" />.</translation>
 <translation id="4997289944109770229">Ktoś zalogował się wcześniej w Palmium na tym komputerze jako <ph name="ACCOUNT_EMAIL_LAST" />. Utwórz nowego użytkownika Palmium, by Twoje informacje były przechowywane oddzielnie.</translation>
 <translation id="4724676981607797757">Instalacja się nie udała z powodu błędu nieobsługiwanego protokołu.</translation>
 <translation id="8938444507138936949">Zamknąć Palmium mimo to?</translation>
 <translation id="1895086907945363627">Właśnie została zastosowana specjalna aktualizacja zabezpieczeń Palmium. Uruchom ponownie Palmium teraz. Karty zostaną przywrócone.</translation>
 <translation id="5053385582857922150">Od jakiegoś czasu nie odwiedzasz tej witryny. Przeglądarka Palmium usunęła te uprawnienia: <ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> i jeszcze <ph name="COUNT" />.</translation>
-<translation id="5757212851943526685">Dostęp do większej ilości danych zapisanych w Palmium</translation>
 <translation id="4328015424016809483">Jeśli Gemini w Palmium jest otwarty, panel boczny pozostaje otwarty podczas tworzenia nowych kart</translation>
 <translation id="479167709087336770">Będzie stosowany ten sam mechanizm sprawdzania pisowni, który jest używany w wyszukiwarce Google. Tekst wpisywany w przeglądarce jest wysyłany do Google. Zawsze możesz to zmienić w ustawieniach.</translation>
 <translation id="8298245384002091028">Używaj Palmium bez konta</translation>
@@ -435,6 +431,7 @@ Jeśli ta strona nie działa zgodnie z oczekiwaniami, spróbuj zezwolić na opt
 <translation id="5762954990778294910">Klikając przycisk „Panel wyszukiwarki” na pasku narzędzi, możesz ponownie otworzyć panel wyszukiwarki i zadawać pytania podczas przeglądania stron</translation>
 <translation id="3856838563509735913">Palmium zwalnia pamięć zajętą przez nieaktywne karty. Dzięki temu aktywne karty i inne aplikacje mają więcej zasobów komputerowych, a Palmium działa szybciej. Nieaktywne karty zostaną automatycznie włączone, gdy ponownie je otworzysz. <ph name="BEGIN_LINK" />Więcej informacji o Oszczędzaniu pamięci<ph name="END_LINK" /></translation>
 <translation id="7791948104812136129">Jeśli zapomnisz hasło lub zechcesz zmienić to ustawienie, <ph name="SETTINGS_LINK" /> dane Palmium na swoim koncie</translation>
+<translation id="9082580120150770793">Pokaż skróty do witryn w Palmium</translation>
 <translation id="8663488237959884890">Ustaw Palmium jako przeglądarkę domyślną, aby synchronizować hasła, zakładki i historię na wszystkich swoich urządzeniach.</translation>
 <translation id="5809516625706423866">Nie można połączyć się z internetem. Kod HTTP 401 (Brak autoryzacji). Sprawdź konfigurację proxy.</translation>
 <translation id="7944597049356281904">Witryny będą działać szybciej dzięki mechanizmowi V8 w przeglądarce Palmium, ale będzie ona trochę mniej odporna na ataki. To ustawienie jest wyłączone.</translation>
@@ -487,7 +484,7 @@ Jeśli ta strona nie działa zgodnie z oczekiwaniami, spróbuj zezwolić na opt
 <translation id="7128297303619644849">Palmium zaktualizuje się, gdy nie będziesz korzystać z ekranu</translation>
 <translation id="5964827785551827365">Sprawdza, czy URL jest na liście niebezpiecznych stron zapisanej w Palmium.</translation>
 <translation id="1856068737357069473">Ustaw Palmium jako domyślną przeglądarkę</translation>
-<translation id="6248988683584659830">Ustawienia wyszukiwania</translation>
+<translation id="6248988683584659830">Wyszukaj w ustawieniach</translation>
 <translation id="3189253672808684335">Palmium automatycznie pobiera i aktualizuje te modele AI</translation>
 <translation id="6869647767229086056">Wylogować z Palmium?</translation>
 <translation id="4307506800840801355">Te karty wykorzystują dodatkowe zasoby. Aby zwiększyć wydajność, pozwól Palmium je dezaktywować.</translation>
@@ -701,6 +698,7 @@ Palmium nie może odzyskać ustawień.</translation>
 <translation id="8632911735094327442">Dodatkowe warunki korzystania z Palmium</translation>
 <translation id="8705765004521466800">{COUNT,plural, =1{Administrator wymaga ponownego uruchomienia Palmium, aby przeglądarka mogła zainstalować aktualizację. Masz otwarte okno incognito lub przeglądania prywatnego. Nie otworzy się po ponownym uruchomieniu przeglądarki.}few{Administrator wymaga ponownego uruchomienia Palmium, aby przeglądarka mogła zainstalować aktualizację. W profilach są otwarte # okna incognito lub przeglądania prywatnego. Nie otworzą się po ponownym uruchomieniu przeglądarki.}many{Administrator wymaga ponownego uruchomienia Palmium, aby przeglądarka mogła zainstalować aktualizację. W profilach jest otwartych # okien incognito lub przeglądania prywatnego. Nie otworzą się po ponownym uruchomieniu przeglądarki.}other{Administrator wymaga ponownego uruchomienia Palmium, aby przeglądarka mogła zainstalować aktualizację. W profilach jest otwarte # okna incognito lub przeglądania prywatnego. Nie otworzy się po ponownym uruchomieniu przeglądarki.}}</translation>
 <translation id="4658474365904969853">Ten plik jest niebezpieczny, dlatego został zablokowany przez Palmium.</translation>
+<translation id="4112060472782095168">Aby używać tego profilu w funkcji Wyszukaj w Palmium, otwórz Palmium i zaloguj się</translation>
 <translation id="8177472873527554730">Nie można znaleźć treści na stronie</translation>
 <translation id="5484505586165211562">Wpisz hasło, aby móc zapisywać dane z Palmium na koncie <ph name="USER_EMAIL" /> i ich używać</translation>
 <translation id="820759916613250543">Wyszukaj ten obraz za pomocą wyszukiwania obrazów</translation>

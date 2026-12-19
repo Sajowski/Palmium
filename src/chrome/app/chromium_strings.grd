@@ -301,9 +301,6 @@ If you update this file, be sure also to update google_chrome_strings.grd. -->
           </message>
         </else>
       </if>
-      <message name="IDS_APP_MENU_YOUR_CHROME_HEADER" desc="Header title for the Your Chromium section in the main App Menu">
-        Your Palmium
-      </message>
       <if expr="is_win">
         <message name="IDS_SXS_SHORTCUT_NAME" desc="Unused in Chromium builds" translateable="false">
         </message>
@@ -1400,15 +1397,31 @@ Palmium is unable to recover your settings.
         <message name="IDS_ACCOUNT_PREVIEW_PROFILE_SEPARATION_SUBTITLE_EXTENSIONS" desc="Body of the web signin interception bubble with account preview, informing the user they can keep accounts separate and access extensions on all their devices.">
           <ph name="EXISTING_USER">$1<ex>Elisa</ex></ph> is already signed in. To keep your browsing separate, sign in to Palmium in your own profile as <ph name="USER_EMAIL_ADDRESS">$2<ex>bob.beckett@gmail.com</ex></ph>. You’ll also get your extensions and more on all your devices.
         </message>
-        <!-- Smart Account Switching Startup Prompt & Confirmation Bubble Branded Strings -->
-        <message name="IDS_ACCOUNT_SWITCHING_BUBBLE_TITLE" desc="Title of the Smart Account Switching startup prompt bubble inviting the user to use their recommended Google Account.">
-          Get more of your saved Palmium info
-        </message>
-        <message name="IDS_ACCOUNT_SWITCHING_BUBBLE_INTRO_DESC" desc="Introductory body paragraph of the Smart Account Switching startup prompt bubble explaining the benefit of using the same account across devices.">
-          When you use the same account in Palmium on all your devices, you can get more of your data and pick up where you left off.
-        </message>
-        <message name="IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_BODY" desc="Secondary body paragraph of the Smart Account Switching confirmation bubble shown after an in-profile account switch.">
+        <!-- Smart Account Switching Confirmation Bubble Branded Strings -->
+        <message name="IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_BODY" desc="Primary body paragraph of the Smart Account Switching confirmation bubble shown after an in-profile account switch.">
           You can always manage your account in Palmium from this menu.
+        </message>
+        <!-- Smart Account Switching Switch-Back Confirmation Dialog Branded Strings -->
+        <message name="IDS_ACCOUNT_SWITCHING_SWITCH_BACK_CONFIRMATION_DIALOG_TITLE" desc="Title of the Smart Account Switching confirmation modal dialog shown before switching the profile's primary account back to the previous account.">
+          Change your account in Palmium back to <ph name="USER_EMAIL">$1<ex>camille.c.walsh@gmail.com</ex></ph>?
+        </message>
+        <message name="IDS_ACCOUNT_SWITCHING_SWITCH_BACK_CONFIRMATION_DIALOG_BODY_PHONE" desc="Primary body paragraph of the Smart Account Switching confirmation modal dialog explaining what happens when switching away from the current primary account, when the account's most recently used other Chromium device is a phone.">
+          If you stop using <ph name="USER_EMAIL">$1<ex>camille.c.walsh2@gmail.com</ex></ph> as your account in Palmium, you won’t be able to pick up where you left off on your phone.
+        </message>
+        <message name="IDS_ACCOUNT_SWITCHING_SWITCH_BACK_CONFIRMATION_DIALOG_BODY_TABLET" desc="Primary body paragraph of the Smart Account Switching confirmation modal dialog explaining what happens when switching away from the current primary account, when the account's most recently used other Chromium device is a tablet.">
+          If you stop using <ph name="USER_EMAIL">$1<ex>camille.c.walsh2@gmail.com</ex></ph> as your account in Palmium, you won’t be able to pick up where you left off on your tablet.
+        </message>
+        <message name="IDS_ACCOUNT_SWITCHING_SWITCH_BACK_CONFIRMATION_DIALOG_BODY_COMPUTER" desc="Primary body paragraph of the Smart Account Switching confirmation modal dialog explaining what happens when switching away from the current primary account, when the account's most recently used other Chromium device is another computer.">
+          If you stop using <ph name="USER_EMAIL">$1<ex>camille.c.walsh2@gmail.com</ex></ph> as your account in Palmium, you won’t be able to pick up where you left off on your other computer.
+        </message>
+        <message name="IDS_ACCOUNT_SWITCHING_SWITCH_BACK_CONFIRMATION_DIALOG_BODY_OTHER_DEVICE" desc="Primary body paragraph of the Smart Account Switching confirmation modal dialog explaining what happens when switching away from the current primary account, when the account's most recently used other Chromium device has an unspecified or other form factor.">
+          If you stop using <ph name="USER_EMAIL">$1<ex>camille.c.walsh2@gmail.com</ex></ph> as your account in Palmium, you won’t be able to pick up where you left off on your other device.
+        </message>
+        <message name="IDS_ACCOUNT_SWITCHING_SWITCH_BACK_CONFIRMATION_DIALOG_BODY_OTHER_DEVICES" desc="Primary body paragraph of the Smart Account Switching confirmation modal dialog explaining what happens when switching away from the current primary account, used as a fallback when no other signed-in Chromium device is available.">
+          If you stop using <ph name="USER_EMAIL">$1<ex>camille.c.walsh2@gmail.com</ex></ph> as your account in Palmium, you won’t be able to pick up where you left off on your other devices.
+        </message>
+        <message name="IDS_ACCOUNT_SWITCHING_SWITCH_BACK_CONFIRMATION_DIALOG_SECONDARY_BODY" desc="Secondary body paragraph of the Smart Account Switching confirmation modal dialog informing the user that they can create a new profile to use both accounts.">
+          To use both accounts in Palmium, create a new profile.
         </message>
         <!-- Account Preview Settings Signin Promo Subtitles -->
         <message name="IDS_ACCOUNT_PREVIEW_SETTINGS_PROMO_SUBTITLE_PASSWORDS_WITH_DEVICE" desc="Subtitle of a sign-in promo in Settings informing the user they can access their passwords from their other device.">
@@ -1467,9 +1480,6 @@ Palmium is unable to recover your settings.
               =1 {Palmium needs to verify it’s you before some data can be saved in your Google Account and used on all your devices. If you sign out now, this data (1 item) will be deleted.}
               other {Palmium needs to verify it’s you before some data can be saved in your Google Account and used on all your devices. If you sign out now, this data ({count} items) will be deleted.}}
         </message>
-        <message name="IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_UNSYNCED_BODY"  desc="This is the subtitle of an error message dialog that appears when the user opens the Chromium Profile Menu and chooses 'Sign out of Chromium'. The error message appears when the user tries to sign out immediately after having saved saved some data (like a password or payment method) to Chromium and Chromium hasn't had time to save that data to the user's Google Account yet. This subtitle is after the 'Some data isn't saved yet' string. The tone should be cautionary, because we want to explain to the user that their data is not saved to their Google Account. This string asks the user to wait a few minutes before trying to sign out again.">
-          Some of your Palmium data hasn't been saved in your Google Account yet. Try waiting a few minutes before signing out. If you sign out now, this data will be deleted.
-        </message>
         <message name="IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_UNSYNCED_BODY_WITH_COUNT"  desc="This is the subtitle of an error message dialog that appears when the user opens the Chromium Profile Menu and chooses 'Sign out of Chromium'. The error message appears when the user tries to sign out immediately after having saved saved some data (like a password or payment method) to Chromium and Chromium hasn't had time to save that data to the user's Google Account yet. This subtitle is after the 'Some data isn't saved yet' string. The tone should be cautionary, because we want to explain to the user that their data is not saved to their Google Account. This string asks the user to wait a few minutes before trying to sign out again.">
           {count, plural,
               =1 {Some of your Palmium data hasn't been saved in your Google Account yet. Try waiting a few minutes before signing out. If you sign out now, this data (1 item) will be deleted.}
@@ -1524,7 +1534,7 @@ Palmium is unable to recover your settings.
         <message name="IDS_PROFILE_MENU_SIGN_OUT_WHEN_SIGNIN_PENDING" desc="The text label of the Sign out of Chromium button in the Profile Menu when the user is in sign in pending state.">
           Remove account from Palmium
         </message>
-        <message name="IDS_PROFILE_MENU_PROFILES_LIST_TITLE" desc="Title in the profile menu for the list of 'other Chromium profiles'.">
+        <message name="IDS_PROFILE_MENU_PROFILES_LIST_TITLE" desc="Title in the profile menu for the list of 'other Chromium profiles'." formatter_data="android_java">
           Other Palmium profiles
         </message>
         <message name="IDS_PROFILE_MENU_MANAGE_PROFILES" desc="The text label of the Manage Chromium Profiles item in the Profile Menu.">
@@ -2108,6 +2118,11 @@ Palmium is unable to recover your settings.
           is_accessibility_with_no_ui="true">
           Close feedback dialog
         </message>
+        <message name="IDS_LENS_OVERLAY_CLOSE_BUTTON_ACCESSIBILITY_LABEL"
+          desc="Accessibility label for the button that closes the Lens Overlay."
+          is_accessibility_with_no_ui="true">
+          Close Image Search
+        </message>
         <message name="IDS_LENS_OVERLAY_MORE_OPTIONS_BUTTON_LABEL"
           desc="Text that is shown in the tooltip of the more options button in the Lens Overlay.">
           More options
@@ -2247,6 +2262,11 @@ Palmium is unable to recover your settings.
         <message name="IDS_LENS_OVERLAY_SEARCH_SCREENSHOT_ACCESSIBILITY_LABEL"
           desc="Spoken by screen readers when the screenshot gets focus, but not visually rendered. Informs the user that the screenshot will be searched when activated.">
           Search this screenshot
+        </message>
+        <message name="IDS_LENS_OVERLAY_ASK_ABOUT_THIS_PAGE_BUTTON_LABEL"
+          meaning="Button label"
+          desc="Label for a button in the Lens Overlay that, when clicked, lets the user ask a question about the current page.">
+          Ask about this page
         </message>
 
 
@@ -2581,6 +2601,9 @@ Palmium is unable to recover your settings.
         </message>
         <message name="IDS_PROFILE_PICKER_FORCE_SIGN_IN_ERROR_DIALOG_NOT_SUPPORTED_BY_GLIC_FLOW_BODY" desc="Body of the force sign in error dialog, the dialog is shown when the user attempts to reauth a profile while in the Glic version. This flow is not supported in this version of the picker. The overall purpose of the dialog is to redirect the user to the regular picker to finalize the reauth." translateable="false">
           To use this profile with Glic, open Palmium and sign in
+        </message>
+        <message name="IDS_PROFILE_PICKER_FORCE_SIGN_IN_ERROR_DIALOG_NOT_SUPPORTED_BY_OMNIBOX_EVERYWHERE_FLOW_BODY" desc="Body of the force sign in error dialog, shown when the user attempts to reauth a profile while in the Omnibox Everywhere (Search with Chromium) version. This flow is not supported in this version of the picker, so the dialog asks the user to sign in from the regular browser.">
+          To use this profile with Search with Palmium, open Palmium and sign in
         </message>
 
         <!-- First Run Experience -->
@@ -3026,11 +3049,6 @@ Palmium is unable to recover your settings.
       </if>
 
       <!-- Toast Strings-->
-      <if expr="not is_android">
-        <message name="IDS_CLEAR_BROWSING_DATA_TOAST_BODY" desc="Text on a toast notification that is shown when browsing data is successfully cleared.">
-          Cleared Palmium data
-        </message>
-      </if>
       <message name="IDS_SKILL_SAVED_TOAST_BUTTON" desc="Text on the toast action button after a skill is saved">
         Try with Gemini in Palmium
       </message>
@@ -3194,6 +3212,12 @@ Palmium is unable to recover your settings.
       </message>
       <message name="IDS_SETTINGS_OMNIBOX_EVERYWHERE_SHOW_SHORTCUTS_TITLE" desc="Label for the toggle to show shortcuts in Omnibox Everywhere.">
         Show Palmium site shortcuts
+      </message>
+      <message name="IDS_OMNIBOX_EVERYWHERE_CONTEXT_MENU_SHOW_SHORTCUTS" desc="In Title Case: Label for the toggle option in the Loomnibox (Omnibox Everywhere) 3-dot settings menu to show Chromium site shortcuts.">
+        Show Palmium Site Shortcuts
+      </message>
+      <message name="IDS_OMNIBOX_EVERYWHERE_OTHER_CHROME_PROFILES" desc="Section header in the Omnibox Everywhere profile menu above the list of other available Chromium profiles.">
+        Other Palmium profiles
       </message>
       <message name="IDS_SETTINGS_OMNIBOX_EVERYWHERE_SHOW_SHORTCUTS_SUBLABEL" desc="Description for the toggle to show shortcuts in Omnibox Everywhere.">
         Easy access to websites below the address bar
@@ -3534,6 +3558,14 @@ If this page isn’t working as expected, try allowing optimization.
       <message name="IDS_ENTERPRISE_DEVICE_SIGNALS_DISCLAIMER_SUBTITLE" desc="Subtitle of an enterprise device signals collection disclaimer modal dialog. The dialog is shown on Chrome startup to managed Chrome users who have not previously acknowledged device signals collection.">
         To secure your work on Palmium, your organization will be able to view or manage certain information when you’re signed-in to Palmium.
       </message>
+
+      <!-- Agent install dialog strings -->
+      <!-- TODO(crbug.com/593046030): Make this string translatable once final copy is ready. -->
+      <if expr="not is_android">
+        <message name="IDS_AGENTS_INSTALL_DIALOG_TITLE" desc="Placeholder title of the custom install dialog shown when installing an agent extension." translateable="false">
+          Add <ph name="AGENT_NAME">$1<ex>Example Agent</ex></ph> to Palmium
+        </message>
+      </if>
     </messages>
   </release>
 </grit>
