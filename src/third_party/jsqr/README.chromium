@@ -1,0 +1,12 @@
+Name: jsQR
+URL: https://registry.npmjs.org/jsqr/-/jsqr-1.4.0.tgz
+Version: 1.4.0
+Update Mechanism: Manual
+License: Apache-2.0
+License File: LICENSE
+Shipped: yes
+Security Critical: yes
+
+Description:
+Decodes QR codes for pairing devices in PalmSend. Runs in the sandboxed
+renderer of chrome://palmsend, and works on devices without Google services.

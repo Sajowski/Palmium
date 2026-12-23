@@ -3,6 +3,15 @@
 An open-source web browser by **Palmoland** based on Chromium (`161.0.8219.4`).
 The `src/` directory contains all modified source files, translations, icons, and installer assets.
 
+## PalmSend
+
+Send files, links, tabs and copied text directly between your own devices on the same network: Windows, Linux and Android. No account, no cloud and no size limit. Click the paper plane in the toolbar (on Android: menu → PalmSend, or the system share sheet), then connect a device once with a 6-digit code or a QR code.
+
+- Everything is encrypted end to end with keys that only the paired devices have.
+- **Live Clipboard** shares copied text while it is switched on. Android only lets the app in use read the clipboard, so there it is sent when Palmium is opened, or with **Send clipboard** in the notification.
+- Rules for each device decide what it may send, where files are saved and whether links open by themselves.
+- Devices find each other through UDP port 47820 and connect through TCP port 47820. Allow both if you use a firewall.
+
 ## Windows Installation (SmartScreen)
 
 The `.exe` installer is not signed with a commercial Authenticode certificate, so Windows will display a **"Windows protected your PC"** warning on first launch. To run the installer, click **More info** and then **Run anyway**.

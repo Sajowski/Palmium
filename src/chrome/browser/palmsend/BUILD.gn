@@ -1,0 +1,52 @@
+# Copyright 2026 The Palmium Authors
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+source_set("palmsend") {
+  sources = [
+    "palmsend_platform.h",
+    "palmsend_service.cc",
+    "palmsend_service.h",
+    "palmsend_strings.cc",
+    "palmsend_strings.h",
+  ]
+  public_deps = [
+    "//base",
+    "//components/palmsend",
+    "//ui/base/clipboard",
+    "//url",
+  ]
+  deps = [
+    "//chrome/browser:browser_process",
+    "//components/os_crypt/async/browser",
+    "//components/os_crypt/async/common",
+    "//components/prefs",
+    "//components/qr_code_generator",
+    "//content/public/browser",
+    "//net",
+  ]
+  if (!is_android) {
+    sources += [
+      "palmsend_menu_model.cc",
+      "palmsend_menu_model.h",
+      "palmsend_platform_desktop.cc",
+    ]
+    public_deps += [ "//ui/menus" ]
+    deps += [
+      "//chrome/app:command_ids",
+      "//chrome/app/vector_icons",
+      "//chrome/browser/profiles:profile",
+      "//chrome/common",
+      "//ui/base",
+      "//ui/color",
+      "//ui/message_center/public/cpp",
+    ]
+  } else {
+    sources += [ "palmsend_platform_android.cc" ]
+    deps += [
+      "//chrome/android:chrome_jni_headers",
+      "//chrome/common",
+      "//third_party/jni_zero",
+    ]
+  }
+}

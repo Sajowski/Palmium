@@ -1,0 +1,42 @@
+# Copyright 2026 The Palmium Authors
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+import("//testing/test.gni")
+
+# PalmSend: direct device-to-device sharing over the local network. This target
+# holds the platform independent core (discovery, pairing, encryption and
+# transfers); the browser glue lives in //chrome/browser/palmsend.
+static_library("palmsend") {
+  sources = [
+    "crypto.cc",
+    "crypto.h",
+    "discovery.cc",
+    "discovery.h",
+    "engine.cc",
+    "engine.h",
+    "file_sink.cc",
+    "file_sink.h",
+    "secure_channel.cc",
+    "secure_channel.h",
+    "types.cc",
+    "types.h",
+  ]
+  public_deps = [
+    "//base",
+    "//net",
+  ]
+  deps = [ "//third_party/boringssl" ]
+}
+
+test("palmsend_unittests") {
+  sources = [ "palmsend_unittest.cc" ]
+  deps = [
+    ":palmsend",
+    "//base",
+    "//base/test:run_all_unittests",
+    "//base/test:test_support",
+    "//net",
+    "//testing/gtest",
+  ]
+}

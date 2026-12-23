@@ -1097,6 +1097,28 @@ class Installer:
         self._verify_elf_binaries(install_dir)
         self._verify_file_permissions()
 
+        # Icons in the places desktops look for them, and not only through the
+        # .deb's postinst, which .xbps and AppImage never run. The one in
+        # pixmaps also works where the icon cache is stale.
+        for size in (16, 24, 32, 48, 64, 128, 256):
+            icons = [f"icons/hicolor/{size}x{size}/apps"]
+            if size == 256:
+                icons.append("pixmaps")
+            for icon_dir in icons:
+                target = self.config.staging_dir / "usr/share" / icon_dir
+                target.mkdir(parents=True, exist_ok=True)
+                while target != self.config.staging_dir / "usr/share":
+                    target.chmod(StandardPermissions.EXECUTABLE)
+                    target = target.parent
+                icon = (
+                    self.config.staging_dir
+                    / "usr/share"
+                    / icon_dir
+                    / "palmium-browser.png"
+                )
+                shutil.copy2(install_dir / f"product_logo_{size}.png", icon)
+                icon.chmod(0o644)
+
         ext_dir = self.config.staging_dir / "usr/share/palmium/extensions"
         ext_dir.mkdir(parents=True, exist_ok=True)
         shutil.copy2(str(pathlib.Path(__file__).resolve().parents[3] / "browser/resources/palmium_extensions/ublock.crx"), ext_dir / "ublock.crx")
