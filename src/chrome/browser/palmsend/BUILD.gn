@@ -13,6 +13,7 @@ source_set("palmsend") {
   public_deps = [
     "//base",
     "//components/palmsend",
+    "//skia",
     "//ui/base/clipboard",
     "//url",
   ]

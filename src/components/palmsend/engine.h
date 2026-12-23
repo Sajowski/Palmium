@@ -37,7 +37,14 @@ struct PairingOffer {
   base::Time expires;
 };
 
-enum class SendStatus { kOk, kUnreachable, kBlocked, kUnpaired, kFailed };
+enum class SendStatus {
+  kOk,
+  kUnreachable,
+  kBlocked,
+  kUnpaired,
+  kFailed,
+  kUnavailable,  // Tabs only: the browser isn't open there.
+};
 
 // The whole protocol: finds devices, pairs with them, and exchanges links, text
 // and files. Lives on one sequence with an IO message pump which may block on
@@ -73,6 +80,12 @@ class Engine {
     base::RepeatingCallback<
         void(const std::string& peer_id, const std::string& text, bool live)>
         on_text;
+    // A peer which is allowed to wants to see the open tabs. Answer nullopt if
+    // they aren't available, at any time and on any sequence.
+    base::RepeatingCallback<void(
+        const std::string& peer_id,
+        base::OnceCallback<void(std::optional<std::vector<OpenTab>>)>)>
+        on_tabs_request;
   };
 
   struct Options {
@@ -82,6 +95,8 @@ class Engine {
 
   using SendCallback = base::OnceCallback<void(SendStatus)>;
   using PairCallback = base::OnceCallback<void(PairError)>;
+  using TabsCallback =
+      base::OnceCallback<void(SendStatus, std::vector<OpenTab>)>;
 
   Engine(Callbacks callbacks, FileSinkFactory sink_factory, Options options);
   Engine(const Engine&) = delete;
@@ -119,6 +134,8 @@ class Engine {
                 const std::string& text,
                 bool live,
                 SendCallback callback);
+  // Asks which tabs are open on the peer.
+  void GetTabs(const std::string& peer_id, TabsCallback callback);
   // `transfer_id` is chosen by the caller and must be positive.
   void SendFiles(int transfer_id,
                  const std::string& peer_id,
@@ -146,6 +163,10 @@ class Engine {
   void SendMessage(const std::string& peer_id,
                    base::DictValue message,
                    SendCallback callback);
+  using ReplyCallback = base::OnceCallback<void(SendStatus, base::DictValue)>;
+  void SendRequest(const std::string& peer_id,
+                   base::DictValue message,
+                   ReplyCallback callback);
 
   SEQUENCE_CHECKER(sequence_checker_);
 

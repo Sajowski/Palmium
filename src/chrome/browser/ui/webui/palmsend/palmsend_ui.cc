@@ -20,9 +20,11 @@
 #include "chrome/grit/browser_resources.h"
 #include "components/content_settings/core/common/content_settings_types.h"
 #include "content/public/browser/web_contents.h"
+#include "content/public/browser/web_contents_observer.h"
 #include "content/public/browser/web_ui.h"
 #include "content/public/browser/web_ui_data_source.h"
 #include "content/public/browser/web_ui_message_handler.h"
+#include "ui/gfx/color_utils.h"
 #include "ui/shell_dialogs/select_file_dialog.h"
 #include "ui/shell_dialogs/select_file_policy.h"
 #include "ui/shell_dialogs/selected_file_info.h"
@@ -31,10 +33,15 @@
 #include "url/origin.h"
 
 #if !BUILDFLAG(IS_ANDROID)
+#include "chrome/browser/themes/theme_service.h"
+#include "chrome/browser/themes/theme_service_factory.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
+#include "chrome/browser/ui/color/chrome_color_id.h"
 #include "chrome/browser/ui/webui/webui_embedding_context.h"
 #include "components/tabs/public/tab_interface.h"
 #include "ui/base/base_window.h"
+#include "ui/color/color_id.h"
+#include "ui/color/color_provider.h"
 #endif
 
 namespace {
@@ -103,7 +110,61 @@ const char* PairErrorToString(palmsend::PairError error) {
   }
 }
 
+const char* SendStatusToString(palmsend::SendStatus status) {
+  switch (status) {
+    case palmsend::SendStatus::kOk:
+      return "ok";
+    case palmsend::SendStatus::kUnreachable:
+    case palmsend::SendStatus::kFailed:
+      return "unreachable";
+    case palmsend::SendStatus::kBlocked:
+      return "blocked";
+    case palmsend::SendStatus::kUnpaired:
+      return "unpaired";
+    case palmsend::SendStatus::kUnavailable:
+      return "unavailable";
+  }
+}
+
+// The page's CSS variables. All shades are mixed from the few colors every
+// theme has, so that any theme works, including ones made by extensions.
+base::DictValue BuildTheme(const palmsend::platform::ThemeColors& colors) {
+  using color_utils::AlphaBlend;
+  const SkColor bg = SkColorSetA(colors.background, SK_AlphaOPAQUE);
+  const auto readable = [](SkColor color, SkColor on, float contrast) {
+    return color_utils::BlendForMinContrast(color, on, std::nullopt, contrast)
+        .color;
+  };
+  const bool dark = color_utils::IsDark(bg);
+  const SkColor text =
+      readable(color_utils::GetResultingPaintColor(colors.text, bg), bg, 7);
+  const SkColor card = AlphaBlend(text, bg, dark ? 0.07f : 0.04f);
+  const SkColor accent = readable(
+      color_utils::GetResultingPaintColor(colors.accent, bg), card, 3);
+  const SkColor soft = AlphaBlend(accent, bg, 0.18f);
+  base::DictValue theme;
+  const auto set = [&](const char* name, SkColor color) {
+    theme.Set(name, color_utils::SkColorToRgbaString(color));
+  };
+  set("--bg", bg);
+  set("--card", card);
+  set("--text", text);
+  set("--muted", readable(AlphaBlend(text, card, 0.65f), card, 4.5f));
+  set("--line", AlphaBlend(text, bg, 0.18f));
+  set("--accent", accent);
+  set("--accent-text", readable(readable(accent, card, 4.5f), soft, 4.5f));
+  set("--on-accent", color_utils::GetColorWithMaxContrast(accent));
+  set("--soft", soft);
+  set("--good", readable(SkColorSetRGB(0x34, 0xA8, 0x53), card, 3));
+  set("--bad", readable(dark ? SkColorSetRGB(0xFF, 0x9A, 0x91)
+                             : SkColorSetRGB(0xB3, 0x26, 0x1E),
+                        card, 4.5f));
+  theme.Set("color-scheme", dark ? "dark" : "light");
+  return theme;
+}
+
 class PalmSendHandler : public content::WebUIMessageHandler,
+                        public content::WebContentsObserver,
                         public PalmSendService::Observer {
  public:
   // `panel_controller` is set in the toolbar bubble only.
@@ -132,9 +193,16 @@ class PalmSendHandler : public content::WebUIMessageHandler,
     if (PalmSendService* service = PalmSendService::Get()) {
       observation_.Observe(service);
     }
+    Observe(web_ui()->GetWebContents());
   }
 
-  void OnJavascriptDisallowed() override { observation_.Reset(); }
+  void OnJavascriptDisallowed() override {
+    observation_.Reset();
+    Observe(nullptr);
+  }
+
+  // content::WebContentsObserver:
+  void OnColorProviderChanged() override { SendState(); }
 
   // PalmSendService::Observer:
   void OnPalmSendChanged() override { SendState(); }
@@ -170,6 +238,36 @@ class PalmSendHandler : public content::WebUIMessageHandler,
     return nullptr;
   }
 
+  std::optional<palmsend::platform::ThemeColors> GetThemeColors() {
+#if BUILDFLAG(IS_ANDROID)
+    return palmsend::platform::GetThemeColors();
+#else
+    // The window's own colors. The bubble's contents belong to no profile.
+    content::WebContents* contents = web_ui()->GetWebContents();
+    Profile* profile = Profile::FromWebUI(web_ui());
+    if (panel_controller_) {
+      BrowserWindowInterface* browser = GetBrowserWindow();
+      if (!browser || !GetSourceTab()) {
+        return std::nullopt;
+      }
+      contents = GetSourceTab();
+      profile = browser->GetProfile();
+    }
+    const ui::ColorProvider& colors = contents->GetColorProvider();
+    const ThemeService* themes = ThemeServiceFactory::GetForProfile(profile);
+    // Only the parts of the window which a theme from an extension can paint
+    // have its colors.
+    const bool from_extension = themes && themes->UsingExtensionTheme();
+    return palmsend::platform::ThemeColors{
+        color_utils::GetResultingPaintColor(
+            colors.GetColor(kColorToolbar),
+            colors.GetColor(ui::kColorFrameActive)),
+        colors.GetColor(kColorToolbarText),
+        from_extension ? colors.GetColor(kColorToolbarButtonIcon)
+                       : colors.GetColor(ui::kColorSysPrimary)};
+#endif
+  }
+
   void SendState() {
     PalmSendService* service = PalmSendService::Get();
     if (!service || !IsJavascriptAllowed()) {
@@ -184,6 +282,9 @@ class PalmSendHandler : public content::WebUIMessageHandler,
                       .Set("title", tab->GetTitle()));
       }
     }
+    if (const auto colors = GetThemeColors()) {
+      state.Set("theme", BuildTheme(*colors));
+    }
     CallJavascriptFunction("palmsend.onState", state);
   }
 
@@ -192,6 +293,23 @@ class PalmSendHandler : public content::WebUIMessageHandler,
       CallJavascriptFunction("palmsend.onPairResult",
                              base::Value(PairErrorToString(error)));
     }
+  }
+
+  void OnTabs(std::string peer_id,
+              palmsend::SendStatus status,
+              std::vector<palmsend::OpenTab> tabs) {
+    if (!IsJavascriptAllowed()) {
+      return;
+    }
+    base::ListValue list;
+    for (const auto& tab : tabs) {
+      list.Append(base::DictValue()
+                      .Set("url", tab.url)
+                      .Set("title", tab.title)
+                      .Set("incognito", tab.incognito));
+    }
+    CallJavascriptFunction("palmsend.onTabs", base::Value(peer_id),
+                           base::Value(SendStatusToString(status)), list);
   }
 
   void OnMessage(const base::ListValue& args) {
@@ -232,6 +350,19 @@ class PalmSendHandler : public content::WebUIMessageHandler,
       service->SetLiveClipboard(flag(1));
     } else if (action == "setBackground") {
       service->SetBackground(flag(1));
+    } else if (action == "setIncognitoTabs") {
+      service->SetShareIncognitoTabs(flag(1));
+    } else if (action == "getTabs") {
+      service->GetRemoteTabs(text(1),
+                             base::BindOnce(&PalmSendHandler::OnTabs,
+                                            weak_factory_.GetWeakPtr(),
+                                            text(1)));
+    } else if (action == "openTab") {
+      const GURL url(text(1));
+      if (PalmSendService::CanSendUrl(url)) {
+        palmsend::platform::OpenUrl(url, flag(2));
+        Close();
+      }
     } else if (action == "setName") {
       service->SetName(text(1));
     } else if (action == "setRule") {

@@ -6,6 +6,7 @@
 #include "base/no_destructor.h"
 #include "base/path_service.h"
 #include "base/strings/string_number_conversions.h"
+#include "base/strings/utf_string_conversions.h"
 #include "build/build_config.h"
 #include "chrome/app/vector_icons/vector_icons.h"
 #include "chrome/browser/download/download_prefs.h"
@@ -17,11 +18,17 @@
 #include "chrome/browser/platform_util.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_manager.h"
+#include "chrome/browser/prefs/incognito_mode_prefs.h"
+#include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
+#include "chrome/browser/ui/browser_window/public/browser_window_interface_iterator.h"
 #include "chrome/browser/ui/navigator/browser_navigator.h"
 #include "chrome/browser/ui/navigator/browser_navigator_params.h"
 #include "chrome/browser/ui/singleton_tabs.h"
+#include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/common/chrome_paths.h"
 #include "chrome/common/webui_url_constants.h"
+#include "components/policy/core/common/policy_pref_names.h"
+#include "content/public/browser/web_contents.h"
 #include "net/base/network_interfaces.h"
 #include "ui/base/models/image_model.h"
 #include "ui/base/page_transition_types.h"
@@ -100,14 +107,44 @@ bool CanOpenUrl() {
   return true;
 }
 
-void OpenUrl(const GURL& url) {
+void OpenUrl(const GURL& url, bool incognito) {
   Profile* profile = GetProfile();
   if (!profile) {
     return;
   }
+  if (incognito) {
+    // Never falls back to a regular tab, which would end up in the history.
+    if (IncognitoModePrefs::GetAvailability(profile) ==
+        policy::IncognitoModeAvailability::kDisabled) {
+      return;
+    }
+    profile = profile->GetPrimaryOTRProfile(/*create_if_needed=*/true);
+  }
   NavigateParams params(profile, url, ui::PAGE_TRANSITION_LINK);
   params.disposition = ui::mojom::WindowOpenDisposition::kNewForegroundTab;
   Navigate(&params);
+}
+
+std::optional<std::vector<OpenTab>> GetOpenTabs(bool include_incognito) {
+  std::vector<OpenTab> tabs;
+  // The most recently used window first.
+  ForEachCurrentBrowserWindowInterfaceOrderedByActivation(
+      [&](BrowserWindowInterface* browser) {
+        // Includes guest windows.
+        const bool incognito = browser->GetProfile()->IsOffTheRecord();
+        if (browser->GetType() != BrowserWindowInterface::TYPE_NORMAL ||
+            (incognito && !include_incognito)) {
+          return true;
+        }
+        const TabStripModel* model = browser->GetTabStripModel();
+        for (int i = 0; i < model->count(); ++i) {
+          content::WebContents* contents = model->GetWebContentsAt(i);
+          tabs.push_back({contents->GetLastCommittedURL().spec(),
+                          base::UTF16ToUTF8(contents->GetTitle()), incognito});
+        }
+        return true;
+      });
+  return tabs;
 }
 
 void OpenPalmSendPage() {

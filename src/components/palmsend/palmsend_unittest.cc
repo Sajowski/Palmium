@@ -70,6 +70,14 @@ struct Device {
           d->text = text;
         },
         this);
+    callbacks.on_tabs_request = base::BindRepeating(
+        [](Device* d, const std::string&,
+           base::OnceCallback<void(std::optional<std::vector<OpenTab>>)>
+               callback) {
+          ++d->tabs_requests;
+          std::move(callback).Run(d->tabs);
+        },
+        this);
     engine = std::make_unique<Engine>(
         std::move(callbacks), base::BindRepeating(&CreateDiskFileSink),
         Engine::Options{.tcp_port = 0, .udp_port = TestUdpPort()});
@@ -91,6 +99,8 @@ struct Device {
   std::optional<Transfer> incoming;
   std::string link;
   std::string text;
+  std::optional<std::vector<OpenTab>> tabs;
+  int tabs_requests = 0;
   base::OnceClosure on_progress;
   std::unique_ptr<Engine> engine;
 };
@@ -239,6 +249,53 @@ TEST_F(PalmSendTest, LiveTextNeedsLiveClipboardOnTheReceiver) {
   EXPECT_EQ(SendStatus::kBlocked, SendText(a_, b_, "x", true));
   b_.engine->SetLiveClipboard(true);
   EXPECT_EQ(SendStatus::kOk, SendText(a_, b_, "x", true));
+}
+
+TEST_F(PalmSendTest, OpenTabs) {
+  using Result = base::test::TestFuture<SendStatus, std::vector<OpenTab>>;
+  PairDevices();
+  {
+    Result result;
+    a_.engine->GetTabs(b_.local.id, result.GetCallback());
+    EXPECT_EQ(SendStatus::kUnavailable, result.Get<0>());
+  }
+  b_.tabs.emplace();
+  {
+    Result result;
+    a_.engine->GetTabs(b_.local.id, result.GetCallback());
+    EXPECT_EQ(SendStatus::kOk, result.Get<0>());
+    EXPECT_TRUE(result.Get<1>().empty());
+  }
+  b_.tabs->push_back({"https://example.com/ż", "Zażółć \"gęślą\"", false});
+  b_.tabs->push_back({"https://example.com/2", "", true});
+  // Too long to be of use.
+  b_.tabs->push_back(
+      {"https://example.com/" + std::string(kMaxTabUrlBytes, 'x'), "x", false});
+  for (size_t i = 0; i < 2 * kMaxTabs; ++i) {
+    b_.tabs->push_back({"https://example.com/", std::string(5000, 'x'), false});
+  }
+  {
+    Result result;
+    a_.engine->GetTabs(b_.local.id, result.GetCallback());
+    EXPECT_EQ(SendStatus::kOk, result.Get<0>());
+    const auto& tabs = result.Get<1>();
+    ASSERT_EQ(kMaxTabs, tabs.size());
+    EXPECT_EQ("https://example.com/ż", tabs[0].url);
+    EXPECT_EQ("Zażółć \"gęślą\"", tabs[0].title);
+    EXPECT_FALSE(tabs[0].incognito);
+    EXPECT_TRUE(tabs[1].incognito);
+    EXPECT_EQ(kMaxTabTitleBytes, tabs[2].title.size());
+  }
+  // Not even asked for when the rules forbid it.
+  EXPECT_EQ(3, b_.tabs_requests);
+  Peer peer = b_.peers[0];
+  peer.allow_tabs = false;
+  b_.engine->SetPeers({peer});
+  Result result;
+  a_.engine->GetTabs(b_.local.id, result.GetCallback());
+  EXPECT_EQ(SendStatus::kBlocked, result.Get<0>());
+  EXPECT_TRUE(result.Get<1>().empty());
+  EXPECT_EQ(3, b_.tabs_requests);
 }
 
 TEST_F(PalmSendTest, RulesAreEnforced) {

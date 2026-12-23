@@ -47,6 +47,7 @@ constexpr char kPrefName[] = "palmsend.name";
 constexpr char kPrefEnabled[] = "palmsend.enabled";
 constexpr char kPrefLive[] = "palmsend.live_clipboard";
 constexpr char kPrefBackground[] = "palmsend.background";
+constexpr char kPrefIncognitoTabs[] = "palmsend.share_incognito_tabs";
 constexpr char kPrefPeers[] = "palmsend.peers";
 
 constexpr size_t kMaxHistory = 50;
@@ -103,6 +104,14 @@ const char* StateToString(TransferState state) {
     case TransferState::kFailed:
       return "failed";
   }
+}
+
+// Credentials embedded in a URL never leave this device.
+GURL WithoutCredentials(const GURL& url) {
+  GURL::Replacements replacements;
+  replacements.ClearUsername();
+  replacements.ClearPassword();
+  return url.ReplaceComponents(replacements);
 }
 
 std::u16string DescribeFiles(const std::string& name, int count) {
@@ -192,6 +201,7 @@ void PalmSendService::RegisterLocalStatePrefs(PrefRegistrySimple* registry) {
   registry->RegisterBooleanPref(kPrefEnabled, true);
   registry->RegisterBooleanPref(kPrefLive, false);
   registry->RegisterBooleanPref(kPrefBackground, false);
+  registry->RegisterBooleanPref(kPrefIncognitoTabs, false);
   registry->RegisterDictionaryPref(kPrefPeers);
 }
 
@@ -235,6 +245,7 @@ void PalmSendService::OnEncryptor(
   callbacks.on_incoming_files = bind(&PalmSendService::OnIncomingFiles);
   callbacks.on_link = bind(&PalmSendService::OnLink);
   callbacks.on_text = bind(&PalmSendService::OnText);
+  callbacks.on_tabs_request = bind(&PalmSendService::OnTabsRequest);
   engine_ = base::SequenceBound<Engine>(
       thread_.task_runner(), std::move(callbacks),
       base::BindRepeating(&platform::CreateSink), Engine::Options());
@@ -271,6 +282,7 @@ void PalmSendService::LoadPeers() {
     device.files = RuleFromString(dict->FindString("files"));
     device.links = RuleFromString(dict->FindString("links"));
     device.clipboard = dict->FindBool("clipboard").value_or(true);
+    device.tabs = dict->FindBool("tabs").value_or(true);
     if (const auto* directory = dict->FindString("dir")) {
       device.directory = base::FilePath::FromUTF8Unsafe(*directory);
     }
@@ -303,6 +315,7 @@ void PalmSendService::SavePeers() {
     dict.Set("files", RuleToString(device.files));
     dict.Set("links", RuleToString(device.links));
     dict.Set("clipboard", device.clipboard);
+    dict.Set("tabs", device.tabs);
     dict.Set("dir", device.directory.AsUTF8Unsafe());
     if (!device.peer.last_endpoint.address().empty()) {
       dict.Set("ip", device.peer.last_endpoint.address().ToString());
@@ -318,6 +331,7 @@ void PalmSendService::PushPeers() {
     device.peer.allow_files = device.files != Rule::kBlock;
     device.peer.allow_links = device.links != Rule::kBlock;
     device.peer.allow_clipboard = device.clipboard;
+    device.peer.allow_tabs = device.tabs;
     peers.push_back(device.peer);
   }
   if (engine_) {
@@ -391,6 +405,11 @@ void PalmSendService::SetBackground(bool enabled) {
   ApplyState();
 }
 
+void PalmSendService::SetShareIncognitoTabs(bool enabled) {
+  g_browser_process->local_state()->SetBoolean(kPrefIncognitoTabs, enabled);
+  NotifyChanged();
+}
+
 void PalmSendService::SetForeground(bool foreground) {
   if (foreground_ == foreground) {
     return;
@@ -425,6 +444,8 @@ void PalmSendService::SetRule(const std::string& peer_id,
     it->second.links = rule;
   } else if (what == "clipboard") {
     it->second.clipboard = rule != Rule::kBlock;
+  } else if (what == "tabs") {
+    it->second.tabs = rule != Rule::kBlock;
   }
   SavePeers();
   PushPeers();
@@ -598,11 +619,7 @@ void PalmSendService::SendLink(const std::string& peer_id,
   if (!engine_ || !CanSendUrl(url)) {
     return;
   }
-  // Never hand credentials embedded in a URL to another device.
-  GURL::Replacements replacements;
-  replacements.ClearUsername();
-  replacements.ClearPassword();
-  const GURL clean = url.ReplaceComponents(replacements);
+  const GURL clean = WithoutCredentials(url);
   HistoryEntry entry;
   entry.kind = "link";
   entry.url = clean.spec();
@@ -721,6 +738,55 @@ void PalmSendService::SendPaths(const std::string& peer_id,
     files.push_back(std::move(file));
   }
   SendFiles(peer_id, std::move(files));
+}
+
+void PalmSendService::GetRemoteTabs(const std::string& peer_id,
+                                    TabsCallback callback) {
+  if (!engine_) {
+    std::move(callback).Run(SendStatus::kUnreachable, {});
+    return;
+  }
+  engine_.AsyncCall(&Engine::GetTabs)
+      .WithArgs(peer_id,
+                base::BindPostTaskToCurrentDefault(base::BindOnce(
+                    &PalmSendService::OnRemoteTabs, weak_factory_.GetWeakPtr(),
+                    peer_id, std::move(callback))));
+}
+
+void PalmSendService::OnRemoteTabs(std::string peer_id,
+                                   TabsCallback callback,
+                                   SendStatus status,
+                                   std::vector<OpenTab> tabs) {
+  if (status == SendStatus::kUnreachable) {
+    last_contact_.erase(peer_id);
+    NotifyChanged();
+  }
+  std::erase_if(tabs,
+                [](const OpenTab& tab) { return !CanSendUrl(GURL(tab.url)); });
+  std::move(callback).Run(status, std::move(tabs));
+}
+
+void PalmSendService::OnTabsRequest(
+    const std::string& peer_id,
+    base::OnceCallback<void(std::optional<std::vector<OpenTab>>)> callback) {
+  auto it = peers_.find(peer_id);
+  if (it == peers_.end() || !it->second.tabs) {
+    std::move(callback).Run(std::nullopt);
+    return;
+  }
+  auto tabs = platform::GetOpenTabs(
+      g_browser_process->local_state()->GetBoolean(kPrefIncognitoTabs));
+  if (tabs) {
+    std::erase_if(*tabs, [](OpenTab& tab) {
+      const GURL url(tab.url);
+      if (!CanSendUrl(url)) {
+        return true;
+      }
+      tab.url = WithoutCredentials(url).spec();
+      return false;
+    });
+  }
+  std::move(callback).Run(std::move(tabs));
 }
 
 void PalmSendService::SetPendingFiles(std::vector<base::FilePath> paths) {
@@ -1155,6 +1221,7 @@ base::DictValue PalmSendService::GetState() const {
   state.Set("enabled", prefs->GetBoolean(kPrefEnabled));
   state.Set("live", prefs->GetBoolean(kPrefLive));
   state.Set("background", prefs->GetBoolean(kPrefBackground));
+  state.Set("incognitoTabs", prefs->GetBoolean(kPrefIncognitoTabs));
   state.Set("android", !!BUILDFLAG(IS_ANDROID));
 
   base::ListValue nearby;
@@ -1179,6 +1246,7 @@ base::DictValue PalmSendService::GetState() const {
                      .Set("files", RuleToString(device.files))
                      .Set("links", RuleToString(device.links))
                      .Set("clipboard", device.clipboard)
+                     .Set("tabs", device.tabs)
                      .Set("dir", device.directory.AsUTF8Unsafe()));
   }
   state.Set("peers", std::move(peers));

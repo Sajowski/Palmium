@@ -10,6 +10,7 @@
 
 #include "base/files/file_util.h"
 #include "base/functional/bind.h"
+#include "base/numerics/safe_conversions.h"
 #include "base/task/thread_pool.h"
 #include "cc/paint/paint_flags.h"
 #include "chrome/app/vector_icons/vector_icons.h"
@@ -62,7 +63,8 @@ class StatusImageSource : public gfx::CanvasImageSource {
 
   void Draw(gfx::Canvas* canvas) override {
     const int full = size().width();
-    const int icon = active_ ? full * 3 / 5 : full;
+    // As big as the neighboring icons, which don't reach the edges either.
+    const int icon = active_ ? full * 3 / 5 : base::ClampRound(full * 0.84f);
     {
       gfx::ScopedCanvas scoped(canvas);
       canvas->Translate(gfx::Vector2d((full - icon) / 2, (full - icon) / 2));
@@ -89,8 +91,8 @@ class StatusImageSource : public gfx::CanvasImageSource {
             flags);
       }
     } else if (dot_) {
-      const float radius = full * 0.17f;
-      const gfx::PointF center(full - radius, full - radius);
+      const float radius = full * 0.14f;
+      const gfx::PointF center(full * 0.85f, full * 0.82f);
       // A gap, so that the dot stands out from the icon.
       flags.setBlendMode(SkBlendMode::kClear);
       canvas->DrawCircle(center, radius + 1.25f, flags);

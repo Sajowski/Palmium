@@ -3,7 +3,9 @@
  * found in the LICENSE file. */
 
 :root {
+  /* Until the browser has told its own; see BuildTheme() in palmsend_ui.cc. */
   --accent: #0078c0;
+  --accent-text: #0068a8;
   --on-accent: #fff;
   --bg: #f4f7f9;
   --card: #fff;
@@ -20,6 +22,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --accent: #5bb8f0;
+    --accent-text: #5bb8f0;
     --on-accent: #06283c;
     --bg: #17191c;
     --card: #22262a;
@@ -44,6 +47,7 @@ body {
 main {
   display: grid;
   gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
   margin: 0 auto;
   max-width: 760px;
   padding: 24px 16px 48px;
@@ -67,13 +71,18 @@ h2 { font-size: 15px; }
   border-radius: 14px;
   display: grid;
   gap: 12px;
+  /* Long names are shortened rather than widening everything. */
+  grid-template-columns: minmax(0, 1fr);
   padding: 16px;
 }
 
 .grow {
   flex: 1;
   min-width: 0;
+  overflow-wrap: anywhere;
 }
+
+.row > button, .device > button, .transfer > button { flex: none; }
 
 .name {
   font-weight: 600;
@@ -132,7 +141,7 @@ button.icon {
 
 button.link {
   border: 0;
-  color: var(--accent);
+  color: var(--accent-text);
   min-height: 0;
   padding: 0;
 }
@@ -154,7 +163,7 @@ svg { fill: currentColor; height: 20px; width: 20px; }
 .avatar {
   background: var(--soft);
   border-radius: 12px;
-  color: var(--accent);
+  color: var(--accent-text);
   display: grid;
   flex: none;
   height: 40px;
@@ -218,13 +227,42 @@ svg { fill: currentColor; height: 20px; width: 20px; }
   border-top: 1px solid var(--line);
   display: grid;
   gap: 10px;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   padding-top: 12px;
 }
 
-.peer { display: grid; gap: 12px; }
+.peer { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
 .peer + .peer { border-top: 1px solid var(--line); padding-top: 14px; }
+
+.tabs {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.tab-list {
+  max-height: 420px;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+button.tab {
+  border: 0;
+  display: block;
+  font-weight: 400;
+  padding: 6px 8px;
+  text-align: start;
+  width: 100%;
+}
+
+.tab span { display: block; }
+
+button[aria-expanded='true'] {
+  background: var(--soft);
+  border-color: var(--accent);
+}
 
 progress {
   accent-color: var(--accent);
@@ -270,20 +308,31 @@ video {
 }
 
 /* The toolbar bubble. */
-.panel body { background: var(--card); }
-
 .panel main {
   gap: 12px;
   max-height: 580px;
-  overflow-y: auto;
+  overflow: hidden auto;
+  scrollbar-width: thin;
   padding: 14px;
   width: 360px;
 }
 
 .panel h1 { font-size: 16px; }
+/* The panel itself scrolls. */
+.panel .tab-list { max-height: none; }
+.panel .actions button { padding: 6px 11px; }
 .panel .card { border-radius: 12px; padding: 12px; }
 .panel .avatar { height: 36px; width: 36px; }
-.panel .flat { border: 0; padding: 0; }
+.panel .flat { background: none; border: 0; padding: 0; }
+.panel .flat .avatar.online::after { border-color: var(--bg); }
+
+/* Phones. */
+@media (max-width: 480px) {
+  main:not(.panel *) { padding: 16px 12px 40px; }
+  .rules { grid-template-columns: minmax(0, 1fr); }
+  .rules select { width: 100%; }
+  .pairing { gap: 16px; }
+}
 
 /* Comfortable to tap. */
 @media (pointer: coarse) {

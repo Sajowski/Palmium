@@ -24,6 +24,9 @@ inline constexpr uint16_t kDefaultPort = 47820;
 inline constexpr int kProtocolVersion = 1;
 inline constexpr size_t kMaxTextBytes = 1024 * 1024;
 inline constexpr size_t kMaxFilesPerTransfer = 2000;
+inline constexpr size_t kMaxTabs = 500;
+inline constexpr size_t kMaxTabUrlBytes = 4096;
+inline constexpr size_t kMaxTabTitleBytes = 256;
 
 using Key = std::array<uint8_t, 32>;
 
@@ -50,9 +53,18 @@ struct Peer {
   bool allow_files = true;
   bool allow_links = true;
   bool allow_clipboard = true;
+  // Whether this peer may see which tabs are open here.
+  bool allow_tabs = true;
   // Last address a session succeeded with; a fallback for networks which drop
   // multicast.
   net::IPEndPoint last_endpoint;
+};
+
+// A tab open on some device.
+struct OpenTab {
+  std::string url;
+  std::string title;
+  bool incognito = false;
 };
 
 struct NearbyDevice {

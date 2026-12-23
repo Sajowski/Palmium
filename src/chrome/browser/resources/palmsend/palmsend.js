@@ -30,6 +30,35 @@ const STRINGS = {
   sendFiles: ['File', 'Plik'],
   sendClipboard: ['Clipboard', 'Schowek'],
   sendHere: ['Send here', 'Wyślij tutaj'],
+  tabs: ['Tabs', 'Karty'],
+  tabsOn: ['Open tabs: $1', 'Otwarte karty: $1'],
+  tabsLoading: ['Loading tabs…', 'Wczytywanie kart…'],
+  tabsNone: ['No web pages are open there.',
+             'Nie ma tam otwartych stron internetowych.'],
+  tabsFilter: ['Search tabs', 'Szukaj w kartach'],
+  tabsRefresh: ['Refresh', 'Odśwież'],
+  tabs_unreachable: [
+    'Can’t reach that device. Check that Palmium is running there.',
+    'Nie można połączyć się z urządzeniem. Sprawdź, czy Palmium jest tam ' +
+        'uruchomione.',
+  ],
+  tabs_blocked: [
+    'That device doesn’t share its tabs, or has an older version of Palmium.',
+    'To urządzenie nie udostępnia kart albo ma starszą wersję Palmium.',
+  ],
+  tabs_unpaired: ['Connect the devices again.', 'Połącz urządzenia ponownie.'],
+  tabs_unavailable: [
+    'Open Palmium on that device to see its tabs.',
+    'Otwórz Palmium na tamtym urządzeniu, aby zobaczyć jego karty.',
+  ],
+  incognito: ['Incognito', 'Incognito'],
+  incognitoTabs: ['Share incognito tabs', 'Udostępniaj karty incognito'],
+  incognitoTabsHint: [
+    'Connected devices can see the regular tabs open here. Turn this on to ' +
+        'show them incognito tabs as well.',
+    'Połączone urządzenia widzą zwykłe karty otwarte tutaj. Włącz, aby ' +
+        'widziały też karty incognito.',
+  ],
   pending: ['Choose a device for: $1', 'Wybierz urządzenie dla: $1'],
   cancel: ['Cancel', 'Anuluj'],
   live: ['Live Clipboard', 'Aktywny schowek'],
@@ -185,6 +214,7 @@ const ui = {
   qrText: '',         // A scanned code waiting for confirmation.
   scanning: false,
   openRules: new Set(),
+  tabs: null,         // {peer, status, list, filter}; status '' = loading.
 };
 
 function t(key, ...args) {
@@ -333,6 +363,10 @@ function renderRules(peer) {
       select('clipboard', peer.clipboard ? 'auto' : 'block', [
         ['auto', 'allow'], ['block', 'block'],
       ]),
+      el('span', {}, t('tabs')),
+      select('tabs', peer.tabs ? 'auto' : 'block', [
+        ['auto', 'allow'], ['block', 'block'],
+      ]),
       el('span', {className: 'grow'},
          t('folder'),
          el('p', {className: 'muted ellipsis', title: peer.dir},
@@ -360,6 +394,70 @@ function folderFromUri(uri) {
   }
 }
 
+function loadTabs(peerId) {
+  const known = ui.tabs?.peer === peerId;
+  ui.tabs = {
+    peer: peerId,
+    status: '',
+    list: known ? ui.tabs.list : [],
+    filter: known ? ui.tabs.filter : '',
+  };
+  send('getTabs', peerId);
+  render();
+}
+
+function applyTabFilter(root) {
+  const words = ui.tabs.filter.toLowerCase().split(/\s+/);
+  for (const row of root.querySelectorAll('.tab')) {
+    row.hidden = !words.every(word => row.dataset.text.includes(word));
+  }
+}
+
+function renderTabs() {
+  const {status, list, filter} = ui.tabs;
+  if (!list.length || (status && status !== 'ok')) {
+    return el('div', {className: 'row'},
+        el('p', {className: 'grow muted', role: 'status'},
+           !status           ? t('tabsLoading') :
+           status === 'ok' ? t('tabsNone') :
+                             t('tabs_' + status)),
+        status && button(t('tabsRefresh'), () => loadTabs(ui.tabs.peer),
+                         'link'));
+  }
+  const root = el('div', {className: 'tabs'},
+      el('div', {className: 'row'},
+         el('p', {className: 'grow muted'}, t('tabsOn', list.length)),
+         button(t('tabsRefresh'), () => loadTabs(ui.tabs.peer), 'link')),
+      (list.length > 8 || filter) && el('input', {
+        id: 'tab-filter',
+        type: 'search',
+        className: 'input',
+        placeholder: t('tabsFilter'),
+        'aria-label': t('tabsFilter'),
+        value: filter,
+        oninput: e => {
+          ui.tabs.filter = e.target.value;
+          applyTabFilter(root);
+        },
+      }),
+      el('div', {className: 'tab-list'}, list.map(tab => {
+        const host = new URL(tab.url).host.replace(/^www\./, '');
+        const row = el('button', {
+          type: 'button',
+          className: 'tab',
+          title: tab.url,
+          onclick: () => send('openTab', tab.url, tab.incognito),
+        },
+            el('span', {className: 'ellipsis'}, tab.title || tab.url),
+            el('span', {className: 'muted ellipsis'},
+               tab.incognito ? t('incognito') + ' · ' + host : host));
+        row.dataset.text = (tab.title + ' ' + tab.url).toLowerCase();
+        return row;
+      })));
+  applyTabFilter(root);
+  return root;
+}
+
 function renderPeer(peer) {
   const actions = state.pending.length ?
       [button(t('sendHere'), () => send('sendPending', peer.id), 'primary')] :
@@ -368,6 +466,18 @@ function renderPeer(peer) {
                              'primary'),
         button(t('sendFiles'), () => send('sendFiles', peer.id)),
         button(t('sendClipboard'), () => send('sendClipboard', peer.id)),
+        el('button', {
+          type: 'button',
+          'aria-expanded': String(ui.tabs?.peer === peer.id),
+          onclick: () => {
+            if (ui.tabs?.peer === peer.id) {
+              ui.tabs = null;
+              render();
+            } else {
+              loadTabs(peer.id);
+            }
+          },
+        }, t('tabs')),
       ];
   const open = ui.openRules.has(peer.id);
   return el('div', {className: 'peer'},
@@ -384,6 +494,7 @@ function renderPeer(peer) {
            render();
          })),
       el('div', {className: 'actions'}, actions),
+      !state.pending.length && ui.tabs?.peer === peer.id && renderTabs(),
       !IS_PANEL && open && renderRules(peer));
 }
 
@@ -627,6 +738,8 @@ function renderSettings() {
                                 }
                                 send('setBackground', on);
                               }),
+      toggle(t('incognitoTabs'), t('incognitoTabsHint'), state.incognitoTabs,
+             on => send('setIncognitoTabs', on)),
       el('form', {
         onsubmit: e => {
           e.preventDefault();
@@ -656,7 +769,8 @@ const SECTIONS = [
   ['requests', renderRequests, () => [state.requests]],
   ['pending', renderPending, () => [state.pending]],
   ['peers', renderPeers,
-   () => [state.peers, state.pending, state.page, [...ui.openRules]]],
+   () => [state.peers, state.pending, state.page, [...ui.openRules],
+          ui.tabs && {...ui.tabs, filter: null}]],
   ['nearby', renderNearby,
    () => [state.enabled, state.nearby, ui.pairWith, ui.pairBusy,
           ui.pairWith && ui.pairError]],
@@ -668,7 +782,8 @@ const SECTIONS = [
    () => visibleTransfers().map(x => [x.id, x.state, x.peer, x.error, x.name,
                                       x.total])],
   ['settings', renderSettings,
-   () => [state.enabled, state.background, state.name]],
+   () => [state.enabled, state.background, state.incognitoTabs,
+          state.name]],
 ];
 const rendered = new Map();
 
@@ -685,8 +800,23 @@ function render() {
     if (key !== entry.key) {
       entry.key = key;
       const content = renderSection();
+      const focused = entry.node.contains(document.activeElement) &&
+          document.activeElement;
+      const scroll = entry.node.querySelector('.tab-list')?.scrollTop;
       entry.node.replaceChildren(
           ...[content].flat().filter(node => node instanceof Node));
+      const list = entry.node.querySelector('.tab-list');
+      if (list && scroll) {
+        list.scrollTop = scroll;
+      }
+      if (focused?.id) {
+        const again = document.getElementById(focused.id);
+        again?.focus();
+        if (focused.type === 'search') {
+          again?.setSelectionRange(focused.selectionStart,
+                                   focused.selectionEnd);
+        }
+      }
     }
   }
   for (const x of visibleTransfers()) {
@@ -786,6 +916,12 @@ window.palmsend = {
     state = newState;
     lang = state.lang.startsWith('pl') ? 1 : 0;
     document.documentElement.lang = lang ? 'pl' : 'en';
+    for (const [name, value] of Object.entries(state.theme ?? {})) {
+      document.documentElement.style.setProperty(name, value);
+    }
+    if (ui.tabs && !state.peers.some(p => p.id === ui.tabs.peer)) {
+      ui.tabs = null;
+    }
     if (ui.pairWith && !state.nearby.some(d => d.id === ui.pairWith) &&
         !ui.pairBusy) {
       ui.pairWith = null;
@@ -802,6 +938,14 @@ window.palmsend = {
       if (state.android) {
         send('permissions');
       }
+    }
+  },
+
+  onTabs(peer, status, list) {
+    if (ui.tabs?.peer === peer) {
+      ui.tabs.status = status;
+      ui.tabs.list = list;
+      render();
     }
   },
 
@@ -829,6 +973,9 @@ document.addEventListener('visibilitychange', () => {
     // The bubble's page is kept alive for a while after closing.
     send('ready');
     send('shown');
+    if (ui.tabs) {
+      loadTabs(ui.tabs.peer);
+    }
   }
 });
 send('ready');

@@ -8,6 +8,7 @@ The `src/` directory contains all modified source files, translations, icons, an
 Send files, links, tabs and copied text directly between your own devices on the same network: Windows, Linux and Android. No account, no cloud and no size limit. Click the paper plane in the toolbar (on Android: menu → PalmSend, or the system share sheet), then connect a device once with a 6-digit code or a QR code.
 
 - Everything is encrypted end to end with keys that only the paired devices have.
+- **Tabs** shows what is open on a paired device and opens any of those tabs on yours. Incognito tabs stay hidden unless you turn on sharing them on that device, and rules can block a device from seeing tabs at all.
 - **Live Clipboard** shares copied text while it is switched on. Android only lets the app in use read the clipboard, so there it is sent when Palmium is opened, or with **Send clipboard** in the notification.
 - Rules for each device decide what it may send, where files are saved and whether links open by themselves.
 - Devices find each other through UDP port 47820 and connect through TCP port 47820. Allow both if you use a firewall.

@@ -18,6 +18,7 @@ source_set("palmsend") {
     "//chrome/browser/palmsend",
     "//chrome/browser/profiles:profile",
     "//components/content_settings/core/common",
+    "//ui/gfx:color_utils",
     "//ui/shell_dialogs",
     "//ui/webui",
     "//url",
@@ -25,10 +26,13 @@ source_set("palmsend") {
   if (!is_android) {
     public_deps += [ "//chrome/browser/ui/webui/top_chrome" ]
     deps += [
+      "//chrome/browser/themes",
       "//chrome/browser/ui/browser_window",
+      "//chrome/browser/ui/color:color_headers",
       "//chrome/browser/ui/webui:webui_util",
       "//components/tabs:public",
       "//ui/base",
+      "//ui/color",
     ]
   }
 }

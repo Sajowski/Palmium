@@ -44,12 +44,14 @@ import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
 import org.chromium.chrome.R;
 import org.chromium.chrome.browser.IntentHandler;
+import org.chromium.chrome.browser.app.ChromeActivity;
 import org.chromium.chrome.browser.tab.Tab;
 import org.chromium.chrome.browser.tab.TabLaunchType;
 import org.chromium.chrome.browser.tab.TabSelectionType;
 import org.chromium.chrome.browser.tabmodel.TabCreator;
 import org.chromium.chrome.browser.tabmodel.TabModel;
 import org.chromium.chrome.browser.tabmodel.TabModelSelector;
+import org.chromium.components.browser_ui.styles.SemanticColorUtils;
 import org.chromium.content_public.browser.LoadUrlParams;
 
 import java.util.ArrayList;
@@ -124,9 +126,12 @@ public class PalmSendBridge {
     }
 
     static Intent createOpenIntent(String url) {
+        return createOpenIntent(url, /* incognito= */ false);
+    }
+
+    private static Intent createOpenIntent(String url, boolean incognito) {
         Context context = ContextUtils.getApplicationContext();
-        Intent intent =
-                IntentHandler.createTrustedOpenNewTabIntent(context, /* incognito= */ false);
+        Intent intent = IntentHandler.createTrustedOpenNewTabIntent(context, incognito);
         intent.setData(Uri.parse(url));
         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
         return intent;
@@ -270,8 +275,20 @@ public class PalmSendBridge {
     }
 
     @CalledByNative
-    private static void openUrl(@JniType("std::string") String url) {
-        startActivity(createOpenIntent(url));
+    private static void openUrl(@JniType("std::string") String url, boolean incognito) {
+        startActivity(createOpenIntent(url, incognito));
+    }
+
+    /** The browser's background, text and accent colors, or nothing if no window is open. */
+    @CalledByNative
+    private static @JniType("std::vector<int32_t>") int[] getThemeColors() {
+        Activity activity = ApplicationStatus.getLastTrackedFocusedActivity();
+        if (!(activity instanceof ChromeActivity)) return new int[0];
+        return new int[] {
+            SemanticColorUtils.getDefaultBgColor(activity),
+            SemanticColorUtils.getDefaultTextColor(activity),
+            SemanticColorUtils.getColorPrimary(activity),
+        };
     }
 
     @CalledByNative

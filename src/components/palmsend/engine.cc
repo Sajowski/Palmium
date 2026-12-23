@@ -13,10 +13,12 @@
 #include "base/functional/bind.h"
 #include "base/functional/callback_helpers.h"
 #include "base/logging.h"
+#include "base/memory/weak_ptr.h"
 #include "base/rand_util.h"
 #include "base/strings/string_number_conversions.h"
 #include "base/strings/string_util.h"
 #include "base/strings/stringprintf.h"
+#include "base/task/bind_post_task.h"
 #include "base/task/sequenced_task_runner.h"
 #include "build/build_config.h"
 #include "components/palmsend/crypto.h"
@@ -65,6 +67,7 @@ constexpr int kMaxTries = 15;
 // Refusal reasons.
 constexpr char kReasonBlocked[] = "blocked";
 constexpr char kReasonUnpaired[] = "unpaired";
+constexpr char kReasonUnavailable[] = "unavailable";
 constexpr char kReasonRejected[] = "rejected";
 constexpr char kReasonNotPairing[] = "notpairing";
 constexpr char kReasonCode[] = "code";
@@ -355,7 +358,7 @@ class Engine::MessageSession : public OutgoingSession {
   MessageSession(Engine* engine,
                  const Peer& peer,
                  base::DictValue message,
-                 SendCallback callback)
+                 ReplyCallback callback)
       : OutgoingSession(engine, peer),
         message_(std::move(message)),
         callback_(std::move(callback)) {}
@@ -363,7 +366,7 @@ class Engine::MessageSession : public OutgoingSession {
   // Also when the engine is stopped, so that callers never wait forever.
   ~MessageSession() override {
     if (callback_) {
-      std::move(callback_).Run(SendStatus::kFailed);
+      std::move(callback_).Run(SendStatus::kFailed, base::DictValue());
     }
   }
 
@@ -387,23 +390,25 @@ class Engine::MessageSession : public OutgoingSession {
     if (!frame || !frame->json) {
       Complete(SendStatus::kFailed);
     } else if (frame->json->FindBool("ok").value_or(false)) {
-      Complete(SendStatus::kOk);
+      Complete(SendStatus::kOk, std::move(*frame->json));
     } else {
-      Complete(SendStatus::kBlocked);
+      Complete(GetString(*frame->json, "r") == kReasonUnavailable
+                   ? SendStatus::kUnavailable
+                   : SendStatus::kBlocked);
     }
   }
 
   void OnFailed(SendStatus status) override { Complete(status); }
 
-  void Complete(SendStatus status) {
+  void Complete(SendStatus status, base::DictValue reply = {}) {
     if (callback_) {
-      std::move(callback_).Run(status);
+      std::move(callback_).Run(status, std::move(reply));
     }
     Finish();
   }
 
   base::DictValue message_;
-  SendCallback callback_;
+  ReplyCallback callback_;
 };
 
 // Streams files, holding a single chunk in memory at any time.
@@ -963,6 +968,14 @@ class Engine::IncomingSession : public Session {
       }
       engine_->callbacks_.on_text.Run(peer_.id, text, live);
       Acknowledge();
+    } else if (type == "tabs") {
+      if (!peer_.allow_tabs) {
+        Refuse(kReasonBlocked);
+        return;
+      }
+      engine_->callbacks_.on_tabs_request.Run(
+          peer_.id, base::BindPostTaskToCurrentDefault(base::BindOnce(
+                        &IncomingSession::OnTabs, weak_factory_.GetWeakPtr())));
     } else if (type == "unpair") {
       engine_->peers_.erase(peer_.id);
       engine_->callbacks_.on_unpaired.Run(peer_.id);
@@ -972,6 +985,31 @@ class Engine::IncomingSession : public Session {
     } else {
       Refuse(kReasonBlocked);
     }
+  }
+
+  void OnTabs(std::optional<std::vector<OpenTab>> tabs) {
+    if (!tabs) {
+      Refuse(kReasonUnavailable);
+      return;
+    }
+    base::ListValue list;
+    for (const OpenTab& tab : *tabs) {
+      if (list.size() >= kMaxTabs) {
+        break;
+      }
+      if (tab.url.size() > kMaxTabUrlBytes) {
+        continue;
+      }
+      std::string title;
+      base::TruncateUTF8ToByteSize(tab.title, kMaxTabTitleBytes, &title);
+      list.Append(base::DictValue()
+                      .Set("u", tab.url)
+                      .Set("d", title)
+                      .Set("p", tab.incognito));
+    }
+    channel_->SendJson(
+        base::DictValue().Set("ok", true).Set("tabs", std::move(list)),
+        base::BindOnce(&IncomingSession::OnFinalSent, base::Unretained(this)));
   }
 
   void StartFiles(const base::DictValue& request) {
@@ -1133,6 +1171,7 @@ class Engine::IncomingSession : public Session {
   size_t index_ = 0;
   int64_t received_ = 0;
   std::unique_ptr<FileSink> sink_;
+  base::WeakPtrFactory<IncomingSession> weak_factory_{this};
 };
 
 // Engine -----------------------------------------------------------------------
@@ -1352,10 +1391,21 @@ void Engine::Unpair(const std::string& peer_id) {
 void Engine::SendMessage(const std::string& peer_id,
                          base::DictValue message,
                          SendCallback callback) {
+  SendRequest(peer_id, std::move(message),
+              base::BindOnce([](SendCallback callback, SendStatus status,
+                                base::DictValue) {
+                std::move(callback).Run(status);
+              }, std::move(callback)));
+}
+
+void Engine::SendRequest(const std::string& peer_id,
+                         base::DictValue message,
+                         ReplyCallback callback) {
   auto it = peers_.find(peer_id);
   if (!running_ || it == peers_.end()) {
-    std::move(callback).Run(running_ ? SendStatus::kUnpaired
-                                     : SendStatus::kUnreachable);
+    std::move(callback).Run(
+        running_ ? SendStatus::kUnpaired : SendStatus::kUnreachable,
+        base::DictValue());
     return;
   }
   auto session = std::make_unique<MessageSession>(
@@ -1382,6 +1432,34 @@ void Engine::SendText(const std::string& peer_id,
       peer_id,
       base::DictValue().Set("t", "text").Set("x", text).Set("live", live),
       std::move(callback));
+}
+
+void Engine::GetTabs(const std::string& peer_id, TabsCallback callback) {
+  SendRequest(
+      peer_id, base::DictValue().Set("t", "tabs"),
+      base::BindOnce(
+          [](TabsCallback callback, SendStatus status, base::DictValue reply) {
+            std::vector<OpenTab> tabs;
+            if (const base::ListValue* list = reply.FindList("tabs")) {
+              for (const auto& value : *list) {
+                const base::DictValue* dict = value.GetIfDict();
+                if (!dict || tabs.size() >= kMaxTabs) {
+                  break;
+                }
+                OpenTab tab;
+                tab.url = GetString(*dict, "u");
+                if (tab.url.empty() || tab.url.size() > kMaxTabUrlBytes) {
+                  continue;
+                }
+                base::TruncateUTF8ToByteSize(GetString(*dict, "d"),
+                                             kMaxTabTitleBytes, &tab.title);
+                tab.incognito = dict->FindBool("p").value_or(false);
+                tabs.push_back(std::move(tab));
+              }
+            }
+            std::move(callback).Run(status, std::move(tabs));
+          },
+          std::move(callback)));
 }
 
 void Engine::SendFiles(int transfer_id,

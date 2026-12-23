@@ -16,9 +16,12 @@
 #include "base/files/scoped_file.h"
 #include "base/memory/ref_counted.h"
 #include "base/strings/utf_string_conversions.h"
+#include "chrome/browser/android/tab_android.h"
 #include "chrome/browser/palmsend/palmsend_platform.h"
 #include "chrome/browser/palmsend/palmsend_service.h"
 #include "chrome/browser/palmsend/palmsend_strings.h"
+#include "chrome/browser/ui/android/tab_model/tab_model.h"
+#include "chrome/browser/ui/android/tab_model/tab_model_list.h"
 #include "chrome/common/webui_url_constants.h"
 #include "third_party/jni_zero/default_conversions.h"
 
@@ -107,12 +110,49 @@ void RequestPermissions() {
   Java_PalmSendBridge_requestPermissions(Env());
 }
 
-void OpenUrl(const GURL& url) {
-  Java_PalmSendBridge_openUrl(Env(), url.spec());
+void OpenUrl(const GURL& url, bool incognito) {
+  Java_PalmSendBridge_openUrl(Env(), url.spec(), incognito);
+}
+
+std::optional<std::vector<OpenTab>> GetOpenTabs(bool include_incognito) {
+  std::vector<OpenTab> tabs;
+  bool any_window = false;
+  TabModelList::ForEachAll([&](TabModel* model) {
+    if (model->GetTabModelType() != TabModel::TabModelType::kStandard &&
+        model->GetTabModelType() != TabModel::TabModelType::kHeadless) {
+      return true;
+    }
+    any_window = true;
+    const bool incognito = model->IsOffTheRecord();
+    if (incognito && !include_incognito) {
+      return true;
+    }
+    for (int i = 0; i < model->GetTabCount(); ++i) {
+      // Works for tabs which aren't loaded, too.
+      if (const TabAndroid* tab = model->GetTabAt(i)) {
+        tabs.push_back({tab->GetURL().spec(),
+                        base::UTF16ToUTF8(tab->GetTitle()), incognito});
+      }
+    }
+    return true;
+  });
+  // Once Android has closed the window, only the service is left.
+  return any_window ? std::make_optional(std::move(tabs)) : std::nullopt;
+}
+
+std::optional<ThemeColors> GetThemeColors() {
+  const std::vector<int32_t> colors = Java_PalmSendBridge_getThemeColors(Env());
+  if (colors.size() != 3) {
+    return std::nullopt;
+  }
+  return ThemeColors{static_cast<SkColor>(colors[0]),
+                     static_cast<SkColor>(colors[1]),
+                     static_cast<SkColor>(colors[2])};
 }
 
 void OpenPalmSendPage() {
-  Java_PalmSendBridge_openUrl(Env(), std::string(chrome::kChromeUIPalmSendURL));
+  Java_PalmSendBridge_openUrl(Env(), std::string(chrome::kChromeUIPalmSendURL),
+                              /*incognito=*/false);
 }
 
 void OpenFile(const base::FilePath& path, const std::string& mime) {

@@ -84,8 +84,10 @@ class PalmSendService {
   void SetLiveClipboard(bool enabled);
   bool live_clipboard() const;
   void SetBackground(bool enabled);
+  // Whether paired devices also see incognito tabs.
+  void SetShareIncognitoTabs(bool enabled);
   void SetName(const std::string& name);
-  // `what` is "files", "links" or "clipboard".
+  // `what` is "files", "links", "clipboard" or "tabs".
   void SetRule(const std::string& peer_id, const std::string& what, Rule rule);
   // Empty for the default.
   void SetDirectory(const std::string& peer_id, const base::FilePath& path);
@@ -112,6 +114,10 @@ class PalmSendService {
   void SendFiles(const std::string& peer_id, std::vector<OutgoingFile> files);
   void SendPaths(const std::string& peer_id,
                  const std::vector<base::FilePath>& paths);
+
+  // Asks a paired device for its open tabs. All of them have web URLs.
+  using TabsCallback = Engine::TabsCallback;
+  void GetRemoteTabs(const std::string& peer_id, TabsCallback callback);
 
   // Files dropped on the toolbar button, waiting for a device to be chosen.
   void SetPendingFiles(std::vector<base::FilePath> paths);
@@ -142,6 +148,7 @@ class PalmSendService {
     Rule files = Rule::kAsk;
     Rule links = Rule::kAsk;
     bool clipboard = true;
+    bool tabs = true;
     base::FilePath directory;
   };
 
@@ -188,6 +195,13 @@ class PalmSendService {
               const std::string& url,
               const std::string& title);
   void OnText(const std::string& peer_id, const std::string& text, bool live);
+  void OnTabsRequest(
+      const std::string& peer_id,
+      base::OnceCallback<void(std::optional<std::vector<OpenTab>>)> callback);
+  void OnRemoteTabs(std::string peer_id,
+                    TabsCallback callback,
+                    SendStatus status,
+                    std::vector<OpenTab> tabs);
   void OnSent(std::string peer_id, int history_id, SendStatus status);
 
   bool IsOnline(const std::string& peer_id) const;
