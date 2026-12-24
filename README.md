@@ -19,6 +19,27 @@ Palmium for Windows updates itself in the background. It checks for a new versio
 
 The last number of the version is Chromium's own last number times 100, plus the number of the Palmium release.
 
+## Linux Installation and Updates
+
+Palmium has its own signed package repository, so updates arrive together with the rest of your system. Restart Palmium after an update to use the new version.
+
+**Debian, Ubuntu and derivatives (64-bit)**
+
+    sudo curl -fsSLo /usr/share/keyrings/palmium-browser.gpg https://github.com/Sajowski/Palmium/releases/download/linux/palmium-apt.gpg
+    printf 'Types: deb\nURIs: https://github.com/Sajowski/Palmium/releases/download/linux\nSuites: /\nArchitectures: amd64\nSigned-By: /usr/share/keyrings/palmium-browser.gpg\n' | sudo tee /etc/apt/sources.list.d/palmium-browser.sources
+    sudo apt update && sudo apt install palmium-browser-stable
+
+If you installed an older `.deb` by hand, run the same commands once. Older packages added Google's Chrome repository by mistake; this replaces it.
+
+**Void Linux (x86_64, glibc)**
+
+    echo 'repository=https://github.com/Sajowski/Palmium/releases/download/linux' | sudo tee /etc/xbps.d/palmium.conf
+    sudo xbps-install -S palmium
+
+Accept the key named "Palmium" when asked.
+
+**Other distributions:** download the `.AppImage` from [Releases](https://github.com/Sajowski/Palmium/releases). It does not update itself.
+
 ## Windows Installation (SmartScreen)
 
 The `.exe` installer is not signed with a commercial Authenticode certificate, so Windows will display a **"Windows protected your PC"** warning on first launch. To run the installer, click **More info** and then **Run anyway**.
