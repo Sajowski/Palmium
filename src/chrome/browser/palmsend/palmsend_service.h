@@ -77,6 +77,7 @@ class PalmSendService {
   // Everything chrome://palmsend shows.
   base::DictValue GetState() const;
   Summary GetSummary() const;
+  bool HasActiveTransfer() const;
   // Paired devices, reachable ones first.
   std::vector<Target> GetTargets() const;
 
@@ -210,7 +211,6 @@ class PalmSendService {
   std::u16string DeviceName(const std::string& peer_id) const;
   int AddHistory(HistoryEntry entry);
   HistoryEntry* FindHistory(int id);
-  bool HasActiveTransfer() const;
 
   void UpdateClipboardWatch();
   void PollClipboard();

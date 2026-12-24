@@ -13,6 +13,12 @@ Send files, links, tabs and copied text directly between your own devices on the
 - Rules for each device decide what it may send, where files are saved and whether links open by themselves.
 - Devices find each other through UDP port 47820 and connect through TCP port 47820. Allow both if you use a firewall.
 
+## Updates on Windows
+
+Palmium for Windows updates itself in the background. It checks for a new version when it starts and every few hours while it is open, and only installs files signed with Palmium's own update key. An update never closes the browser: the new version is used after you close Palmium or choose to relaunch it from the menu. The only automatic restart happens while the screen is locked, and only if Palmium sees nothing that could be lost, such as typed text, downloads, playing media, incognito windows or an open PDF.
+
+The last number of the version is Chromium's own last number times 100, plus the number of the Palmium release.
+
 ## Windows Installation (SmartScreen)
 
 The `.exe` installer is not signed with a commercial Authenticode certificate, so Windows will display a **"Windows protected your PC"** warning on first launch. To run the installer, click **More info** and then **Run anyway**.

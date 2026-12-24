@@ -707,6 +707,7 @@ int ChromeBrowserMainPartsWin::PostCreateThreads() {
 }
 
 void ChromeBrowserMainPartsWin::PostMainMessageLoopRun() {
+  palmium_updater_timer_.Stop();
   base::ImportantFileWriterCleaner::GetInstance().Stop();
 
   ChromeBrowserMainParts::PostMainMessageLoopRun();
@@ -760,6 +761,8 @@ void ChromeBrowserMainPartsWin::PostProfileInit(Profile* profile,
   }
 }
 
+// The updater decides itself whether it is time for a check, and never closes
+// or restarts the browser.
 static void LaunchPalmiumUpdaterOnWorker() {
   base::FilePath updater_path;
   for (int path_key : {base::DIR_MODULE, base::DIR_EXE}) {
@@ -778,9 +781,15 @@ static void LaunchPalmiumUpdaterOnWorker() {
   }
   base::CommandLine cmd(updater_path);
   cmd.AppendArg("--silent");
-  if (!base::LaunchProcess(cmd, base::LaunchOptions()).IsValid()) {
-    return;
-  }
+  base::LaunchProcess(cmd, base::LaunchOptions());
+}
+
+static void LaunchPalmiumUpdater() {
+  base::ThreadPool::PostTask(
+      FROM_HERE,
+      {base::MayBlock(), base::TaskPriority::BEST_EFFORT,
+       base::TaskShutdownBehavior::CONTINUE_ON_SHUTDOWN},
+      base::BindOnce(&LaunchPalmiumUpdaterOnWorker));
 }
 
 void ChromeBrowserMainPartsWin::PostBrowserStart() {
@@ -792,11 +801,13 @@ void ChromeBrowserMainPartsWin::PostBrowserStart() {
 
   InitializeChromeElf();
 
-  base::ThreadPool::PostTask(
-      FROM_HERE,
-      {base::MayBlock(), base::TaskPriority::BEST_EFFORT,
-       base::TaskShutdownBehavior::CONTINUE_ON_SHUTDOWN},
-      base::BindOnce(&LaunchPalmiumUpdaterOnWorker));
+  if (!base::CommandLine::ForCurrentProcess()->HasSwitch(
+          switches::kDisableBackgroundNetworking)) {
+    LaunchPalmiumUpdater();
+    // The browser may stay open for weeks.
+    palmium_updater_timer_.Start(FROM_HERE, base::Hours(1),
+                                 base::BindRepeating(&LaunchPalmiumUpdater));
+  }
 
 #if BUILDFLAG(USE_GOOGLE_UPDATE_INTEGRATION)
   if constexpr (kShouldRecordActiveUse) {
